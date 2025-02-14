@@ -1,4 +1,4 @@
-<img src="https://github.com/bounswe/bounswe2025group2/blob/d1eddddc2a965d8f41c1e02490cccde6f77f369a/WhatsApp%20Image%202025-01-31%20at%2001.25.49-min.jpeg" alt="Doran Pamukçu" width="250"/>
+<img src="https://github.com/doran2728/personal_files/blob/0d60a1c92d7a30b503214923f9bf5aa9c977a344/WhatsApp%20Image%202025-01-31%20at%2001.25.49-min.jpeg" alt="Doran Pamukçu" width="250"/>
 
 
 # Hello, I'm Doran 👋
