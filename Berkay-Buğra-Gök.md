@@ -26,3 +26,10 @@ Consider checking out my [portfolio website](https://www.berkaybgk.site/) and th
 - I love reading or watching science-fiction. The gif above is from *Blade Runner (1982)*, which is one of my favorites.
 - I also like the history of wrist watches and exploring them.
 - I like playing billiards with friends.
+
+
+## Contact
+
+- Mail address: berkaybugragok@gmail.com
+- [LinkedIn Profile](https://www.linkedin.com/in/berkay-bugra-gok-755414219/)
+- [GitHub Profile](https://github.com/berkaybgk)
