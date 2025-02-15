@@ -7,10 +7,8 @@ My main interest areas are **Game Development** and **Algorithms**.
 My favorite programming language is **Java**:
 
 ```java
-class Main
-{
-    public static void main(String[] args)
-    {
+class Main {
+    public static void main(String[] args) {
         System.out.println("Everyone loves Java!");
     }
 }
@@ -34,7 +32,7 @@ You can also check [my first web project](https://world-clock-sigma.vercel.app) 
 
 - Gaming and Game Industry since my main goal is becoming a game developer one day :)
 - Reading fiction books 📖 
-- Watching Movies and TV Series, my favorite one is a German Series called [Dark](https://www.imdb.com/title/tt5753856/)
+- Watching Movies and TV Series, my favorite one is a German series called [Dark](https://www.imdb.com/title/tt5753856/)
 - Playing football ⚽ 
 
 ## You can contact me from...
