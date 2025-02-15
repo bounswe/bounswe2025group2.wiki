@@ -14,4 +14,5 @@
 😆 I love stand-up comedy. Been performing for a year.  
 <img src="https://github.com/user-attachments/assets/675e7f0e-c59f-4ec8-a118-204d80b71e28" width="200">
 📷 from the Demir Demirgil scene from last year
+
 🎸 I play guitar since high school.
