@@ -18,3 +18,8 @@
 📷 from the Demir Demirgil scene from last year
 
 🎸 I play guitar since high school.
+
+***
+### Contact Information
+[www.linkedin.com/in/volkan-bora-seki-9b8ba2251](Linkedin)
+
