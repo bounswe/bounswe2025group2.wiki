@@ -33,6 +33,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 - History   
 - Chess   
 
+
 ---
 
 ##  Education  
@@ -42,6 +43,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
   - Algorithms & Data Structures  
   - Database Systems  
   - Software Engineering  
+  - Introduction to Artificial Intelligence
 
 ---
 
