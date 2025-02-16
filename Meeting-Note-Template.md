@@ -25,5 +25,5 @@
 - **Topic** : Decision made
 
 ## Action Items
-- **Task 1 : ** Description (John doe) 
-- **Task 2 : ** Description (John Doe) 
+- **Task 1** : Description (John doe) 
+- **Task 2** : Description (John Doe) 
