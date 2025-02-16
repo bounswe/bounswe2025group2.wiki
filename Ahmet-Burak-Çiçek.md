@@ -36,7 +36,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 ---
 
 ##  Education  
- **Boğaziçi University** – Computer Engineering (2019 - Present)  
+ **Boğaziçi University** – Computer Engineering (2021 - Present)  
 - **Relevant Courses:**  
   - Machine Learning  
   - Algorithms & Data Structures  
