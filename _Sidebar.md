@@ -16,6 +16,7 @@
   <summary>Templates</summary>
 
   - [Meeting Note Template](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-Note-Template)
+  - [Weekly Effort Template](https://github.com/bounswe/bounswe2025group2/wiki/Weekly-Effort-Template)
 
 </details>
 
