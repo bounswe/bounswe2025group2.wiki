@@ -30,5 +30,5 @@
    - Decisions made.
 
 ## Action Items
-- **Task 1:** Description (John doe) - Due Date: YYYY-MM-DD
--  **Task 2:** Description (John Doe) - Due Date: YYYY-MM-DD
+- **Task 1:** Description (John doe) 
+- **Task 2:** Description (John Doe) 
