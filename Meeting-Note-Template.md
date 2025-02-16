@@ -10,9 +10,17 @@
 - Item 3
 
 ## Attendees
-- [John Doe]
-- [John Doe]
-- [John Doe]
+- [ ] Yusuf Akdoğan  
+- [ ] Alperen Akyol  
+- [ ] Muhammet Talha Başibüyük  
+- [ ] Ahmet Burak Çiçek  
+- [ ] Berkay Buğra Gök  
+- [ ] Ali Ayhan Günder  
+- [ ] Ekin Menken  
+- [ ] Doran Pamukçu  
+- [ ] Volkan Bora Seki  
+- [ ] Ahmet Salih Türkel  
+- [ ] Güney Yüksel  
 
 ## Discussion Points
 1. **Topic 1:**
