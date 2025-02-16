@@ -1,5 +1,5 @@
 <details>
-  <summary>### Team Members</summary>
+  <summary>Team Members</summary>
 
   - [Ahmet Burak Çiçek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
   - [Ahmet Salih Turkel](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Salih-Turkel-%E2%80%90-Introduction)
@@ -12,6 +12,10 @@
 
 </details>
 
-### Templates
-- [Meeting Note Template](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-Note-Template)
+<details>
+  <summary>Templates</summary>
+
+  - [Meeting Note Template](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-Note-Template)
+
+</details>
 
