@@ -2,7 +2,6 @@
 
 **Date:** YYYY-MM-DD  
 **Time:** HH:MM - HH:MM  
-**Location:** [Specify location or 'Online']  
 
 ## Agenda
 - Item 1
