@@ -20,7 +20,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 - Pandas   
 - SQL   
 
- **Other Technologies:**  
+ **Other:**  
 - Competitive Programming   
 - Problem Solving   
 
