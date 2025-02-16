@@ -22,13 +22,8 @@
 - [ ] Güney Yüksel  
 
 ## Discussion Points
-1. **Topic 1:**
-   - Summary of discussion.
-   - Decisions made.
-2. **Topic 2:**
-   - Summary of discussion.
-   - Decisions made.
+- **Topic** : Decision made
 
 ## Action Items
-- **Task 1:** Description (John doe) 
-- **Task 2:** Description (John Doe) 
+- **Task 1 : ** Description (John doe) 
+- **Task 2 : ** Description (John Doe) 
