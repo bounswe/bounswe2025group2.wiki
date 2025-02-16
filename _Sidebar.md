@@ -19,3 +19,10 @@
 
 </details>
 
+<details>
+  <summary>Meeting Notes</summary>
+
+  - [Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1)
+
+</details>
+
