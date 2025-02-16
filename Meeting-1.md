@@ -21,8 +21,7 @@
 - [x] Güney Yüksel  
 
 ## Discussion Points
- **Topic 1:**
- - Deciding on how to conduct meetings: It has been decided that meetings will be held face-to-face on Thursdays
+ - **Deciding on how to conduct meetings**: It has been decided that meetings will be held face-to-face on Thursdays
 
 ## Action Items
 - **Create a wiki page:** Each member will create a personal wiki page. 
