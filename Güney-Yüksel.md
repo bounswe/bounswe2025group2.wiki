@@ -1,4 +1,4 @@
-## Güney Yüksel
+## About Me
 
 Hi, I'm Güney. I study computer engineering at Boğaziçi University. Even though the focus of my education is on engineering, my goal is to become a game developer. I'm trying to achieve that goal with my [current studio](https://underheavenstudios.com/).
 
