@@ -5,6 +5,7 @@ Hello, I'm Talha. I am a third-year Computer Engineering student at Boğaziçi U
 I am most comfortable with:
 - Java
 - Python
+
 But I have experience with these as well: C, C++, C#, SQL, HTML/CSS, RISC-V Assembly
 
 ## Hobbies
