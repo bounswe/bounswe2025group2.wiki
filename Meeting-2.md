@@ -8,17 +8,17 @@
 - Assign partial jobs on this research to each member
 
 ## Attendees
-- [ ] Yusuf Akdoğan  
-- [ ] Alperen Akyol  (Notetaker)
-- [ ] Muhammet Talha Başibüyük  
-- [ ] Ahmet Burak Çiçek  
-- [ ] Berkay Buğra Gök  
-- [ ] Ali Ayhan Günder  
+- [x] Yusuf Akdoğan  
+- [x] Alperen Akyol  (Notetaker)
+- [x] Muhammet Talha Başibüyük  
+- [x] Ahmet Burak Çiçek  
+- [x] Berkay Buğra Gök  
+- [x] Ali Ayhan Günder  
 - [ ] Ekin Menken  
 - [ ] Doran Pamukçu  
-- [ ] Volkan Bora Seki  
-- [ ] Ahmet Salih Türkel  
-- [ ] Güney Yüksel  (Moderator)
+- [x] Volkan Bora Seki  
+- [x] Ahmet Salih Türkel  
+- [x] Güney Yüksel  (Moderator)
 
 ## Discussion Points
 - **Discuss on the git research homework** : It has been decided that the research documentation will consist multiple pages.
