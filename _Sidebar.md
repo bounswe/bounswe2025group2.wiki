@@ -17,7 +17,7 @@
   <summary>Research</summary>
 
   - [What's Git, How to use it?](https://github.com/bounswe/bounswe2025group2/wiki/Git-Research)
-  - [(WIP) Introduction to GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Introduction-to-GitHub-(Work-in-Progress))
+  - [(WIP) Introduction to GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Introduction-to-GitHub)
 
 
 </details>
