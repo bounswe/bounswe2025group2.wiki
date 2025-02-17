@@ -9,6 +9,7 @@
   - [Doran](https://github.com/bounswe/bounswe2025group2/wiki/Doran-%E2%80%90-Introduction)
   - [Volkan Bora Seki](https://github.com/bounswe/bounswe2025group2/wiki/Volkan-Bora-Seki)
   - [Yusuf Akdoğan](https://github.com/bounswe/bounswe2025group2/wiki/Yusuf-Akdo%C4%9Fan-Self-Introduction)
+  - [Güney Yüksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
 
 </details>
 
