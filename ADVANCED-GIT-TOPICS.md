@@ -233,3 +233,243 @@ Understanding **`git reset`**, **`git checkout`**, and **`git revert`** is essen
 - Use **`git reset`** for local changes and history rewriting.
 - Use **`git checkout`** for switching branches or restoring files.
 - Use **`git revert`** for undoing changes in shared repositories.
+
+
+### Advanced Git Log
+
+The `git log` command is one of the most powerful tools in Git for exploring the commit history of a repository. While the basic `git log` command provides a simple list of commits, Git offers a variety of options to customize and filter the output for more advanced use cases. Below, we’ll explore some of the most useful advanced features of `git log`.
+
+---
+
+### 1. **Basic Git Log**
+The simplest form of `git log` displays a list of commits in reverse chronological order (most recent commits first):
+```bash
+git log
+```
+Output:
+```
+commit abc1234 (HEAD -> main)
+Author: John Doe <john.doe@example.com>
+Date:   Mon Oct 9 12:34:56 2023 +0000
+
+    Added new feature X
+
+commit def5678
+Author: Jane Smith <jane.smith@example.com>
+Date:   Sun Oct 8 10:11:12 2023 +0000
+
+    Fixed bug in feature Y
+```
+
+---
+
+### 2. **Customizing Git Log Output**
+Git log can be customized to display specific information in a more readable format.
+
+#### Show a Compact One-Line Log:
+```bash
+git log --oneline
+```
+Output:
+```
+abc1234 (HEAD -> main) Added new feature X
+def5678 Fixed bug in feature Y
+```
+
+#### Show a Graph of Branches and Merges:
+```bash
+git log --graph --oneline
+```
+Output:
+```
+* abc1234 (HEAD -> main) Added new feature X
+* def5678 Fixed bug in feature Y
+| * 123456 (feature-branch) Implemented feature Z
+|/
+* 789abc Initial commit
+```
+
+#### Show Full Diffs for Each Commit:
+```bash
+git log -p
+```
+This displays the full diff (changes) for each commit.
+
+#### Show Stats for Each Commit:
+```bash
+git log --stat
+```
+Output:
+```
+commit abc1234 (HEAD -> main)
+Author: John Doe <john.doe@example.com>
+Date:   Mon Oct 9 12:34:56 2023 +0000
+
+    Added new feature X
+
+ file1.txt | 5 ++++-
+ file2.txt | 3 ++-
+ 2 files changed, 6 insertions(+), 2 deletions(-)
+```
+
+---
+
+### 3. **Filtering Git Log**
+Git log can be filtered to show only specific commits based on various criteria.
+
+#### Filter by Author:
+```bash
+git log --author="John Doe"
+```
+This shows only commits made by the specified author.
+
+#### Filter by Date:
+```bash
+git log --since="2023-10-01" --until="2023-10-31"
+```
+This shows commits made between October 1, 2023, and October 31, 2023.
+
+#### Filter by Commit Message:
+```bash
+git log --grep="bug fix"
+```
+This shows commits with messages containing the phrase "bug fix".
+
+#### Filter by File:
+```bash
+git log -- <file-path>
+```
+This shows commits that modified the specified file.
+
+---
+
+### 4. **Limiting Git Log Output**
+You can limit the number of commits displayed by Git log.
+
+#### Show the Last N Commits:
+```bash
+git log -n 5
+```
+This shows the last 5 commits.
+
+#### Show Commits Since a Specific Commit:
+```bash
+git log abc1234..
+```
+This shows all commits since the commit with hash `abc1234`.
+
+---
+
+### 5. **Formatting Git Log Output**
+Git log allows you to customize the output format using the `--pretty` option.
+
+#### Custom Format:
+```bash
+git log --pretty=format:"%h - %an, %ar : %s"
+```
+Output:
+```
+abc1234 - John Doe, 2 hours ago : Added new feature X
+def5678 - Jane Smith, 1 day ago : Fixed bug in feature Y
+```
+
+#### Common Format Placeholders:
+- `%h`: Abbreviated commit hash
+- `%an`: Author name
+- `%ar`: Author date, relative
+- `%s`: Commit message
+- `%ad`: Author date (formatted)
+- `%cn`: Committer name
+- `%cd`: Committer date
+
+#### JSON Format:
+```bash
+git log --pretty=format:'{"commit": "%h", "author": "%an", "date": "%ad", "message": "%s"}'
+```
+Output:
+```
+{"commit": "abc1234", "author": "John Doe", "date": "Mon Oct 9 12:34:56 2023 +0000", "message": "Added new feature X"}
+```
+
+---
+
+### 6. **Combining Filters and Options**
+You can combine multiple options to create powerful Git log queries.
+
+#### Example: Show the Last 3 Commits by a Specific Author in a Compact Format:
+```bash
+git log --author="John Doe" --oneline -n 3
+```
+Output:
+```
+abc1234 Added new feature X
+789abc Refactored code
+456def Updated documentation
+```
+
+#### Example: Show a Graph of Merges with Stats:
+```bash
+git log --graph --stat
+```
+
+---
+
+### 7. **Searching for Changes in Git Log**
+You can search for commits that introduced or removed specific content.
+
+#### Search for Commits That Added or Removed a String:
+```bash
+git log -S "TODO"
+```
+This shows commits that added or removed the string "TODO".
+
+#### Search for Commits That Changed a Specific Line:
+```bash
+git log -L 10,20:file.txt
+```
+This shows commits that modified lines 10 to 20 in `file.txt`.
+
+---
+
+### 8. **Viewing Git Log for a Specific Branch**
+You can view the commit history for a specific branch:
+```bash
+git log <branch-name>
+```
+
+#### Compare Branches:
+```bash
+git log main..feature-branch
+```
+This shows commits in `feature-branch` that are not in `main`.
+
+---
+
+### 9. **Using Aliases for Common Git Log Commands**
+To save time, you can create Git aliases for frequently used log commands.
+
+#### Example Alias for a Compact Log with a Graph:
+```bash
+git config --global alias.lg "log --oneline --graph --decorate"
+```
+Now you can use:
+```bash
+git lg
+```
+
+---
+
+### Conclusion
+
+The `git log` command is incredibly versatile and can be tailored to suit almost any need when exploring commit history. By combining filters, formatting options, and customizations, you can extract meaningful insights from your repository's history. Whether you’re debugging, auditing, or simply reviewing changes, mastering `git log` will make you a more efficient Git user.
+
+Here’s a quick summary of the most useful options:
+- **`--oneline`:** Compact one-line output.
+- **`--graph`:** Visualize branch and merge history.
+- **`--author`:** Filter by author.
+- **`--since`/`--until`:** Filter by date.
+- **`--grep`:** Filter by commit message.
+- **`--stat`:** Show file statistics.
+- **`-p`:** Show full diffs.
+- **`--pretty`:** Customize output format.
+
