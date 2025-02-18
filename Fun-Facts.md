@@ -41,13 +41,6 @@ you can sign them with a **GPG key** to verify your identity.
 - **Step-by-step progression** – Start with the basics and unlock advanced Git features as you go  
 - **Fun & interactive** – Play through levels and challenges instead of just typing commands  
 
-### How to Play  
-**Download the game**:  
-   - [Windows](https://ohmygit.org/downloads/OhMyGit-Setup.exe)  
-   - [Mac](https://ohmygit.org/downloads/OhMyGit.dmg)  
-   - [Linux](https://ohmygit.org/downloads/OhMyGit.AppImage)  
-   
-
 Oh My Git! is a **perfect** way to learn Git for beginners while also being a fun refresher for experienced developers.  
 
 🔗 **Check it out here:** [Oh My Git! Official Website](https://ohmygit.org/)  
