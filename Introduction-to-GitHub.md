@@ -51,18 +51,65 @@ GitHub has revolutionized software development by making version control and col
 
 
 ### Actions
+the ***GitHub Actions*** is a powerful automation tool that lets you define workflows for various tasks in your repository, i lets you write YAML files to automatically perform tasks on your repository, whenever some specified set of events happen, the tasks you can perform include:
+* Automated Code testing
+* Auto Deployment of you code to some given instance
+* Code Formatting and Linting
+* Automatic release management
 
+an example YAML file for automated testing would look like: 
+
+```
+name: Run Python Tests # name of workflow
+on: [push, pull_request] # specified events that'll trigger this workflow
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps: # steps to perform this workflow
+      - name: Checkout code #checkout code
+        uses: actions/checkout@v3
+
+      - name: Set up Python # set up python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+
+      - name: Install dependencies # install dependencies
+        run: |
+          pip install -r requirements.txt
+
+      - name: Run tests # run tests
+        run: pytest
+```
 
 ### Projects
 
 
 ### Wiki
+the ***GitHub Wiki*** is a built-in documentation system that allows users to create structured documentations for their repositories
+, unlike the Readme.md files under the main code part of the repository, the wiki pages are kept under a seperate Git repository
+the main supported file format in Wiki is markdown, (.md) but you can also embed elements inside of it such as HTML or use directly txt, XML etc. instead (they won't be rendered by GitHub, but you can still upload these). the main use cases for GitHub wiki include:
+* Project Documentation
+* API Documentation
+* Release Notes & Changelogs
+* Usage Guidelines & Best Practices
 
+with that being said the GitHub wiki can also be used for other purposes as well, such as creating Open Source Contribution Guides, or to create an internal knowledge base for software teams etc.
 
 ### Security 
+the GitHub security is a tool provide some ways to save the repository from security vulnerabilities, these include:
+* ***static analysis***: Automatically scans your code for security vulnerabilities and coding errors.
+* ***secret scanning***: Detects hardcoded API keys, passwords, and tokens in your repository.  
+* ***Dependency Graph & Vulnerability Alerts***: Monitors project dependencies for security vulnerabilities.
+* ***Dependabot***: Keeps dependencies up to date by opening automatic pull requests for security patches.
 
+it aims to provide security for users' and maintainers' critical informations that rely on security of the code 
 
 ### Insights
 
 
 ### Settings 
+The GitHub settings provides some basic options & settings, from this tab, you can change
+* whether the repo is private or public
+* whether ceratin git operations (force push for example) are allowed in this repository 
