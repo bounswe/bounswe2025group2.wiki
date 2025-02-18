@@ -38,19 +38,186 @@ GitHub has revolutionized software development by making version control and col
 🚀 **Start exploring GitHub today!** [[Sign up here](https://github.com/)](https://github.com/)
 
 # Repo Tabs
-### Code
+## Code
+
+The **Code** tab in a GitHub repository is the central place where all the project files, folders, and version history are displayed. It provides essential tools for browsing, cloning, and contrbuting to the repository. This introdction breaks down each section of the **Code** tab and provides useful resources for further learning.
+
+---
+
+#### 🔹 1. Repository Header
+##### 📌 What It Contains:
+- **Repository name** (Format: `owner/repository-name`)
+- ⭐ **Star**: Save the repo for easy access.
+- 🍴 **Fork**: Copy the repo to your account.
+- 👀 **Watch**: Get notifications about changes.
+
+##### 📚 Resources:
+- [GitHub Docs - Repositories](https://docs.github.com/en/repositories)
+- [GitHub Docs - Starring Repositories](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars)
+
+---
+
+#### 🔹 2. Branch Selector & Tags
+##### 📌 What It Contains:
+- **Branch selector**: Switch between different branches.
+- **Tags**: Mark important points in the repo (e.g., `v1.0`).
+
+##### 📚 Resources:
+- [GitHub Docs - Branches](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/viewing-branches-in-your-repository)
+
+---
+
+#### 🔹 3. File & Folder List
+##### 📌 What It Contains:
+- Displays the main content of the repository.
+- Clicking a file opens it for viewing; clicking a folder navigates inside it.
+- Shows the **last commit message** for each file.
+
+##### 📚 Resources:
+- [GitHub Docs - Viewing Files](https://docs.github.com/en/repositories/working-with-files/using-files)
+
+---
+
+#### 🔹 4. README File
+##### 📌 What It Contains:
+- Typically written in **Markdown (`.md`)**.
+- Provides project details: description, setup, usage, and contribution guidelines.
+
+##### 📚 Resources:
+- [GitHub Docs - About README Files](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
+- [Markdown Guide](https://www.markdownguide.org/)
+
+---
+
+#### 🔹 5. Clone & Download Section
+##### 📌 What It Contains:
+- A **green "Code" button** with options to:
+  - **Clone** via HTTPS, SSH, or GitHub CLI.
+  - **Download ZIP** to get the repo as a compressed file.
+
+##### 📚 Resources:
+- [GitHub Docs - Cloning a Repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
+
+---
+
+#### 🔹 6. Latest Commit & History
+##### 📌 What It Contains:
+- Shows the **latest commit** that modified the repository.
+- Clicking the commit hash (e.g., `f4a7c9d`) opens the commit details.
+- "History" link leads to the full commit history.
+
+##### 📚 Resources:
+- [GitHub Docs - Viewing Commit History](https://docs.github.com/en/repositories/working-with-files/using-files/viewing-a-file)
+
+---
+
+####🔹 7. Contributors & Insights
+##### 📌 What It Contains:
+- Displays the list of contributors.
+- "Insights" tab shows contributions, commits, and pull requests statistics.
+
+##### 📚 Resources:
+- [GitHub Docs - Viewing Contributors](https://docs.github.com/en/repositories/viewing-activity-and-data-for-your-repository/viewing-a-projects-contributors)
+
+---
+
+#### 🔹 8. License (If Present)
+##### 📌 What It Contains:
+- Specifies the legal terms for using the project (e.g., MIT, Apache, GPL).
+- Encourages open-source contribution with clear usage rights.
+
+##### 📚 Resources:
+- [GitHub Docs - Adding a License](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)
+- [Choose a License](https://choosealicense.com/)
 
 
-### Issues
+# 
+## Issues
+
+The **Issues** tab in a GitHub repository is a powerful tool for tracking bugs, feature requests, and general project discussions. It enables developers to collaborate, assign tasks, and manage project progress efficiently. This introduction explains each section of the **Issues** tab and provides useful resources for further exploration.
+
+---
+
+#### 🔹 1. Issues Overview
+##### 📌 What It Contains:
+- Displays a list of all open and closed issues.
+- Issues are categorized into **Open** (active) and **Closed** (resolved or discarded).
+- Each issue has a **title**, **status**, and **labels**.
+
+##### 📚 Resources:
+- [GitHub Docs - About Issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)
+
+---
+
+#### 🔹 2. Creating a New Issue
+##### 📌 What It Contains:
+- A **"New Issue" button** to create a new issue.
+- Fields include:
+  - **Title**: A brief description of the issue.
+  - **Description**: Detailed information, including screenshots, code snippets, and references.
+  - **Labels**: Categorize the issue (e.g., `bug`, `enhancement`).
+  - **Assignees**: Assign specific team members.
+  - **Projects & Milestones**: Link to larger project goals.
+
+##### 📚 Resources:
+- [GitHub Docs - Creating an Issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue)
+
+---
+
+#### 🔹 3. Labels & Filters
+##### 📌 What It Contains:
+- **Labels**: Colorcoded tags to classify issues (e.g., `bug`, `documentation`).
+- **Filters**: Search for issues based on labels, status, or author.
+- Common filters:
+  - `is:open is:issue`: Shows all open issues.
+  - `author:@username`: Displays issues created by a specific user.
+  - `label:bug`: Filters issues labeled as bugs.
+
+##### 📚 Resources:
+- [GitHub Docs - Using Labels](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work)
+- [GitHub Docs - Searching Issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/filtering-and-searching-issues-and-pull-requests)
+
+---
+
+#### 🔹 4. Issue Discussions & Comments
+##### 📌 What It Contains:
+- Each issue hasa **discussion thread** where users can:
+  - Comment and provide feedback.
+  - Attach files and images.
+  - Mention team members using `@username`.
+- Issue authors and maintainers can:
+  - **Close** an issue when resolved.
+  - **Lock** discussions if needed.
+
+---
+
+#### 🔹 5. Assigning & Managing Issues
+#### 📌 What It Contains:
+- Assign issues to team members for responsibility tracking.
+- Link issues to **pull requests** (PRs) for tracking fixes.
+- Use **Projects & Milestones** to organize work.
+
+##### 📚 Resources:
+- [GitHub Docs - Assigning Issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/assigning-issues-and-pull-requests-to-other-github-users)
+
+---
+
+#### 🔹 6. Closing & Reopening Issues
+##### 📌 What It Contains:
+- Issues can be **closed manually** or **automatically** via pull requests (e.g., `Fixes #123`).
+- Closed issues can be **reopened** if needed.
+
+##### 📚 Resources:
+- [GitHub Docs - Closing Issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/closing-an-issue)
 
 
-### Pull Requests 
+## Pull Requests 
 
 
-### Discussions
+## Discussions
 
 
-### Actions
+## Actions
 the ***GitHub Actions*** is a powerful automation tool that lets you define workflows for various tasks in your repository, i lets you write YAML files to automatically perform tasks on your repository, whenever some specified set of events happen, the tasks you can perform include:
 * Automated Code testing
 * Auto Deployment of you code to some given instance
@@ -83,10 +250,58 @@ jobs:
         run: pytest
 ```
 
-### Projects
+## Projects
+
+A project is an adaptable spreadsheet, task-board, and road map that integrates with your issues and pull requests on GitHub to help you plan and track your work effectively. You can create and customize multiple views by filtering, sorting, grouping your issues and pull requests, visualize work with configurable charts, and add custom fields to track metadata specific to your team. Rather than enforcing a specific methodology, a project provides flexible features you can customize to your team’s needs and processes.
+
+---
+
+#### 🔹 1. Overview of GitHub Projects
+##### 📌 What It Contains:
+- A **Kanban-style board** to manage tasks visually.
+- Columns for organizing work (e.g., **To Do, In Progress, Done**).
+- Supports both **classic project boards** and **newer GitHub Projects** with enhanced automation.
+
+##### 📚 Resources:
+- [GitHub Docs - About Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects)
+
+---
+
+#### 🔹 2. Creating a Project
+##### 📌 What It Contains:
+- The **"New Project" button** to create a board.
+- Options to:
+  - Name the project.
+  - Choose between **Table** or **Board** views.
+  - Add a description for clarity.
+
+##### 📚 Resources:
+- [GitHub Docs - Creating a Project](https://docs.github.com/en/issues/planning-and-tracking-with-projects/creating-projects/creating-a-project)
+
+---
+
+#### 🔹 3. Managing Tasks
+##### 📌 What It Contains:
+- **Add Issues & PRs**: Link tasks from the repository.
+- **Custom Fields**: Add priroity levels, deadlines, and more.
+- **Automation**: Move tasks between columns based on status.
+
+##### 📚 Resources:
+- [GitHub Docs - Managing Projects](https://docs.github.com/en/actions/use-cases-and-examples/project-management)
+
+---
+
+#### 🔹 4. Collaboration & Permissions
+##### 📌 What It Contains:
+- Assign **team members** to tasks.
+- Define **roles and permissions** for contributors.
+- Comment and discuss directly within project items.
+
+##### 📚 Resources:
+- [GitHub Docs - Managing Access](https://docs.github.com/en/issues/planning-and-tracking-with-projects/managing-your-project/managing-access-to-your-projects)
 
 
-### Wiki
+## Wiki
 the ***GitHub Wiki*** is a built-in documentation system that allows users to create structured documentations for their repositories
 , unlike the Readme.md files under the main code part of the repository, the wiki pages are kept under a seperate Git repository
 the main supported file format in Wiki is markdown, (.md) but you can also embed elements inside of it such as HTML or use directly txt, XML etc. instead (they won't be rendered by GitHub, but you can still upload these). the main use cases for GitHub wiki include:
@@ -97,7 +312,7 @@ the main supported file format in Wiki is markdown, (.md) but you can also embed
 
 with that being said the GitHub wiki can also be used for other purposes as well, such as creating Open Source Contribution Guides, or to create an internal knowledge base for software teams etc.
 
-### Security 
+## Security 
 the GitHub security is a tool provide some ways to save the repository from security vulnerabilities, these include:
 * ***static analysis***: Automatically scans your code for security vulnerabilities and coding errors.
 * ***secret scanning***: Detects hardcoded API keys, passwords, and tokens in your repository.  
@@ -106,10 +321,10 @@ the GitHub security is a tool provide some ways to save the repository from secu
 
 it aims to provide security for users' and maintainers' critical informations that rely on security of the code 
 
-### Insights
+## Insights
 
 
-### Settings 
+## Settings 
 The GitHub settings provides some basic options & settings, from this tab, you can change
 * whether the repo is private or public
 * whether ceratin git operations (force push for example) are allowed in this repository 
