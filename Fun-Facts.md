@@ -12,24 +12,20 @@ It was originally created as an illustration by designer Simon Oxley and later a
 NASA shares a lot of open-source projects on GitHub, including some code used in **Mars missions!**  
 So, technically, your next pull request might be just one step away from interplanetary fame!  
 
-### 4. There’s a Hidden GitHub Game!  
-Did you know GitHub has a secret game? Visit [https://sky.github.com](https://sky.github.com),  
-log in with your GitHub account, and watch as a **constellation is formed from your commit history!**  
-
-### 5. GitHub Has an **Arctic Code Vault**!  
+### 4. GitHub Has an **Arctic Code Vault**!  
 GitHub has preserved millions of open-source projects inside a vault in the **Arctic Circle**.   
 These archives are meant to last **1,000 years,** ensuring that important software is preserved for future generations.  
 
-### 6. GitHub Once Took Down a City’s Entire Internet!  
+### 5. GitHub Once Took Down a City’s Entire Internet!  
 In 2018, a single developer from **San Francisco** accidentally deleted a huge chunk of his project,  
 which triggered an **automatic update** to all users. It turned out that a city’s entire digital infrastructure depended on it!  
 This event highlighted how open-source projects can have real-world consequences.  
 
-### 7. The Most-Starred GitHub Repository is…  
+### 6. The Most-Starred GitHub Repository is…  
 As of today, the **most-starred repo of all time** is probably **freeCodeCamp** or **Vue.js.**  
 With millions of stars, these repositories have helped developers learn and build awesome things!  
 
-### 8. You Can Sign Your Git Commits With a GPG Key!  
+### 7. You Can Sign Your Git Commits With a GPG Key!  
 If you want to ensure your commits are **really** from you and not someone else using your account,  
 you can sign them with a **GPG key** to verify your identity.  
 
