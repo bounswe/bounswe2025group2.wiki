@@ -33,7 +33,7 @@ you can sign them with a **GPG key** to verify your identity.
 
 ## A Funny Way To Learn Git! Oh My Git!  
 
-[Oh My Git!](https://ohmygit.org/) is an **open-source, card-based game** that makes learning Git **visual, interactive, and fun**! Instead of memorizing commands, you get to **see** how Git works in real-time as you play.  
+Oh My Git! is an **open-source, card-based game** that makes learning Git **visual, interactive, and fun**! Instead of memorizing commands, you get to **see** how Git works in real-time as you play.  
 
 ### Why Play Oh My Git?  
 - **Hands-on learning** – No need to read dry Git documentation  
