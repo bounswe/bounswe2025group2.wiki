@@ -27,7 +27,7 @@ GitHub aims to provide a **seamless and efficient platform for developers** to:
 
 ## Why Use GitHub?
 GitHub is widely used for:
-- **Open-source projects** (e.g., [[Linux](https://github.com/torvalds/linux)](https://github.com/torvalds/linux), [[TensorFlow](https://github.com/tensorflow/tensorflow)](https://github.com/tensorflow/tensorflow), [[React](https://github.com/facebook/react)](https://github.com/facebook/react)).
+- **Open-source projects** (e.g., [[Linux](https://github.com/torvalds/linux)], [[TensorFlow](https://github.com/tensorflow/tensorflow)], [[React](https://github.com/facebook/react)]).
 - **Enterprise software development** with private repositories.
 - **Collaborative coding** among teams worldwide.
 - **Learning and showcasing projects** with an online portfolio.
@@ -35,7 +35,7 @@ GitHub is widely used for:
 ## Conclusion
 GitHub has revolutionized software development by making version control and collaboration more accessible. Whether for individual projects, team collaboration, or large-scale enterprise development, GitHub remains a vital tool for developers and organizations worldwide.
 
-🚀 **Start exploring GitHub today!** [[Sign up here](https://github.com/)](https://github.com/)
+🚀 **Start exploring GitHub today!** [[Sign up here](https://github.com/)]
 
 # Repo Tabs
 ## Code
@@ -251,11 +251,11 @@ This pull request adds user authentication using JWT.
 The **Discussions** tab in GitHub allows developers, contributors, and community members to engage in **conversations, brainstorming, and feedback** without affecting the codebase. It serves as a **forum-like space** where users can discuss ideas, ask questions, and collaborate.
 
 ### Why Use GitHub Discussions?
-- 💡 **Feature Requests** – Suggest and discuss new features before implementation.
-- 🐞 **Bug Reports** – Report issues that may not require an immediate fix.
-- 📖 **Help & Support** – Ask for guidance and troubleshooting assistance.
-- 📢 **Announcements** – Share updates, major changes, and upcoming releases.
-- 🏆 **Community Engagement** – Encourage contributors to participate in decision-making.
+-  **Feature Requests** – Suggest and discuss new features before implementation.
+-  **Bug Reports** – Report issues that may not require an immediate fix.
+-  **Help & Support** – Ask for guidance and troubleshooting assistance.
+-  **Announcements** – Share updates, major changes, and upcoming releases.
+-  **Community Engagement** – Encourage contributors to participate in decision-making.
 
 ### Categories in GitHub Discussions
 Discussions are categorized to organize topics and improve accessibility:
@@ -274,19 +274,19 @@ Many users prefer a dark theme for better readability at night. Would it be bene
 ---
 
 ### Best Practices for Discussions
-✅ **Be clear and concise** – Describe your question or idea in detail.  
-✅ **Use labels** – Tags help categorize discussions effectively.  
-✅ **Be respectful** – Maintain a professional and constructive tone.  
-✅ **Search before posting** – Avoid duplicate discussions on the same topic.  
-✅ **Follow up** – If a discussion leads to a solution, summarize it for others.
+- **Be clear and concise** – Describe your question or idea in detail.  
+- **Use labels** – Tags help categorize discussions effectively.  
+- **Be respectful** – Maintain a professional and constructive tone.  
+- **Search before posting** – Avoid duplicate discussions on the same topic.  
+- **Follow up** – If a discussion leads to a solution, summarize it for others.
 
 ---
 
 ### Additional Resources
-📌 [GitHub Discussions Documentation](https://docs.github.com/en/discussions)  
-📌 [Best Practices for Community Engagement](https://opensource.guide/building-community/)  
+- [GitHub Discussions Documentation](https://docs.github.com/en/discussions)  
+- [Best Practices for Community Engagement](https://opensource.guide/building-community/)  
 
-💬 **Start a discussion today and contribute to the project's growth!**
+
 
 
 ## Actions
