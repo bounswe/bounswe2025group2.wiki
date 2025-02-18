@@ -24,13 +24,6 @@ GitHub aims to provide a **seamless and efficient platform for developers** to:
 - Automate software development workflows using **GitHub Actions**.
 - Enhance collaboration among developers worldwide.
 
-## Key Features of GitHub
-- **Repositories**: Storage spaces for projects and their version histories.
-- **Branches**: Separate lines of development for different features or fixes.
-- **Pull Requests (PRs)**: Mechanisms to review and merge code changes.
-- **Issues**: Tools for tracking bugs, features, and discussions.
-- **GitHub Actions**: Automation tools for CI/CD pipelines.
-- **GitHub Pages**: Hosting static websites directly from repositories.
 
 ## Why Use GitHub?
 GitHub is widely used for:
