@@ -1,6 +1,6 @@
 We will share two useful repositories that use GitHub well in our opinion.
 
-# 🛠️ Utilizing Git & GitHub: Best Practices from the VS Code Repository
+# 🛠️ 1) VS Code
 
 ## 🔍 Introduction
 The [VS Code GitHub repository](https://github.com/microsoft/vscode) serves as an exemplary model of structured GitHub usage. This guide highlights essential best practices in repository management, branching strategies, issue tracking, pull request workflows, and continuous integration/continuous deployment (CI/CD) automation.
