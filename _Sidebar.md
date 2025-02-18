@@ -21,6 +21,7 @@
   - [(WIP) Introduction to GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Introduction-to-GitHub)
   - [Fun Facts About GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Fun-Facts)
   - [(WIP) Our Favorite Repositories](https://github.com/bounswe/bounswe2025group2/wiki/Our-favorite-repositories)
+  - [Alternatives to Git & GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Alternatives-to-Git-&-GitHub)
 
 </details>
 
