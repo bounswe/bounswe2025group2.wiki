@@ -103,7 +103,48 @@ git switch <branch-name>
 ```sh
 git merge <branch-name>
 ```
-Merges changes from another branch into the current branch. It should be noted that the specified branch name is the branch which we take the changes from.
+Merges changes from another branch into the current branch. The specified branch name is the branch from which changes are taken.
+
+Example:
+```sh
+git merge feature-branch
+```
+This merges `feature-branch` into the current branch.
+
+If conflicts occur, resolve them manually, then commit the merge:
+```sh
+git add .
+git commit -m "Resolved merge conflicts"
+```
+
+### Rebasing Branches
+```sh
+git rebase <branch-name>
+```
+Moves the current branch’s commits on top of the specified branch, creating a linear history.
+
+Example:
+```sh
+git checkout feature-branch
+git rebase main
+```
+This applies all `feature-branch` changes on top of `main`.
+
+To resolve conflicts during a rebase:
+1. Edit conflicted files.
+2. Stage the resolved files:
+   ```sh
+   git add .
+   ```
+3. Continue the rebase:
+   ```sh
+   git rebase --continue
+   ```
+
+To abort a rebase:
+```sh
+git rebase --abort
+```
 
 ### Viewing Commit History
 ```sh
@@ -125,98 +166,17 @@ Displays a history of commits.
   git reset --soft HEAD~1
   ```
 
-## Managing Feature Branches
-
-### Why Use Feature Branches?
-Feature branches allow developers to work on new features without affecting the main codebase. This keeps the main branch stable and enables collaboration without conflicts.
-
-### Creating a Feature Branch
+### Stashing Changes
+If you need to switch branches but have uncommitted changes:
 ```sh
-git checkout -b feature-branch
+git stash
 ```
-Creates and switches to a new feature branch.
+This temporarily saves changes without committing them.
 
-### Pushing the Feature Branch
+To reapply stashed changes:
 ```sh
-git push origin feature-branch
+git stash pop
 ```
-Uploads the new branch to the remote repository.
-
-### Working on the Feature Branch
-After creating the branch, make changes, stage, and commit them as usual:
-```sh
-git add .
-git commit -m "Implemented new feature"
-```
-
-### Keeping the Feature Branch Updated
-To sync your feature branch with the main branch:
-```sh
-git checkout main
-git pull origin main
-git checkout feature-branch
-git merge main
-```
-This prevents conflicts when merging later. So, applying this step regularly (for example every day) when a feature addition takes a significant time will allow us to have less conflicts once we are done with the feature. It is basically used to stay up to date with the main branch.
-
-### Merging the Feature Branch
-Once the feature is complete, merge it into the main branch:
-```sh
-git checkout main
-git merge feature-branch
-```
-Then delete the feature branch:
-```sh
-git branch -d feature-branch
-```
-
-#### ***IMPORTANT***: We should always use **pull requests** instead of directly merging. The concept of pull requests is mentioned below.
-
-### Handling Merge Conflicts
-If there are conflicts during merging, Git will prompt you to resolve them manually. Open the affected files, fix conflicts, then:
-```sh
-git add <file>
-git commit -m "Resolved merge conflicts"
-```
-By resolving the problems caused by the version difference between those files, you are not able commit and push them without a problem.
-
-
-## Pull Requests
-
-### What is a Pull Request?
-A pull request (PR) is a feature of platforms like GitHub, GitLab, and Bitbucket that allows developers to propose changes to a repository. It provides a way to review, discuss, and approve code before merging it into the main branch.
-
-### Creating a Pull Request
-1. Push your feature branch to the remote repository:
-   ```sh
-   git push origin feature-branch
-   ```
-2. Navigate to your repository on GitHub (or another Git hosting service).
-3. Click on "Compare & pull request."
-4. Add a title and description explaining your changes.
-5. Select the base branch (e.g., `main`) and the compare branch (e.g., `feature-branch`).
-6. Click "Create pull request."
-
-### Reviewing and Merging a Pull Request
-1. Team members review the pull request and provide feedback.
-2. If necessary, make changes and push them to the same feature branch.
-3. Once approved, merge the pull request using the "Merge" button on the platform or:
-   ```sh
-   git checkout main
-   git merge feature-branch
-   ```
-4. Delete the feature branch after merging:
-   ```sh
-   git branch -d feature-branch
-   ```
-
-### Why Use Pull Requests?
-- **Code Review:** Ensures code quality and adherence to project standards.
-- **Collaboration:** Encourages discussions and knowledge sharing.
-- **Version Control:** Provides a clear history of changes and discussions.
-- **Error Prevention:** Helps catch bugs before merging into the main branch.
-
-
 
 ## Conclusion
 
