@@ -20,7 +20,7 @@
   - [What's Git, How to use it?](https://github.com/bounswe/bounswe2025group2/wiki/Git-Research)
   - [(WIP) Introduction to GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Introduction-to-GitHub)
   - [Fun Facts About GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Fun-Facts)
-  - [Our Favorite Repositories](https://github.com/bounswe/bounswe2025group2/wiki/Our-favorite-repositories)
+  - [(WIP) Our Favorite Repositories](https://github.com/bounswe/bounswe2025group2/wiki/Our-favorite-repositories)
 
 </details>
 
