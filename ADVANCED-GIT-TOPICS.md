@@ -1,3 +1,9 @@
+
+
+<img src="https://miro.medium.com/v2/resize:fit:1400/1*IzqKSd2Z59cUZTcmRQTcZw.png" alt="git" width="300">
+
+
+
 # Managing Feature Branches
 
 ## Why Use Feature Branches?
