@@ -74,7 +74,7 @@ The **Code** tab in a GitHub repository is the central place where all the proje
 - Shows the **last commit message** for each file.
 
 #####  Resources:
-- [GitHub Docs - Viewing Files](https://docs.github.com/en/repositories/working-with-files/using-files)
+- [GitHub Docs - Using Files](https://docs.github.com/en/repositories/working-with-files/using-files)
 
 ---
 
@@ -111,7 +111,7 @@ The **Code** tab in a GitHub repository is the central place where all the proje
 
 ---
 
-####🔹 7. Contributors & Insights
+#### 🔹 7. Contributors & Insights
 #####  What It Contains:
 - Displays the list of contributors.
 - "Insights" tab shows contributions, commits, and pull requests statistics.
