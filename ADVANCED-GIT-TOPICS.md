@@ -93,8 +93,6 @@ A pull request (PR) is a feature of platforms like GitHub, GitLab, and Bitbucket
 - **Version Control:** Provides a clear history of changes and discussions.
 - **Error Prevention:** Helps catch bugs before merging into the main branch.
 
-Got it! Let’s continue with the **new parts of the article** focusing on **`git reset`**, **`git checkout`**, and **`git revert`**. These topics are crucial for understanding how to undo changes and navigate Git history effectively.
-
 ---
 
 ### Undoing Changes in Git
