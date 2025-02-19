@@ -64,3 +64,17 @@ VS Code leverages **GitHub Actions** to automate various aspects of the developm
 ## 🎯 Conclusion
 The VS Code repository exemplifies structured and efficient GitHub management. By adhering to its best practices—well-defined branching strategies, systematic issue tracking, and automated CI/CD workflows—development teams can enhance collaboration and maintain a high-quality codebase.
 
+[Doran Pamukçu](https://github.com/bounswe/bounswe2025group2/wiki/Doran-%E2%80%90-Introduction)
+
+# 2) Public APIs
+
+- [Public APIs](https://github.com/public-apis/public-apis) is a great repository for developers trying to learn and experiment with web services and APIs.
+- This repository offers a comprehensive collection of public APIs across various domains, including sports, news, and entertainment, allowing developers to explore and experiment with them.
+
+- APIs are categorized based on their functionality, making it easy to find relevant resources. For instance, the "Geocoding" category features APIs like CountryStateCity and OpenStreetMap.
+
+- The repository provides documentation and examples demonstrating how to integrate these APIs into different programming languages, such as Python, Java, and JavaScript.
+
+- This repository is widely used by developers worldwide to discover high-quality, free APIs for their applications.
+
+[Talha Başıbüyük](https://github.com/bounswe/bounswe2025group2/wiki/Talha-Ba%C5%9F%C4%B1b%C3%BCy%C3%BCk)
