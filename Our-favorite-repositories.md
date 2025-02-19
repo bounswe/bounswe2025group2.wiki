@@ -11,35 +11,6 @@ The [VS Code GitHub repository](https://github.com/microsoft/vscode) serves as a
 - **📦 Release Branches (`release/x.x`)**: Version-specific branches used for stable software releases.
 - **🧪 Experimental Branches**: Temporary branches used for testing and evaluating new concepts before potential inclusion.
 
-## 🤝 Contribution Workflow
-### 🍴 Forking & 📥 Cloning
-To contribute, developers should fork the repository and clone it locally:
-```sh
-# Clone the repository
-$ git clone https://github.com/microsoft/vscode.git
-$ cd vscode
-```
-
-### ✨ Creating a Feature Branch
-New contributions should be developed on a separate branch:
-```sh
-# Create and switch to a new feature branch
-$ git checkout -b feature-branch-name
-```
-
-### 📝 Committing Changes
-Commits should follow a structured format to ensure clarity:
-```sh
-$ git commit -m "feat: Add new sidebar component"
-```
-
-### 📤 Pushing & Submitting a Pull Request
-```sh
-# Push the feature branch to the forked repository
-$ git push origin feature-branch-name
-```
-Then, open a pull request (PR) on GitHub, ensuring it adheres to the repository’s PR template.
-
 ## 🐞 Issue Tracking
 VS Code employs a well-defined labeling system to categorize issues effectively:
 - **`🐛 bug`** - Denotes a reported defect in the codebase.
