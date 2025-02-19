@@ -19,7 +19,7 @@
 
   - [What's Git, How to use it?](https://github.com/bounswe/bounswe2025group2/wiki/Git-Research)
   - [Advanced Git Topics](https://github.com/bounswe/bounswe2025group2/wiki/ADVANCED-GIT-TOPICS)
-  - [(WIP) Introduction to GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Introduction-to-GitHub)
+  - [Introduction to GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Introduction-to-GitHub)
   - [Github tools](https://github.com/bounswe/bounswe2025group2/wiki/GitHub-Tools)
   - [Fun Facts About GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Fun-Facts)
   - [(WIP) Our Favorite Repositories](https://github.com/bounswe/bounswe2025group2/wiki/Our-favorite-repositories)
