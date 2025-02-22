@@ -59,7 +59,7 @@
 - **Profile & Account Requirements** : Doran Pamukçu  
 - **Goal & Reward Requirements** : Berkay Buğra Gök  
 - **Forum Requirements** : Alperen Akyol  
-- **Non-functional Requirements** : Güney Yüksel, Ahmet Salih Türkel  
+- [#29](https://github.com/bounswe/bounswe2025group2/issues/29) **Non-functional Requirements** : Güney Yüksel, Ahmet Salih Türkel  
 - **Search & Interactive Directory Requirements** : Ekin Menken  
 - **Scenario (1 and 4)** : Volkan Bora Seki
 - **Scenario (2 and 5)** : Yusuf Akdoğan  
