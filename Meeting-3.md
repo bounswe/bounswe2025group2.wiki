@@ -25,7 +25,3 @@
 - **Discuss what we learnt today's lecture:** We examined the project examples together. We searched last years' requisite pages and use case scenario pages.
 - **Determining the project choosing schedule:** We determined a deadline for choosing project as 21.02.2025 11:59 P.M. If a tie happens we'll extend with a tiebreaker questionnaire 
 - **Discussing how to make better organized GitHub repository:** We decided adding a Next week Agenda and Questions to be asked on P.S hours pages
-
-## Action Items
-- **Task 1** : Description (John doe) 
-- **Task 2** : Description (John Doe) 
