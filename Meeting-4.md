@@ -23,8 +23,8 @@
 - [x] Güney Yüksel (Moderator)
 
 ## Discussion Points
-- **Glossary** : Everybody will add their own related words to glossary while working on the requirements. After requirements are completed, we will scan for missing keywords to include in the glossary
-- **Requirements** : The requirements will be organized nicely and 8 out of 11 of us will work on different types of requirements. They will be being updated throughout the semester. The determined types of requirements:
+- **Glossary** : Everybody will add their own related words to glossary while working on the requirements. After requirements are completed, we will scan for missing keywords to include in the glossary.
+- **Requirements** : The requirements will be organized nicely and 8 out of 11 of us will work on different types of requirements. They will be regularly updated throughout the semester. The determined types of requirements:
 
      User Requirements:
      * Account & Profile
