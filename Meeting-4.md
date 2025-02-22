@@ -56,7 +56,7 @@
 
 - **Login & Registration Requirements** : Ahmet Burak Çiçek  
 - **Challenges & Leaderboard Requirements** : Talha Başıbüyük  
-- **Profile & Account Requirements** : Doran Pamukçu  
+- [#30](https://github.com/bounswe/bounswe2025group2/issues/30)**Profile & Account Requirements** : Doran Pamukçu  
 - **Goal & Reward Requirements** : Berkay Buğra Gök  
 - **Forum Requirements** : Alperen Akyol  
 - [#29](https://github.com/bounswe/bounswe2025group2/issues/29) **Non-functional Requirements** : Güney Yüksel, Ahmet Salih Türkel  
