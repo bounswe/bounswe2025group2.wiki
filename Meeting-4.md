@@ -58,7 +58,7 @@
 - [#32](https://github.com/bounswe/bounswe2025group2/issues/32) **Challenges & Leaderboard Requirements** : Talha Başıbüyük  
 - [#30](https://github.com/bounswe/bounswe2025group2/issues/30) **Profile & Account Requirements** : Doran Pamukçu  
 - [#31](https://github.com/bounswe/bounswe2025group2/issues/31) **Goal & Reward Requirements** : Berkay Buğra Gök  
-- **Forum Requirements** : Alperen Akyol  
+- [#35](https://github.com/bounswe/bounswe2025group2/issues/35) **Forum Requirements** : Alperen Akyol  
 - [#29](https://github.com/bounswe/bounswe2025group2/issues/29) **Non-functional Requirements** : Güney Yüksel, Ahmet Salih Türkel  
 - **Search & Interactive Directory Requirements** : Ekin Menken  
 - **Scenario (1 and 4)** : Volkan Bora Seki
