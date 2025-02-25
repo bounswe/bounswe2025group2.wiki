@@ -29,6 +29,7 @@
      User Requirements:
      * Account & Profile
      * Login & Registration
+     * Social Interaction
 
      System Requirements:
      * Goal & Reward
@@ -54,7 +55,7 @@
 
 ## Action Items
 
-- [#38](https://github.com/bounswe/bounswe2025group2/issues/38) **Login & Registration and Social Interaction Requirements** : Ahmet Burak Çiçek  
+- [#38](https://github.com/bounswe/bounswe2025group2/issues/38),[#39](https://github.com/bounswe/bounswe2025group2/issues/39)  **Login & Registration and Social Interaction Requirements** : Ahmet Burak Çiçek  
 - [#32](https://github.com/bounswe/bounswe2025group2/issues/32) **Challenges & Leaderboard Requirements** : Talha Başıbüyük  
 - [#30](https://github.com/bounswe/bounswe2025group2/issues/30) **Profile & Account Requirements** : Doran Pamukçu  
 - [#31](https://github.com/bounswe/bounswe2025group2/issues/31) **Goal & Reward Requirements** : Berkay Buğra Gök  
