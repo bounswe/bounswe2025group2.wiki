@@ -15,6 +15,14 @@
 </details>
 
 <details>
+  <summary>Software Requirements and User Scenerios</summary>
+
+  - [Requirements](https://github.com/bounswe/bounswe2025group2/wiki/Requirements)
+  - [Elicitation Questions](https://github.com/bounswe/bounswe2025group2/wiki/Elicitation-Questions)
+
+</details>
+
+<details>
   <summary>Research</summary>
 
   - [What's Git, How to use it?](https://github.com/bounswe/bounswe2025group2/wiki/Git-Research)
