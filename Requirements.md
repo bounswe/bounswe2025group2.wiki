@@ -8,9 +8,10 @@
 * User
 * Goal
 * Profile
-* Mentor
-* Coach
-* Challenge
+* Challenge: A virtual fitness activity that users can participate in to achieve specific fitness goals, such as step count, workout duration, or calories. burned.
+* Leaderboard: A ranking system that displays participants’ performance in ongoing or completed challenges based on predefined criteria.
+* Ranking Criteria: Metrics used for ranking (e.g., steps, points, workout time).
+* Fitness Data Integration: The connection between the system and external tracking tools (e.g., step counters, fitness apps) to collect challenge-related data.
 * Mentor
 * Coach
 * Mentee
@@ -18,71 +19,109 @@
 * (Goal) Progress
 * (Goal) Milestone
 * Badge
-* 
-1. **Functional Requirements**
-    1. **User Requirements**
-        1. **Account and Profile**
-            1. Users shall be able to create an account by providing a unique username, a valid email address, and a password.
-            2. All users shall start as regular users (trainees) upon registration.
-            3. Users shall have the option to apply for a mentor/coach role through their profile settings.
-            4. Once approved, mentors and coaches shall gain additional permissions such as:
-                1. Setting fitness goals for mentees.
-                2. Tracking mentee progress.
-                3. Providing structured feedback and training tips.
-                4. Gaining a verified badge displayed on their profile.
-            5. Each user shall have a profile that includes their username, profile picture, and a short bio.
-            6. Users shall be able to edit their profile details, including their name, bio, and profile picture.
-            7. Users shall be able to set their preferred sports categories and fitness interests.
-            8. The profile shall display earned badges, fitness goals, and progress updates.
-            9. Users shall be able to adjust their profile visibility settings (public, private, or visible only to friends/mentors).
-        2. **Login and Registration**
-            1. Users shall be able to sign up, log in and log out.
-            2. Users shall provide an appropriate and unique username along with a unique email address among all users, and a password to sign up. Passwords shall not need to be unique.
-            3. Usernames shall meet the security criteria. Usernames must start with a lowercase letter, they shall consist only of alphanumeric characters, and contain at least one digit and one letter. Additionally, they shall be able to include characters only from the English alphabet. 
-            4. Email address provided by the user during registration shall be confirmed via a confirmation email.
-            5. Users shall be able to use their Google account to register and login, instead of using their email address.
-            6. User passwords shall be strong, meeting the security criteria. Passwords must be at least 8 characters long, they can only include alphanumeric characters, and contain at least one letter and one digit. 
-            7. Users shall be able to change their password via a confirmation email, sent to the email address provided during registration. This can also be used when users forget their password.  
-            8. The system shall provide a “Remember Me” button. When enabled, users shall be able to login without entering username and password again. 
-        3. **Forum Requirements**
-            1. Users shall be able to create new discussion threads.
-            2. Users shall be able to view forum threads and bookmark them for later.
-            3. Users shall be able to reply to existing discussion threads.
-            4. Users shall be able to upvote or downvote posts and comments.
-            5. Users shall be able to report inappropriate content.
-            6. Users shall be able to follow specific threads to get notifications on replies.
-            7. Users shall be able to tag posts with relevant categories.
-            8. Users shall be notified when someone replies to their posts or mentions them.
-            9. Users shall be able to use search and filtering options to find relevant discussions.
-            10. Users shall be able to edit or delete their own posts.
-            11. Users shall be able to earn reputation badges based on the number of upvotes they receive (e.g., Beginner, Contributor, Expert, Mentor).
-            12. Users shall be able to view the reputation badges of other members.
-            13. Users shall be able to verify themselves as "Verified Mentor" and "Verified Coach".
-            14. Users shall be able to identify verified coaches and mentors through a special icon displayed on their profiles, posts, and replies to establish trust.
-        4. **Goals & Rewards Requirements**
-            1. The user shall be able to set personal fitness goals. Fitness goals should have pre-defined types like:
-                1. Walking/Running
-                2. Workout
-                3. Sports - (Category)
-            2. The user shall be able to track and see goal progress on his/her profile.
-            3. The user shall be able to update or restart the set goals.
-            4. The mentors and coaches shall be able to set goals for their mentees and trainees and track their progress.
-    2. **System Requirements**
-        1. **Account & Profile**
-            1. The system shall implement a verification process for mentor/coach applications.
-        2. **Goals & Rewards Requirements**
-            1. The system shall offer rewards for the Goal Milestones. The rewards can be:
-                1. Badges to display on profile
-                2. Virtual currency to join local events
-            2. The system shall implement measures to prevent unfair progress accumulation on the goal.
-        3. **Interactive Directory**
-        4. **Challenges and Leaderboards**
-2. **Non-functional Requirements**
-    1. **Performance**
-        1. The system should support up to 1000 concurrent users
-        2. The main page should load within 1 second under normal network conditions
-    2. **Reliability**
-    3. **Compatibility**
-    4. **User Friendliness and Usability**
-    5. **Privacy and Data Related**
-    6. **Debugging (for maintainers)**
+* Primary Feature: Pages about sports directory, search, challanges, forums, and profiles.
+* Normal Internet Conditions: Any internet connection over 10 Mbps speed.
+* Interactable UI Elements: Any clickable element and any texts
+* Private Account: An account where any data besides username and profile picture is not visible to the public and any users not connected to this account.
+* Error Logs: A log that includes timestamps, error codes, and the most recent user activities without exposing sensitive data.
+
+----
+
+
+
+- 1. Functional Requirements
+    - 1.1. User Requirements
+        - 1.1.1. Account and Profile
+            - 1.1.1.1. Users shall be able to create an account by providing a unique username, a valid email address, and a password.
+            - 1.1.1.2. All users shall start as **regular users (trainees)** upon registration.
+            - 1.1.1.3. Users shall have the option to apply for a **mentor/coach role** through their profile settings.
+            - 1.1.1.4. Once approved, mentors and coaches shall gain additional permissions such as:
+                - 1.1.1.4.1. Setting fitness goals for mentees.
+                - 1.1.1.4.2. Tracking mentee progress.
+                - 1.1.1.4.3. Providing structured feedback and training tips.
+                - 1.1.1.4.4. Gaining a **verified badge** displayed on their profile.
+            - 1.1.1.5. Each user shall have a profile that includes their username, profile picture, and a short bio.
+            - 1.1.1.6. Users shall be able to edit their profile details, including their name, bio, and profile picture.
+            - 1.1.1.7. Users shall be able to set their preferred sports categories and fitness interests.
+            - 1.1.1.8. The profile shall display earned badges, fitness goals, and progress updates.
+            - 1.1.1.9. Users shall be able to adjust their profile visibility settings (public, private, or visible only to friends/mentors).
+        - 1.1.2. Login and Registration
+            - 1.1.2.1. Users shall be able to sign up, log in and log out.
+            - 1.1.2.2. Users shall provide an appropriate and unique username along with a unique email address among all users, and a password to sign up. Passwords shall not need to be unique.
+            - 1.1.2.3. Usernames shall meet the security criteria. Usernames must start with a lowercase letter, they shall consist only of alphanumeric characters, and contain at least one digit and one letter. Additionally, they shall be able to include characters only from the English alphabet.
+            - 1.1.2.4. Email address provided by the user during registration shall be confirmed via a confirmation email.
+            - 1.1.2.5. Users shall be able to use their Google account to register and login, instead of using their email address.
+            - 1.1.2.6. User passwords shall be strong, meeting the security criteria. Passwords must be at least 8 characters long, they can only include alphanumeric characters, and contain at least one letter and one digit.
+            - 1.1.2.7. Users shall be able to change their password via a confirmation email, sent to the email address provided during registration. This can also be used when users forget their password.
+            - 1.1.2.8. The system shall provide a “Remember Me” button. When enabled, users shall be able to login without entering username and password again.
+        - 1.1.3. Forum Requirements
+            - 1.1.3.1. Users shall be able to create new discussion threads.
+            - 1.1.3.2. Users shall be able to view forum threads and bookmark them for later.
+            - 1.1.3.3. Users shall be able to reply to existing discussion threads.
+            - 1.1.3.4. Users shall be able to upvote or downvote posts and comments.
+            - 1.1.3.5. Users shall be able to report inappropriate content.
+            - 1.1.3.6. Users shall be able to follow specific threads to get notifications on replies.
+            - 1.1.3.7. Users shall be able to tag posts with relevant categories.
+            - 1.1.3.8. Users shall be notified when someone replies to their posts or mentions them.
+            - 1.1.3.9. Users shall be able to use search and filtering options to find relevant discussions.
+            - 1.1.3.10. Users shall be able to edit or delete their own posts.
+            - 1.1.3.11. Users shall be able to earn reputation badges based on the number of upvotes they receive (e.g., Beginner, Contributor, Expert, Mentor).
+            - 1.1.3.12. Users shall be able to view the reputation badges of other members.
+            - 1.1.3.13. Users shall be able to verify themselves as "Verified Mentor" and "Verified Coach". *(Note from Doran: maybe delete this as it is a system requirement already included in 1.2.1.1)*
+            - 1.1.3.14. Users shall be able to identify verified coaches and mentors through a special icon displayed on their profiles, posts, and replies to establish trust.
+        - 1.1.4. Goals & Rewards Requirements
+            - 1.1.4.1. The user shall be able to set personal fitness goals. Fitness goals should have pre-defined types like:
+                - 1.1.4.1.1. Walking/Running
+                - 1.1.4.1.2. Workout
+                - 1.1.4.1.3. Sports - (Category)
+            - 1.1.4.2. The user shall be able to track and see goal progress on his/her profile.
+            - 1.1.4.3. The user shall be able to update or restart the set goals.
+            - 1.1.4.4. The mentors and coaches shall be able to set goals for their mentees and trainees and track their progress.
+    - 1.2. System Requirements
+        - 1.2.1. Account and Profile
+            - 1.2.1.1. The system shall implement a **verification process** for mentor/coach applications.
+        - 1.2.2. Goals & Rewards Requirements
+            - 1.2.2.1. The system shall offer rewards for the Goal Milestones. The rewards can be:
+                - 1.2.2.1.1. Badges to display on profile
+                - 1.2.2.1.2. Virtual currency to join local events
+            - 1.2.2.2. The system shall implement measures to prevent unfair progress accumulation on the goal.
+        - 1.2.3. Interactive Directory
+        - 1.2.4. Challenges and Leaderboards
+            - 1.2.4.1. The system shall allow users to participate in virtual fitness challenges. These challenges can be things like:
+                - 1.2.4.1.1. Daily/Weekly/Monthly step count
+                - 1.2.4.1.2. Daily/Weekly/Monthly workout duration
+                - 1.2.4.1.3. Daily/Weekly/Monthly calories burned
+            - 1.2.4.2. The system should enable users to create and invite others to custom challenges.
+            - 1.2.4.3. The system shall automatically track challenge progress based on integrated fitness data.
+            - 1.2.4.4. The system shall display and notify users of challenge updates, achievements, and deadlines.
+            - 1.2.4.5. The system shall allow users to view challenge history and achievements.
+            - 1.2.4.6. The system shall maintain a leaderboard ranking participants based on challenge performance.
+            - 1.2.4.7. The system shall support different ranking criteria.
+            - 1.2.4.8. The system shall update the leaderboard in real-time or at set intervals.
+            - 1.2.4.9. The system shall allow users to filter the leaderboard by challenge type, age group, and location.
+            - 1.2.4.10. The system shall display users their rankings along with progress statistics.
+            - 1.2.4.11. The system shall allow users to share their rankings on the forum and social media.
+- 2. Non-functional Requirements
+    - 2.1. Performance
+        - 2.1.1. The system should support up to 1000 concurrent users
+        - 2.1.2. The main page should load within 1 second under normal network conditions
+    - 2.2. Reliability
+    - 2.3. Compatibility
+    - 2.4. User Friendliness and Usability
+        - 2.4.1. The platform should allow users to navigate to any primary feature within 3 clicks.
+        - 2.4.2. The interactable UI elements should support scaling.
+        - 2.4.3. There should be an optional onboarding guide on startup for older users.
+        - 2.4.4. Each page shall be loaded within 3 seconds under normal internet conditions.
+    - 2.5. Privacy and Data Related
+        - 2.5.1. All sensitive data should be stored securely with encryption.
+        - 2.5.2. All data transmissions should be secured with Secure Communication Protocols.
+        - 2.5.3. The system should delete accounts with users' requests within 14 days.
+        - 2.5.4. The platform shall require guardian consent for users under 13 years old.
+        - 2.5.5. The platform should allow users to switch onto a "private" setting.
+        - 2.5.6. The platform should comply with KVKK by allowing users to access, correct, and delete their personal data upon request.
+        - 2.5.7. No personal data should be shared with any third parties without explicit consent.
+    - 2.6. Debugging (for maintainers)
+        - 2.6.1. The system should generate error logs.
+        - 2.6.2. Maintainers should have access to an admin panel.
+        - 2.6.3. The app should automate crash reports without requiring user intervention.
+        - 2.6.4. Minimum of 90% of the platform shall be targeted to be covered by unit tests.
