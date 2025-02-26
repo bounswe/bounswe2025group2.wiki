@@ -1,14 +1,24 @@
+
 # Requirements Specification
 
 **Glossary:**
 
 
 
-* WordA: Expl
-* WordB: Expl
-* WordC: Expl
-
-
+* User
+* Goal
+* Profile
+* Mentor
+* Coach
+* Challenge
+* Mentor
+* Coach
+* Mentee
+* Trainee
+* (Goal) Progress
+* (Goal) Milestone
+* Badge
+* 
 1. **Functional Requirements**
     1. **User Requirements**
         1. **Account and Profile**
@@ -36,25 +46,28 @@
             12. Users shall be able to view the reputation badges of other members.
             13. Users shall be able to verify themselves as "Verified Mentor" and "Verified Coach".
             14. Users shall be able to identify verified coaches and mentors through a special icon displayed on their profiles, posts, and replies to establish trust.
+        4. **Goals & Rewards Requirements**
+            1. The user shall be able to set personal fitness goals. Fitness goals should have pre-defined types like:
+                1. Walking/Running
+                2. Workout
+                3. Sports - (Category)
+            2. The user shall be able to track and see goal progress on his/her profile.
+            3. The user shall be able to update or restart the set goals.
+            4. The mentors and coaches shall be able to set goals for their mentees and trainees and track their progress.
     2. **System Requirements**
-        1. **Goals and Rewards**
+        1. **Goals & Rewards Requirements**
+            1. The system shall offer rewards for the Goal Milestones. The rewards can be:
+                1. Badges to display on profile
+                2. Virtual currency to join local events
+            2. The system shall implement measures to prevent unfair progress accumulation on the goal.
         2. **Interactive Directory**
         3. **Challenges and Leaderboards**
 2. **Non-functional Requirements**
     1. **Performance**
-        1. the system should support up to 1000 concurrent users
-        2. the main page of app and website should load within 1 second under normal network conditions
-        3. logging in to an account should take at most 3 seconds under normal network conditions
-        4. upon completion of a challenge, the leaderboard should take at most 1 minute to be updated
+        1. The system should support up to 1000 concurrent users
+        2. The main page should load within 1 second under normal network conditions
     2. **Reliability**
-        1. the System should have at least %99.9 monthly uptime
-        2. The System shall backup its database every 24 hours
-        3. Data Restoration should Occur within an hour in case of a system failure
     3. **Compatibility**
-        1. the webpage should be compatible with Google Chrome (version 115+), Mozilla Firefox (Version 115+) and Apple Safari (Version 16+)
-        2. The Mobile App shall be compatible with Android 12 and above
-        3. The Mobile App Should Support Portrait orientation
-        4. Both Web and Mobile apps should support resolutions 720p (1280x720) and above.
     4. **User Friendliness and Usability**
     5. **Privacy and Data Related**
     6. **Debugging (for maintainers)**
