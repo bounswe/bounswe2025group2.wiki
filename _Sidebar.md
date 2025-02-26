@@ -22,7 +22,7 @@
   - [User Scenario 1](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Scenario-1:-SPORTS-PROGRAM)
   - [User Scenario 2](https://github.com/bounswe/bounswe2025group2/wiki/User-&-coach-contact-Scenario)
   - [User Scenario 3](https://github.com/bounswe/bounswe2025group2/wiki/Mentor-Registration-Scenario)
-  - [User Scenario 4]()
+  - [User Scenario 4]([SCENARIO 4](https://github.com/bounswe/bounswe2025group2/wiki/USER-SCENARIO-4))
   - [User Scenario 5]()
   - [User Scenario 6](https://github.com/bounswe/bounswe2025group2/wiki/User-Registiration-Scenario)
 
