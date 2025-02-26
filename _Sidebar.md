@@ -35,7 +35,12 @@
   - [FAQ ](https://github.com/bounswe/bounswe2025group2/wiki/FAQ-About-Git)
 </details>
 
-
+<details>
+  <summary>Requirements and Use Case Scenarios</summary>
+      <details>
+          <summary>Use Case Scenarios</summary>
+       </details>
+</details>
 <details>
   <summary>Templates</summary>
 
