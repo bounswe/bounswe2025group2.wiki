@@ -4,7 +4,8 @@
 Mentor registration is a crucial step in ensuring qualified individuals can guide and support young athletes. This process verifies expertise, background, and commitment to fostering a positive sports environment.
 
 ### Mentor Persona: Emre Ak
-<img src="https://files.oaiusercontent.com/file-Y1ubjWgdnSN9g6PHfDAXtU?se=2025-02-25T18%3A18%3A10Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D604800%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3D6c428a46-663a-43d1-ab30-af9ea6611ce8.webp&sig=Gj1YyPLVZHBzjI4n1vHK9f43VtmoigyiFMyN3M8KQm8%3D" width="200">
+
+<img src="https://github.com/user-attachments/assets/79d61652-644f-4ad9-bf7c-8a852d7829ba" height="300" width="300">
 
 Emre Ak is a 32-year-old former professional soccer player who now wants to mentor young athletes. He has experience coaching at community centers and holds a Level 2 Coaching Certification. Passionate about youth development, Emre aims to provide training, motivation, and career guidance to aspiring athletes.
 
