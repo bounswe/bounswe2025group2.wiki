@@ -1,37 +1,38 @@
+
 # Requirements Specification
 
 **Glossary:**
 
 
 
-* User
-* Goal
-* Profile
-* Challenge: A virtual fitness activity that users can participate in to achieve specific fitness goals, such as step count, workout duration, or calories. burned.
-* Leaderboard: A ranking system that displays participants’ performance in ongoing or completed challenges based on predefined criteria.
-* Ranking Criteria: Metrics used for ranking (e.g., steps, points, workout time).
-* Fitness Data Integration: The connection between the system and external tracking tools (e.g., step counters, fitness apps) to collect challenge-related data.
-* Mentor
-* Coach
-* Mentee
-* Trainee
-* (Goal) Progress
-* (Goal) Milestone
-* Badge
-* Primary Feature: Pages about sports directory, search, challanges, forums, and profiles.
-* Normal Internet Conditions: Any internet connection over 10 Mbps speed.
+* **User:**
+* **Goal:** An objective set by the user to reach some level of effort.
+* **Profile:**
+* **Challenge:** A virtual fitness activity that users can participate in to achieve specific fitness goals, such as step count, workout duration, or calories. burned.
+* **Leaderboard**: A ranking system that displays participants’ performance in ongoing or completed challenges based on predefined criteria.
+* **Ranking Criteria:** Metrics used for ranking (e.g., steps, points, workout time).
+* **Fitness Data Integration:** The connection between the system and external tracking tools (e.g., step counters, fitness apps) to collect challenge-related data.
+* **Mentor**
+* **Coach**
+* **Mentee**
+* **Trainee**
+* **(Goal) Progress:** Development on the goal, reaching a more advanced condition on it.
+* **(Goal) Milestone:** A significant stage in the user’s progress on his/her goal.
+* **Badge:** A small icon to display in profile which can be earned by completing goals or challenges.
+* **Primary Feature:** Pages about sports directory, search, challenges, forums, and profiles.
+* **Normal Internet Conditions:** Any internet connection over 10 Mbps speed.
 * Interactable UI Elements: Any clickable element and any texts
-* Private Account: An account where any data besides username and profile picture is not visible to the public and any users not connected to this account.
-* Error Logs: A log that includes timestamps, error codes, and the most recent user activities without exposing sensitive data.
-* Forum thread: A forum post that contains text and images created for sharing training tips, motivation, success stories, and asking fitness-related questions.
-* Bookmark: A user action to save forum threads for easier access
+* **Private Account:** An account where any data besides username and profile picture is not visible to the public and any users not connected to this account.
+* **Error Logs:** A log that includes timestamps, error codes, and the most recent user activities without exposing sensitive data.
+* **Forum thread:** A forum post that contains text and images created for sharing training tips, motivation, success stories, and asking fitness-related questions.
+* **Bookmark:** A user action to save forum threads for easier access
 * Upvote: A point given by users to forum threads to indicate that the thread is useful.
-* Downvote: A point given by users to forum threads to indicate that the thread is not useful.
-* Forum admin: A privileged user that is responsible for managing and overseeing the forum. Their duties include moderating discussions, enforcing community guidelines, handling user disputes, and maintaining the forum’s structure. 
-* Report: A user action to report inappropriate posts for inspection by forum admins.
-* Tag: A label used to categorize forum posts for better classification.
-* Reputation Badge: An indicator displayed next to usernames that represents the number of upvotes they have received.
-* Verified Badges: A special badge that indicates a user is a verified mentor or coach.
+* **Downvote:** A point given by users to forum threads to indicate that the thread is not useful.
+* **Forum admin**: A privileged user that is responsible for managing and overseeing the forum. Their duties include moderating discussions, enforcing community guidelines, handling user disputes, and maintaining the forum’s structure. 
+* **Report:** A user action to report inappropriate posts for inspection by forum admins.
+* **Tag:** A label used to categorize forum posts for better classification.
+* **Reputation Badge:** An indicator displayed next to usernames that represents the number of upvotes they have received.
+* **Verified Badges:** A special badge that indicates a user is a verified mentor or coach.
 
 ----
 
