@@ -1,4 +1,3 @@
-
 # Requirements Specification
 
 **Glossary:**
@@ -24,6 +23,15 @@
 * Interactable UI Elements: Any clickable element and any texts
 * Private Account: An account where any data besides username and profile picture is not visible to the public and any users not connected to this account.
 * Error Logs: A log that includes timestamps, error codes, and the most recent user activities without exposing sensitive data.
+* Forum thread: A forum post that contains text and images created for sharing training tips, motivation, success stories, and asking fitness-related questions.
+* Bookmark: A user action to save forum threads for easier access
+* Upvote: A point given by users to forum threads to indicate that the thread is useful.
+* Downvote: A point given by users to forum threads to indicate that the thread is not useful.
+* Forum admin: A privileged user that is responsible for managing and overseeing the forum. Their duties include moderating discussions, enforcing community guidelines, handling user disputes, and maintaining the forum’s structure. 
+* Report: A user action to report inappropriate posts for inspection by forum admins.
+* Tag: A label used to categorize forum posts for better classification.
+* Reputation Badge: An indicator displayed next to usernames that represents the number of upvotes they have received.
+* Verified Badges: A special badge that indicates a user is a verified mentor or coach.
 
 ----
 
@@ -55,7 +63,7 @@
             - 1.1.2.7. Users shall be able to change their password via a confirmation email, sent to the email address provided during registration. This can also be used when users forget their password.
             - 1.1.2.8. The system shall provide a “Remember Me” button. When enabled, users shall be able to login without entering username and password again.
         - 1.1.3. Forum Requirements
-            - 1.1.3.1. Users shall be able to create new discussion threads.
+            - 1.1.3.1. Users shall be able to create new forum threads.
             - 1.1.3.2. Users shall be able to view forum threads and bookmark them for later.
             - 1.1.3.3. Users shall be able to reply to existing discussion threads.
             - 1.1.3.4. Users shall be able to upvote or downvote posts and comments.
@@ -67,8 +75,7 @@
             - 1.1.3.10. Users shall be able to edit or delete their own posts.
             - 1.1.3.11. Users shall be able to earn reputation badges based on the number of upvotes they receive (e.g., Beginner, Contributor, Expert, Mentor).
             - 1.1.3.12. Users shall be able to view the reputation badges of other members.
-            - 1.1.3.13. Users shall be able to verify themselves as "Verified Mentor" and "Verified Coach". *(Note from Doran: maybe delete this as it is a system requirement already included in 1.2.1.1)*
-            - 1.1.3.14. Users shall be able to identify verified coaches and mentors through a special icon displayed on their profiles, posts, and replies to establish trust.
+            - 1.1.3.13. Users shall be able to identify verified coaches and mentors through a special badge displayed on their profiles, posts, replies, and next to usernames to establish trust.
         - 1.1.4. Goals & Rewards Requirements
             - 1.1.4.1. The user shall be able to set personal fitness goals. Fitness goals should have pre-defined types like:
                 - 1.1.4.1.1. Walking/Running
@@ -85,7 +92,17 @@
                 - 1.2.2.1.1. Badges to display on profile
                 - 1.2.2.1.2. Virtual currency to join local events
             - 1.2.2.2. The system shall implement measures to prevent unfair progress accumulation on the goal.
-        - 1.2.3. Interactive Directory
+        - 1.2.3. Search and Interactive Directory
+            - 1.2.3.1. The system shall allow users to search for sports programs, mentors, challenges, and forum discussions.
+            - 1.2.3.2. The search bar shall be accessible through the main page.
+            - 1.2.3.3. The system shall allow users to filter search results based on:
+                - 1.2.3.3.1. Age group
+                - 1.2.3.3.2. Location
+                - 1.2.3.3.3. Sport type
+            - 1.2.3.4. The system shall display a categorized directory of sports programs.
+                - 1.2.3.4.1. Each program shall include information such as name, location, sport type, and targeted age groups.
+            - 1.2.3.5. The system shall allow users to bookmark sports programs for later.
+            - 1.2.3.6. The system shall provide a directory for verified coaches and mentors.
         - 1.2.4. Challenges and Leaderboards
             - 1.2.4.1. The system shall allow users to participate in virtual fitness challenges. These challenges can be things like:
                 - 1.2.4.1.1. Daily/Weekly/Monthly step count
@@ -104,18 +121,9 @@
 - 2. Non-functional Requirements
     - 2.1. Performance
         - 2.1.1. The system should support up to 1000 concurrent users
-        - 2.1.2. The main page of application & webpage should load within 1 second under normal network conditions
-        - 2.1.3. logging in to an account should take at most 3 seconds under normal network conditions
-        - 2.1.4. upon completion of a challenge, the leaderboard should take at most 1 minute to be updated
+        - 2.1.2. The main page should load within 1 second under normal network conditions
     - 2.2. Reliability
-        - 2.2.1. the System should have at least %99.9 monthly uptime
-        - 2.2.2. The System shall backup its database every 24 hours
-        - 2.2.3. Data Restoration should Occur within an hour in case of a system failure
     - 2.3. Compatibility
-        - 2.3.1. the webpage should be compatible with Google Chrome (version 115+), Mozilla Firefox (Version 115+) and Apple Safari (Version 16+)
-        - 2.3.2. The Mobile App shall be compatible with Android 12 and above
-        - 2.3.3. The Mobile App Should Support Portrait orientation
-        - 2.3.4. Both Web and Mobile apps should support resolutions 720p (1280x720) and above.
     - 2.4. User Friendliness and Usability
         - 2.4.1. The platform should allow users to navigate to any primary feature within 3 clicks.
         - 2.4.2. The interactable UI elements should support scaling.
