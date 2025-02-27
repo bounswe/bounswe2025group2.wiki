@@ -104,9 +104,18 @@
 - 2. Non-functional Requirements
     - 2.1. Performance
         - 2.1.1. The system should support up to 1000 concurrent users
-        - 2.1.2. The main page should load within 1 second under normal network conditions
+        - 2.1.2. The main page of application & webpage should load within 1 second under normal network conditions
+        - 2.1.3. logging in to an account should take at most 3 seconds under normal network conditions
+        - 2.1.4. upon completion of a challenge, the leaderboard should take at most 1 minute to be updated
     - 2.2. Reliability
+        - 2.2.1. the System should have at least %99.9 monthly uptime
+        - 2.2.2. The System shall backup its database every 24 hours
+        - 2.2.3. Data Restoration should Occur within an hour in case of a system failure
     - 2.3. Compatibility
+        - 2.3.1. the webpage should be compatible with Google Chrome (version 115+), Mozilla Firefox (Version 115+) and Apple Safari (Version 16+)
+        - 2.3.2. The Mobile App shall be compatible with Android 12 and above
+        - 2.3.3. The Mobile App Should Support Portrait orientation
+        - 2.3.4. Both Web and Mobile apps should support resolutions 720p (1280x720) and above.
     - 2.4. User Friendliness and Usability
         - 2.4.1. The platform should allow users to navigate to any primary feature within 3 clicks.
         - 2.4.2. The interactable UI elements should support scaling.
