@@ -1,8 +1,10 @@
 # Meeting Notes
 
 **Date:** 2025-02-27
-**Time:** 23:00 - 23:40
 
+**Time:** 23:00 - 23:50
+
+**Duration:** 50 minutes
 ## Agenda
 - Wiki page design
 - Requirements and use case Scenarios
