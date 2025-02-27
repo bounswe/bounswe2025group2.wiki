@@ -30,4 +30,4 @@
 ## Action Items
 - **Task 1** : Setting the meeting (Alperen Akyol) 
 - **Task 2** : Reviewing all use case scenarios and requirements (Everyone) 
-- **Task 2** : Reviewing Glossary. (Güney Yüksel, Talha Başıbüyük, Yusuf Akdoğan)
+- **Task 3** : Reviewing Glossary. (Güney Yüksel, Talha Başıbüyük, Yusuf Akdoğan) [#42](https://github.com/bounswe/bounswe2025group2/issues/42)
