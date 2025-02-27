@@ -57,6 +57,6 @@
   - [Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2)
   - [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3)
   - [Meeting 4](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4)
-
+  - [Meeting 5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5)
 </details>
 
