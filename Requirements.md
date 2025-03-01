@@ -5,17 +5,15 @@
 
 
 
-* **User:**
+* **User:** A person that decided to use our software for their benefit.
 * **Goal:** An objective set by the user to reach some level of effort.
-* **Profile:**
+* **Profile:** A piece of data that belongs to a user and contains relevant information such as their username, profile picture, bio, fitness goals, achievements, badges.
 * **Challenge:** A virtual fitness activity that users can participate in to achieve specific fitness goals, such as step count, workout duration, or calories. burned.
 * **Leaderboard**: A ranking system that displays participants’ performance in ongoing or completed challenges based on predefined criteria.
 * **Ranking Criteria:** Metrics used for ranking (e.g., steps, points, workout time).
 * **Fitness Data Integration:** The connection between the system and external tracking tools (e.g., step counters, fitness apps) to collect challenge-related data.
-* **Mentor**
-* **Coach**
-* **Mentee**
-* **Trainee**
+* **Mentor/Coach** A special type of user that has knowledge about a sport and is willing to help their mentee/trainee via our software.
+* **Mentee/Trainee** A regular user that wants to get knowledge about a sport and is willing to get help from a mentor/coach.
 * **(Goal) Progress:** Development on the goal, reaching a more advanced condition on it.
 * **(Goal) Milestone:** A significant stage in the user’s progress on his/her goal.
 * **Badge:** A small icon to display in profile which can be earned by completing goals or challenges.
