@@ -58,5 +58,6 @@
   - [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3)
   - [Meeting 4](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4)
   - [Meeting 5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5)
+  - [Customer Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Meeting-1)
 </details>
 
