@@ -23,7 +23,7 @@
   - [User Scenario 2](https://github.com/bounswe/bounswe2025group2/wiki/User-&-coach-contact-Scenario)
   - [User Scenario 3](https://github.com/bounswe/bounswe2025group2/wiki/Mentor-Registration-Scenario)
   - [User Scenario 4](https://github.com/bounswe/bounswe2025group2/wiki/USER-SCENARIO-4)
-  - [User Scenario 5]()
+  - [User Scenario 5](https://github.com/bounswe/bounswe2025group2/wiki/Scenario-about-Leaderboards-and-Goals)
   - [User Scenario 6](https://github.com/bounswe/bounswe2025group2/wiki/User-Registiration-Scenario)
 
 </details>
