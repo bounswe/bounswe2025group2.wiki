@@ -1,5 +1,45 @@
+<details open>
+  <summary>📝 Software Requirements and User Scenerios </summary>
+
+  - [Requirements](https://github.com/bounswe/bounswe2025group2/wiki/Requirements)
+  - [Elicitation Questions](https://github.com/bounswe/bounswe2025group2/discussions/28)
+  - [User Scenario 1](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Scenario-1:-SPORTS-PROGRAM)
+  - [User Scenario 2](https://github.com/bounswe/bounswe2025group2/wiki/User-&-coach-contact-Scenario)
+  - [User Scenario 3](https://github.com/bounswe/bounswe2025group2/wiki/Mentor-Registration-Scenario)
+  - [User Scenario 4](https://github.com/bounswe/bounswe2025group2/wiki/USER-SCENARIO-4)
+  - [User Scenario 5](https://github.com/bounswe/bounswe2025group2/wiki/Scenario-about-Leaderboards-and-Goals)
+  - [User Scenario 6](https://github.com/bounswe/bounswe2025group2/wiki/User-Registiration-Scenario)
+
+</details>
+
+<details open>
+  <summary>🧪 Research</summary>
+
+  - [What's Git, How to use it?](https://github.com/bounswe/bounswe2025group2/wiki/Git-Research)
+  - [Advanced Git Topics](https://github.com/bounswe/bounswe2025group2/wiki/ADVANCED-GIT-TOPICS)
+  - [Introduction to GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Introduction-to-GitHub)
+  - [Github tools](https://github.com/bounswe/bounswe2025group2/wiki/GitHub-Tools)
+  - [Fun Facts About GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Fun-Facts)
+  - [Our Favorite Repositories](https://github.com/bounswe/bounswe2025group2/wiki/Our-favorite-repositories)
+  - [Alternatives to Git & GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Alternatives-to-Git-&-GitHub)
+  - [FAQ ](https://github.com/bounswe/bounswe2025group2/wiki/FAQ-About-Git)
+</details>
+
+
+<details open>
+  <summary> 🗒 Meeting Notes</summary>
+
+  - [Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1)
+  - [Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2)
+  - [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3)
+  - [Meeting 4](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4)
+  - [Meeting 5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5)
+  - [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)
+  - [Customer Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Meeting-1)
+</details>
+
 <details>
-  <summary>Team Members</summary>
+  <summary>🧑‍🤝‍🧑 Team Members</summary>
 
   - [Ahmet Burak Çiçek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
   - [Ahmet Salih Turkel](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Salih-Turkel-%E2%80%90-Introduction)
@@ -16,50 +56,9 @@
 </details>
 
 <details>
-  <summary>Software Requirements and User Scenerios</summary>
-
-  - [Requirements](https://github.com/bounswe/bounswe2025group2/wiki/Requirements)
-  - [Elicitation Questions](https://github.com/bounswe/bounswe2025group2/discussions/28)
-  - [User Scenario 1](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Scenario-1:-SPORTS-PROGRAM)
-  - [User Scenario 2](https://github.com/bounswe/bounswe2025group2/wiki/User-&-coach-contact-Scenario)
-  - [User Scenario 3](https://github.com/bounswe/bounswe2025group2/wiki/Mentor-Registration-Scenario)
-  - [User Scenario 4](https://github.com/bounswe/bounswe2025group2/wiki/USER-SCENARIO-4)
-  - [User Scenario 5](https://github.com/bounswe/bounswe2025group2/wiki/Scenario-about-Leaderboards-and-Goals)
-  - [User Scenario 6](https://github.com/bounswe/bounswe2025group2/wiki/User-Registiration-Scenario)
-
-</details>
-
-<details>
-  <summary>Research</summary>
-
-  - [What's Git, How to use it?](https://github.com/bounswe/bounswe2025group2/wiki/Git-Research)
-  - [Advanced Git Topics](https://github.com/bounswe/bounswe2025group2/wiki/ADVANCED-GIT-TOPICS)
-  - [Introduction to GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Introduction-to-GitHub)
-  - [Github tools](https://github.com/bounswe/bounswe2025group2/wiki/GitHub-Tools)
-  - [Fun Facts About GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Fun-Facts)
-  - [Our Favorite Repositories](https://github.com/bounswe/bounswe2025group2/wiki/Our-favorite-repositories)
-  - [Alternatives to Git & GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Alternatives-to-Git-&-GitHub)
-  - [FAQ ](https://github.com/bounswe/bounswe2025group2/wiki/FAQ-About-Git)
-</details>
-
-
-<details>
-  <summary>Templates</summary>
+  <summary>📜Templates</summary>
 
   - [Meeting Note Template](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-Note-Template)
   - [Weekly Effort Template](https://github.com/bounswe/bounswe2025group2/wiki/Weekly-Effort-Template)
 
 </details>
-
-<details>
-  <summary>Meeting Notes</summary>
-
-  - [Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1)
-  - [Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2)
-  - [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3)
-  - [Meeting 4](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4)
-  - [Meeting 5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5)
-  - [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)
-  - [Customer Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Meeting-1)
-</details>
-
