@@ -18,7 +18,7 @@
   <summary>Software Requirements and User Scenerios</summary>
 
   - [Requirements](https://github.com/bounswe/bounswe2025group2/wiki/Requirements)
-  - [Elicitation Questions](https://github.com/bounswe/bounswe2025group2/wiki/Elicitation-Questions)
+  - [Elicitation Questions](https://github.com/bounswe/bounswe2025group2/discussions/28)
   - [User Scenario 1](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Scenario-1:-SPORTS-PROGRAM)
   - [User Scenario 2](https://github.com/bounswe/bounswe2025group2/wiki/User-&-coach-contact-Scenario)
   - [User Scenario 3](https://github.com/bounswe/bounswe2025group2/wiki/Mentor-Registration-Scenario)
