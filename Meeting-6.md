@@ -11,17 +11,17 @@
 5. Post and Feed System Design  
 
 **Attendees**  
-- [ ] Yusuf Akdoğan  
-- [ ] Alperen Akyol  
-- [ ] Muhammet Talha Başibüyük  
-- [ ] Ahmet Burak Çiçek  
-- [ ] Berkay Buğra Gök  
-- [ ] Ali Ayhan Günder  
-- [ ] Ekin Menken  
-- [ ] Doran Pamukçu  
-- [ ] Volkan Bora Seki  
-- [ ] Ahmet Salih Türkel  
-- [ ] Güney Yüksel   
+- [x] Yusuf Akdoğan  
+- [x] Alperen Akyol  
+- [x] Muhammet Talha Başibüyük  
+- [x] Ahmet Burak Çiçek  
+- [x] Berkay Buğra Gök  
+- [x] Ali Ayhan Günder  
+- [x] Ekin Menken  
+- [x] Doran Pamukçu  
+- [x] Volkan Bora Seki  
+- [x] Ahmet Salih Türkel  
+- [x] Güney Yüksel   
 
 **Discussion Points**  
 1. **Customer Meeting Follow-up**:  
