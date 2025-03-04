@@ -12,6 +12,7 @@
   - [Güney Yüksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
   - [Talha Başıbüyük](https://github.com/bounswe/bounswe2025group2/wiki/Talha-Ba%C5%9F%C4%B1b%C3%BCy%C3%BCk)
   - [Ekin Menken](https://github.com/bounswe/bounswe2025group2/wiki/Ekin-Menken)
+
 </details>
 
 <details>
@@ -58,6 +59,7 @@
   - [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3)
   - [Meeting 4](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4)
   - [Meeting 5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5)
+  - [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)
   - [Customer Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Meeting-1)
 </details>
 
