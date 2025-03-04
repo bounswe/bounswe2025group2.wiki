@@ -5,12 +5,12 @@ Mehmet, an 16 years old, has recently joined the Youth Sports and Fitness Hub af
 
 ## **Goals** 🎯
 To stay motivated, Mehmet sets a personal goal to do 25 push-ups without stopping by the end of the month. The platform provides:
-- ✅ Personalized training plans with small daily exercises.
-- 🔔 Reminders and motivational messages from coaches and other users.
+- Training plans with small daily exercises.
+- 💬 Motivational messages from coaches and other users.
 - 🏅 Virtual badges for progress milestones.
 
 ## **Challenges** 🏆
-To encourage Mehmet, the platform suggests a "7-Day Active Streak Challenge," where he needs to complete at least 20 minutes of physical activity in each day. The challenge is part of a beginner-friendly fitness program designed to help kids develop a habit of exercising. Mehmet sees different challenge options such as:
+To encourage Mehmet, the platform suggests a challenge where he needs to complete at least 20 minutes of physical activity in each day. The challenge is part of a beginner-friendly fitness program designed to help kids develop a habit of exercising. Mehmet sees different challenge options such as:
 
 - **👣 Step Challenge**: Walk 5,000 steps daily for a week.
 - **Jump Rope Challenge**: Do 200 jumps per day for five days.
