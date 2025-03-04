@@ -1,4 +1,5 @@
 
+
 # Requirements Specification
 
 **Glossary:**
@@ -12,14 +13,14 @@
 * **Leaderboard**: A ranking system that displays participants’ performance in ongoing or completed challenges based on predefined criteria.
 * **Ranking Criteria:** Metrics used for ranking (e.g., steps, points, workout time).
 * **Fitness Data Integration:** The connection between the system and external tracking tools (e.g., step counters, fitness apps) to collect challenge-related data.
-* **Mentor/Coach** A special type of user that has knowledge about a sport and is willing to help their mentee/trainee via our software.
-* **Mentee/Trainee** A regular user that wants to get knowledge about a sport and is willing to get help from a mentor/coach.
+* **Mentor/Coach:** A special type of user that has knowledge about a sport and is willing to help their mentee/trainee via our software.
+* **Mentee/Trainee:** A regular user that wants to get knowledge about a sport and is willing to get help from a mentor/coach.
 * **(Goal) Progress:** Development on the goal, reaching a more advanced condition on it.
 * **(Goal) Milestone:** A significant stage in the user’s progress on his/her goal.
 * **Badge:** A small icon to display in profile which can be earned by completing goals or challenges.
 * **Primary Feature:** Pages about sports directory, search, challenges, forums, and profiles.
 * **Normal Internet Conditions:** Any internet connection over 10 Mbps speed.
-* Interactable UI Elements: Any clickable element and any texts
+* **Interactable UI Elements:** Any clickable element and any texts
 * **Private Account:** An account where any data besides username and profile picture is not visible to the public and any users not connected to this account.
 * **Error Logs:** A log that includes timestamps, error codes, and the most recent user activities without exposing sensitive data.
 * **Forum thread:** A forum post that contains text and images created for sharing training tips, motivation, success stories, and asking fitness-related questions.
@@ -31,6 +32,7 @@
 * **Tag:** A label used to categorize forum posts for better classification.
 * **Reputation Badge:** An indicator displayed next to usernames that represents the number of upvotes they have received.
 * **Verified Badges:** A special badge that indicates a user is a verified mentor or coach.
+* **Inappropriate Content**: Any forum post or comment that contains offensive, harmful, or rule-violating image or text, such as spam, harassment, hate speech, misinformation, or explicit content. Users can report inappropriate content for review by forum admins.
 
 ----
 
@@ -120,20 +122,9 @@
 - 2. Non-functional Requirements
     - 2.1. Performance
         - 2.1.1. The system should support up to 1000 concurrent users
-        - 2.1.2. The main page of application & webpage should load within 1 second under normal network conditions
-        - 2.1.3. Logging into an account should take at most 3 seconds under normal network conditions
-        - 2.1.4. Upon completion of a challenge, the leaderboard should take at most 1 minute to be updated
-
+        - 2.1.2. The main page should load within 1 second under normal network conditions
     - 2.2. Reliability
-        - 2.2.1. The system should have at least %99.9 monthly uptime
-        - 2.2.2. The System shall backup its database every 24 hours
-        - 2.2.3. Data Restoration should occur within an hour in case of a system failure
-
     - 2.3. Compatibility
-        - 2.3.1. The webpage should be compatible with Google Chrome (version 115+), Mozilla Firefox (Version 115+) and Apple Safari (Version 16+)
-        - 2.3.2. The Mobile App shall be compatible with Android 12 and above
-        - 2.3.3. The Mobile App Should Support Portrait orientation
-        - 2.3.4. Both Web and Mobile apps should support resolutions 720p (1280x720) and above.
     - 2.4. User Friendliness and Usability
         - 2.4.1. The platform should allow users to navigate to any primary feature within 3 clicks.
         - 2.4.2. The interactable UI elements should support scaling.
