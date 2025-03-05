@@ -1,5 +1,4 @@
 
-
 # Requirements Specification
 
 **Glossary:**
@@ -23,7 +22,7 @@
 * **Interactable UI Elements:** Any clickable element and any texts
 * **Private Account:** An account where any data besides username and profile picture is not visible to the public and any users not connected to this account.
 * **Error Logs:** A log that includes timestamps, error codes, and the most recent user activities without exposing sensitive data.
-* **Forum thread:** A forum post that contains text and images created for sharing training tips, motivation, success stories, and asking fitness-related questions.
+* **Forum thread:** A forum post that contains text, images, videos (that are up to 10 seconds max), labels (for filtering), and users tagged; created for sharing training tips, motivation, success stories, and asking fitness-related questions.
 * **Bookmark:** A user action to save forum threads for easier access
 * Upvote: A point given by users to forum threads to indicate that the thread is useful.
 * **Downvote:** A point given by users to forum threads to indicate that the thread is not useful.
@@ -74,25 +73,29 @@
             - 1.1.3.8. Users shall be notified when someone replies to their posts or mentions them.
             - 1.1.3.9. Users shall be able to use search and filtering options to find relevant discussions.
             - 1.1.3.10. Users shall be able to edit or delete their own posts.
-            - 1.1.3.11. Users shall be able to earn reputation badges based on the number of upvotes they receive (e.g., Beginner, Contributor, Expert, Mentor).
+            - 1.1.3.11. Users shall be able to earn reputation badges based on the number of upvotes they receive (e.g., Beginner, Contributor, Expert).
             - 1.1.3.12. Users shall be able to view the reputation badges of other members.
             - 1.1.3.13. Users shall be able to identify verified coaches and mentors through a special badge displayed on their profiles, posts, replies, and next to usernames to establish trust.
+            - 1.1.3.14. Coaches shall be able to upload a proof of their coach status in the sign up process to gain their special badge.
+            - 1.1.3.15. Mentors shall be able to check a box stating that they are a mentor in the sign up process to gain their special badge.
+            - 1.1.3.16. Users shall automatically follow the post they comment to receive notifications.
+            - 1.1.3.17. Users shall be able to visit profiles of people tagged in posts
         - 1.1.4. Goals & Rewards Requirements
-            - 1.1.4.1. The user shall be able to set personal fitness goals. Fitness goals should have pre-defined types like:
-                - 1.1.4.1.1. Walking/Running
-                - 1.1.4.1.2. Workout
-                - 1.1.4.1.3. Sports - (Category)
-            - 1.1.4.2. The user shall be able to track and see goal progress on his/her profile.
-            - 1.1.4.3. The user shall be able to update or restart the set goals.
-            - 1.1.4.4. The mentors and coaches shall be able to set goals for their mentees and trainees and track their progress.
+            - 1.1.4.1. The users shall be able to set personal fitness goals.
+            - 1.1.4.2. Fitness goals shall have pre-defined types like:
+                - 1.1.4.2.1. Walking/Running
+                - 1.1.4.2.2. Workout
+                - 1.1.4.2.3. Sports - (Category)
+            - 1.1.4.3. Depending on the type of the goal, users shall be able to set measurable limits on the goals like durations, distance etc.
+            - 1.1.4.4. The user shall be able to update or restart the set goals.
+            - 1.1.4.5. The user shall be able to track and see goal progress on his/her profile.
+            - 1.1.4.6. The mentors and coaches shall be able to set goals for their mentees and trainees and track their progress.
     - 1.2. System Requirements
         - 1.2.1. Account and Profile
             - 1.2.1.1. The system shall implement a **verification process** for mentor/coach applications.
         - 1.2.2. Goals & Rewards Requirements
-            - 1.2.2.1. The system shall offer rewards for the Goal Milestones. The rewards can be:
-                - 1.2.2.1.1. Badges to display on profile
-                - 1.2.2.1.2. Virtual currency to join local events
-            - 1.2.2.2. The system shall implement measures to prevent unfair progress accumulation on the goal.
+            - 1.2.2.1. The system shall offer rewards for the Goal Milestones which are badges to display on profile cover photo.
+            - 1.2.2.2. The system shall send notifications for the inactive goals.
         - 1.2.3. Search and Interactive Directory
             - 1.2.3.1. The system shall allow users to search for sports programs, mentors, challenges, and forum discussions.
             - 1.2.3.2. The search bar shall be accessible through the main page.
