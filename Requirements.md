@@ -32,6 +32,10 @@
 * **Reputation Badge:** An indicator displayed next to usernames that represents the number of upvotes they have received.
 * **Verified Badges:** A special badge that indicates a user is a verified mentor or coach.
 * **Inappropriate Content**: Any forum post or comment that contains offensive, harmful, or rule-violating image or text, such as spam, harassment, hate speech, misinformation, or explicit content. Users can report inappropriate content for review by forum admins.
+* **Notification Tab:** A dedicated section within the web-based platform where users can view all their notifications, including interactions, challenge updates, goal progress, and system alerts.
+* **Pop-up Notification:** A real-time alert that appears on a user’s mobile device to inform them about important activities such as likes, comments, challenge invitations, or mentor feedback.
+* **Goal-Oriented Email Notification:** An automated email sent to users based on their activity and progress, providing updates on goals, milestones, and achievements.
+* **Lead Email:** A reminder email sent to inactive users, encouraging them to return to the platform and re-engage with its features.
 
 ----
 
@@ -70,16 +74,14 @@
             - 1.1.3.5. Users shall be able to report inappropriate content.
             - 1.1.3.6. Users shall be able to follow specific threads to get notifications on replies.
             - 1.1.3.7. Users shall be able to tag posts with relevant categories.
-            - 1.1.3.8. Users shall be notified when someone replies to their posts or mentions them.
-            - 1.1.3.9. Users shall be able to use search and filtering options to find relevant discussions.
-            - 1.1.3.10. Users shall be able to edit or delete their own posts.
-            - 1.1.3.11. Users shall be able to earn reputation badges based on the number of upvotes they receive (e.g., Beginner, Contributor, Expert).
-            - 1.1.3.12. Users shall be able to view the reputation badges of other members.
-            - 1.1.3.13. Users shall be able to identify verified coaches and mentors through a special badge displayed on their profiles, posts, replies, and next to usernames to establish trust.
-            - 1.1.3.14. Coaches shall be able to upload a proof of their coach status in the sign up process to gain their special badge.
-            - 1.1.3.15. Mentors shall be able to check a box stating that they are a mentor in the sign up process to gain their special badge.
-            - 1.1.3.16. Users shall automatically follow the post they comment to receive notifications.
-            - 1.1.3.17. Users shall be able to visit profiles of people tagged in posts
+            - 1.1.3.8. Users shall be able to use search and filtering options to find relevant discussions.
+            - 1.1.3.9. Users shall be able to edit or delete their own posts.
+            - 1.1.3.10. Users shall be able to earn reputation badges based on the number of upvotes they receive (e.g., Beginner, Contributor, Expert).
+            - 1.1.3.11. Users shall be able to view the reputation badges of other members.
+            - 1.1.3.12. Users shall be able to identify verified coaches and mentors through a special badge displayed on their profiles, posts, replies, and next to usernames to establish trust.
+            - 1.1.3.13. Coaches shall be able to upload a proof of their coach status in the sign up process to gain their special badge.
+            - 1.1.3.14. Mentors shall be able to check a box stating that they are a mentor in the sign up process to gain their special badge.
+            - 1.1.3.15. Users shall be able to visit profiles of people tagged in posts
         - 1.1.4. Goals & Rewards Requirements
             - 1.1.4.1. The users shall be able to set personal fitness goals.
             - 1.1.4.2. Fitness goals shall have pre-defined types like:
@@ -92,6 +94,9 @@
             - 1.1.4.4. The user shall be able to update or restart the set goals.
             - 1.1.4.5. The user shall be able to track and see goal progress on his/her profile.
             - 1.1.4.6. The mentors and coaches shall be able to set goals for their mentees and trainees and track their progress.
+        - 1.1.5. Notifications Requirements
+            - 1.1.5.1. Users shall be able to enable or disable notifications through their settings.
+            - 1.1.5.2. Users shall reach a notification tab in the web-based platform to track all notifications.
     - 1.2. System Requirements
         - 1.2.1. Account and Profile
             - 1.2.1.1. The system shall implement a **verification process** for mentor/coach applications.
@@ -124,6 +129,19 @@
             - 1.2.4.9. The system shall allow users to filter the leaderboard by challenge type, age group, and location.
             - 1.2.4.10. The system shall display users their rankings along with progress statistics.
             - 1.2.4.11. The system shall allow users to share their rankings on the forum and social media.
+        - 1.2.5. Notifications Requirements
+            - 1.2.5.1. The system shall notify users when someone likes or comments on their posts.
+            - 1.2.5.2. The system shall notify users when they are tagged in a forum thread or comment.
+            - 1.2.5.3. The system shall notify users when someone replies to their posts or comments.
+            - 1.2.5.4. The system shall notify users when they are invited to a challenge.
+            - 1.2.5.5. The system shall send updates on users’ challenge progress, achievements, and deadlines.
+            - 1.2.5.6. The system shall notify users when they earn a badge or reward.
+            - 1.2.5.7. The system shall notify trainees when a mentor sets a new goal for them.
+            - 1.2.5.8. The system shall notify trainees when a mentor gives them feedback.
+            - 1.2.5.9. The system shall send pop-up notifications on mobile devices.
+            - 1.2.5.10. The system shall send goal-oriented email notifications based on user activity and progress.
+            - 1.2.5.11. The system shall send lead emails encouraging inactive users to return to the platform.
+            - 1.2.5.12. The system shall make users automatically follow threads they comment on and receive notifications for new replies.
 - 2. Non-functional Requirements
     - 2.1. Performance
         - 2.1.1. The system should support up to 1000 concurrent users
