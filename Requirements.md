@@ -85,7 +85,9 @@
             - 1.1.4.2. Fitness goals shall have pre-defined types like:
                 - 1.1.4.2.1. Walking/Running
                 - 1.1.4.2.2. Workout
-                - 1.1.4.2.3. Sports - (Category)
+                - 1.1.4.2.3. Cycling
+                - 1.1.4.2.4. Swimming
+                - 1.1.4.2.5. Sports - (Category)
             - 1.1.4.3. Depending on the type of the goal, users shall be able to set measurable limits on the goals like durations, distance etc.
             - 1.1.4.4. The user shall be able to update or restart the set goals.
             - 1.1.4.5. The user shall be able to track and see goal progress on his/her profile.
