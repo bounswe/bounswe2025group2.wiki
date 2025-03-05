@@ -29,13 +29,17 @@
    - Discussed whether a new customer meeting should be arranged to address these questions.  
    - Considered the topics and questions to be covered in the new meeting.  
    - Exchanged ideas on how frequently customer meetings should be held.  
-   - Evaluated the productivity of the last customer meeting.  
+   - Evaluated the productivity of the last customer meeting.
+   - It was decided that no additional customer meeting will be scheduled.
 
 2. **Application Requirements Review**:  
-   - Reviewed the application requirements and identified which ones needed to be changed.  
+   - Reviewed the application requirements and identified which ones needed to be changed.
+   - Our focus will be on refining the existing requirements.
    - Discussed the method and process of sending inactivity emails.  
    - Explored the necessity of having a dedicated notification page for action items.  
    - Addressed the implementation of real-time notifications.  
+   - Discussed the need for a Notifications Tab in the application.
+   - The Notifications Tab should be added to the requirements.
 
 3. **Server Integration and Application Features**:  
    - Discussed whether the server for the application would be provided by the university.  
@@ -43,7 +47,6 @@
    - Debated the goal and reward system in the application.  
    - Discussed how user interactions should be categorized.  
    - Differentiated between user and system requirements.  
-   - Decided to document the requirements and prepare related questions.  
 
 4. **Post and Feed System Design**:  
    - Exchanged ideas on how the post and feed system should function.  
@@ -53,6 +56,7 @@
    - Discussed whether platforms like Instagram and Donanım Haber should be taken as examples.  
 
 **Action Items**  
-1. **Task 1**: Arrange a new customer meeting to address unanswered questions.  
-2. **Task 2**: Document application requirements and prepare related questions.  
+1. **Task 1**: Refine the existing requirements and scenarios after the customer meeting.  
+2. **Task 2**: Validate the user and system requirements.
+3. **Task 3**: Add the Notifications Tab to the application requirements.
 
