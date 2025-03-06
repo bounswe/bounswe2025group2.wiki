@@ -13,7 +13,7 @@
 **Attendees**  
 - [x] Yusuf Akdoğan  
 - [x] Alperen Akyol  
-- [x] Muhammet Talha Başibüyük  
+- [x] Muhammet Talha Başıbüyük  
 - [x] Ahmet Burak Çiçek  
 - [x] Berkay Buğra Gök  
 - [x] Ali Ayhan Günder  
@@ -26,11 +26,11 @@
 **Discussion Points**  
 1. **Customer Meeting Follow-up**:  
    - Güney Yüksel had unanswered questions during the customer meeting.  
-   - Discussed whether a new customer meeting should be arranged to address these questions.  
-   - Considered the topics and questions to be covered in the new meeting.  
+   - Discussed whether a possible new customer meeting should be arranged to address these questions.  
+   - Considered the topics and questions to be covered in the new meeting if it arranged.  
    - Exchanged ideas on how frequently customer meetings should be held.  
    - Evaluated the productivity of the last customer meeting.
-   - It was decided that no additional customer meeting will be scheduled.
+   - Finally, It was decided that no additional customer meeting will be scheduled.
 
 2. **Application Requirements Review**:  
    - Reviewed the application requirements and identified which ones needed to be changed.
