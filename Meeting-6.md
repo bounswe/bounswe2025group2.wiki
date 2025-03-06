@@ -56,7 +56,7 @@
    - Discussed whether platforms like Instagram and Donanım Haber should be taken as examples.  
 
 **Action Items**  
-1. **Task 1**: Refine the existing requirements and scenarios after the customer meeting.  [#44](https://github.com/bounswe/bounswe2025group2/issues/44), [#45](https://github.com/bounswe/bounswe2025group2/issues/45)
+1. **Task 1**: Refine the existing requirements and scenarios after the customer meeting.  [#44](https://github.com/bounswe/bounswe2025group2/issues/44), [#45](https://github.com/bounswe/bounswe2025group2/issues/45), [#53](https://github.com/bounswe/bounswe2025group2/issues/53)
 2. **Task 2**: Validate the user and system requirements.
 3. **Task 3**: Add the Notifications Tab to the application requirements. [#46](https://github.com/bounswe/bounswe2025group2/issues/46)
 
