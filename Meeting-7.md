@@ -31,7 +31,7 @@
 - **Group Topic Assignment2** : Group 2 will be about interactive directory.
 - **Group Topic Assignment3** : Group 3 will be about claiming a reward via leaderboard.
 - **Group Topic Assignment4** : Group 4 will be about registration and login.
-- **Banner in README** : We talked about creatin a banner for our README doc.
+- **Banner in README** : We talked about creating a banner for our README doc.
 
 
 ## Action Items
