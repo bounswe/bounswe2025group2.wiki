@@ -103,6 +103,7 @@
         - 1.2.2. Goals & Rewards Requirements
             - 1.2.2.1. The system shall offer rewards for the Goal Milestones which are badges to display on profile cover photo.
             - 1.2.2.2. The system shall send notifications for the inactive goals.
+            - 1.2.2.3. The system shall send notifications to encourage users to set a goal if they haven't done so in the last week.
         - 1.2.3. Search and Interactive Directory
             - 1.2.3.1. The system shall allow users to search for sports programs, mentors, challenges, and forum discussions.
             - 1.2.3.2. The search bar shall be accessible through the main page.
