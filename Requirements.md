@@ -117,15 +117,19 @@
             - 1.2.3.6. The system shall provide a directory for verified coaches and mentors.
         - 1.2.4. Challenges and Leaderboards
             - 1.2.4.1. The system shall allow users to participate in virtual fitness challenges. These challenges can be things like:
-                - 1.2.4.1.1. Daily/Weekly/Monthly step count
-                - 1.2.4.1.2. Daily/Weekly/Monthly workout duration
-                - 1.2.4.1.3. Daily/Weekly/Monthly calories burned
+                - 1.2.4.1.1. Step count in a given time
+                - 1.2.4.1.2. Workout duration in a given time
+                - 1.2.4.1.3. Calories burned in a given time
+                - 1.2.4.1.4. Activity type (i.e. Football, Basketball, etc.)
             - 1.2.4.2. The system should enable users to create and invite others to custom challenges.
             - 1.2.4.3. The system shall automatically track challenge progress based on integrated fitness data.
-            - 1.2.4.4. The system shall display and notify users of challenge updates, achievements, and deadlines.
+            - 1.2.4.4. The system shall display and notify users of challenge updates, achievements, and deadlines. These can be in the form of mobile or email notifications.
             - 1.2.4.5. The system shall allow users to view challenge history and achievements.
             - 1.2.4.6. The system shall maintain a leaderboard ranking participants based on challenge performance.
-            - 1.2.4.7. The system shall support different ranking criteria.
+            - 1.2.4.7. The system shall support different ranking criteria such as:
+                - 1.2.4.7.1. Challenge completion time
+                - 1.2.4.7.1. Distance traveled, steps taken, calories burned etc.
+                - 1.2.4.7.1. Challenge goal progress according to the specific custom challenge
             - 1.2.4.8. The system shall update the leaderboard in real-time or at set intervals.
             - 1.2.4.9. The system shall allow users to filter the leaderboard by challenge type, age group, and location.
             - 1.2.4.10. The system shall display users their rankings along with progress statistics.
