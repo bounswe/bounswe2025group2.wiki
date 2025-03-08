@@ -13,6 +13,13 @@
 </details>
 
 <details open>
+  <summary>🖼 Diagrams </summary>
+
+  - [Use Case Diagram: Goal Management](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-1:-Goal-Management)
+
+</details>
+
+<details open>
   <summary>🧪 Research</summary>
 
   - [What's Git, How to use it?](https://github.com/bounswe/bounswe2025group2/wiki/Git-Research)
