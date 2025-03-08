@@ -1,49 +1,38 @@
-```plantuml
-@startuml
-left to right direction
+# User Diagram for the Goal Managament
 
-actor User
+![User Diagram for the Goal Management](https://github.com/bounswe/bounswe2025group2/blob/main/wiki_resources/use_case_images/user-goal-use-case-diagram.png)
 
-actor Mentor
+## Legend
 
-rectangle "System " {
-rectangle "Goal Management" {
-    usecase "View own Goals" as UC1
-    usecase "Set Goal" as UC2
-    usecase "Set Goal Limit" as UC3
-    usecase "Select Goal Type" as UC4
-    usecase "Update Goal" as UC5
-    usecase "Delete Goal" as UC6
-    usecase "Restart Goal" as UC7
-    usecase "Update Goal Progress" as UC8
-    usecase "View Goal Details" as UC11
-}
+#### **View own Goals**
+The user can see a list of their personal fitness goals along with relevant details such as progress and deadlines.
 
-rectangle "Mentor Actions" {
-    usecase "View Mentee Goals" as UC9
-    usecase "Select Mentee" as UC10
-}
+#### **Set Goal**
+The user can define a new goal by specifying its type and measurable limits (e.g., duration, distance).
 
-    }
+#### **Set Goal Limit**
+While setting a goal, the user can define constraints like time limits, distance, or repetitions.
 
-User  <|--  Mentor
-Mentor --> UC9
-UC9 ..> UC10 : <<include>>
-UC2 ..> UC10 : <<extends>>
-UC2 ..> UC3 : <<include>>
-UC2 ..> UC4 : <<include>>
-UC2 ..> UC1 : <<extends>>
-User --> UC1
-UC11 ..> UC1: <<extends>>
-UC11 ..> UC10: <<extends>>
-UC5 ..> UC1: <<extends>>
-UC6 ..> UC5
-UC7 ..> UC5
-UC8 ..> UC5
+#### **Select Goal Type**
+The user must select a goal type from predefined categories such as running, cycling, swimming, or general workouts.
 
+#### **Update Goal**
+The user can modify an existing goal, including updating goal progress, restarting and deleting goals.
 
-@enduml
+#### **Delete Goal**
+The user can remove an existing goal from their profile if they no longer wish to track it.
 
-```
+#### **Restart Goal**
+The user can reset an abandoned goal to start tracking progress from the beginning.
 
+#### **Update Goal Progress**
+The user can manually update their progress towards a goal.
 
+#### **View Goal Details**
+The user can view a detailed breakdown of a specific goal including past progress, and completion status.
+
+#### **UC9 - View Mentee Goals**
+A mentor can access the goals of their mentees to track their progress and provide guidance.
+
+#### **UC10 - Select Mentee**
+A mentor can choose a specific mentee from their list of trainees to monitor and manage their fitness goals.
