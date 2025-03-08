@@ -1,4 +1,4 @@
-# User Diagram for the Goal Managament
+#
 
 ![User Diagram for the Goal Management](https://github.com/bounswe/bounswe2025group2/blob/main/wiki_resources/use_case_images/user-goal-use-case-diagram.png)
 
