@@ -1,4 +1,6 @@
-#
+**Note:** The corresponding sequence diagram to this use case diagram can be reached from here: [link](https://github.com/bounswe/bounswe2025group2/wiki/Sequence-Diagram-1:-Goals)
+
+## Diagram
 
 ![User Diagram for the Goal Management](https://github.com/bounswe/bounswe2025group2/blob/main/wiki_resources/use_case_images/user-goal-use-case-diagram.png)
 
@@ -31,8 +33,8 @@ The user can manually update their progress towards a goal.
 #### **View Goal Details**
 The user can view a detailed breakdown of a specific goal including past progress, and completion status.
 
-#### **UC9 - View Mentee Goals**
+#### **View Mentee Goals**
 A mentor can access the goals of their mentees to track their progress and provide guidance.
 
-#### **UC10 - Select Mentee**
+#### **Select Mentee**
 A mentor can choose a specific mentee from their list of trainees to monitor and manage their fitness goals.
