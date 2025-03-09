@@ -16,6 +16,7 @@
   <summary>🖼 Diagrams </summary>
 
   - [Use Case Diagram: Goal Management](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-1:-Goal-Management)
+  - [Sequence Diagram: Goals](https://github.com/bounswe/bounswe2025group2/wiki/Sequence-Diagram-1:-Goals)
 
 </details>
 
