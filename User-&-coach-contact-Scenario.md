@@ -53,32 +53,48 @@
 
 ---
 
-## ✅ Acceptance Criteria
+## 📋 Requirements  
 
-1. Platform Login & Navigation  
- • Ali must be able to log in successfully and see his personalized profile.  
- • When navigating to “Connect with Coaches,” the directory must correctly filter and display mentor profiles based on location (İstanbul), age (15), and preferred sport (Football).
+### **1.1. Account and Profile**  
+1.1.1.1. Ali shall be able to create an account with a unique username, email, and password.  
+1.1.1.5. Ali’s profile shall include his username, profile picture, and a short bio.  
+1.1.1.7. Ali shall be able to set his preferred sports (Football) and fitness goals (Increase stamina and speed).  
+1.1.1.9. Ali’s profile visibility shall be set to private by default, visible only to mentors and friends.  
 
-2. Mentor Discovery & Request Initiation  
- • The filtered directory displays Emre Ak’s profile with all relevant details (photo, certification, background, and free clinic note).  
- • When Ali clicks “Request Contact” and sends his message, the system must log and deliver the message to Emre.
+### **1.1.2. Login and Registration**  
+1.1.2.1. Ali shall be able to log in using his registered credentials.  
+1.1.2.6. Ali’s password shall meet the security criteria (at least 8 characters, alphanumeric).  
 
-3. Mentor Notification & Response  
- • Emre receives a notification for new contact requests without excessive delay.  
- • Emre’s reply—including any attachments such as the text file with drills—should be delivered reliably to Ali’s inbox.
+### **1.1.3. Forum Requirements**  
+1.1.3.12. Emre’s profile shall display a verified badge, indicating his status as a certified coach.  
 
-4. Secure Communication & Safety Measures  
- • All chat interactions are monitored as per platform safety guidelines to protect underage users.  
- • The system must ensure that no personal contact details (e.g., phone numbers) are exchanged.
+### **1.1.4. Goals & Rewards Requirements**  
+1.1.4.1. Ali shall be able to set a fitness goal (Increase stamina and speed).  
+1.1.4.6. Emre, as a mentor, shall be able to set goals for Ali and track his progress.  
 
-5. Mentor–Mentee Connection Establishment  
- • Following the message exchange, when a mentorship is confirmed, the system records the connection in both accounts (by adding Ali to Emre’s “Mentee List”).  
- • Ali is automatically enrolled in Emre’s “Speed Starters” challenge and his progress appears on the leaderboard.
+### **1.2.1. Account and Profile**  
+1.2.1.1. The system shall verify Emre’s Level 2 Coaching Certification and background check before approving him as a mentor.  
 
-6. Handling Edge Cases  
- • If Emre does not reply within 48 hours, the system notifies Ali and suggests alternative coaches.  
- • In scenarios where Emre is marked as unavailable, similar mentors should be displayed as backup options.  
- • Upon successfully establishing the connection, Ali earns a “Mentor Match” badge that appears on his profile.
+### **1.2.3. Search and Interactive Directory**  
+1.2.3.1. The system shall allow Ali to search for mentors based on location (İstanbul), age group (15), and sport (Football).  
+1.2.3.3. The system shall filter mentor profiles by age group, location, and sport type.  
+1.2.3.6. The system shall display verified coaches like Emre in the directory.  
+
+### **1.2.4. Challenges and Leaderboards**  
+1.2.4.1. The system shall allow Emre to create a virtual fitness challenge (“Speed Starters”).  
+1.2.4.3. The system shall automatically track Ali’s progress in the challenge.  
+1.2.4.6. The system shall maintain a leaderboard for the “Speed Starters” challenge.  
+
+### **1.2.5. Notifications Requirements**  
+1.2.5.1. The system shall notify Emre when Ali sends a contact request.  
+1.2.5.4. The system shall notify Ali when Emre replies to his message.  
+1.2.5.7. The system shall notify Ali when Emre sets a new goal for him.  
+
+### **2.5. Privacy and Data Related**  
+2.5.1. All chat interactions between Ali and Emre shall be encrypted and stored securely.  
+2.5.4. The platform shall require guardian consent for Ali’s account, as he is under 13.  
+2.5.5. The platform shall ensure no personal contact details (e.g., phone numbers) are exchanged between Ali and Emre.  
+
 
 ---
 
