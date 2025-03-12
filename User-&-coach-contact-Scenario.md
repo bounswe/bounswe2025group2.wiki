@@ -105,5 +105,3 @@
 - **Motivation Boost:** Ali earns a “Mentor Match” badge when the connection is established, which appears on his profile to reinforce his engagement.  
 - **Mentor Verification:** Emre’s profile appears only after his ID, Level 2 certification, and background check are verified by the admin, ensuring Ali interacts with a trusted coach.
 
-─────────────────────────────────────────────  
-This integration ensures that the entire process—from Ali logging onto the platform to establishing a secure mentor–mentee connection and enrolling in challenges—is clearly defined and testable through specific acceptance criteria.
