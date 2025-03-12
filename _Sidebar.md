@@ -18,6 +18,7 @@
   - [Use Case Diagram: Goal Management](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-1:-Goal-Management)
   - [Sequence Diagram: Goals](https://github.com/bounswe/bounswe2025group2/wiki/Sequence-Diagram-1:-Goals)
   - [Use Case Diagram: Claiming Rewards through Leaderboard](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-3:-Claiming-Reward-through-Leaderboard)
+  - [Use Case Diagram: Login & Registration](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-:-Login-&-Registration)
 
 </details>
 
