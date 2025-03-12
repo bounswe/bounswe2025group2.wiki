@@ -36,7 +36,7 @@
 
 ## Action Items
 - **Task 1** : Preparing Class Diagram (Doran Pamukçu, Güney Yüksel, Ali Ayhan Güner (collaboratively))  [#56](https://github.com/bounswe/bounswe2025group2/issues/56) 
-- **Task 2** : Preparing Use Case Diagram (Alperen Akyol 1, Volkan Bora Seki 2, Ahmet Salih Türkel 3, Burak Çiçek 4) [#55](https://github.com/bounswe/bounswe2025group2/issues/55) ,[#63](https://github.com/bounswe/bounswe2025group2/issues/63) 
--  **Task 3** : Preparing Use Sequence Diagram (Berkay Buğra Gök 1, Ekin Menken 2, Talha Başıbüyük 3, Yusuf Akdoğan 4) [#54](https://github.com/bounswe/bounswe2025group2/issues/54)
+- **Task 2** : Preparing Use Case Diagram (Alperen Akyol 1, Volkan Bora Seki 2, Ahmet Salih Türkel 3, Burak Çiçek 4) [#55](https://github.com/bounswe/bounswe2025group2/issues/55) , [#63](https://github.com/bounswe/bounswe2025group2/issues/63) 
+-  **Task 3** : Preparing Use Sequence Diagram (Berkay Buğra Gök 1, Ekin Menken 2, Talha Başıbüyük 3, Yusuf Akdoğan 4) [#54](https://github.com/bounswe/bounswe2025group2/issues/54), [#64](https://github.com/bounswe/bounswe2025group2/issues/64)
 -  **Task 4** : Adding an acceptance criteria to our issue template (Alperen Akyol) [#52](https://github.com/bounswe/bounswe2025group2/issues/52)
 - We will also postpone improving the README and main wiki page
