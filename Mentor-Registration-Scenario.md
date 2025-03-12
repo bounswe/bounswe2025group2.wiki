@@ -50,29 +50,64 @@ Emre Ak is a 32-year-old former professional soccer player who now wants to ment
 - Emre’s personal data is stored securely with encryption and is not shared with third parties without explicit consent. 🔐🛡️
 
 ─────────────────────────────────────────────  
-## ✅ Acceptance Criteria
+# 📋 Requirements
 
-1. **Application Access & Form Completion**  
- • Emre must be able to locate and access the mentor registration option via his profile settings after logging in. 🔍  
- • The mentor application form must validate all required fields (personal details, qualifications, preferred sports) and **not allow submission** for incomplete or improperly formatted entries. ❌📝
+### 1. Account and Profile
+- **1.1.1.3:** Emre shall have the option to apply for a mentor role through his profile settings.
+- **1.1.1.4:** Once approved, Emre shall gain additional permissions, including setting fitness goals for mentees, tracking progress, and providing feedback.
+- **1.1.1.5:** Emre’s profile shall include his username, profile picture, and a short bio.
+- **1.1.1.6:** Emre shall be able to edit his profile details, including his name, bio, and profile picture.
+- **1.1.1.8:** Emre’s profile shall display a verified badge once his mentor application is approved.
 
-2. **Document Upload Verification**  
- • The system must allow file uploads for ID, coaching certification, and background check, enforcing acceptable file formats and size limits. 📂✅  
- • In case of invalid or missing documents, Emre must be prompted immediately with actionable error messages. 🚫🔔
+### 2. Login and Registration
+- **1.1.2.1:** Emre shall be able to log in using his registered credentials.
+- **1.1.2.2:** Emre shall provide a unique username, email address, and password during registration.
+- **1.1.2.6:** Emre’s password shall meet the security criteria (at least 8 characters, alphanumeric).
 
-3. **Check Box & Consent Confirmation**  
- • A mandatory checkbox confirming Emre’s intent to register as a mentor must be present and required to complete the application. ☑️  
- • The system must record Emre’s acceptance of the platform guidelines and code of conduct upon submission. 📜🖋️
+### 3. Forum Requirements
+- **1.1.3.12:** Emre’s profile shall display a verified badge, indicating his status as a certified coach.
+- **1.1.3.14:** Emre shall be able to check a box stating that he is a mentor during the registration process to gain his special badge.
 
-4. **Submission & Notification**  
- • Upon successful submission, an automated confirmation message must be displayed on-screen and sent to Emre’s registered email. 💌  
- • The system logs the application submission time for administrative review. ⏱️📝
+### 4. Account Verification Process
+- **1.2.1.1:** The system shall implement a verification process for mentor applications, including ID verification, coaching certification, and background checks.
 
-5. **Administrator Review & Outcome**  
- • An Administrator must have access to an admin panel where Emre’s completed application and documents are reviewable. 🖥️👀  
- • If the application is approved, the system must automatically update Emre’s profile with a verified badge, activate mentor-specific features, and send a confirmation email. 🎖️📧  
- • If the application is rejected, an email must be sent to Emre detailing the rejection reasons along with instructions for correction or reapplication. ⚠️📧
+### 5. Goals & Rewards Requirements
+- **1.2.2.1:** The system shall offer rewards (e.g., verified badge) for mentors upon successful application approval.
 
-6. **Post-Submission Behavior**  
- • In the case of incomplete applications or issues with document uploads, the system shall prevent progression until corrections are made, ensuring data integrity. 🚦  
- • All notifications (both approval and rejection) must be time-stamped and logged for auditing purposes. ⏱️📋
+### 6. Search and Interactive Directory
+- **1.2.3.6:** The system shall display verified coaches like Emre in the directory.
+
+### 7. Notifications Requirements
+- **1.2.5.1:** The system shall notify Emre when his mentor application is submitted, reviewed, and approved or rejected.
+- **1.2.5.2:** The system shall notify Emre when he receives new mentee requests.
+- **1.2.5.10:** The system shall send goal-oriented email notifications to Emre based on his activity and progress.
+
+### 8. Privacy and Data Security
+- **2.5.1:** Emre’s personal data (e.g., ID, certification) shall be stored securely with encryption.
+- **2.5.2:** All data transmissions during the application process shall use secure communication protocols.
+- **2.5.7:** No personal data shall be shared with third parties without Emre’s explicit consent.
+
+### 9. Debugging and Maintenance
+- **2.6.1:** The system shall generate error logs for mentor application submissions and reviews.
+- **2.6.2:** Maintainers shall have access to an admin panel to review and approve mentor applications.
+
+---
+
+# 💡 Notes & Possible Edge Cases
+
+- **Safety Measures:**  
+  Emre’s application is reviewed by an administrator to ensure compliance with platform guidelines.
+
+- **Document Verification:**  
+  If Emre’s documents are missing or invalid, he is prompted to resubmit them.
+
+- **Rejection Handling:**  
+  If Emre’s application is rejected, he is notified with reasons and given the option to reapply.
+
+- **Motivation Boost:**  
+  Emre earns a verified badge upon approval, which appears on his profile to establish trust with mentees.
+
+- **Mentor Verification:**  
+  Emre’s profile appears in the directory only after his ID, certification, and background check are verified by the admin.
+
+---
