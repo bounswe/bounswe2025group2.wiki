@@ -229,6 +229,7 @@ classDiagram
     Challenge "1" o-- "0..*" Goal : "has" 
     Challenge "1..*" -- "1" Leaderboard : "tracked by"
     Chat "1" *-- "1..*" Message : has
+    Goal "1" *-- "1..*" Milestone : has
     User "1" *-- "1" Profile : has
     User "1" o-- "0..*" Badge : has
     User <|-- Mentor
