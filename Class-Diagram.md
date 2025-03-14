@@ -97,6 +97,68 @@ classDiagram
         + getSearchResults(Map~String filters, String values~)::List~String~ displayedResults
     }
 
+    class Challenge {
+    - String name
+    - String type
+    - Date startDate
+    - Date endDate
+    - String status
+    - ListUser participants
+    + joinChallenge(User user) : void
+    + trackProgress(User user) : void
+    }
+
+    class Milestone {
+        - String description
+        - Date targetDate
+        - boolean achieved
+        + markAchieved() : void
+    }
+
+    Collapse
+    class Goal {
+        - String type
+        - String metric
+        - double targetValue
+        - double currentValue
+        - String status
+        + updateProgress(double newValue) : void
+        + restartGoal() : void
+    }
+
+    class Leaderboard {
+        - Challenge challenge
+        - Map~User, Double~ rankings
+        - Date lastUpdated
+        + updateRanking(User user, double value) : void
+        + getRanking(User user) : int
+        + filterRankings(String criteria) : List~User~
+        + resetRanking() : void
+        + animateRankingUpdate() : void
+    }
+
+    class Chat {
+        - String chatId
+        - List~User~ participants
+        - List~Message~ messages
+        + addMessage(Message message) : void
+        + getChatHistory() : List~Message~
+        + sendReadReceipt(Message message) : void
+        + startGroupChat(List~User~ participants) : void
+        + addReaction(Message message, String reaction) : void
+        + setTypingIndicator(User user, boolean isTyping) : void
+    }
+
+    class Message {
+        - String content
+        - Date timestamp
+        - User sender
+        + addReaction(String reaction) : void
+    }
+
+    Challenge --> "0..*" Goal : "has" 
+    Challenge --> Leaderboard : "tracked by"
+    Chat --> "0..*" Message
     User "1" -- "1" Profile : has
     User "1" -- "0..*" Badge : has
     User <|-- Mentor
