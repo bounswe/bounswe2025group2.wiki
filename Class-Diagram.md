@@ -92,6 +92,11 @@ classDiagram
         + isRead()::Boolean isRead
     }
 
+    class SearchDirectory {
+        - List~String~ displayedResults
+        + getSearchResults(Map~String filters, String values~)::List~String~ displayedResults
+    }
+
     User "1" -- "1" Profile : has
     User "1" -- "0..*" Badge : has
     User <|-- Mentor
@@ -100,4 +105,5 @@ classDiagram
     Mentor "1" -- "0..*" Feedback : sends
     Coach "1" -- "0..*" Feedback : sends
     Mentee "0..*" -- "1" Feedback : receives
+    User "1" -- "0..*" SearchDirectory : uses
 ```
