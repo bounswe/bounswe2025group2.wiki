@@ -1,106 +1,92 @@
-# Welcome to Our Project Wiki! 🚀
+Welcome to our project's Wiki Page! We are Group 2 from 2025 and we are working on 
+an application which connects fitness enthusiasts on a platform in which they can join 
+different activities and share their experiences with each other.
 
----
-
-<img src="https://github.com/user-attachments/assets/6ddc0d03-0513-4dd0-8748-87e60aae348e" width="500" height="500">
-
-## **Project Overview**
-
-Active Kids Connect is a platform designed to empower children by connecting them with local sports programs. Our mission is to promote active lifestyles, steer kids away from negative influences, and build a supportive community.
-
-**Key Goals:**
-
-* Provide easy access to free and low-cost youth sports programs.
-* Encourage personal fitness goal tracking and reward achievements.
-* Facilitate mentorship and coaching connections for motivation.
-
-**Key Features:**
-
-* Interactive sports directory based on age and location.
-* Virtual fitness challenges and leaderboards.
-* Community forums for training tips, motivation, and success stories.
-
----
-
-## **Table of Contents**
-
-- [Meet the Team](#meet-the-team)
-- [Key Resources](#key-resources)
-- [Project Timeline & Milestones](#project-timeline--milestones)
-- [Communication & Collaboration](#communication--collaboration)
-- [How to Contribute](#how-to-contribute)
-- [Stay Updated](#stay-updated)
-- [Thank You!](#thank-you)
-
----
-
-## **Meet the Team** 🤝
-
-- [Ahmet Burak Cicek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak)
-- [Ahmet Salih Turkel](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Salih)
-- [Alperen Akyol](https://github.com/bounswe/bounswe2025group2/wiki/Alperen-Akyol)
-- [Ayhan Coder](https://github.com/bounswe/bounswe2025group2/wiki/Ayhan-Coder)
-- [Berkay Bugra Gok](https://github.com/bounswe/bounswe2025group2/wiki/Berkay-Bugra)
-- [Doran Pamukcu](https://github.com/bounswe/bounswe2025group2/wiki/Doran-Pamukcu)
-- [Volkan Bora Seki](https://github.com/bounswe/bounswe2025group2/wiki/Volkan-Seki)
-- [Yusuf Akdogan](https://github.com/bounswe/bounswe2025group2/wiki/Yusuf-Akdogan)
-- [Guney Yuksel](https://github.com/bounswe/bounswe2025group2/wiki/Guney-Yuksel)
-- [Talha Basibuyuk](https://github.com/bounswe/bounswe2025group2/wiki/Talha-Basibuyuk)
-- [Ekin Menken](https://github.com/bounswe/bounswe2025group2/wiki/Ekin-Menken)
+![link to image](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbnU4eTlqbm9panNibHdjNHZ0d3R2b2k0MHNjNnVoOGdmNHltMjAweSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MDJ9IbxxvDUQM/giphy.gif)
 
 
----
+## Project Overview
 
-## **Key Resources** 📚
+Our goal is to develop a software for the users and allow them to be physically
+active more. Main features of our platform are:
 
-- **Meeting Notes**: [Link to Meeting Notes](link_to_meeting_notes) - Stay up-to-date with our discussions and decisions.
-- **Lecture Notes**: [Link to Lecture Notes](link_to_lecture_notes) - Access important educational materials.
-- **Project Repository**: [Link to GitHub Repository](link_to_repo) - Explore our code and project files.
-- **Design Documents**: [Link to Design Docs](link_to_design_docs) - Understand our project's architecture and design.
-- **Task Board/Project Management Tool:** [Link to Trello/Jira/etc.](link_to_task_board) - Track progress and assigned tasks.
-
----
-
-## **Project Timeline & Milestones** 🗓️
-
-- **Project Kickoff**: February 1, 2025
-- **First Prototype Review**: March 15, 2025
-- **Midterm Presentation**: April 10, 2025
-- **Final Submission**: May 20, 2025
-- **[Add other relevant milestones]**
+- A forum for the people to share their questions and stories. This will allow
+users to increase their knowledge and motivation. 
+- Allowing users to create custom challenges to race on. People can join challenges created
+by the community and find some place for themselves on the leaderboards.
+- Providing the users an environment to set fitness goals for themselves and get in touch with
+coaches to help them with their progress. Progressing on goals will reward the users with
+in app items.
+- Finding all kinds of sports programs close to their desired location and targets.
 
 
----
+## More About Us
 
-## **Communication & Collaboration** 💬
+You can find our profiles and weekly efforts from our individual pages:
 
-- **Weekly Meetings**: [Day and Time] - Join us to discuss progress and challenges.
-- **WhatsApp Group**: [Link/Info] - For quick updates and informal discussions.
-- **Email**: [Team Email Address] - For formal communication and important announcements.
-- **GitHub Discussions**: [Link to Discussions](https://github.com/bounswe/bounswe2025group2/discussions) - Engage in topic-specific conversations.
+  - [Ahmet Burak Çiçek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
+  - [Ahmet Salih Turkel](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Salih-Turkel-%E2%80%90-Introduction)
+  - [Alperen Akyol](https://github.com/bounswe/bounswe2025group2/wiki/Alperen-Akyol)
+  - [Ali Ayhan Günder](https://github.com/bounswe/bounswe2025group2/wiki/Ali-Ayhan-Gunder)
+  - [Berkay Buğra Gök](https://github.com/bounswe/bounswe2025group2/wiki/Berkay-Bu%C4%9Fra-G%C3%B6k)
+  - [Doran Pamukçu](https://github.com/bounswe/bounswe2025group2/wiki/Doran-%E2%80%90-Introduction)
+  - [Volkan Bora Seki](https://github.com/bounswe/bounswe2025group2/wiki/Volkan-Bora-Seki)
+  - [Yusuf Akdoğan](https://github.com/bounswe/bounswe2025group2/wiki/Yusuf-Akdo%C4%9Fan-Self-Introduction)
+  - [Güney Yüksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
+  - [Talha Başıbüyük](https://github.com/bounswe/bounswe2025group2/wiki/Talha-Ba%C5%9F%C4%B1b%C3%BCy%C3%BCk)
+  - [Ekin Menken](https://github.com/bounswe/bounswe2025group2/wiki/Ekin-Menken)
 
----
 
-## **How to Contribute** 🤝
+## Our Recent Meetings
 
-We welcome contributions and feedback from everyone!
+We hold our casual meetings every Thursday night. You can check our recent progress and goals from our last meetings. Here are the meeting notes:
 
-- **Report Issues**: [Open an issue](https://github.com/bounswe/bounswe2025group2/issues) - Help us identify and fix bugs or suggest improvements.
-- **Submit Pull Requests**: [Create a PR](https://github.com/bounswe/bounswe2025group2/pulls) - Contribute code or documentation.
-- **Participate in Discussions**: [GitHub Discussions](https://github.com/bounswe/bounswe2025group2/discussions) - Share your ideas and insights.
-- **Update Wiki Pages:** [Link to Wiki](https://github.com/bounswe/bounswe2025group2/wiki) - Enhance our documentation.
+  - [Meeting 8](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1)
+  - [Meeting 7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2)
+  - [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3)
+  - [Meeting 5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4)
+  - [Meeting 4](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5)
+  - [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)
+  - [Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7)
+  - [Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-8)
+  - [Customer Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Meeting-1)
 
----
 
-## **Stay Updated** 🔔
+## Specifications
 
-- **Watch the Repository**: Click "Watch" on our GitHub repository to receive notifications.
-- **Subscribe to Announcements**: [Link to mailing list or announcement channel]
+You can visit our design diagrams and our software requirements to have a deeper
+ understanding of the project.
 
----
+<details>
+  <summary>Software Requirements and User Scenerios</summary>
 
-## **Thank You!** 🎉
+  - [Requirements](https://github.com/bounswe/bounswe2025group2/wiki/Requirements)
+  - [Elicitation Questions](https://github.com/bounswe/bounswe2025group2/discussions/28)
+  - [User Scenario 1](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Scenario-1:-SPORTS-PROGRAM)
+  - [User Scenario 2](https://github.com/bounswe/bounswe2025group2/wiki/User-&-coach-contact-Scenario)
+  - [User Scenario 3](https://github.com/bounswe/bounswe2025group2/wiki/Mentor-Registration-Scenario)
+  - [User Scenario 4](https://github.com/bounswe/bounswe2025group2/wiki/USER-SCENARIO-4)
+  - [User Scenario 5](https://github.com/bounswe/bounswe2025group2/wiki/Scenario-about-Leaderboards-and-Goals)
+  - [User Scenario 6](https://github.com/bounswe/bounswe2025group2/wiki/User-Registiration-Scenario)
 
-Thank you for visiting our project wiki and for your interest in our work!
+</details>
 
-*Page last updated: February 27, 2025*
+<details>
+  <summary>Diagrams</summary>
+
+  - [Use Case Diagram: Goal Management](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-1:-Goal-Management)
+  - [Sequence Diagram: Goals](https://github.com/bounswe/bounswe2025group2/wiki/Sequence-Diagram-1:-Goals)
+  - [Use Case Diagram: Claiming Rewards through Leaderboard](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-3:-Claiming-Reward-through-Leaderboard)
+  - [Use Case Diagram: Login & Registration](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-:-Login-&-Registration)
+  - [Sequence Diagram: Login & Registration](https://github.com/bounswe/bounswe2025group2/wiki/Sequence-Diagram:-Login-and-Registration)
+  - [Use Case Diagram: Interactive Directory](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-for-Interactive-Directory)
+
+</details>
+
+## Thanks 🎉
+
+You can star our repository if you are interested in with our project, any feedback is welcome. This software project is expected to be developed until February 2026. Stay tuned!
+  
+
+
+
