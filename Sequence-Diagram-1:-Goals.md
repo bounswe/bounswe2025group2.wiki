@@ -12,11 +12,12 @@ sequenceDiagram
     participant DB as Database
 
     User ->> Goal: setGoal(goal_type, goal_limit)
+    Goal ->> DB: saveGoal(goal_type, goal_limit)
+
 
     rect rgb(40, 40, 40)
 
     alt Valid type and limit provided
-        Goal ->> DB: saveGoal(goal_type, goal_limit)
         DB -->> Goal: success: goal saved
         Goal -->> User: return success
 
@@ -84,11 +85,12 @@ sequenceDiagram
     Goal -->> User: Goals of the users which are mentored by the user
 
     User ->> Goal: setMenteeGoal(mentee_id, goal_type, goal_limit)
+    Goal ->> DB: saveGoal(mentee_id, goal_type, goal_limit)
+
 
     rect rgb(40, 40, 40)
     
     alt Valid type and limit provided
-        Goal ->> DB: saveGoal(mentee_id, goal_type, goal_limit)
         DB -->> Goal: success: goal saved
         Goal -->> User: return success
     else Invalid type or limit
