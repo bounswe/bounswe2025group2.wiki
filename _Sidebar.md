@@ -17,11 +17,12 @@
 
   - [Use Case Diagram: Goal Management](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-1:-Goal-Management)
   - [Sequence Diagram: Goals](https://github.com/bounswe/bounswe2025group2/wiki/Sequence-Diagram-1:-Goals)
+  - [Use Case Diagram: Interactive Directory](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-for-Interactive-Directory)
   - [Use Case Diagram: Claiming Rewards through Leaderboard](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-3:-Claiming-Reward-through-Leaderboard)
   - [Sequence Diagram: Claiming Rewards from the Leaderboard](https://github.com/bounswe/bounswe2025group2/wiki/Sequence-Diagram-3:-Claiming-Rewards-from-the-Leaderboard)
   - [Use Case Diagram: Login & Registration](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-:-Login-&-Registration)
   - [Sequence Diagram: Login & Registration](https://github.com/bounswe/bounswe2025group2/wiki/Sequence-Diagram:-Login-and-Registration)
-  - [Use Case Diagram: Interactive Directory](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-for-Interactive-Directory)
+
 </details>
 
 <details open>
