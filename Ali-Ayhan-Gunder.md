@@ -5,8 +5,8 @@
 - Passionate about **coding, open-source development, and problem-solving**  
 
 ## 🛠 Skills  
-- **Programming Languages:** Python, C, C++, Java  
-- **Software Development:** Git, Unix/Linux, Streamlit, React  
+- **Programming Languages:** Python, C, C++, Java , SQL , Verilog 
+- **Software Development:** Git, Unix/Linux 
 - **Experience:** Cryptography, AI, and System Security  
 
 ## 🎯 Hobbies  
