@@ -47,7 +47,7 @@
 
 ## Action Items
 - **Task 1** : Group Banner (Güney Yüksel)
-- **Task 2** : Group Photo (Ali Ayhan Günder) 
+- [#69](https://github.com/bounswe/bounswe2025group2/issues/69) **Task 2** : Group Photo (Ali Ayhan Günder) 
 - [#68](https://github.com/bounswe/bounswe2025group2/issues/68) **Task 3** : Wiki Main Page (Berkay Buğra Gök)
 - [#67](https://github.com/bounswe/bounswe2025group2/issues/67) **Task 4** : Name Conventions (Alperen Akyol) 
 - [#66](https://github.com/bounswe/bounswe2025group2/issues/66) **Task 5** : Weekly Efforts (Everyone)
