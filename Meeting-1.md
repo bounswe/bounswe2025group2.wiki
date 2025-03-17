@@ -24,4 +24,4 @@
  - **Deciding on how to conduct meetings**: It has been decided that meetings will be held face-to-face on Thursdays
 
 ## Action Items
-- **Create a wiki page:** Each member will create a personal wiki page. 
+- **Create a wiki page:** Each member will create a personal wiki page. [#6](https://github.com/bounswe/bounswe2025group2/issues/6)
