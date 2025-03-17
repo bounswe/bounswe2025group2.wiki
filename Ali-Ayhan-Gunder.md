@@ -15,7 +15,7 @@
 - **Tech Blogs** – Always learning something new  
 
 ## 🛠 Favorite Tools  
-- **VS Code**, **IntelliJ**, **PyCharm**, **GitHub**  
+- **VS Code**, **IntelliJ**, **PyCharm**, **GitHub** , **Mysql**
 
 ## 🎯 Goals  
 - **Short-term:** Mastering **Unix shell scripting** and **system security**  
@@ -29,3 +29,5 @@
 
 ## ✨ Quotes / Inspiration  
 > **"The one who loves his country the most is the one who performs his duty best."** – Mustafa Kemal Atatürk  
+
+## [Weekly Efford Table](https://github.com/bounswe/bounswe2025group2/wiki/Weekly-Effort-Table-:-Ali-Ayhan-Gunder)
