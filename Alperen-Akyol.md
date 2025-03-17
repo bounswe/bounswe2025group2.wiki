@@ -42,4 +42,97 @@ You can also check [my first web project](https://world-clock-sigma.vercel.app) 
 - LinkedIn: [link](https://www.linkedin.com/in/alperenakyol/)
 - You can always find me around the CmpE building in the North Campus :)
 
+## Weekly Efforts
+
+<details>  
+  <summary>Week 1 (13/02/25 - 20/02/25)</summary>  
+
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+| Wiki Personal Page | Created a wiki page to introduce myself, the goal was to have familiarity with markdown. | 1 hours | Task | [#6](https://github.com/bounswe/bounswe2025group2/issues/6) |
+| Create the GitHub Introduction page on the wiki | Created a wiki page to cover Introduction to Github info. | 3 hours | Task | [#18](https://github.com/bounswe/bounswe2025group2/issues/18) |
+| Meeting 1 Moderation | Conducted and moderated the first meeting. We have decided that Güney will moderate the meetings until the first milestone since he has experience | 1 hours | Task | [Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1) |
+| Meeting 2 Notetaking | Tooks notes while the meeting conducts, then created the meeting 2 wiki page. | 90 minutes | Task | [Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2) |
+| **Issue Review:** _Create Labels_ | Reviewed the created labels for issues and gave feedback. | 10 minutes | Review | [#1](https://github.com/bounswe/bounswe2025group2/issues/1) |
+| **Issue Review:** _Building a personal profile page on wiki_ | Reviewed Berkay's personal page and gave feedback. | 10 minutes | Review | [#8](https://github.com/bounswe/bounswe2025group2/issues/8) |
+| **Issue Review:** _Constructing the Research part of the wiki and adding the documentation about 'Git'_ | Reviewed Berkay's research about Git and gave recommendations regarding improvements. | 30 minutes | Review | [#16](https://github.com/bounswe/bounswe2025group2/issues/16) |
+| **Issue Review:** _Prepare a wiki page for "Fun Fact About Git/GitHub"_ | Reviewed Ahmets's research about fun facts regarding Git and Github. | 30 minutes | Review | [#22](https://github.com/bounswe/bounswe2025group2/issues/22) |
+
+#### Attended meetings
+
+- [Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1)
+- [Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2)
+
+</details>  
+
+<details>  
+  <summary>Week 2 (20/02/25 - 27/02/25)</summary>  
+
+| Task  | Description | Duration  | Type of Work   | Issues |
+|-------|------------|-----------|--------------|--------|
+| Forum Requirements | I had decided and wrote a introductory forum requirements for the project chosen (12) by the team. | 3 hours | Task | [#35](https://github.com/bounswe/bounswe2025group2/issues/35) |
+| Write Elicitation Questions Regarding Forum | I examined and wrote the elicitation questions regarding forum after writing requirements. | 20 minutes | Task | [Questions](https://github.com/bounswe/bounswe2025group2/discussions/28#discussioncomment-12323743) |
+| **Issue Review:** _Login & Registration Requirements_ | Reviewed Ahmet's requitements regarding login and registration, gave feedback. | 20 minutes | Review | [#38](https://github.com/bounswe/bounswe2025group2/issues/38) |
+| **Issue Review:** _Profile & Account Requirements_ | Reviewed Doran's requitements regarding profile and account, gave feedback. | 10 minutes | Review | [#30](https://github.com/bounswe/bounswe2025group2/issues/30) |
+| **Issue Review:** _Constructing the Research part of the wiki and adding the documentation about 'Git'_ | Reviewed Berkay's research about Git and gave recommendations regarding improvements. | 30 minutes | Review | [#16](https://github.com/bounswe/bounswe2025group2/issues/16) |
+| **Issue Review:** _Enhancing Wiki Main Page_ | Reviewed Ayhan's enchantements about wiki main page. | 10 minutes | Review | [#41](https://github.com/bounswe/bounswe2025group2/issues/41) |
+
+#### Attended meetings
+
+- [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3)
+- [Meeting 4](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4)
+
+</details> 
+
+<details>  
+  <summary>Week 3 (27/02/25 - 06/03/25)</summary>  
+
+| Task  | Description | Duration  | Type of Work   | Issues |
+|-------|------------|-----------|--------------|--------|
+| Glossary Update (Forum Requirements) | I updated the glossary with the terms that are used in forum requirements | 30 minutes | Task | [#42](https://github.com/bounswe/bounswe2025group2/issues/42) |
+| Refinement of the Forum Requirements | I refined the Forum Requirements in the light of the Customary Meeting | 1 hour | Task | [#44](https://github.com/bounswe/bounswe2025group2/issues/44) |
+| Adding the Notifications Tab to the Requirements | I added a new notifications tab to the requirements since the neediness of the seperate tab because of the increased wants on the notifications. | 3 hours | Feature | [#46](https://github.com/bounswe/bounswe2025group2/issues/46) |
+
+#### Attended meetings
+
+- [Meeting 5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5)
+- [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)
+- [Customer Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Meeting-1)
+
+</details>   
+
+<details>  
+  <summary>Week 4 (06/03/25 - 13/03/25)</summary>  
+
+| Task  | Description | Duration  | Type of Work   | Issues |
+|-------|------------|-----------|--------------|--------|
+| Adding Acceptance Criteria Header to the Issue Template | I added an acceptance criteria header to the issue template since we have decided (in the meeting) having it will make our issues more defined. | 10 minutes | Task | [#52](https://github.com/bounswe/bounswe2025group2/issues/52) |
+| Preparing Use Case Diagram about Goals | I will prepared a use case diagram about a user interacting with goal mechanism. | 4 hours | Feature | [#55](https://github.com/bounswe/bounswe2025group2/issues/55) |
+| **Issue Review:** _Preparing a Sequence Diagram for the Goal Mechanism_ | Reviewed Berkay's sequence diagram featuring the goal mechanism, gave feedback | 2 hours | Review | [#54](https://github.com/bounswe/bounswe2025group2/issues/54) |
+
+#### Attended meetings
+
+- [Meeting 7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7)
+
+</details> 
+
+<details>  
+  <summary>Week 5 (13/03/25 - 20/03/25)</summary>  
+
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+| Ensure name conventions for wiki titles are met | I ensured that all the names in the wiki follows a convention. | 30 minutes | Task | [#67](https://github.com/bounswe/bounswe2025group2/issues/67) |
+| Add the weekly efforts of previous weeks | I added the weekly efforts of previous weeks to my personal page. | 1 hour | Feature | [#66](https://github.com/bounswe/bounswe2025group2/issues/66) |
+| Meeting 8 Notetaking | Tooks notes while the meeting conducts, then created the meeting 2 wiki page. | 2 hours | Task | [Meeting 8](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-8) |
+| **Issue Review:** _Creating the Main Wiki Page_ | Reviewed Berkay's recreation of the wiki main page, gave feedback | 20 minutes | Review | [#68](https://github.com/bounswe/bounswe2025group2/issues/68) |
+
+#### Attended meetings
+
+- [Meeting 8](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-8)
+
+</details>  
+
+
 > *“Here’s the thing kid, we don’t get to choose how we start in this life. Real greatness is what you do with the hand your dealt”*
