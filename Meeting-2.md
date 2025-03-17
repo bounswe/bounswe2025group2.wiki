@@ -27,7 +27,7 @@
 ## Action Items
 - **Introduction to Git** : Basic features of git (Berkay Buğra Gök) 
 - **Advanced Git** : Advanced features of git (Ali Ayhan Günder) 
-- **Intro to GitHub and its features** : Introduction, history, and the basic features of GitHub and how to use them (Alperen Akyol, Yusuf Akdoğan, Ahmet Salih Türkel) 
+- [#18](https://github.com/bounswe/bounswe2025group2/issues/18) **Intro to GitHub and its features** : Introduction, history, and the basic features of GitHub and how to use them (Alperen Akyol, Yusuf Akdoğan, Ahmet Salih Türkel) 
 - **GitHub Tools** : Usage guide to tools like copilot and github desktop (Volkan Bora Seki) 
 - **Alternatives of Github** : Research on the alternatives of github and their pros and cons (Güney Yüksel) 
 - **FAQ** : FAQ section for commonly encountered problems (Ekin Menken)
