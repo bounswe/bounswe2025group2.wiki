@@ -105,15 +105,15 @@ classDiagram
     - Date endDate
     - String status
     - ListUser participants
-    + joinChallenge(User user) : void
-    + trackProgress(User user) : void
+    + joinChallenge(User user) : int
+    + trackProgress(User user) : int
     }
 
     class Milestone {
         - String description
         - Date targetDate
         - boolean achieved
-        + markAchieved() : void
+        + markAchieved() : int
     }
 
     Collapse
@@ -123,8 +123,8 @@ classDiagram
         - double targetValue
         - double currentValue
         - String status
-        + updateProgress(double newValue) : void
-        + restartGoal() : void
+        + updateProgress(double newValue) : int
+        + restartGoal() : int
     }
 
     class Leaderboard {
@@ -134,27 +134,27 @@ classDiagram
         + updateRanking(User user, double value) : void
         + getRanking(User user) : int
         + filterRankings(String criteria) : List~User~
-        + resetRanking() : void
-        + animateRankingUpdate() : void
+        + resetRanking() : int
+        + animateRankingUpdate() : int
     }
 
     class Chat {
         - String chatId
         - List~User~ participants
         - List~Message~ messages
-        + addMessage(Message message) : void
+        + addMessage(Message message) : int
         + getChatHistory() : List~Message~
-        + sendReadReceipt(Message message) : void
-        + startGroupChat(List~User~ participants) : void
-        + addReaction(Message message, String reaction) : void
-        + setTypingIndicator(User user, boolean isTyping) : void
+        + sendReadReceipt(Message message) : int
+        + startGroupChat(List~User~ participants) : int
+        + addReaction(Message message, String reaction) : int
+        + setTypingIndicator(User user, boolean isTyping) : int
     }
 
     class Message {
         - String content
         - Date timestamp
         - User sender
-        + addReaction(String reaction) : void
+        + addReaction(String reaction) : int
     }
 
     class Forum {
