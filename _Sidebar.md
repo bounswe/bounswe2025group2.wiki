@@ -22,6 +22,7 @@
   - [Sequence Diagram: Claiming Rewards via Leaderboard](https://github.com/bounswe/bounswe2025group2/wiki/Sequence-Diagram-3:-Claiming-Rewards-from-the-Leaderboard)
   - [Use Case Diagram: Login & Registration](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-:-Login-&-Registration)
   - [Sequence Diagram: Login & Registration](https://github.com/bounswe/bounswe2025group2/wiki/Sequence-Diagram:-Login-and-Registration)
+  - [Class Diagram](https://github.com/bounswe/bounswe2025group2/wiki/Class-Diagram)
 
 </details>
 
