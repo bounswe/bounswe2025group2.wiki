@@ -1,25 +1,25 @@
 <details open>
   <summary>📝 Software Requirements and User Scenerios </summary>
 
-  - [Requirements](https://github.com/bounswe/bounswe2025group2/wiki/Requirements)
+  - [Requirements and Glossary](https://github.com/bounswe/bounswe2025group2/wiki/Requirements)
   - [Elicitation Questions](https://github.com/bounswe/bounswe2025group2/discussions/28)
-  - [User Scenario 1](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Scenario-1:-SPORTS-PROGRAM)
-  - [User Scenario 2](https://github.com/bounswe/bounswe2025group2/wiki/User-&-coach-contact-Scenario)
-  - [User Scenario 3](https://github.com/bounswe/bounswe2025group2/wiki/Mentor-Registration-Scenario)
-  - [User Scenario 4](https://github.com/bounswe/bounswe2025group2/wiki/USER-SCENARIO-4)
-  - [User Scenario 5](https://github.com/bounswe/bounswe2025group2/wiki/Scenario-about-Leaderboards-and-Goals)
-  - [User Scenario 6](https://github.com/bounswe/bounswe2025group2/wiki/User-Registiration-Scenario)
+  - [User Scenario 1: Sports Program](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Scenario-1:-SPORTS-PROGRAM)
+  - [User Scenario 2: User-Coach Contact](https://github.com/bounswe/bounswe2025group2/wiki/User-&-coach-contact-Scenario)
+  - [User Scenario 3: Mentor Registration](https://github.com/bounswe/bounswe2025group2/wiki/Mentor-Registration-Scenario)
+  - [User Scenario 4: Rewarding System](https://github.com/bounswe/bounswe2025group2/wiki/USER-SCENARIO-4-(REWARDING-SYSTEM-IN-THE-CONTEXT-OF-RUNNING))
+  - [User Scenario 5: Leaderboards and Goals](https://github.com/bounswe/bounswe2025group2/wiki/Scenario-about-Leaderboards-and-Goals)
+  - [User Scenario 6: User Registration](https://github.com/bounswe/bounswe2025group2/wiki/User-Registiration-Scenario)
 
 </details>
 
 <details open>
   <summary>🖼 Diagrams </summary>
 
-  - [Use Case Diagram: Goal Management](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-1:-Goal-Management)
+  - [Use Case Diagram: Goals](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-1:-Goal-Management)
   - [Sequence Diagram: Goals](https://github.com/bounswe/bounswe2025group2/wiki/Sequence-Diagram-1:-Goals)
   - [Use Case Diagram: Interactive Directory](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-for-Interactive-Directory)
-  - [Use Case Diagram: Claiming Rewards through Leaderboard](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-3:-Claiming-Reward-through-Leaderboard)
-  - [Sequence Diagram: Claiming Rewards from the Leaderboard](https://github.com/bounswe/bounswe2025group2/wiki/Sequence-Diagram-3:-Claiming-Rewards-from-the-Leaderboard)
+  - [Use Case Diagram: Claiming Rewards via Leaderboard](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-3:-Claiming-Reward-through-Leaderboard)
+  - [Sequence Diagram: Claiming Rewards via Leaderboard](https://github.com/bounswe/bounswe2025group2/wiki/Sequence-Diagram-3:-Claiming-Rewards-from-the-Leaderboard)
   - [Use Case Diagram: Login & Registration](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-:-Login-&-Registration)
   - [Sequence Diagram: Login & Registration](https://github.com/bounswe/bounswe2025group2/wiki/Sequence-Diagram:-Login-and-Registration)
 
@@ -42,15 +42,16 @@
 <details open>
   <summary> 🗒 Meeting Notes</summary>
 
-  - [Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1)
-  - [Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2)
-  - [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3)
-  - [Meeting 4](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4)
-  - [Meeting 5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5)
-  - [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)
-  - [Meeting 7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7)
-  - [Meeting 8](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-8)
-  - [Customer Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Meeting-1)
+  - [Meeting 1: 2025-02-13](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1)
+  - [Meeting 2: 2025-02-17](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2)
+  - [Meeting 3: 2025-02-20](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3)
+  - [Meeting 4: 2025-02-22](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4)
+  - [Meeting 5: 2025-02-27](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5)
+  - [Meeting 6: 2025-03-04](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)
+  - [Meeting 7: 2025-03-06](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7)
+  - [Meeting 8: 2025-03-14](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-8)
+  - **Customer meetings**
+    - [Customer Meeting 1: 2025-03-03](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Meeting-1)
 </details>
 
 <details>
