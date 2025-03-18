@@ -33,3 +33,76 @@ Consider checking out my [portfolio website](https://www.berkaybgk.site/) and th
 - Mail address: berkaybugragok@gmail.com
 - [LinkedIn Profile](https://www.linkedin.com/in/berkay-bugra-gok-755414219/)
 - [GitHub Profile](https://github.com/berkaybgk)
+
+## Weekly Efforts
+
+<details>  
+  <summary>Week 1 (13/02/25 - 20/02/25)</summary>  
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|-------------|-----------|---------------|--------|
+| a  | | | |
+
+#### Attended meetings
+
+- [Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1)
+- [Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2)
+
+</details>  
+
+<details>  
+  <summary>Week 2 (20/02/25 - 27/02/25)</summary>  
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|-------------|-----------|---------------|--------|
+| a  | | | |
+
+#### Attended meetings
+
+- [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3)
+- [Meeting 4](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4)
+
+</details> 
+
+<details>  
+  <summary>Week 3 (27/02/25 - 06/03/25)</summary>  
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|-------------|-----------|---------------|--------|
+| a  | | | |
+
+#### Attended meetings
+
+- [Meeting 5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5)
+- [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)
+- [Customer Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Meeting-1)
+
+</details>  
+
+<details>  
+  <summary>Week 4 (06/03/25 - 13/03/25)</summary>  
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|-------------|-----------|---------------|--------|
+| a  | | | |
+
+#### Attended meetings
+
+- [Meeting 7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7)
+
+
+</details>  
+
+<details>  
+  <summary>Week 5 (13/03/25 - 20/03/25)</summary>  
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|-------------|-----------|---------------|--------|
+| a  | | | |
+
+#### Attended meetings
+
+- [Meeting 8](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-8)
+
+
+</details>  
