@@ -11,14 +11,14 @@ classDiagram
         - List~String~ archivedPosts
         - List~Notification~ notifications
         + register() int
-        + login() : int
-        + logout() : int
-        + editProfile(Map~String changeFileds, String changeValues~ changes) : int
-        + joinChallenge(Challenge challenge) : int
-        + trackProgress(Challenge challenge) : int
-        + getUserInfo() : Map~String fields, String values~ info
-        + getArchivedForumThreads() : List~String~ archivedPosts
-        + getNotifications() : List~Notification~ notifications
+        + login() int
+        + logout() int
+        + editProfile(Map~String changeFileds, String changeValues~ changes) int
+        + joinChallenge(Challenge challenge) int
+        + trackProgress(Challenge challenge) int
+        + getUserInfo() Map~String fields, String values~ info
+        + getArchivedForumThreads() List~String~ archivedPosts
+        + getNotifications() List~Notification~ notifications
     }
 
     class Profile {
@@ -31,27 +31,27 @@ classDiagram
         - List~String~ sportsInterests
         - List~String~ posts
         - String userType
-        + updateProfile(Map~String changeFileds, String changeValues~ changes) : int
-        + updateChallanges(Map~Challange changedChallanges, String changeValues~ changes) : int
-        + updateGoals(Map~Goal changedGoals, String changeValues~ changes) : int
-        + updateInterests(Map~String changeFileds, String changeValues~ changes) : int
-        + follow() : int
-        + block() : int
-        + mute() : int
-        + getProfileInfo() : Map~String fields, String values~ info
-        + getFollows() : List~String~ usernames
-        + getFollowers() : List~String~ usernames
-        + getForumThreads() : List~String~ posts
-        + loadImage() : int
+        + updateProfile(Map~String changeFileds, String changeValues~ changes) int
+        + updateChallanges(Map~Challange changedChallanges, String changeValues~ changes) int
+        + updateGoals(Map~Goal changedGoals, String changeValues~ changes) int
+        + updateInterests(Map~String changeFileds, String changeValues~ changes) int
+        + follow() int
+        + block() int
+        + mute() int
+        + getProfileInfo() Map~String fields, String values~ info
+        + getFollows() List~String~ usernames
+        + getFollowers() List~String~ usernames
+        + getForumThreads() List~String~ posts
+        + loadImage() int
     }
 
     class Badge {
         - String name
         - String description
         - String icon
-        + getBadgeInfo() : int
-        + assignToUser(User user) : int
-        + loadImage() : int
+        + getBadgeInfo() int
+        + assignToUser(User user) int
+        + loadImage() int
     }
 
     class Mentor {
@@ -61,15 +61,15 @@ classDiagram
         + setGoals(String username_mentee, Goal goal)
         + trackMenteeProgress(String username_mentee)
         + provideFeedback(String username_mentee, String feedback)
-        + getActiveMentees() : List~String~ activeMentees
-        + getPastMentees() : List~String~ pastMentees
-        + updateMentees(Map~String fields, String values~) : int
-        + getGivenFeedbacks() : List~Feedback~ givenFeedbacks
+        + getActiveMentees() List~String~ activeMentees
+        + getPastMentees() List~String~ pastMentees
+        + updateMentees(Map~String fields, String values~) int
+        + getGivenFeedbacks() List~Feedback~ givenFeedbacks
     }
 
     class Coach {
         - List~String~ verificationData
-        + getVerificationData() : List~String~ verificationData
+        + getVerificationData() List~String~ verificationData
     }
 
     class Mentee {
@@ -78,24 +78,24 @@ classDiagram
         - List~String~ activeCoaches
         - List~String~ pastCoaches
         - List~Feedback~ feedbacks
-        + getActiveMentors() : List~String~ activeMentors
-        + getPastMentors() : List~String~ pastMentors
-        + getActiveCoaches() : List~String~ activeCoaches
-        + getPastCoaches() : List~String~ pastCoaches
-        + updateCoachesAndMentors(Map~String fields, String values~) : int
-        + getFeedbacks() : List~Feedback~ feedbacks
+        + getActiveMentors() List~String~ activeMentors
+        + getPastMentors() List~String~ pastMentors
+        + getActiveCoaches() List~String~ activeCoaches
+        + getPastCoaches() List~String~ pastCoaches
+        + updateCoachesAndMentors(Map~String fields, String values~) int
+        + getFeedbacks() List~Feedback~ feedbacks
     }
 
     class Feedback {
         - String content
         - boolean isRead
-        + getContent() : String content
-        + isRead() : Boolean isRead
+        + getContent() String content
+        + isRead() Boolean isRead
     }
 
     class SearchDirectory {
         - List~String~ displayedResults
-        + getSearchResults(Map~String filters, String values~) : List~String~ displayedResults
+        + getSearchResults(Map~String filters, String values~) List~String~ displayedResults
     }
 
     class Challenge {
@@ -105,15 +105,15 @@ classDiagram
     - Date endDate
     - String status
     - ListUser participants
-    + joinChallenge(User user) : int
-    + trackProgress(User user) : int
+    + joinChallenge(User user) int
+    + trackProgress(User user) int
     }
 
     class Milestone {
         - String description
         - Date targetDate
         - boolean achieved
-        + markAchieved() : int
+        + markAchieved() int
     }
 
     Collapse
@@ -123,44 +123,44 @@ classDiagram
         - double targetValue
         - double currentValue
         - String status
-        + updateProgress(double newValue) : int
-        + restartGoal() : int
+        + updateProgress(double newValue) int
+        + restartGoal() int
     }
 
     class Leaderboard {
         - Challenge challenge
         - Map~User, Double~ rankings
         - Date lastUpdated
-        + updateRanking(User user, double value) : void
-        + getRanking(User user) : int
-        + filterRankings(String criteria) : List~User~
-        + resetRanking() : int
-        + animateRankingUpdate() : int
+        + updateRanking(User user, double value) int
+        + getRanking(User user) int
+        + filterRankings(String criteria) List~User~
+        + resetRanking() int
+        + animateRankingUpdate() int
     }
 
     class Chat {
         - String chatId
         - List~User~ participants
         - List~Message~ messages
-        + addMessage(Message message) : int
-        + getChatHistory() : List~Message~
-        + sendReadReceipt(Message message) : int
-        + startGroupChat(List~User~ participants) : int
-        + addReaction(Message message, String reaction) : int
-        + setTypingIndicator(User user, boolean isTyping) : int
+        + addMessage(Message message) int
+        + getChatHistory()  List~Message~
+        + sendReadReceipt(Message message) int
+        + startGroupChat(List~User~ participants) int
+        + addReaction(Message message, String reaction) int
+        + setTypingIndicator(User user, boolean isTyping) int
     }
 
     class Message {
         - String content
         - Date timestamp
         - User sender
-        + addReaction(String reaction) : int
+        + addReaction(String reaction) int
     }
 
     class Forum {
         +List~Thread~ threads
-        +createThread(Thread thread) void
-        +deleteThread(Thread thread) void
+        +createThread(Thread thread) int
+        +deleteThread(Thread thread) int
         +getThreads() List~Thread~
         +searchThreads(String keyword) List~Thread~
     }
@@ -170,10 +170,10 @@ classDiagram
         -String title
         -Post rootPost
         -List~String~ tags
-        +editThread(String newTitle) void
-        +deleteThread() void
-        +postInThread(Thread thread, String content) void
-        +sendNotification(Notification notification) void
+        +editThread(String newTitle) int
+        +deleteThread() int
+        +postInThread(Thread thread, String content) int
+        +sendNotification(Notification notification) int
     }
 
     class Post {
@@ -184,22 +184,22 @@ classDiagram
         -int upvotes
         -int downvotes
         -List~Post~ replies
-        +reply(Post reply) void
-        +editPost(String newContent) void
-        +deletePost() void
-        +upvote() void
-        +downvote() void
-        +reportPost() void
+        +reply(Post reply) int
+        +editPost(String newContent) int
+        +deletePost() int
+        +upvote() int
+        +downvote() int
+        +reportPost() int
     }
 
     class ForumAdmin {
         -String adminId
         -List~Thread~ reportedThreads
-        +moderateThread(Thread thread) void
-        +moderatePost(Post post) void
-        +deleteThread(Thread thread) void
-        +deletePost(Post post) void
-        +suspendUser(User user) void
+        +moderateThread(Thread thread) int
+        +moderatePost(Post post) int
+        +deleteThread(Thread thread) int
+        +deletePost(Post post) int
+        +suspendUser(User user) int
     }
 
     class Notification {
@@ -208,35 +208,35 @@ classDiagram
         -String message
         -boolean isRead
         -Date timestamp
-        +markAsRead() void
+        +markAsRead() int
     }
 
     class NotificationSystem {
         -List~Notification~ notifications
-        +sendNotification(User recipient, String message) void
+        +sendNotification(User recipient, String message) int
         +getNotifications(User user) List~Notification~
-        +markAllAsRead(User user) void
+        +markAllAsRead(User user) int
     }
 
-    Forum "1" *-- "0..*" Thread : has
-    Thread "1" *-- "1" Post : rootPost
-    Post "1" -- "0..*" Post : replies
-    Thread "1" o-- "1" User : created by
-    Post "1" o-- "1" User : written by
-    Thread "1..*" -- "1" User : moderated by
-    User "1" -- "0..*" Notification : receives
-    NotificationSystem "1" -- "0..*" Notification : manages
-    Challenge "1" o-- "0..*" Goal : "has" 
-    Challenge "1..*" -- "1" Leaderboard : "tracked by"
-    Chat "1" *-- "1..*" Message : has
-    Goal "1" *-- "1..*" Milestone : has
-    User "1" *-- "1" Profile : has
-    User "1" o-- "0..*" Badge : has
+    Forum "1" *-- "0..*" Thread  : has
+    Thread "1" *-- "1" Post  : rootPost
+    Post "1" -- "0..*" Post  : replies
+    Thread "1" o-- "1" User  : created by
+    Post "1" o-- "1" User  : written by
+    Thread "1..*" -- "1" User  : moderated by
+    User "1" -- "0..*" Notification :  receives
+    NotificationSystem "1" -- "0..*" Notification  : manages
+    Challenge "1" o-- "0..*" Goal  : "has" 
+    Challenge "1..*" -- "1" Leaderboard  : "tracked by"
+    Chat "1" *-- "1..*" Message  : has
+    Goal "1" *-- "1..*" Milestone  : has
+    User "1" *-- "1" Profile  : has
+    User "1" o-- "0..*" Badge  : has
     User <|-- Mentor
     User <|-- Mentee
     Mentor <|-- Coach
-    Mentor "1" -- "0..*" Feedback : sends
-    Coach "1" -- "0..*" Feedback : sends
-    Mentee "0..*" -- "1" Feedback : receives
-    User "1" -- "0..*" SearchDirectory : uses
+    Mentor "1" -- "0..*" Feedback  : sends
+    Coach "1" -- "0..*" Feedback  : sends
+    Mentee "0..*" -- "1" Feedback  : receives
+    User "1" -- "0..*" SearchDirectory  :  uses
 ```
