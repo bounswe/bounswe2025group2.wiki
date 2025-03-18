@@ -49,6 +49,7 @@ classDiagram
         - String name
         - String description
         - String icon
+        - String category
         + getBadgeInfo() int
         + assignToUser(User user) int
         + loadImage() int
@@ -104,7 +105,7 @@ classDiagram
     - Date startDate
     - Date endDate
     - String status
-    - ListUser participants
+    - List~User~ participants
     + joinChallenge(User user) int
     + trackProgress(User user) int
     }
@@ -129,7 +130,7 @@ classDiagram
 
     class Leaderboard {
         - Challenge challenge
-        - Map~User, Double~ rankings
+        - Map~User, int~ rankings
         - Date lastUpdated
         + updateRanking(User user, double value) int
         + getRanking(User user) int
@@ -155,6 +156,19 @@ classDiagram
         - Date timestamp
         - User sender
         + addReaction(String reaction) int
+    }
+    class MailSystem  {
+        - List~Mail~ queuedMails
+        + sendMail(User recipient, String subject, String content) int
+        + scheduleLeadMail(User user) int
+        + getQueuedMails() List~Mail~
+    }
+     
+    class Mail  {
+        - String subject
+        - String content
+        - Date timestamp
+        - boolean isSent
     }
 
     class Forum {
