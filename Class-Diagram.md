@@ -20,6 +20,15 @@ classDiagram
         + getArchivedForumThreads() List~String~ archivedPosts
         + getNotifications() List~Notification~ notifications
     }
+     class Goal {
+        - String type
+        - String metric
+        - double targetValue
+        - double currentValue
+        - String status
+        + updateProgress(double newValue) int
+        + restartGoal() int
+    }
 
     class Profile {
         - String username
@@ -73,7 +82,7 @@ classDiagram
         - List~String~ verificationData
         + getVerificationData() List~String~ verificationData
     }
-
+    User <|-- Coach
     class Mentee {
         - List~String~ activeMentorIDs
         - List~String~ pastMentorIDs
@@ -87,6 +96,9 @@ classDiagram
         + updateCoachAndMentorIDs(Map~String fields, String values~) int
         + getFeedbacks() List~Feedback~ feedbacks
     }
+    User <|-- Mentor
+    User <|-- Mentee
+
 
     class Feedback {
         - String content
@@ -123,23 +135,7 @@ classDiagram
         + setParticipants(List~User~ participants) void
     }
 
-    class Milestone {
-        - String description
-        - Date targetDate
-        - boolean achieved
-        + markAchieved() int
-    }
 
-    Collapse
-    class Goal {
-        - String type
-        - String metric
-        - double targetValue
-        - double currentValue
-        - String status
-        + updateProgress(double newValue) int
-        + restartGoal() int
-    }
 
     class Leaderboard {
         - Challenge challenge
