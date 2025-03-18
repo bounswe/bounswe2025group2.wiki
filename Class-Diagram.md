@@ -268,4 +268,5 @@ classDiagram
     Mentee "0..*" -- "1" Feedback  : receives
     User "1" -- "0..*" SearchDirectory  :  uses
     MailSystem "1" --> "1" NotificationSystem : uses
+    MailSystem "1" *-- "1..*" Mail : has
 ```
