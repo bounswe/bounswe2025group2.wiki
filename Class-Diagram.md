@@ -100,15 +100,27 @@ classDiagram
         + getSearchResults(Map~String filters, String values~) List~String~ displayedResults
     }
 
-    class Challenge {
-    - String name
-    - String type
-    - Date startDate
-    - Date endDate
-    - String status
-    - List~User~ participants
-    + joinChallenge(User user) int
-    + trackProgress(User user) int
+     class Challenge {
+        - String name
+        - String type
+        - Date startDate
+        - Date endDate
+        - String status
+        - List~User~ participants 
+        + joinChallenge(User user) int
+        + trackProgress(User user) int
+        + getName() String 
+        + setName(String name) void 
+        + getType() String 
+        + setType(String type) void 
+        + getStartDate() Date 
+        + setStartDate(Date date) void 
+        + getEndDate() Date 
+        + setEndDate(Date date) void 
+        + getStatus() String 
+        + setStatus(String status) void 
+        + getParticipants() List~User~ 
+        + setParticipants(List~User~ participants) void
     }
 
     class Milestone {
