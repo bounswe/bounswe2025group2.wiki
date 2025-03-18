@@ -57,8 +57,8 @@ classDiagram
     }
 
     class Mentor {
-        - List~String~ activeMentees
-        - List~String~ pastMentees
+        - List~String~ activeMenteeIDs
+        - List~String~ pastMenteeIDs
         - List~Feedback~ givenFeedbacks
         + setGoals(String username_mentee, Goal goal)
         + trackMenteeProgress(String username_mentee)
@@ -75,10 +75,10 @@ classDiagram
     }
 
     class Mentee {
-        - List~String~ activeMentors
-        - List~String~ pastMentors
-        - List~String~ activeCoaches
-        - List~String~ pastCoaches
+        - List~String~ activeMentorIDs
+        - List~String~ pastMentorIDs
+        - List~String~ activeCoachIDs
+        - List~String~ pastCoachIDs
         - List~Feedback~ feedbacks
         + getActiveMentors() List~String~ activeMentors
         + getPastMentors() List~String~ pastMentors
