@@ -49,10 +49,11 @@ classDiagram
         - String name
         - String description
         - String icon
-        - String category
+        - String source
         + getBadgeInfo() int
         + assignToUser(User user) int
         + loadImage() int
+        + getSource() String
     }
 
     class Mentor {
