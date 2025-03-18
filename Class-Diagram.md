@@ -63,9 +63,9 @@ classDiagram
         + setGoals(String username_mentee, Goal goal)
         + trackMenteeProgress(String username_mentee)
         + provideFeedback(String username_mentee, String feedback)
-        + getActiveMentees() List~String~ activeMentees
-        + getPastMentees() List~String~ pastMentees
-        + updateMentees(Map~String fields, String values~) int
+        + getActiveMenteeIDs() List~String~ activeMenteeIDs
+        + getPastMenteeIDs() List~String~ pastMenteeIDs
+        + updateMenteeIDs(Map~String fields, String values~) int
         + getGivenFeedbacks() List~Feedback~ givenFeedbacks
     }
 
@@ -80,11 +80,11 @@ classDiagram
         - List~String~ activeCoachIDs
         - List~String~ pastCoachIDs
         - List~Feedback~ feedbacks
-        + getActiveMentors() List~String~ activeMentors
-        + getPastMentors() List~String~ pastMentors
-        + getActiveCoaches() List~String~ activeCoaches
-        + getPastCoaches() List~String~ pastCoaches
-        + updateCoachesAndMentors(Map~String fields, String values~) int
+        + getActiveMentorIDs() List~String~ activeMentorIDs
+        + getPastMentorIDs() List~String~ pastMentorIDs
+        + getActiveCoachIDs() List~String~ activeCoachIDs
+        + getPastCoachIDs() List~String~ pastCoachIDs
+        + updateCoachAndMentorIDs(Map~String fields, String values~) int
         + getFeedbacks() List~Feedback~ feedbacks
     }
 
