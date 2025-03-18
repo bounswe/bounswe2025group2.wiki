@@ -175,6 +175,7 @@ classDiagram
         + sendMail(User recipient, String subject, String content) int
         + scheduleLeadMail(User user) int
         + getQueuedMails() List~Mail~
+        + notifyMailEvent(User user, Mail mail) int
     }
      
     class Mail  {
@@ -266,4 +267,5 @@ classDiagram
     Coach "1" -- "0..*" Feedback  : sends
     Mentee "0..*" -- "1" Feedback  : receives
     User "1" -- "0..*" SearchDirectory  :  uses
+    MailSystem "1" --> "1" NotificationSystem : uses
 ```
