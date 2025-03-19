@@ -122,17 +122,17 @@ classDiagram
         + joinChallenge(User user) int
         + trackProgress(User user) int
         + getName() String 
-        + setName(String name) void 
+        + setName(String name) int
         + getType() String 
-        + setType(String type) void 
+        + setType(String type) int 
         + getStartDate() Date 
-        + setStartDate(Date date) void 
+        + setStartDate(Date date) int
         + getEndDate() Date 
-        + setEndDate(Date date) void 
+        + setEndDate(Date date) int
         + getStatus() String 
-        + setStatus(String status) void 
+        + setStatus(String status) int
         + getParticipants() List~User~ 
-        + setParticipants(List~User~ participants) void
+        + setParticipants(List~User~ participants) int
     }
 
 
