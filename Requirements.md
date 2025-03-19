@@ -151,9 +151,9 @@
     - 2.1. Performance
         - 2.1.1. The system should support up to 1000 concurrent users
         - 2.1.2. The main page should load within 1 second under normal network conditions
-        - 2.1.2. The main page of application & webpage should load within 1 second under normal network conditions
-        - 2.1.3. logging in to an account should take at most 3 seconds under normal network conditions
-        - 2.1.4. upon completion of a challenge, the leaderboard should take at most 1 minute to be updated
+        - 2.1.3. The main page of application & webpage should load within 1 second under normal network conditions
+        - 2.1.4. logging in to an account should take at most 3 seconds under normal network conditions
+        - 2.1.5. upon completion of a challenge, the leaderboard should take at most 1 minute to be updated
     - 2.2. Reliability
         - 2.2.1. the System should have at least %99.9 monthly uptime
         - 2.2.2. The System shall backup its database every 24 hours
