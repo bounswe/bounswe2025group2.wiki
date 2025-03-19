@@ -63,6 +63,6 @@
 - [#29](https://github.com/bounswe/bounswe2025group2/issues/29) **Non-functional Requirements** : Güney Yüksel, Ahmet Salih Türkel  
 - [#40](https://github.com/bounswe/bounswe2025group2/issues/40) **Search & Interactive Directory Requirements** : Ekin Menken  
 - **Scenario (1 and 4)** : Volkan Bora Seki
-- **Scenario (2 and 5)** : Yusuf Akdoğan  
+- [#33](https://github.com/bounswe/bounswe2025group2/issues/33) [#34](https://github.com/bounswe/bounswe2025group2/issues/34) **Scenario (2 and 5)** : Yusuf Akdoğan  
 - **Scenario (3 and 6)** : Ali Ayhan Günder  
 
