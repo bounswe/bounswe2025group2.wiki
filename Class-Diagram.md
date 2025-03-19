@@ -250,19 +250,22 @@ classDiagram
     Thread "1..*" -- "1" User  : moderated by
     User "1" -- "0..*" Notification :  receives
     NotificationSystem "1" -- "0..*" Notification  : manages
-    Challenge "1" o-- "0..*" Goal  : "has" 
+     
     Challenge "1..*" -- "1" Leaderboard  : "tracked by"
     Chat "1" *-- "1..*" Message  : has
-    Goal "1" *-- "1..*" Milestone  : has
+    
     User "1" *-- "1" Profile  : has
     User "1" o-- "0..*" Badge  : has
+    User "1" o-- "0..*" Goal : has
     User <|-- Mentor
     User <|-- Mentee
     Mentor <|-- Coach
     Mentor "1" -- "0..*" Feedback  : sends
     Coach "1" -- "0..*" Feedback  : sends
+    Coach "1" o-- "0..*" Goal : can set/view goals
     Mentee "0..*" -- "1" Feedback  : receives
     User "1" -- "0..*" SearchDirectory  :  uses
     MailSystem "1" --> "1" NotificationSystem : uses
     MailSystem "1" *-- "1..*" Mail : has
+    
 ```
