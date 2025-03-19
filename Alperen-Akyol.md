@@ -1,3 +1,5 @@
+**Note:** You can reach my weekly efforts at the [bottom](https://github.com/bounswe/bounswe2025group2/wiki/Alperen-Akyol#weekly-efforts) of this page.
+
 ## Regarding Me...
 
 Hey, I am Alperen (a.k.a. *AipAkyol*), a junior CmpE undergrad in Bogazici University.
