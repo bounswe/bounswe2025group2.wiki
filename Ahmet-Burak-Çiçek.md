@@ -103,3 +103,14 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 
 </details>  
 
+<details>  
+  <summary>Week 5</summary>  
+
+| Task  | Duration  | Type of Work  | Issues |
+|-------|-----------|--------------|--------|
+| Create weekly effort table for my wiki page | 1 hour | Documentation | [#75](https://github.com/bounswe/bounswe2025group2/issues/75) |
+
+</details>  
+
+
+
