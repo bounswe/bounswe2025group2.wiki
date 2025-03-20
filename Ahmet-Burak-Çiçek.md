@@ -54,4 +54,18 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 
 ---
 
+## Weekly Effort
+
+<details>  
+  <summary>Week 1</summary>  
+
+| Task  | Duration  | Type of Work  | Issues |
+|-------|-----------|--------------|--------|
+| Create issue template | 30 minutes | Documentation | [#2](https://github.com/bounswe/bounswe2025group2/issues/2) |
+| Create meeting note template | 30 minutes | Documentation | [#3](https://github.com/bounswe/bounswe2025group2/issues/3) | 
+| Make research on how to use Git&GitHub | 2 hours | Research | [#4](https://github.com/bounswe/bounswe2025group2/issues/4) |
+| Create personal wiki page | 1 hour | Documentation | [#10](https://github.com/bounswe/bounswe2025group2/issues/10) | 
+| Create weekly effort template | 1 hour | Documentation | [#15](https://github.com/bounswe/bounswe2025group2/issues/15) |
+
+</details>  
 
