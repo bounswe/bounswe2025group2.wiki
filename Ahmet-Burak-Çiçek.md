@@ -67,6 +67,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 | Make research on how to use Git&GitHub | 2 hours | Research | [#4](https://github.com/bounswe/bounswe2025group2/issues/4) |
 | Create personal wiki page | 1 hour | Documentation | [#10](https://github.com/bounswe/bounswe2025group2/issues/10) | 
 | Create weekly effort template | 1 hour | Documentation | [#15](https://github.com/bounswe/bounswe2025group2/issues/15) |
+| Attend the weekly meeting | 1 hour | Project Management | [Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1)
 
 </details>  
 
@@ -78,6 +79,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 | Create a wiki page for 'Fun Facts About GitHub'  | 2 hours | Documentation | [#22](https://github.com/bounswe/bounswe2025group2/issues/22) |
 | Write login& signup requirements | 2 hours | Documentation | [#38](https://github.com/bounswe/bounswe2025group2/issues/38) |
 | Write social interaction requirements | 1 hour | Documentation | [#39](https://github.com/bounswe/bounswe2025group2/issues/39) | 
+| Attend the weekly meeting | 3 hours | Project Management | [Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2) [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3) [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4) |
 
 
 </details>  
