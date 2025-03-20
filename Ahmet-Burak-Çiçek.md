@@ -80,8 +80,8 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 | Write login& signup requirements | 2 hours | Documentation | [#38](https://github.com/bounswe/bounswe2025group2/issues/38) |
 | Write social interaction requirements | 1 hour | Documentation | [#39](https://github.com/bounswe/bounswe2025group2/issues/39) | 
 | Attend the weekly meeting | 3 hours | Project Management | [Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2) [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3) [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4) |
-| Review GitHub introduction page | 15 minutes | Review | [#18](https://github.com/bounswe/bounswe2025group2/issues/18) |
-| Review the research part of the Wiki | 15 minutes | Review | [#16](https://github.com/bounswe/bounswe2025group2/issues/16#issuecomment-2671015318) | 
+| Review the GitHub introduction page | 15 minutes | Review | [#18](https://github.com/bounswe/bounswe2025group2/issues/18) |
+| Review research part of the Wiki | 15 minutes | Review | [#16](https://github.com/bounswe/bounswe2025group2/issues/16#issuecomment-2671015318) | 
 
 </details>  
 
