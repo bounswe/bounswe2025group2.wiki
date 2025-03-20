@@ -68,7 +68,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 | Create personal wiki page | 1 hour | Documentation | [#10](https://github.com/bounswe/bounswe2025group2/issues/10) | 
 | Create weekly effort template | 1 hour | Documentation | [#15](https://github.com/bounswe/bounswe2025group2/issues/15) |
 | Attend the weekly meeting | 1 hour | Project Management | [Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1)
-| Add the meeting notes for the first meeting | Documentation | [#3](https://github.com/bounswe/bounswe2025group2/issues/3) | 
+| Add the meeting notes for the first meeting | 15 minutes |Documentation | [#3](https://github.com/bounswe/bounswe2025group2/issues/3) | 
 
 </details>  
 
