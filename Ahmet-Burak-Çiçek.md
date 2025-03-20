@@ -84,4 +84,22 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 
 </details>  
 
+<details>  
+  <summary>Week 3</summary>  
+
+| Task  | Duration  | Type of Work  | Issues |
+|-------|-----------|--------------|--------|
+| Attend the weekly meeting  | 2 hours | Project Management | [Meeting 5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5) [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)|
+
+</details>  
+
+<details>  
+  <summary>Week 4</summary>  
+
+| Task  | Duration  | Type of Work  | Issues |
+|-------|-----------|--------------|--------|
+| Create use case diagrams for login& registration | 2 hours | Documentation | [#63](https://github.com/bounswe/bounswe2025group2/issues/63) |
+| Attend the weekly meeting | 1 hour | Documentation | [Meeting 7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7) | 
+
+</details>  
 
