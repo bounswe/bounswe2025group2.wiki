@@ -78,8 +78,6 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
 | Create a wiki page for 'Fun Facts About GitHub'  | 2 hours | Documentation | [#22](https://github.com/bounswe/bounswe2025group2/issues/22) |
-| Write login& signup requirements | 2 hours | Documentation | [#38](https://github.com/bounswe/bounswe2025group2/issues/38) |
-| Write social interaction requirements | 1 hour | Documentation | [#39](https://github.com/bounswe/bounswe2025group2/issues/39) | 
 | Attend the weekly meeting | 3 hours | Project Management | [Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2) [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3) [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4) |
 | Review the GitHub introduction page | 15 minutes | Review | [#18](https://github.com/bounswe/bounswe2025group2/issues/18) |
 | Implement a collapsible list feature for the sidebar of Wiki the page | 30 minutes | Documentation  | NA | 
@@ -93,6 +91,8 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
 | Attend the weekly meeting  | 2 hours | Project Management | [Meeting 5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5) [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)|
+| Write login& signup requirements | 2 hours | Documentation | [#38](https://github.com/bounswe/bounswe2025group2/issues/38) |
+| Write social interaction requirements | 1 hour | Documentation | [#39](https://github.com/bounswe/bounswe2025group2/issues/39) | 
 
 </details>  
 
