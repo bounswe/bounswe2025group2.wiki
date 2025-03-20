@@ -61,6 +61,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
+| Make research on Markdown | 2 hours | Research | NA |
 | Create issue template | 30 minutes | Documentation | [#2](https://github.com/bounswe/bounswe2025group2/issues/2) |
 | Create meeting note template | 30 minutes | Documentation | [#3](https://github.com/bounswe/bounswe2025group2/issues/3) | 
 | Make research on how to use Git&GitHub | 2 hours | Research | [#4](https://github.com/bounswe/bounswe2025group2/issues/4) |
@@ -68,4 +69,17 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 | Create weekly effort template | 1 hour | Documentation | [#15](https://github.com/bounswe/bounswe2025group2/issues/15) |
 
 </details>  
+
+<details>  
+  <summary>Week 2</summary>  
+
+| Task  | Duration  | Type of Work  | Issues |
+|-------|-----------|--------------|--------|
+| Create a wiki page for 'Fun Facts About GitHub'  | 2 hours | Documentation | [#22](https://github.com/bounswe/bounswe2025group2/issues/22) |
+| Write login& signup requirements | 2 hours | Documentation | [#38](https://github.com/bounswe/bounswe2025group2/issues/38) |
+| Write social interaction requirements | 1 hour | Documentation | [#39](https://github.com/bounswe/bounswe2025group2/issues/39) | 
+
+
+</details>  
+
 
