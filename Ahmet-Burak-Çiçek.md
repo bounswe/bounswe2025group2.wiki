@@ -82,7 +82,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 | Write social interaction requirements | 1 hour | Documentation | [#39](https://github.com/bounswe/bounswe2025group2/issues/39) | 
 | Attend the weekly meeting | 3 hours | Project Management | [Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2) [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3) [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4) |
 | Review the GitHub introduction page | 15 minutes | Review | [#18](https://github.com/bounswe/bounswe2025group2/issues/18) |
-| Implement a collapsible list feature for the sidebar of Wiki the page | Documentation | 30 minutes | NA | 
+| Implement a collapsible list feature for the sidebar of Wiki the page | 30 minutes | Documentation  | NA | 
 | Review research part of the Wiki | 15 minutes | Review | [#16](https://github.com/bounswe/bounswe2025group2/issues/16#issuecomment-2671015318) | 
 
 </details>  
