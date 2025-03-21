@@ -26,19 +26,6 @@
 
 </details>
 
-<details open>
-  <summary>🧪 Research</summary>
-
-  - [What's Git, How to use it?](https://github.com/bounswe/bounswe2025group2/wiki/Git-Research)
-  - [Advanced Git Topics](https://github.com/bounswe/bounswe2025group2/wiki/ADVANCED-GIT-TOPICS)
-  - [Introduction to GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Introduction-to-GitHub)
-  - [Github tools](https://github.com/bounswe/bounswe2025group2/wiki/GitHub-Tools)
-  - [Fun Facts About GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Fun-Facts)
-  - [Our Favorite Repositories](https://github.com/bounswe/bounswe2025group2/wiki/Our-favorite-repositories)
-  - [Alternatives to Git & GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Alternatives-to-Git-&-GitHub)
-  - [FAQ ](https://github.com/bounswe/bounswe2025group2/wiki/FAQ-About-Git)
-</details>
-
 
 <details open>
   <summary> 🗒 Meeting Notes</summary>
@@ -72,6 +59,20 @@
   - [Ekin Menken](https://github.com/bounswe/bounswe2025group2/wiki/Ekin-Menken)
 
 </details>
+
+<details>
+  <summary>🧪 Research</summary>
+
+  - [What's Git, How to use it?](https://github.com/bounswe/bounswe2025group2/wiki/Git-Research)
+  - [Advanced Git Topics](https://github.com/bounswe/bounswe2025group2/wiki/ADVANCED-GIT-TOPICS)
+  - [Introduction to GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Introduction-to-GitHub)
+  - [Github tools](https://github.com/bounswe/bounswe2025group2/wiki/GitHub-Tools)
+  - [Fun Facts About GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Fun-Facts)
+  - [Our Favorite Repositories](https://github.com/bounswe/bounswe2025group2/wiki/Our-favorite-repositories)
+  - [Alternatives to Git & GitHub](https://github.com/bounswe/bounswe2025group2/wiki/Alternatives-to-Git-&-GitHub)
+  - [FAQ ](https://github.com/bounswe/bounswe2025group2/wiki/FAQ-About-Git)
+</details>
+
 
 <details>
   <summary>📜 Templates</summary>
