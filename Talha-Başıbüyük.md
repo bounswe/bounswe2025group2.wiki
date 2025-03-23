@@ -119,7 +119,7 @@ But I have experience with these as well: C, C++, C#, SQL, HTML/CSS, RISC-V Asse
 | Task | Duration  | Issues |
 |-------|-----------|-------|
 | Adding the weekly efforts | 2 hours | [#71](https://github.com/bounswe/bounswe2025group2/issues/71)|
-| Reviewing Issues | 30 minutes | [#73](https://github.com/bounswe/bounswe2025group2/issues/73) |
+| Reviewing Issues | 45 minutes | [#73](https://github.com/bounswe/bounswe2025group2/issues/73), [#76](https://github.com/bounswe/bounswe2025group2/issues/76) |
 
 
 <!-- #### Attended meetings -->
