@@ -1,27 +1,54 @@
 
 # Title Page
 
+**Software Requirements Specification for**
+ 
+ - **Project Name:** _PROJECT NAME TO BE DETERMINED_
+ - **Version:** 1.2
+ - **Date:** 26/03/25
+ - **Prepared by:** [bounswe2025group2](https://github.com/bounswe/bounswe2025group2)
+   - [Ahmet Burak Çiçek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
+   - [Ahmet Salih Turkel](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Salih-Turkel-%E2%80%90-Introduction)
+   - [Alperen Akyol](https://github.com/bounswe/bounswe2025group2/wiki/Alperen-Akyol)
+   - [Ayhan Coder](https://github.com/bounswe/bounswe2025group2/wiki/Ali-Ayhan-Gunder)
+   - [Berkay Buğra Gök](https://github.com/bounswe/bounswe2025group2/wiki/Berkay-Bu%C4%9Fra-G%C3%B6k)
+   - [Doran Pamukçu](https://github.com/bounswe/bounswe2025group2/wiki/Doran-%E2%80%90-Introduction)
+   - [Volkan Bora Seki](https://github.com/bounswe/bounswe2025group2/wiki/Volkan-Bora-Seki)
+   - [Yusuf Akdoğan](https://github.com/bounswe/bounswe2025group2/wiki/Yusuf-Akdo%C4%9Fan-Self-Introduction)
+   - [Güney Yüksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
+   - [Talha Başıbüyük](https://github.com/bounswe/bounswe2025group2/wiki/Talha-Ba%C5%9F%C4%B1b%C3%BCy%C3%BCk)
+   - [Ekin Menken](https://github.com/bounswe/bounswe2025group2/wiki/Ekin-Menken)
+ - **Prepared for:** CmpE 352 - Spring 2025
+
 # Table of Contents
+
+ - [Revision History](https://github.com/bounswe/bounswe2025group2/wiki/Requirements#revision-history)
+ - [Introducion](https://github.com/bounswe/bounswe2025group2/wiki/Requirements#introduction)
+ - [Functional Requirements (System Features)](https://github.com/bounswe/bounswe2025group2/wiki/Requirements#functional-requirements-system-features)
+ - [Non-functional Requirements](https://github.com/bounswe/bounswe2025group2/wiki/Requirements#non-functional-requirements)
+ - [Appendix](https://github.com/bounswe/bounswe2025group2/wiki/Requirements#appendix)
 
 # Revision History
 
 | Name | Date | Reason for Change | Version | 
 |------|------|-------------------|---------|
-| Version 1.0 | 21/03/25 | Moved the glossary to bottom, also finalized the requirements until implementation | 1.0 |
-| Add 2.1 2.2 2.3 | 19/03/25 | Added non functional requirements: Performance, Reliability, Compatibility | 0.24 |
-| Update goals-rewards req | 06/03/25 | Added extra goals and rewards requirements that is needed | 0.23 |
-| Add notifications req | 05/02/25 | Added notifications requirements | 0.22 |
-| Update goals-rewards req | 05/03/25 | Added extra goals and rewards requirements that is needed | 0.21 |
-| Update forum req | 05/03/25 | Added extra forum requirements that is needed | 0.2 |
-| Finish glossary | 01/03/25 | Added the last words to glossary that is still not defined | 0.142 |
-| Add some words to glossary | 28/02/25 | Added some glossary definitions | 0.141 |
-| Add search-interactive directory req | 27/02/25 | Added search and interactive directory requirements | 0.14 |
-| Add 2.4 2.5 2.6 | 27/02/25 | Added non functional requirements: User Friendliness and Usability, Privacy and Data Related, Debugging; also some glossary definitions | 0.13 |
-| Add account-profile req | 27/02/25 | Added Account and profile requirements | 0.13 |
-| Add goals-rewards req | 26/02/25 | Added goals and rewards requirements | 0.12 |
-| Add forum req | 25/02/25 | Added forum requirements | 0.11 |
-| Add login-registration req | 25/02/25 | Added login and registration requirements | 0.1 |
-| Initial commit | 22/02/25 | Opened the blank page | 0.01 |
+| add revision history | 26/03/25 | Added revision history extracted from google doc | 1.2 |
+| add srs headers | 26/03/25 | Added srs headers to be filled | 1.1 |
+| version 1.0 | 21/03/25 | Moved the glossary to bottom, also finalized the requirements until implementation | 1.0 |
+| add 2.1 2.2 2.3 | 19/03/25 | Added non functional requirements: Performance, Reliability, Compatibility | 0.24 |
+| update goals-rewards req | 06/03/25 | Added extra goals and rewards requirements that is needed | 0.23 |
+| add notifications req | 05/02/25 | Added notifications requirements | 0.22 |
+| update goals-rewards req | 05/03/25 | Added extra goals and rewards requirements that is needed | 0.21 |
+| update forum req | 05/03/25 | Added extra forum requirements that is needed | 0.2 |
+| finish glossary | 01/03/25 | Added the last words to glossary that is still not defined | 0.142 |
+| add some words to glossary | 28/02/25 | Added some glossary definitions | 0.141 |
+| add search-interactive directory req | 27/02/25 | Added search and interactive directory requirements | 0.14 |
+| add 2.4 2.5 2.6 | 27/02/25 | Added non functional requirements: User Friendliness and Usability, Privacy and Data Related, Debugging; also some glossary definitions | 0.13 |
+| add account-profile req | 27/02/25 | Added Account and profile requirements | 0.13 |
+| add goals-rewards req | 26/02/25 | Added goals and rewards requirements | 0.12 |
+| add forum req | 25/02/25 | Added forum requirements | 0.11 |
+| add login-registration req | 25/02/25 | Added login and registration requirements | 0.1 |
+| initial commit | 22/02/25 | Opened the blank page | 0.01 |
 
 
 # Introduction
