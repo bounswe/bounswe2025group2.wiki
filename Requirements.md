@@ -4,7 +4,7 @@
 **Software Requirements Specification for**
  
  - **Project Name:** _PROJECT NAME TO BE DETERMINED_
- - **Version:** 1.14
+ - **Version:** 1.141
  - **Date:** 26/03/25
 
 **Prepared by:** [bounswe2025group2](https://github.com/bounswe/bounswe2025group2)
@@ -26,7 +26,7 @@
 # Table of Contents
 
  - [Revision History](https://github.com/bounswe/bounswe2025group2/wiki/Requirements#revision-history)
- - [Introducion](https://github.com/bounswe/bounswe2025group2/wiki/Requirements#introduction)
+ - [Introduction](https://github.com/bounswe/bounswe2025group2/wiki/Requirements#introduction)
  - [Functional Requirements (System Features)](https://github.com/bounswe/bounswe2025group2/wiki/Requirements#functional-requirements-system-features)
  - [Non-functional Requirements](https://github.com/bounswe/bounswe2025group2/wiki/Requirements#non-functional-requirements)
  - [Appendix](https://github.com/bounswe/bounswe2025group2/wiki/Requirements#appendix)
