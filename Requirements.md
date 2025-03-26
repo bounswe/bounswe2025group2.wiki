@@ -5,10 +5,23 @@
 
 # Revision History
 
-
 | Name | Date | Reason for Change | Version | 
 |------|------|-------------------|---------|
-|asdsad|
+| Version 1.0 | 21/03/25 | Moved the glossary to bottom, also finalized the requirements until implementation | 1.0 |
+| Add 2.1 2.2 2.3 | 19/03/25 | Added non functional requirements: Performance, Reliability, Compatibility | 0.24 |
+| Update goals-rewards req | 06/03/25 | Added extra goals and rewards requirements that is needed | 0.23 |
+| Add notifications req | 05/02/25 | Added notifications requirements | 0.22 |
+| Update goals-rewards req | 05/03/25 | Added extra goals and rewards requirements that is needed | 0.21 |
+| Update forum req | 05/03/25 | Added extra forum requirements that is needed | 0.2 |
+| Finish glossary | 01/03/25 | Added the last words to glossary that is still not defined | 0.142 |
+| Add some words to glossary | 28/02/25 | Added some glossary definitions | 0.141 |
+| Add search-interactive directory req | 27/02/25 | Added search and interactive directory requirements | 0.14 |
+| Add 2.4 2.5 2.6 | 27/02/25 | Added non functional requirements: User Friendliness and Usability, Privacy and Data Related, Debugging; also some glossary definitions | 0.13 |
+| Add account-profile req | 27/02/25 | Added Account and profile requirements | 0.13 |
+| Add goals-rewards req | 26/02/25 | Added goals and rewards requirements | 0.12 |
+| Add forum req | 25/02/25 | Added forum requirements | 0.11 |
+| Add login-registration req | 25/02/25 | Added login and registration requirements | 0.1 |
+| Initial commit | 22/02/25 | Opened the blank page | 0.01 |
 
 
 # Introduction
@@ -220,10 +233,9 @@
 </blockquote>
 </details>
 
-# Appendix-a
+# Appendix
 
-
-**Glossary:**
+## Appendix A: Glossary
 
 
 
