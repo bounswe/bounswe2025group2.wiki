@@ -4,7 +4,7 @@
 **Software Requirements Specification for**
  
  - **Project Name:** _PROJECT NAME TO BE DETERMINED_
- - **Version:** 1.141
+ - **Version:** 1.3
  - **Date:** 26/03/25
 
 **Prepared by:** [bounswe2025group2](https://github.com/bounswe/bounswe2025group2)
@@ -36,27 +36,28 @@
 
 | Name | Date | Reason for Change | Version | 
 |------|------|-------------------|---------|
-| fix document conventions | 26/03/25 | fixed a small misteki in non-func part of document conventions | 1.141 |
-| add appendix b | 26/03/25 | Added appendix b: guide to parse from doc to wiki page | 1.14 |
-| add overall description | 26/03/25 | Added overall description part | 1.13 |
-| add introduction | 26/03/25 | Added introduction part | 1.12 |
-| add revision history | 26/03/25 | Added revision history extracted from google doc | 1.11 |
+| versions rework | 26/03/25 | reworked versioning and added to conventions | 1.3 |
+| fix document conventions | 26/03/25 | fixed a small misteki in non-func part of document conventions | 1.2.1 |
+| add appendix b | 26/03/25 | Added appendix b: guide to parse from doc to wiki page | 1.2 |
+| add overall description | 26/03/25 | Added overall description part | 1.1.3 |
+| add introduction | 26/03/25 | Added introduction part | 1.1.2 |
+| add revision history | 26/03/25 | Added revision history extracted from google doc | 1.1.1 |
 | add srs headers | 26/03/25 | Added srs headers to be filled | 1.1 |
 | version 1.0 | 21/03/25 | Moved the glossary to bottom, also finalized the requirements until implementation | 1.0 |
-| add 2.1 2.2 2.3 | 19/03/25 | Added non functional requirements: Performance, Reliability, Compatibility | 0.24 |
-| update goals-rewards req | 06/03/25 | Added extra goals and rewards requirements that is needed | 0.23 |
-| add notifications req | 05/02/25 | Added notifications requirements | 0.22 |
-| update goals-rewards req | 05/03/25 | Added extra goals and rewards requirements that is needed | 0.21 |
-| update forum req | 05/03/25 | Added extra forum requirements that is needed | 0.2 |
-| finish glossary | 01/03/25 | Added the last words to glossary that is still not defined | 0.142 |
-| add some words to glossary | 28/02/25 | Added some glossary definitions | 0.141 |
-| add search-interactive directory req | 27/02/25 | Added search and interactive directory requirements | 0.14 |
-| add 2.4 2.5 2.6 | 27/02/25 | Added non functional requirements: User Friendliness and Usability, Privacy and Data Related, Debugging; also some glossary definitions | 0.13 |
-| add account-profile req | 27/02/25 | Added Account and profile requirements | 0.13 |
-| add goals-rewards req | 26/02/25 | Added goals and rewards requirements | 0.12 |
-| add forum req | 25/02/25 | Added forum requirements | 0.11 |
+| add 2.1 2.2 2.3 | 19/03/25 | Added non functional requirements: Performance, Reliability, Compatibility | 0.9 |
+| update goals-rewards req | 06/03/25 | Added extra goals and rewards requirements that is needed | 0.8.1 |
+| add notifications req | 05/02/25 | Added notifications requirements | 0.8 |
+| update goals-rewards req | 05/03/25 | Added extra goals and rewards requirements that is needed | 0.7.2 |
+| update forum req | 05/03/25 | Added extra forum requirements that is needed | 0.7.1 |
+| finish glossary | 01/03/25 | Added the last words to glossary that is still not defined | 0.7 |
+| add some words to glossary | 28/02/25 | Added some glossary definitions | 0.6.1 |
+| add search-interactive directory req | 27/02/25 | Added search and interactive directory requirements | 0.6 |
+| add 2.4 2.5 2.6 | 27/02/25 | Added non functional requirements: User Friendliness and Usability, Privacy and Data Related, Debugging; also some glossary definitions | 0.5 |
+| add account-profile req | 27/02/25 | Added Account and profile requirements | 0.4 |
+| add goals-rewards req | 26/02/25 | Added goals and rewards requirements | 0.3 |
+| add forum req | 25/02/25 | Added forum requirements | 0.2 |
 | add login-registration req | 25/02/25 | Added login and registration requirements | 0.1 |
-| initial commit | 22/02/25 | Opened the blank page | 0.01 |
+| initial commit | 22/02/25 | Opened the blank page | 0.0.1 |
 
 
 # Introduction
@@ -77,6 +78,12 @@ For non-functional requirements:
  - x.x: Subsection
  - x.x.x: Specific requirement within that subsection
  - x.x.x.x: More granular sub-requirement
+
+For versions (x.y.zzz):
+
+ - **x:** Major Updates such as a complete rework or milestone
+ - **y:** Modarate Updates such as new tab or a header rework
+ - **z:** Minor Updates such as grammar and structural fixes
 
 ## Product scope
 
