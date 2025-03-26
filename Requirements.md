@@ -4,7 +4,7 @@
 **Software Requirements Specification for**
  
  - **Project Name:** _PROJECT NAME TO BE DETERMINED_
- - **Version:** 1.13
+ - **Version:** 1.14
  - **Date:** 26/03/25
 
 **Prepared by:** [bounswe2025group2](https://github.com/bounswe/bounswe2025group2)
@@ -36,6 +36,7 @@
 
 | Name | Date | Reason for Change | Version | 
 |------|------|-------------------|---------|
+| add appendix b | 26/03/25 | Added appendix b: guide to parse from doc to wiki page | 1.14 |
 | add overall description | 26/03/25 | Added overall description part | 1.13 |
 | add introduction | 26/03/25 | Added introduction part | 1.12 |
 | add revision history | 26/03/25 | Added revision history extracted from google doc | 1.11 |
@@ -337,3 +338,13 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 * **Goal-Oriented Email Notification:** An automated email sent to users based on their activity and progress, providing updates on goals, milestones, and achievements.
 * **Lead Email:** A reminder email sent to inactive users, encouraging them to return to the platform and re-engage with its features.
 </details>
+
+## Appendix B: Guide to Parse Google Doc to Wiki Page
+
+**To parse requirements from the google [doc](https://docs.google.com/document/d/1biLk93xRvm2J-Bfo9BwOqx7zbKo0yF-ns-fr0tbIIvs/edit?tab=t.0) to the wiki page:**
+
+ - Get this [plugin](https://workspace.google.com/u/0/marketplace/app/docs_to_markdown/700168918607?flow_type=2) from the google workspace marketplace.
+ - In the google doc page; select this plugin from the extensions tab, click convert, and select markdown from the menu on the right.
+ - Copy the output in markdown.
+ - Go to this [website](https://www.berkaybgk.site/gdoc-converter/) and parse the copied text.
+ - Copy the output to the wiki page and make sure that everything is parsed correctly since the parser is using brute-force parsing, make sure that the given text is in correct form that is described in the [conventions](https://github.com/bounswe/bounswe2025group2/wiki/Requirements#document-conventions).
