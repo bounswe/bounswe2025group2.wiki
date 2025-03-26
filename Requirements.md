@@ -32,10 +32,11 @@
  - [Appendix](https://github.com/bounswe/bounswe2025group2/wiki/Requirements#appendix)
 
 
-# Revision History
+# Revision History <!-- DON'T FORGET TO CHANGE THE VERSION AND DATE ON THE TITLE PAGE -->
 
 | Name | Date | Reason for Change | Version | 
 |------|------|-------------------|---------|
+| fix document conventions | 26/03/25 | fixed a small misteki in non-func part of document conventions | 1.141 |
 | add appendix b | 26/03/25 | Added appendix b: guide to parse from doc to wiki page | 1.14 |
 | add overall description | 26/03/25 | Added overall description part | 1.13 |
 | add introduction | 26/03/25 | Added introduction part | 1.12 |
@@ -73,10 +74,9 @@ For functional requirements:
  - x.x.x.x.x: More granular sub-requirement (e.g., Filtering criteria)
 
 For non-functional requirements:
- - x: Major section (e.g. System Requirements)
- - x.x: Subsection (e.g., Account and Profile)
+ - x.x: Subsection
  - x.x.x: Specific requirement within that subsection
- - x.x.x.x: More granular sub-requirement (e.g., Filtering criteria)
+ - x.x.x.x: More granular sub-requirement
 
 ## Product scope
 
