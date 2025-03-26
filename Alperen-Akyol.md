@@ -136,5 +136,19 @@ You can also check [my first web project](https://world-clock-sigma.vercel.app) 
 
 </details>  
 
+<details>  
+  <summary>Week 6 (20/03/25 - 27/03/25)</summary>  
+
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+| Add Software Requirement Specification | I added Software Requirement Specification page to make requirements page more defined and structured. | 3 hours | Feature | [#80](https://github.com/bounswe/bounswe2025group2/issues/80) |
+
+#### Attended meetings
+
+- [Meeting 9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9:-20%E2%80%9003%E2%80%902025)
+
+</details>  
+
 
 > *“Here’s the thing kid, we don’t get to choose how we start in this life. Real greatness is what you do with the hand your dealt”*
