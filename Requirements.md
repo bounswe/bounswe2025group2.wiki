@@ -1,8 +1,21 @@
 
-# Requirements Specification
+# Title Page
+
+# Table of Contents
+
+# Revision History
 
 
-# 1. Functional Requirements
+| Name | Date | Reason for Change | Version | 
+|------|------|-------------------|---------|
+|asdsad|
+
+
+# Introduction
+
+# Overall Description
+
+# Functional Requirements (System Features)
 
 ## 1.1. User Requirements
 
@@ -148,7 +161,7 @@
 </blockquote>
 </details>
 
- # 2. Non-functional Requirements
+ # Non-functional Requirements
 <details><summary>2.1. Performance</summary><blockquote>
 
 - 2.1.1. The system should support up to 1000 concurrent users
@@ -204,7 +217,11 @@
 - 2.6.3. The app should automate crash reports without requiring user intervention.
 - 2.6.4. Minimum of 90% of the platform shall be targeted to be covered by unit tests.
 
-----
+</blockquote>
+</details>
+
+# Appendix-a
+
 
 **Glossary:**
 
@@ -242,43 +259,3 @@
 * **Goal-Oriented Email Notification:** An automated email sent to users based on their activity and progress, providing updates on goals, milestones, and achievements.
 * **Lead Email:** A reminder email sent to inactive users, encouraging them to return to the platform and re-engage with its features.
 </details>
-
-
-----
-
-
-**Glossary:**
-
-
-
-* **User:** A person that decided to use our software for their benefit.
-* **Goal:** An objective set by the user to reach some level of effort.
-* **Profile:** A piece of data that belongs to a user and contains relevant information such as their username, profile picture, bio, fitness goals, achievements, badges.
-* **Challenge:** A virtual fitness activity that users can participate in to achieve specific fitness goals, such as step count, workout duration, or calories. burned.
-* **Leaderboard**: A ranking system that displays participants’ performance in ongoing or completed challenges based on predefined criteria.
-* **Ranking Criteria:** Metrics used for ranking (e.g., steps, points, workout time).
-* **Fitness Data Integration:** The connection between the system and external tracking tools (e.g., step counters, fitness apps) to collect challenge-related data.
-* **Mentor/Coach:** A special type of user that has knowledge about a sport and is willing to help their mentee/trainee via our software.
-* **Mentee/Trainee:** A regular user that wants to get knowledge about a sport and is willing to get help from a mentor/coach.
-* **(Goal) Progress:** Development on the goal, reaching a more advanced condition on it.
-* **(Goal) Milestone:** A significant stage in the user’s progress on his/her goal.
-* **Badge:** A small icon to display in profile which can be earned by completing goals or challenges.
-* **Primary Feature:** Pages about sports directory, search, challenges, forums, and profiles.
-* **Normal Internet Conditions:** Any internet connection over 10 Mbps speed.
-* **Interactable UI Elements:** Any clickable element and any texts
-* **Private Account:** An account where any data besides username and profile picture is not visible to the public and any users not connected to this account.
-* **Error Logs:** A log that includes timestamps, error codes, and the most recent user activities without exposing sensitive data.
-* **Forum thread:** A forum post that contains text, images, videos (that are up to 10 seconds max), labels (for filtering), and users tagged; created for sharing training tips, motivation, success stories, and asking fitness-related questions.
-* **Bookmark:** A user action to save forum threads for easier access
-* Upvote: A point given by users to forum threads to indicate that the thread is useful.
-* **Downvote:** A point given by users to forum threads to indicate that the thread is not useful.
-* **Forum admin**: A privileged user that is responsible for managing and overseeing the forum. Their duties include moderating discussions, enforcing community guidelines, handling user disputes, and maintaining the forum’s structure. 
-* **Report:** A user action to report inappropriate posts for inspection by forum admins.
-* **Tag:** A label used to categorize forum posts for better classification.
-* **Reputation Badge:** An indicator displayed next to usernames that represents the number of upvotes they have received.
-* **Verified Badges:** A special badge that indicates a user is a verified mentor or coach.
-* **Inappropriate Content**: Any forum post or comment that contains offensive, harmful, or rule-violating image or text, such as spam, harassment, hate speech, misinformation, or explicit content. Users can report inappropriate content for review by forum admins.
-* **Notification Tab:** A dedicated section within the web-based platform where users can view all their notifications, including interactions, challenge updates, goal progress, and system alerts.
-* **Pop-up Notification:** A real-time alert that appears on a user’s mobile device to inform them about important activities such as likes, comments, challenge invitations, or mentor feedback.
-* **Goal-Oriented Email Notification:** An automated email sent to users based on their activity and progress, providing updates on goals, milestones, and achievements.
-* **Lead Email:** A reminder email sent to inactive users, encouraging them to return to the platform and re-engage with its features.
