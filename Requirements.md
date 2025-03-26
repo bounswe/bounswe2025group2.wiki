@@ -4,21 +4,23 @@
 **Software Requirements Specification for**
  
  - **Project Name:** _PROJECT NAME TO BE DETERMINED_
- - **Version:** 1.3
+ - **Version:** 1.13
  - **Date:** 26/03/25
- - **Prepared by:** [bounswe2025group2](https://github.com/bounswe/bounswe2025group2)
-   - [Ahmet Burak Çiçek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
-   - [Ahmet Salih Turkel](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Salih-Turkel-%E2%80%90-Introduction)
-   - [Alperen Akyol](https://github.com/bounswe/bounswe2025group2/wiki/Alperen-Akyol)
-   - [Ayhan Coder](https://github.com/bounswe/bounswe2025group2/wiki/Ali-Ayhan-Gunder)
-   - [Berkay Buğra Gök](https://github.com/bounswe/bounswe2025group2/wiki/Berkay-Bu%C4%9Fra-G%C3%B6k)
-   - [Doran Pamukçu](https://github.com/bounswe/bounswe2025group2/wiki/Doran-%E2%80%90-Introduction)
-   - [Volkan Bora Seki](https://github.com/bounswe/bounswe2025group2/wiki/Volkan-Bora-Seki)
-   - [Yusuf Akdoğan](https://github.com/bounswe/bounswe2025group2/wiki/Yusuf-Akdo%C4%9Fan-Self-Introduction)
-   - [Güney Yüksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
-   - [Talha Başıbüyük](https://github.com/bounswe/bounswe2025group2/wiki/Talha-Ba%C5%9F%C4%B1b%C3%BCy%C3%BCk)
-   - [Ekin Menken](https://github.com/bounswe/bounswe2025group2/wiki/Ekin-Menken)
- - **Prepared for:** CmpE 352 - Spring 2025
+
+**Prepared by:** [bounswe2025group2](https://github.com/bounswe/bounswe2025group2)
+ - [Ahmet Burak Çiçek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
+ - [Ahmet Salih Turkel](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Salih-Turkel-%E2%80%90-Introduction)
+ - [Alperen Akyol](https://github.com/bounswe/bounswe2025group2/wiki/Alperen-Akyol)
+ - [Ayhan Coder](https://github.com/bounswe/bounswe2025group2/wiki/Ali-Ayhan-Gunder)
+ - [Berkay Buğra Gök](https://github.com/bounswe/bounswe2025group2/wiki/Berkay-Bu%C4%9Fra-G%C3%B6k)
+ - [Doran Pamukçu](https://github.com/bounswe/bounswe2025group2/wiki/Doran-%E2%80%90-Introduction)
+ - [Volkan Bora Seki](https://github.com/bounswe/bounswe2025group2/wiki/Volkan-Bora-Seki)
+ - [Yusuf Akdoğan](https://github.com/bounswe/bounswe2025group2/wiki/Yusuf-Akdo%C4%9Fan-Self-Introduction)
+ - [Güney Yüksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
+ - [Talha Başıbüyük](https://github.com/bounswe/bounswe2025group2/wiki/Talha-Ba%C5%9F%C4%B1b%C3%BCy%C3%BCk)
+ - [Ekin Menken](https://github.com/bounswe/bounswe2025group2/wiki/Ekin-Menken)
+
+**Prepared for:** CmpE 352 - Spring 2025
 
 
 # Table of Contents
@@ -34,8 +36,9 @@
 
 | Name | Date | Reason for Change | Version | 
 |------|------|-------------------|---------|
-| add introduction | 26/03/25 | Added introduction part | 1.3 |
-| add revision history | 26/03/25 | Added revision history extracted from google doc | 1.2 |
+| add overall description | 26/03/25 | Added overall description part | 1.13 |
+| add introduction | 26/03/25 | Added introduction part | 1.12 |
+| add revision history | 26/03/25 | Added revision history extracted from google doc | 1.11 |
 | add srs headers | 26/03/25 | Added srs headers to be filled | 1.1 |
 | version 1.0 | 21/03/25 | Moved the glossary to bottom, also finalized the requirements until implementation | 1.0 |
 | add 2.1 2.2 2.3 | 19/03/25 | Added non functional requirements: Performance, Reliability, Compatibility | 0.24 |
@@ -83,6 +86,12 @@ This project is an application designed to encourage users to be more physically
 
 
 # Overall Description
+
+The platform is designed to connect young individuals with local sports programs to promote an active lifestyle and combat harmful habits. By offering a comprehensive directory of sports activities, the platform allows users to find free and low-cost programs based on their location and age group. In addition, the platform encourages fitness progress through virtual challenges, personalized fitness goals, and the opportunity to connect with experienced mentors and coaches for guidance. Users can earn rewards, share their progress with the community, and engage in forums dedicated to training tips, motivation, and success stories.
+
+This platform aims to provide a safe, engaging, and motivating environment where young individuals can develop a healthy relationship with fitness while being supported by a community of mentors, coaches, and peers. It also empowers users to track their achievements, interact with others, and participate in fitness challenges that promote personal growth.
+
+The project will utilize a robust tech stack to ensure seamless performance and scalability across web and mobile platforms. For the back-end, Django REST Framework (Python) and Spring Boot (Java) will be used to build efficient and secure APIs, while MySQL and PostgreSQL databases store user data and progress information. On the front-end, React 18+ and Vue.js will be used for the web application, ensuring responsive and dynamic user interfaces. The mobile app is going to be built with React Native, allowing cross-platform compatibility for both iOS and Android. _Please note that the tech stack are subject to change._
 
 
 # 1. Functional Requirements (System Features)
