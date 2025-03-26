@@ -4,7 +4,7 @@
 **Software Requirements Specification for**
  
  - **Project Name:** _PROJECT NAME TO BE DETERMINED_
- - **Version:** 1.2
+ - **Version:** 1.3
  - **Date:** 26/03/25
  - **Prepared by:** [bounswe2025group2](https://github.com/bounswe/bounswe2025group2)
    - [Ahmet Burak Çiçek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
@@ -20,6 +20,7 @@
    - [Ekin Menken](https://github.com/bounswe/bounswe2025group2/wiki/Ekin-Menken)
  - **Prepared for:** CmpE 352 - Spring 2025
 
+
 # Table of Contents
 
  - [Revision History](https://github.com/bounswe/bounswe2025group2/wiki/Requirements#revision-history)
@@ -28,10 +29,12 @@
  - [Non-functional Requirements](https://github.com/bounswe/bounswe2025group2/wiki/Requirements#non-functional-requirements)
  - [Appendix](https://github.com/bounswe/bounswe2025group2/wiki/Requirements#appendix)
 
+
 # Revision History
 
 | Name | Date | Reason for Change | Version | 
 |------|------|-------------------|---------|
+| add introduction | 26/03/25 | Added introduction part | 1.3 |
 | add revision history | 26/03/25 | Added revision history extracted from google doc | 1.2 |
 | add srs headers | 26/03/25 | Added srs headers to be filled | 1.1 |
 | version 1.0 | 21/03/25 | Moved the glossary to bottom, also finalized the requirements until implementation | 1.0 |
@@ -53,9 +56,36 @@
 
 # Introduction
 
+## Purpose
+
+The purpose of this project is to develop a fully functional app with both front-end (Web and Mobile) and back-end, aimed at providing a platform that connects kids with local sports programs and mentors via forums and challanges.
+
+## Document conventions
+
+For functional requirements:
+ - x.x: Major section (e.g. System Requirements)
+ - x.x.x: Subsection (e.g., Account and Profile)
+ - x.x.x.x: Specific requirement within that subsection
+ - x.x.x.x.x: More granular sub-requirement (e.g., Filtering criteria)
+
+For non-functional requirements:
+ - x: Major section (e.g. System Requirements)
+ - x.x: Subsection (e.g., Account and Profile)
+ - x.x.x: Specific requirement within that subsection
+ - x.x.x.x: More granular sub-requirement (e.g., Filtering criteria)
+
+## Product scope
+
+This project is an application designed to encourage users to be more physically active. Users can set personal fitness goals, interact with mentors and trainers, share information through forums, and boost their motivation by earning various rewards. The platform aims to help users track their fitness activities and stay engaged within the community.
+ 
+## References
+ - [Google Doc Page](https://docs.google.com/document/d/1biLk93xRvm2J-Bfo9BwOqx7zbKo0yF-ns-fr0tbIIvs/edit?tab=t.0) -  for concurrent requirements editing.
+
+
 # Overall Description
 
-# Functional Requirements (System Features)
+
+# 1. Functional Requirements (System Features)
 
 ## 1.1. User Requirements
 
@@ -201,7 +231,8 @@
 </blockquote>
 </details>
 
- # Non-functional Requirements
+
+# 2. Non-functional Requirements
 <details><summary>2.1. Performance</summary><blockquote>
 
 - 2.1.1. The system should support up to 1000 concurrent users
@@ -260,11 +291,10 @@
 </blockquote>
 </details>
 
+
 # Appendix
 
 ## Appendix A: Glossary
-
-
 
 * **User:** A person that decided to use our software for their benefit.
 * **Goal:** An objective set by the user to reach some level of effort.
