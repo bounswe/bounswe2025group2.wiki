@@ -1,7 +1,7 @@
 <details open>
   <summary>📝 Software Requirements and User Scenerios </summary>
 
-  - [Requirements and Glossary](https://github.com/bounswe/bounswe2025group2/wiki/Requirements)
+  - [Software Requirements Spesification](https://github.com/bounswe/bounswe2025group2/wiki/Requirements)
   - [Elicitation Questions](https://github.com/bounswe/bounswe2025group2/discussions/28)
   - [User Scenario 1: Sports Program](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Scenario-1:-SPORTS-PROGRAM)
   - [User Scenario 2: User-Coach Contact](https://github.com/bounswe/bounswe2025group2/wiki/User-&-coach-contact-Scenario)
