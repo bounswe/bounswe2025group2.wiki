@@ -14,8 +14,8 @@ Jennifer is a 20-year-old student.
 
 ### Main Flow
 1. Jennifer logs into the platform.  
-2. She navigates to the "Find a Sports Program" section.  
-3. She enters her location, preferred sports and budget range.  
+2. She navigates to the "Search" section.  
+3. She enters her location, preferred sports in filter section 
 4. The system displays a list of available sports programs matching her criteria.  
 5. She reads details, including schedules, costs, and reviews.  
 6. Jennifer selects a program and enrolls through the platform.  
