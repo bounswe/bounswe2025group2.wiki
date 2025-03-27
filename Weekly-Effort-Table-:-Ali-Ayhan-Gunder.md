@@ -31,11 +31,11 @@
 
 | 📌 Task                           | ⏳ Duration | 🧰 Type | 🆔 Issue |
 |----------------------------------|------------|--------|---------|
-| 👥 Group Meeting                 | 120 min    | Meeting | [Meeting 5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5)]
-| 👥 Group Meeting                 | 60 min     | Meeting | [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)]
-| 👥 Customer Meeting              | 120 min    | Meeting | [Customer Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Meeting-1)]
-| 🔍 Research on Creating Proper Scenario | 120 min | Task | [#36](https://github.com/bounswe/bounswe2025group2/issues/36)]
-| ✍️ Drafting Scenarios 3 and 6    | 120 min    | Task    | [#36](https://github.com/bounswe/bounswe2025group2/issues/36)]
+| 👥 Group Meeting                 | 120 min    | Meeting | [Meeting 5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5)
+| 👥 Group Meeting                 | 60 min     | Meeting | [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)
+| 👥 Customer Meeting              | 120 min    | Meeting | [Customer Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Meeting-1)
+| 🔍 Research on Creating Proper Scenario | 120 min | Task | [#36](https://github.com/bounswe/bounswe2025group2/issues/36)
+| ✍️ Drafting Scenarios 3 and 6    | 120 min    | Task    | [#36](https://github.com/bounswe/bounswe2025group2/issues/36)
 
 📅 **Meetings Attended**: Meeting 5, Meeting 6, Customer Meeting 1
 
@@ -58,10 +58,10 @@
 
 | 📌 Task                           | ⏳ Duration | 🧰 Type | 🆔 Issue |
 |----------------------------------|------------|--------|---------|
-| 🎓 Learning Basics of Class Diagrams | 90 min  | Task    | [#56](https://github.com/bounswe/bounswe2025group2/issues/56)]
-| ✏️ Revising Scenarios 3 and 6    | 120 min    | Task    | [#50](https://github.com/bounswe/bounswe2025group2/issues/50)]
-| 👥 Group Meeting                 | 60 min     | Meeting | [Meeting 8](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-8)]
-| 📌 Creating Class Diagrams       | 180 min    | Task    | [#56](https://github.com/bounswe/bounswe2025group2/issues/56)]
+| 🎓 Learning Basics of Class Diagrams | 90 min  | Task    | [#56](https://github.com/bounswe/bounswe2025group2/issues/56)
+| ✏️ Revising Scenarios 3 and 6    | 120 min    | Task    | [#50](https://github.com/bounswe/bounswe2025group2/issues/50)
+| 👥 Group Meeting                 | 60 min     | Meeting | [Meeting 8](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-8)
+| 📌 Creating Class Diagrams       | 180 min    | Task    | [#56](https://github.com/bounswe/bounswe2025group2/issues/56)
 
 📅 **Meetings Attended**: Meeting 8
 
