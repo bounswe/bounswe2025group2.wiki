@@ -13,6 +13,33 @@
 </details>
 
 <details open>
+  <summary>🕸 Web </summary>
+
+  - [Framework Research]()
+  - **Team Meetings**
+    - [Web Team Meeting 1: yyyy-mm-dd]()
+
+</details>
+
+<details open>
+  <summary>📱 Mobile </summary>
+
+  - [Framework Research]()
+  - **Team Meetings**
+    - [Mobile Team Meeting 1: yyyy-mm-dd]()
+
+</details>
+
+<details open>
+  <summary>🕵️‍♂️ Back-end </summary>
+
+  - [Framework Research]()
+  - **Team Meetings**
+    - [Back-end Team Meeting 1: yyyy-mm-dd]()
+
+</details>
+
+<details open>
   <summary>🖼 Diagrams </summary>
 
   - [Use Case Diagram: Goals](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-1:-Goal-Management)
