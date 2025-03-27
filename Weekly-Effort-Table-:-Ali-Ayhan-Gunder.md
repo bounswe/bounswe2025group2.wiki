@@ -65,3 +65,14 @@
 
 📅 **Meetings Attended**: Meeting 8
 
+## 🗓️ Week 5: Mar 20 – Mar 27
+
+| 📌 Task                           | ⏳ Duration | 🧰 Type | 🆔 Issue |
+|----------------------------------|------------|--------|---------|
+| 🎓 Learning Basics of Class Diagrams | 90 min  | Task    | [#56](https://github.com/bounswe/bounswe2025group2/issues/56)
+| ✏️ Adding Mokup to Mentor Registration Scenerio | 120 min    | Task    | [#50](https://github.com/bounswe/bounswe2025group2/issues/50)
+| ✏️ Adding Mokup to User Mentor Contact Scenerio | 120 min    | Task    | [#50](https://github.com/bounswe/bounswe2025group2/issues/50)
+| 👥 Group Meeting      | 60 min     | Meeting | [Meeting 9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9)
+| 📌 Creating Group Photo | 180 min    | Task    | [#56](https://github.com/bounswe/bounswe2025group2/issues/56)
+
+📅 **Meetings Attended**: Meeting 9
