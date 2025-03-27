@@ -62,6 +62,7 @@
 | ✏️ Revising Scenarios 3 and 6    | 120 min    | Task    | [#50](https://github.com/bounswe/bounswe2025group2/issues/50)
 | 👥 Group Meeting                 | 60 min     | Meeting | [Meeting 8](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-8)
 | 📌 Creating Class Diagrams       | 180 min    | Task    | [#56](https://github.com/bounswe/bounswe2025group2/issues/56)
+| 📄 Creating weekly effort table for myself | 180 min | Task | [#70](https://github.com/bounswe/bounswe2025group2/issues/70)
 
 📅 **Meetings Attended**: Meeting 8
 
@@ -69,10 +70,11 @@
 
 | 📌 Task                           | ⏳ Duration | 🧰 Type | 🆔 Issue |
 |----------------------------------|------------|--------|---------|
-| 🎓 Learning Basics of Class Diagrams | 90 min  | Task    | [#56](https://github.com/bounswe/bounswe2025group2/issues/56)
-| ✏️ Adding Mokup to Mentor Registration Scenerio | 120 min    | Task    | [#50](https://github.com/bounswe/bounswe2025group2/issues/50)
-| ✏️ Adding Mokup to User Mentor Contact Scenerio | 120 min    | Task    | [#50](https://github.com/bounswe/bounswe2025group2/issues/50)
+| ✏️ Adding Mokup to Mentor Registration Scenerio | 120 min    | Task    | [#85](https://github.com/bounswe/bounswe2025group2/issues/85)
+| ✏️ Adding Mokup to User Mentor Contact Scenerio | 120 min    | Task    | [#86](https://github.com/bounswe/bounswe2025group2/issues/86)
 | 👥 Group Meeting      | 60 min     | Meeting | [Meeting 9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9)
-| 📌 Creating Group Photo | 180 min    | Task    | [#56](https://github.com/bounswe/bounswe2025group2/issues/56)
+| 📌 Creating Group Photo | 180 min    | Task    | [#69](https://github.com/bounswe/bounswe2025group2/issues/56)
 
 📅 **Meetings Attended**: Meeting 9
+
+## 🗓️ Week 6: Mar 27 – Apr 4
