@@ -110,4 +110,9 @@ Emre Ak is a 32-year-old former professional soccer player who now wants to ment
 - **Mentor Verification:**  
   Emre’s profile appears in the directory only after his ID, certification, and background check are verified by the admin.
 
----
+# 📱 Mockups
+
+<img src="https://github.com/user-attachments/assets/bccb298c-28bb-4928-a2f2-2505007211f5" width="400"/>
+<img src="https://github.com/user-attachments/assets/58db1942-2e4a-47d3-9635-8af3a0ee62e8" width="400"/>
+
+
