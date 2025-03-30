@@ -18,6 +18,7 @@ Hi, I'm Güney. I study computer engineering at Boğaziçi University. Even thou
 
 ### Soft Skills
 - Creativity & Planning
+- Generalist
 
 ## Hobbies
 I love movies and games. I also enjoy writing short stories, especially for games. Anything invovling a story of some sort and I'm _game_.
@@ -81,5 +82,17 @@ I love movies and games. I also enjoy writing short stories, especially for game
 | Class Diagrams | Per our assignment, we need Class Diagrams | 4 hours | Planning| [#56](https://github.com/bounswe/bounswe2025group2/issues/56) |
 | Review Tasks | Our issues needs a reviewer to mark it as complete. | 15 min | Reviewer | [#61](https://github.com/bounswe/bounswe2025group2/issues/61) |
 | Meeting | We hold weekly meetings. | 1 hour | Moderator | [Meeting #8](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-8) |
+
+</details>
+
+<details>  
+  <summary>Week 6</summary>  
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+| Create a Banner | Our README needs a banner. | 1 hour | Wiki | [#72](https://github.com/bounswe/bounswe2025group2/issues/72) |
+| Creating a Home Page Mockup | Before designing the other mockups, I worked on a mockup to use as a base case for others. After review, we decided against it. | 2 hours | Documentation | [#89](https://github.com/bounswe/bounswe2025group2/issues/89) |
+| Implementation of the Home Screen | After the tech restrictions are given, we decided on slowly starting the implementation process. This issue is about the first part of the mobile frontend. | 8 hours | Implementation | [#90](https://github.com/bounswe/bounswe2025group2/issues/90) |
+| Meeting | We hold weekly meetings. | 1 hour | Moderator | [Meeting #9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9) |
 
 </details>  
