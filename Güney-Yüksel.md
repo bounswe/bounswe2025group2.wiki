@@ -69,5 +69,6 @@ I love movies and games. I also enjoy writing short stories, especially for game
 |-------|------------|-----------|--------------|--------|
 | Review Tasks | Our issues needs a reviewer to mark it as complete. | 15 min | Reviewer | [#47](https://github.com/bounswe/bounswe2025group2/issues/47) |
 | Meeting | We hold weekly meetings. | 2 hours | Moderator | [Meeting #6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6), [Meeting #7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7) |
+| Customer Meeting | We held a meeting with our "Customer" to write the requirements more accurately. | 1 hour | Attendee | [Customer Meeting #1](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Meeting-1) |
 
 </details>  
