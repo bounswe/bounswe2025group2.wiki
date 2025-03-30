@@ -70,5 +70,18 @@ Relevant requirements from [reqirements page](https://github.com/bounswe/bounswe
 ### 2.1 Performance
 - 2.1.1. The system should support up to 1000 concurrent users
 - 2.1.3. The main page of application & web page should load within 1 second under normal network conditions
+- 2.1.4. logging in to an account should take at most 3 seconds under normal network conditions
+
+### 2.2 Reliability
+- 2.2.1. The System should have at least %99.9 monthly uptime
+- 2.2.2. The System shall backup its database every 24 hours
+
+### 2.5. Privacy and Data Related
+- 2.5.1. All sensitive data should be stored securely with encryption.
+- 2.5.7. No personal data should be shared with any third parties without explicit consent.
+
+## Mockups
+
+![](https://github.com/bounswe/bounswe2025group2/blob/main/wiki_resources/use_case_images/use-case-mockup-registration.png)
 
 
