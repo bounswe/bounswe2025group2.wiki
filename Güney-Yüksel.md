@@ -47,7 +47,7 @@ I love movies and games. I also enjoy writing short stories, especially for game
 | Create Personal Page | Per our assignment, we need to create a personal page on our wiki. | 30 min | Wiki | [#17](https://github.com/bounswe/bounswe2025group2/issues/17) |
 | Wiki Page on Git & GitHub Alternatives | My part of the research is to create a seperate page focusing on the alternatives. | 2 hours | Wiki | [#23](https://github.com/bounswe/bounswe2025group2/issues/23) |
 | Review Tasks | Our issues needs a reviewer to mark it as complete. | 45 min | Reviewer | [#15](https://github.com/bounswe/bounswe2025group2/issues/15), [#16](https://github.com/bounswe/bounswe2025group2/issues/16), [#18](https://github.com/bounswe/bounswe2025group2/issues/18) |
-| Meeting | We hold weekly meetings. | 1 hour | Moderator| [Meeting #2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2) |
+| Meeting | We hold weekly meetings. | 3 hours | Moderator| [Meeting #2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2), [Meeting #3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3), [Meeting #4](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4) |
 
 </details>  
 
@@ -58,6 +58,16 @@ I love movies and games. I also enjoy writing short stories, especially for game
 |-------|------------|-----------|--------------|--------|
 | Non-Functional Requirements | deciding on the main topics of non-functional requirements and then writing them out to in detail | 3 hours | Reviewer| [#29](https://github.com/bounswe/bounswe2025group2/issues/29) |
 | Review Tasks | Our issues needs a reviewer to mark it as complete. | 15 min | Reviewer | [#42](https://github.com/bounswe/bounswe2025group2/issues/42) |
-| Meeting | We hold weekly meetings. | 1 hour | Moderator | [Meeting #3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3) |
+| Meeting | We hold weekly meetings. | 1 hour | Moderator | [Meeting #5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5) |
+
+</details>  
+
+<details>  
+  <summary>Week 4</summary>  
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+| Review Tasks | Our issues needs a reviewer to mark it as complete. | 15 min | Reviewer | [#47](https://github.com/bounswe/bounswe2025group2/issues/47) |
+| Meeting | We hold weekly meetings. | 2 hours | Moderator | [Meeting #6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6), [Meeting #7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7) |
 
 </details>  
