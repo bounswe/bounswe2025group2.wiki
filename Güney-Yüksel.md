@@ -96,3 +96,14 @@ I love movies and games. I also enjoy writing short stories, especially for game
 | Meeting | We hold weekly meetings. | 1 hour | Moderator | [Meeting #9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9) |
 
 </details>  
+
+<details>  
+  <summary>Week 7</summary>  
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+| Implementation of the Home Screen | After the tech restrictions are given, we decided on slowly starting the implementation process. This issue is about the first part of the mobile frontend. | 8 hours | Implementation | [#90](https://github.com/bounswe/bounswe2025group2/issues/90) |
+| Review Tasks | Our issues needs a reviewer to mark it as complete. | 45 min | Reviewer | [#69](https://github.com/bounswe/bounswe2025group2/issues/69), [#85](https://github.com/bounswe/bounswe2025group2/issues/85), [#86](https://github.com/bounswe/bounswe2025group2/issues/86) |
+| Meeting | We hold weekly meetings. | 1 hour | Moderator | [Meeting #10](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10) |
+
+</details>
