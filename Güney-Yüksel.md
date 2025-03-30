@@ -103,6 +103,7 @@ I love movies and games. I also enjoy writing short stories, especially for game
 | Task  | Description | Duration  | Type of Work  | Issues |
 |-------|------------|-----------|--------------|--------|
 | Implementation of the Home Screen | After the tech restrictions are given, we decided on slowly starting the implementation process. This issue is about the first part of the mobile frontend. | 8 hours | Implementation | [#90](https://github.com/bounswe/bounswe2025group2/issues/90) |
+| Update Personal Contribution Table | We are required to keep record of our contributions. This was the accumulated issues until now, from the beginning of the semester. This kind of work will not be included in the contribution table from now on. | 1 hour | Documentation | [#94](https://github.com/bounswe/bounswe2025group2/issues/94) |
 | Review Tasks | Our issues needs a reviewer to mark it as complete. | 45 min | Reviewer | [#69](https://github.com/bounswe/bounswe2025group2/issues/69), [#85](https://github.com/bounswe/bounswe2025group2/issues/85), [#86](https://github.com/bounswe/bounswe2025group2/issues/86) |
 | Meeting | We hold weekly meetings. | 1 hour | Moderator | [Meeting #10](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10:-27‐03‐2025) |
 
