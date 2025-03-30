@@ -14,7 +14,7 @@
 
 ## 🚀 Scenario Flow:
 ### Step 1: Accessing the Platform  
-- Ali opens his laptop and uses his web browser to visit **Youth Sports and Fitness Club** website.
+- Ali opens his father's phone and enters **Youth Sports and Fitness Club** website.
 - Ali clicks on the "Join Us" button  
 
 ### Step 2: Creating an Account  
