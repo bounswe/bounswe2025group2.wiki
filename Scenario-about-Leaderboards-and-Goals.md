@@ -29,6 +29,38 @@ Mehmet decides to look at his rankings in İstanbul and sees that he reached **T
 Over time Mehmet's self-confidence grows, He even connects with a mentor who will invite him free-practice sessions.
 By gamifying sports through challenges, goals, and leaderboards, the platform successfully keeps kids engaged, active, and away from unhealthy habits.
 
+## Requirements
+Relevant requirements from [reqirements page](https://github.com/bounswe/bounswe2025group2/wiki/Requirements) are as follows:
+
+### 1.1.1. Account and Profile
+- 1.1.1.8. The profile shall display earned badges, fitness goals, and progress updates.
+
+### 1.1.4. Goals & Rewards Requirements
+- 1.1.4.1. The users shall be able to set personal fitness goals.
+- 1.1.4.2. Fitness goals shall have pre-defined types like:
+   - 1.1.4.2.1. Walking/Running
+   - 1.1.4.2.2. Workout
+   - 1.1.4.2.3. Cycling
+   - 1.1.4.2.4. Swimming
+   - 1.1.4.2.5. Sports - (Category)
+- 1.1.4.3. Depending on the type of the goal, users shall be able to set measurable limits on the goals like durations, distance etc.
+
+### 1.2.2. Goals & Rewards Requirements
+- 1.2.2.1. The system shall offer rewards for the Goal Milestones which are badges to display on profile cover photo.
+
+### 1.2.4. Challenges and Leaderboards
+- 1.2.4.1. The system shall allow users to participate in virtual fitness challenges. These challenges can be things like:
+   - 1.2.4.1.1. Daily/Weekly/Monthly step count
+   - 1.2.4.1.2. Daily/Weekly/Monthly workout duration
+   - 1.2.4.1.3. Daily/Weekly/Monthly calories burned
+- 1.2.4.6. The system shall maintain a leaderboard ranking participants based on challenge performance.
+- 1.2.4.8. The system shall update the leaderboard in real-time or at set intervals.
+- 1.2.4.9. The system shall allow users to filter the leaderboard by challenge type, age group, and location.
+- 1.2.4.10. The system shall display users their rankings along with progress statistics.
+
+
+
+
 ## Mockups
 ![](https://github.com/bounswe/bounswe2025group2/blob/main/wiki_resources/use_case_images/Use-case-mockup-leaderboard-1.jpg)
 
