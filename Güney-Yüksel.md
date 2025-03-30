@@ -38,3 +38,15 @@ I love movies and games. I also enjoy writing short stories, especially for game
 | Meeting | We hold weekly meetings. | 1 hour | Attendee | [Meeting #1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1) |
 
 </details>  
+
+<details>  
+  <summary>Week 2</summary>  
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+| Create Personal Page | Per our assignment, we need to create a personal page on our wiki. | 30 min | Wiki | [#17](https://github.com/bounswe/bounswe2025group2/issues/17) |
+| Wiki Page on Git & GitHub Alternatives | My part of the research is to create a seperate page focusing on the alternatives. | 2 hours | Wiki | [#23](https://github.com/bounswe/bounswe2025group2/issues/23) |
+| Review Tasks | Our issues needs a reviewer to mark it as complete. | 45 min | Reviewer | [#15](https://github.com/bounswe/bounswe2025group2/issues/15), [#16](https://github.com/bounswe/bounswe2025group2/issues/16), [#18](https://github.com/bounswe/bounswe2025group2/issues/18) |
+| Meeting | We hold weekly meetings. | 1 hour | Moderator| [Meeting #2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2) |
+
+</details>  
