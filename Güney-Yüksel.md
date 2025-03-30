@@ -92,7 +92,7 @@ I love movies and games. I also enjoy writing short stories, especially for game
 |-------|------------|-----------|--------------|--------|
 | Create a Banner | Our README needs a banner. | 1 hour | Wiki | [#72](https://github.com/bounswe/bounswe2025group2/issues/72) |
 | Creating a Home Page Mockup | Before designing the other mockups, I worked on a mockup to use as a base case for others. After review, we decided against it. | 2 hours | Documentation | [#89](https://github.com/bounswe/bounswe2025group2/issues/89) |
-| Implementation of the Home Screen | After the tech restrictions are given, we decided on slowly starting the implementation process. This issue is about the first part of the mobile frontend. | 8 hours | Implementation | [#90](https://github.com/bounswe/bounswe2025group2/issues/90) |
+| Parser for Requirements | We wrote our requirements to Google Docs to avoid any merge conflict. We needed a parser to translate that to md. I only helped with dropdown part. | 1 hour | Wiki | [#93](https://github.com/bounswe/bounswe2025group2/issues/93) |
 | Meeting | We hold weekly meetings. | 1 hour | Moderator | [Meeting #9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9) |
 
 </details>  
