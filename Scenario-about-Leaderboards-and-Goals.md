@@ -29,3 +29,8 @@ Mehmet decides to look at his rankings in İstanbul and sees that he reached **T
 Over time Mehmet's self-confidence grows, He even connects with a mentor who will invite him free-practice sessions.
 By gamifying sports through challenges, goals, and leaderboards, the platform successfully keeps kids engaged, active, and away from unhealthy habits.
 
+## Mockups
+![](https://github.com/bounswe/bounswe2025group2/blob/main/wiki_resources/use_case_images/Use-case-mockup-leaderboard-1.jpg)
+
+
+![](https://github.com/bounswe/bounswe2025group2/blob/main/wiki_resources/use_case_images/Use-case-mockup-leaderboard-2.jpg)
