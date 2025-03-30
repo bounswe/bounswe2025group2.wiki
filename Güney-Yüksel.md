@@ -56,7 +56,7 @@ I love movies and games. I also enjoy writing short stories, especially for game
 
 | Task  | Description | Duration  | Type of Work  | Issues |
 |-------|------------|-----------|--------------|--------|
-| Non-Functional Requirements | deciding on the main topics of non-functional requirements and then writing them out to in detail | 3 hours | Reviewer| [#29](https://github.com/bounswe/bounswe2025group2/issues/29) |
+| Non-Functional Requirements | deciding on the main topics of non-functional requirements and then writing them out to in detail | 3 hours | Planning | [#29](https://github.com/bounswe/bounswe2025group2/issues/29) |
 | Review Tasks | Our issues needs a reviewer to mark it as complete. | 15 min | Reviewer | [#42](https://github.com/bounswe/bounswe2025group2/issues/42) |
 | Meeting | We hold weekly meetings. | 1 hour | Moderator | [Meeting #5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5) |
 
@@ -70,5 +70,16 @@ I love movies and games. I also enjoy writing short stories, especially for game
 | Review Tasks | Our issues needs a reviewer to mark it as complete. | 15 min | Reviewer | [#47](https://github.com/bounswe/bounswe2025group2/issues/47) |
 | Meeting | We hold weekly meetings. | 2 hours | Moderator | [Meeting #6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6), [Meeting #7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7) |
 | Customer Meeting | We held a meeting with our "Customer" to write the requirements more accurately. | 1 hour | Attendee | [Customer Meeting #1](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Meeting-1) |
+
+</details>  
+
+<details>  
+  <summary>Week 5</summary>  
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+| Class Diagrams | Per our assignment, we need Class Diagrams | 4 hours | Planning| [#56](https://github.com/bounswe/bounswe2025group2/issues/56) |
+| Review Tasks | Our issues needs a reviewer to mark it as complete. | 15 min | Reviewer | [#61](https://github.com/bounswe/bounswe2025group2/issues/61) |
+| Meeting | We hold weekly meetings. | 1 hour | Moderator | [Meeting #8](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-8) |
 
 </details>  
