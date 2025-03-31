@@ -107,5 +107,7 @@
 
   - [Meeting Note Template](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-Note-Template)
   - [Weekly Effort Template](https://github.com/bounswe/bounswe2025group2/wiki/Weekly-Effort-Template)
+  - [Mobil Team Meeting Note Template](https://github.com/bounswe/bounswe2025group2/wiki/Mobil-Team-Meeting-Notes)
+
 
 </details>
