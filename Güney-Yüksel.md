@@ -108,3 +108,12 @@ I love movies and games. I also enjoy writing short stories, especially for game
 | Meeting | We hold weekly meetings. | 1 hour | Moderator | [Meeting #10](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10:-27‐03‐2025) |
 
 </details>
+
+<details>  
+  <summary>Week 8</summary>  
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+| Review Tasks | Our issues needs a reviewer to mark it as complete. | 15 min | Reviewer | [#77](https://github.com/bounswe/bounswe2025group2/issues/77) |
+
+</details>
