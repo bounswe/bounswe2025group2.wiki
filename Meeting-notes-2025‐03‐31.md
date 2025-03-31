@@ -8,8 +8,6 @@
 - Color Palette designs
 - Which programs we are going to use
 
---> [Link to discussed agenda](-PROVIDE THE LINK HERE-)
-
 ## Attendees
 - [X] Muhammet Talha Başibüyük  
 - [X] Ekin Menken  
