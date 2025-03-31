@@ -26,7 +26,7 @@
 
   - [Framework Research]()
   - **Team Meetings**
-    - [Mobile Team Meeting 1: yyyy-mm-dd]()
+    - [Mobil Team Meeting 1: 2025-03-31](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-notes-2025%E2%80%9003%E2%80%9031)
 
 </details>
 
@@ -69,8 +69,6 @@
   - [Meeting 10: 2025-03-27](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10:-27%E2%80%9003%E2%80%902025)
   - **Customer meetings**
     - [Customer Meeting 1: 2025-03-03](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Meeting-1)
-  - **Mobil Team meetings**
-    - [Mobil Meeting 1: 2025-03-31](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-notes-2025%E2%80%9003%E2%80%9031)
 
 </details>
 
