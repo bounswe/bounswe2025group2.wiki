@@ -4,8 +4,8 @@
 **Software Requirements Specification for**
  
  - **Project Name:** _PROJECT NAME TO BE DETERMINED_
- - **Version:** 1.3
- - **Date:** 26/03/25
+ - **Version:** 1.3.1
+ - **Date:** 01/04/25
 
 **Prepared by:** [bounswe2025group2](https://github.com/bounswe/bounswe2025group2)
  - [Ahmet Burak Çiçek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
@@ -36,6 +36,7 @@
 
 | Name | Date | Reason for Change | Version | 
 |------|------|-------------------|---------|
+| revision history rework | 01/04/25 | seperated the table before and after 1.0 and put pre-1.0 in a dropdown to simplify the page | 1.3.1 |
 | versions rework | 26/03/25 | reworked versioning and added to conventions | 1.3 |
 | fix document conventions | 26/03/25 | fixed a small misteki in non-func part of document conventions | 1.2.1 |
 | add appendix b | 26/03/25 | Added appendix b: guide to parse from doc to wiki page | 1.2 |
@@ -44,6 +45,13 @@
 | add revision history | 26/03/25 | Added revision history extracted from google doc | 1.1.1 |
 | add srs headers | 26/03/25 | Added srs headers to be filled | 1.1 |
 | version 1.0 | 21/03/25 | Moved the glossary to bottom, also finalized the requirements until implementation | 1.0 |
+
+### Before 1.0
+<details>
+  <summary>Click to expand the table</summary>
+
+| Name | Date | Reason for Change | Version | 
+|------|------|-------------------|---------|
 | add 2.1 2.2 2.3 | 19/03/25 | Added non functional requirements: Performance, Reliability, Compatibility | 0.9 |
 | update goals-rewards req | 06/03/25 | Added extra goals and rewards requirements that is needed | 0.8.1 |
 | add notifications req | 05/02/25 | Added notifications requirements | 0.8 |
@@ -58,6 +66,8 @@
 | add forum req | 25/02/25 | Added forum requirements | 0.2 |
 | add login-registration req | 25/02/25 | Added login and registration requirements | 0.1 |
 | initial commit | 22/02/25 | Opened the blank page | 0.0.1 |
+
+</details>
 
 
 # Introduction
