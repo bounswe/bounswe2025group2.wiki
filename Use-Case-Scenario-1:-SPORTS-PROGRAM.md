@@ -26,4 +26,21 @@ Jennifer is a 20-year-old student.
 - Enrollment must be seamless, providing confirmation upon completion.  
 - If no exact match is found, alternative suggestions should be provided.
 
+## **Requirements for Sports Program Search & Enrollment**  
+
+### **1. Functional Requirements**  
+
+- Users can search for sports programs by location, sport type, age group, budget, and availability.  
+- The system displays program details: name, location, schedule, cost, and reviews.  
+- If no exact match is found, alternative suggestions are provided.  
+- Users can enroll in programs and receive confirmation with program details.  
+- Notifications include enrollment confirmation, reminders, and schedule updates.  
+
+### **2. Non-Functional Requirements**  
+
+- Search results load within 2 seconds; enrollment confirmation within 5 seconds.  
+- The process should be user-friendly and work on both web and mobile.  
+- System uptime is 99.9%, with daily data backups.  
+- User data is private and securely stored.  
+
 
