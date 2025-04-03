@@ -41,3 +41,24 @@ Lois is a 21-year-old university student passionate about running. She actively 
 ## 🔒 Privacy and Data Security  
 - Lois's running data is stored securely and only visible to authorized users. 🔐  
 - The leaderboard displays rankings but protects sensitive user information. 🛡️  
+
+
+## **Requirements for Running Challenge & Leaderboard**  
+
+### **1. Functional Requirements**  
+- Users can log their running distance by entering the mileage and duration.  
+- The system updates the weekly leaderboard based on total distance logged.  
+- Users can edit or delete incorrect run entries within a limited timeframe.  
+- The leaderboard resets every Monday at 00:00 UTC.  
+- The system awards the **"Week’s Best Runner"** badge to the user with the highest weekly mileage.  
+- If multiple users tie for the top distance, the badge is awarded to the earliest submission.  
+- Users receive in-app notifications for ranking updates, badge awards, and challenge encouragement.  
+- The badge is displayed on the winner’s profile, with a count of total wins.  
+
+### **2. Non-Functional Requirements**  
+- The leaderboard updates within 5 seconds of a new run entry.  
+- The system must be accessible on both web and mobile platforms.  
+- System uptime is 99.9%, with weekly data backups.  
+- Running data is stored securely, with user privacy protections in place.  
+
+Would you like any additional refinements? 🚀
