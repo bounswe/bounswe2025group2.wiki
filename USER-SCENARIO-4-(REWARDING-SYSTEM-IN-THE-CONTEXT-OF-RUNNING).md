@@ -60,5 +60,3 @@ Lois is a 21-year-old university student passionate about running. She actively 
 - The system must be accessible on both web and mobile platforms.  
 - System uptime is 99.9%, with weekly data backups.  
 - Running data is stored securely, with user privacy protections in place.  
-
-Would you like any additional refinements? 🚀
