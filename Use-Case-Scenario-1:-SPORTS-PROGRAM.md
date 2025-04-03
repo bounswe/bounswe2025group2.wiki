@@ -43,4 +43,7 @@ Jennifer is a 20-year-old student.
 - System uptime is 99.9%, with daily data backups.  
 - User data is private and securely stored.  
 
+## Mock Up
+[Click](https://github.com/bounswe/bounswe2025group2/wiki/MockUp1)
+
 
