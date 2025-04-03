@@ -2,7 +2,7 @@ Welcome to our project's Wiki Page! We are Group 2 from 2025 and we are working 
 an application which connects fitness enthusiasts on a platform in which they can join 
 different activities and share their experiences with each other.
 
-![Group image](https://private-user-images.githubusercontent.com/191788882/427652518-eed39cc1-b1a3-4b3d-a978-202f23d9ae0d.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDM0MTgxNzMsIm5iZiI6MTc0MzQxNzg3MywicGF0aCI6Ii8xOTE3ODg4ODIvNDI3NjUyNTE4LWVlZDM5Y2MxLWIxYTMtNGIzZC1hOTc4LTIwMmYyM2Q5YWUwZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUwMzMxJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MDMzMVQxMDQ0MzNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT01MWFiOGJhNTVlMDUzMThmNTdhYTAxNjEzNjUxZTYwMTczZGE4ZmEyOGZjOGRhMmE0Y2ZmNWY4YTQwYWFlYjMwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.OvTAZ6Bu7jh9AmxkY_P8dcQqBfYifusiZGdcypP7GPQ)
+<img src="https://github.com/user-attachments/assets/223c99f1-b747-4c8a-b3d9-fba5f7fb4b4a" alt="drawing" width="800"/>
 
 ## Project Overview
 
