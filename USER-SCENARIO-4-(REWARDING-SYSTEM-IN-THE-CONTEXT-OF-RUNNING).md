@@ -1,5 +1,5 @@
 ## ℹ️ Introduction  
-Encouraging kids and young athletes to stay active is a key goal of the platform. This feature allows users to log their running miles, compete for the top spot, and earn a **"Week's Best Runner"** badge if they achieve the highest distance in a given week. By recognizing top performers, the platform motivates participants to set and reach their fitness goals.  
+Encouraging kids and young athletes to stay active is a key goal of the platform. This feature allows users to log their running miles, compete for the top spot, and earn a **"Running Champion on Quahog"** badge if they achieve the highest distance in a given week. By recognizing top performers, the platform motivates participants to set and reach their fitness goals.  
 
 ## 👤 Runner Persona: Lois  
 <img src="https://github.com/user-attachments/assets/f6ce01ec-427e-4e92-b5aa-7f4f370c301a" width="300"/>
@@ -50,7 +50,7 @@ Lois is a 21-year-old university student passionate about running. She actively 
 - The system updates the weekly leaderboard based on total distance logged.  
 - Users can edit or delete incorrect run entries within a limited timeframe.  
 - The leaderboard resets every Monday at 00:00 UTC.  
-- The system awards the **"Week’s Best Runner"** badge to the user with the highest weekly mileage.  
+- The system awards the **"Running Champion on Quahog"** badge to the user with the highest weekly mileage.  
 - If multiple users tie for the top distance, the badge is awarded to the earliest submission.  
 - Users receive in-app notifications for ranking updates, badge awards, and challenge encouragement.  
 - The badge is displayed on the winner’s profile, with a count of total wins.  
