@@ -150,5 +150,33 @@ You can also check [my first web project](https://world-clock-sigma.vercel.app) 
 
 </details>  
 
+<details>  
+  <summary>Week 7 (27/03/25 - 03/04/25)</summary>  
+
+
+#### Attended meetings
+
+- [Meeting 10](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10:-27%E2%80%9003%E2%80%902025)
+
+</details>  
+
+<details>  
+  <summary>Week 8 (03/04/25 - 10/04/25)</summary>  
+
+
+**Spring Break** --- No job done
+
+</details>  
+
+<details>  
+  <summary>Week 9 (10/04/25 - 17/04/25)</summary>  
+
+
+#### Attended meetings
+
+- [Meeting 11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11%E2%80%9004%E2%80%902025)
+
+</details>  
+
 
 > *“Here’s the thing kid, we don’t get to choose how we start in this life. Real greatness is what you do with the hand your dealt”*
