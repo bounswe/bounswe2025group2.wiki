@@ -154,6 +154,10 @@ You can also check [my first web project](https://world-clock-sigma.vercel.app) 
   <summary>Week 7 (27/03/25 - 03/04/25)</summary>  
 
 
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+| Research Django | I researched Django for back-end development. | 2 hours | Task | [#99](https://github.com/bounswe/bounswe2025group2/issues/99) |
+
 #### Attended meetings
 
 - [Meeting 10](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10:-27%E2%80%9003%E2%80%902025)
@@ -164,7 +168,7 @@ You can also check [my first web project](https://world-clock-sigma.vercel.app) 
   <summary>Week 8 (03/04/25 - 10/04/25)</summary>  
 
 
-**Spring Break** --- No job done
+**Ramadan Break** --- No job done
 
 </details>  
 
