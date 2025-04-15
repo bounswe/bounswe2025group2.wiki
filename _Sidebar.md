@@ -35,7 +35,7 @@
 
   - [Framework Research]()
   - **Team Meetings**
-    - [Back-end Team Meeting 1: yyyy-mm-dd]()
+    - [Back-end Team Meeting 1: 2025-04-15](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-1)
 
 </details>
 
