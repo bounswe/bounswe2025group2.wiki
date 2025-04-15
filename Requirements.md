@@ -3,9 +3,9 @@
 
 **Software Requirements Specification for**
  
- - **Project Name:** _PROJECT NAME TO BE DETERMINED_
- - **Version:** 1.3.2
- - **Date:** 01/04/25
+ - **Project Name:** _GenFit_
+ - **Version:** 1.3.3
+ - **Date:** 15/04/25
 
 **Prepared by:** [bounswe2025group2](https://github.com/bounswe/bounswe2025group2)
  - [Ahmet Burak Çiçek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
@@ -36,6 +36,7 @@
 
 | Name | Date | Reason for Change | Version | 
 |------|------|-------------------|---------|
+| add project name | 15/04/25 | added project name | 1.3.3 |
 | links fix | 01/04/25 | fixed the links of revision history and requirements on the table of contents | 1.3.2 |
 | revision history rework | 01/04/25 | seperated the table before and after 1.0 and put pre-1.0 in a dropdown to simplify the page | 1.3.1 |
 | versions rework | 26/03/25 | reworked versioning and added to conventions | 1.3 |
