@@ -34,5 +34,5 @@
 ## Action Items
 - **Implementing different user types with Django models. (Berkay Buğra Gök)
 - [#110](https://github.com/bounswe/bounswe2025group2/issues/110) **Implementing notification system app, model, view. (Yusuf Akdoğan, Alperen Akyol)
-- **Creating the ER diagram from Class diagram. (Doran Pamukçu)
+- [#111](https://github.com/bounswe/bounswe2025group2/issues/111)**Creating the ER diagram from Class diagram. (Doran Pamukçu)
 - **We will ask if we will use Google API in the lecture.
