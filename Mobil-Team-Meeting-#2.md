@@ -8,7 +8,6 @@
 - Notification page
 - Login-registration page
 
---> [Link to discussed agenda](-PROVIDE THE LINK HERE-)
 
 ## Attendees
 - [X] Muhammet Talha Başibüyük  
