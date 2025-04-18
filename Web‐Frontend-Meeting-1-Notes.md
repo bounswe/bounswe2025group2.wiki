@@ -25,7 +25,7 @@
 ---
 
 ## Action Items
-- **Güney Yüksel:** Change the color palette and theme, and add dark‑mode support.  
+- [#117](https://github.com/bounswe/bounswe2025group2/issues/117) **Güney Yüksel:** Change the color palette and theme, and add dark‑mode support.  
 - **Ahmet Burak Çiçek:** Add the **“Remember me”** option on the login page.  
 - **Ahmet Salih Türkel:** Create the notification page and underlying notification system.  
 - **Ali Ayhan Günder:** Fix minor application errors; assist Ahmet Salih Türkel with the notification system if needed.
