@@ -42,7 +42,7 @@ You can find our profiles and weekly efforts from our individual pages:
 
 We hold our casual meetings every Thursday night. You can check our recent progress and goals from our last meetings. Here are the meeting notes:
 
-  - [Meeting (WEB) 1: 2025-04-17](https://github.com/bounswe/bounswe2025group2/wiki/Web%E2%80%90Frontend-Meeting-1-Notes)
+  - [Meeting(WEB) 1:](https://github.com/bounswe/bounswe2025group2/wiki/Web%E2%80%90Frontend-Meeting-1-Notes)
   - [Meeting 11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11%E2%80%9004%E2%80%902025)
   - [Meeting 10](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10:-27%E2%80%9003%E2%80%902025)
   - [Meeting 9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9:-20%E2%80%9003%E2%80%902025)
