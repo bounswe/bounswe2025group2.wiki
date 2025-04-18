@@ -17,7 +17,7 @@
 
   - [Framework Research]()
   - **Team Meetings**
-    - [Web Team Meeting 1: yyyy-mm-dd]()
+    - [Meeting 1: 2025-04-17](https://github.com/bounswe/bounswe2025group2/wiki/Web%E2%80%90Frontend-Meeting-1-Notes)
 
 </details>
 
@@ -71,7 +71,7 @@
   - [Meeting 11: 2025-04-11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11%E2%80%9004%E2%80%902025)
   - **Customer meetings**
     - [Customer Meeting 1: 2025-03-03](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Meeting-1)
-
+ 
 </details>
 
 <details>
