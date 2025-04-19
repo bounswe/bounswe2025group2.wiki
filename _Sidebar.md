@@ -66,6 +66,7 @@
   - [Meeting 9: 2025-03-20](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9:-20%E2%80%9003%E2%80%902025)
   - [Meeting 10: 2025-03-27](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10:-27%E2%80%9003%E2%80%902025)
   - [Meeting 11: 2025-04-11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11%E2%80%9004%E2%80%902025)
+  - [Meeting 12: 2025-04-19](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19‐04‐2025)
   - **Customer meetings**
     - [Customer Meeting 1: 2025-03-03](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Meeting-1)
  
