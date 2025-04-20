@@ -146,6 +146,6 @@ I love movies and games. I also enjoy writing short stories, especially for game
 
 | Task  | Description | Duration  | Type of Work  | Issues |
 |-------|------------|-----------|--------------|--------|
-| Review Tasks | Our issues needs a reviewer to mark it as complete. | 15 min | Reviewer | [#109](https://github.com/bounswe/bounswe2025group2/issues/109) |
+| Review Tasks | Our issues needs a reviewer to mark it as complete. | 30 min | Reviewer | [#109](https://github.com/bounswe/bounswe2025group2/issues/109), [#119](https://github.com/bounswe/bounswe2025group2/issues/119) |
 
 </details>
