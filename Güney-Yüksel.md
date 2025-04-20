@@ -139,5 +139,13 @@ I love movies and games. I also enjoy writing short stories, especially for game
 | Update the Theme and Name on Mobile | We need to update our current implementation with the decided name and color theme. | 2 hours | Implementation | [#116](https://github.com/bounswe/bounswe2025group2/issues/116), [PR #121](https://github.com/bounswe/bounswe2025group2/pull/121) |
 | Review Tasks | Our issues needs a reviewer to mark it as complete. | 15 min | Reviewer | [#114](https://github.com/bounswe/bounswe2025group2/issues/114) |
 
+</details>
+
+<details>  
+  <summary>Week 11</summary>  
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+| Review Tasks | Our issues needs a reviewer to mark it as complete. | 15 min | Reviewer | [#109](https://github.com/bounswe/bounswe2025group2/issues/109) |
 
 </details>
