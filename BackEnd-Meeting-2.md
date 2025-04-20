@@ -52,4 +52,4 @@
 ## Action Items
 - **Implementing back-end for goal mechanism entirely. (Berkay Buğra Gök, Doran Pamukçu)
 - **Implementing back-end for profile. (Alperen Akyol)
-- **Implementing back-end for settings.
+- **Implementing back-end for settings. (Yusuf Akdoğan)
