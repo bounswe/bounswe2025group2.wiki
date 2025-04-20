@@ -111,6 +111,8 @@ You can also check [my first web project](https://world-clock-sigma.vercel.app) 
 |-------|------------|-----------|--------------|--------|
 | Adding Acceptance Criteria Header to the Issue Template | I added an acceptance criteria header to the issue template since we have decided (in the meeting) having it will make our issues more defined. | 10 minutes | Task | [#52](https://github.com/bounswe/bounswe2025group2/issues/52) |
 | Preparing Use Case Diagram about Goals | I will prepared a use case diagram about a user interacting with goal mechanism. | 4 hours | Feature | [#55](https://github.com/bounswe/bounswe2025group2/issues/55) |
+| **Pull Request Created:** _Add user-goal-use-case-diagram.png_ | After creating the use case diagrams that are in png's, i have created a pull request to add these png's to the main branch. | 30 minutes | Pull Request | [#57](https://github.com/bounswe/bounswe2025group2/pull/57) |
+| **Pull Request Reviewed:** _Added sequence diagrams about Goals_ | I reviewed and gave feedback about this PR regarding adding some png's that will be used on sequence diagrams. | 30 minutes | PR Review | [#58](https://github.com/bounswe/bounswe2025group2/pull/58) |
 | **Issue Review:** _Preparing a Sequence Diagram for the Goal Mechanism_ | Reviewed Berkay's sequence diagram featuring the goal mechanism, gave feedback | 2 hours | Review | [#54](https://github.com/bounswe/bounswe2025group2/issues/54) |
 
 #### Attended meetings
@@ -172,13 +174,36 @@ You can also check [my first web project](https://world-clock-sigma.vercel.app) 
 
 </details>  
 
-<details>  
-  <summary>Week 9 (10/04/25 - 17/04/25)</summary>  
+We have decided to conduct our weekly meetings on saturdays from now on, so the weeks will start and end on saturdays as well for my weekly effort table.
 
+<details>  
+  <summary>Week 9 (10/04/25 - 19/04/25)</summary>  
+
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+| Research Django | I continued my initial research on Django for back-end development. | 4 hours | Task | [#99](https://github.com/bounswe/bounswe2025group2/issues/99) |
+| Set Up Notifications API | I set up the api regarding the notifications in the light of notifications [requirements.](https://github.com/bounswe/bounswe2025group2/wiki/Requirements#12-system-requirements) | 6 hours | Feature | [#110](https://github.com/bounswe/bounswe2025group2/issues/110) |
+| **Pull Request Created:** _Back-end Notification system_ | After implementing the API for the notification system, i have created a pull request to merge it's branch to its parent branch. | 1 hour | Pull Request | [#112](https://github.com/bounswe/bounswe2025group2/pull/112) |
+| **Issue Review:** _Add the Meeting 11 Notes_ | Reviewed Berkay's notes about the meeting, gave feedback | 20 minutes | Review | [#98](https://github.com/bounswe/bounswe2025group2/issues/98) |
 
 #### Attended meetings
 
+
 - [Meeting 11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11%E2%80%9004%E2%80%902025)
+- [Back-end Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-1)
+
+</details>  
+
+<details>  
+  <summary>Week 10 (19/03/25 - 26/04/25)</summary>  
+
+WIP
+
+#### Attended meetings
+
+- [Meeting 12](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19%E2%80%9004%E2%80%902025)
+- [Back-end Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-2)
 
 </details>  
 
