@@ -114,6 +114,30 @@ I love movies and games. I also enjoy writing short stories, especially for game
 
 | Task  | Description | Duration  | Type of Work  | Issues |
 |-------|------------|-----------|--------------|--------|
-| Review Tasks | Our issues needs a reviewer to mark it as complete. | 30 min | Reviewer | [#77](https://github.com/bounswe/bounswe2025group2/issues/77), [#80](https://github.com/bounswe/bounswe2025group2/issues/80) |
+| Meeting | We hold weekly meetings. | 30 minutes | Moderator | [Mobile Meeting #1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-notes-2025‐03‐31) |
+| Test New Color Themes | We briefly discussed what should be the color theme in our last meeting. I'll test some different options until our next meeting. I'll be using the Home page mockup as base. | 3 hours | Design | [#95](https://github.com/bounswe/bounswe2025group2/issues/95) |
+
+</details>
+
+<details>  
+  <summary>Week 9</summary>  
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+| Meeting | We hold weekly meetings. | 90 minutes | Moderator | [Mobile Meeting #2](https://github.com/bounswe/bounswe2025group2/wiki/Mobil-Team-Meeting-%232), [Meeting #11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11‐04‐2025) |
+
+</details>
+
+<details>  
+  <summary>Week 10</summary>  
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+| Meeting | We hold weekly meetings. | 90 minutes | Moderator | [Web Meeting #1](https://github.com/bounswe/bounswe2025group2/wiki/Web‐Frontend-Meeting-1-Notes), [Meeting #12](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19‐04‐2025) |
+| GitHub Projects | We decided on creating a Project via GitHub's tools to track our progress. | 30 minutes | Documentation | [#123](https://github.com/bounswe/bounswe2025group2/issues/123) |
+| Update the Theme and Name on Web | We need to update our current implementation with the decided name and color theme. | 2 hours | Implementation | [#117](https://github.com/bounswe/bounswe2025group2/issues/117), [PR #113](https://github.com/bounswe/bounswe2025group2/pull/113) |
+| Update the Theme and Name on Mobile | We need to update our current implementation with the decided name and color theme. | 2 hours | Implementation | [#116](https://github.com/bounswe/bounswe2025group2/issues/116), [PR #121](https://github.com/bounswe/bounswe2025group2/pull/121) |
+| Review Tasks | Our issues needs a reviewer to mark it as complete. | 15 min | Reviewer | [#114](https://github.com/bounswe/bounswe2025group2/issues/114) |
+
 
 </details>
