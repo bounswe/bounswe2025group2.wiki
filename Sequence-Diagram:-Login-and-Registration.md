@@ -6,29 +6,39 @@ You can visit the corresponding use-case diagram via [this link](https://github.
 ```mermaid
 sequenceDiagram
     participant User
-    participant UI as Web App
-    participant Auth as Auth Service
-    participant DB as Database
-    participant Email as Email Service
+    participant UI as Web App (RegisterView)
+    participant Auth as RegistrationService
+    participant Email as Django Email Backend
+    participant Token as Token Utility
+    participant DB as Django ORM
 
-    User ->> UI: Enter registration details
-    UI ->> Auth: Send registration request
-    Auth ->> Email: Send email verification code
-    Email ->> User: Receive verification code
+    User ->> UI: Submit registration form (email, username, password)
+    UI ->> Auth: register(request)
+    Auth ->> Token: generate_token(user)
+    Token -->> Auth: return token
+    Auth ->> Email: send_mail(email, verification_link_with_token)
+    Email ->> User: Email with verification link
 
+    User ->> UI: Click verification link (uidb64, token)
+    UI ->> Auth: verify_email(uidb64, token)
+    Auth ->> Token: decode_uid(uidb64)
+    Token -->> Auth: return uid
+    Auth ->> DB: get_user_by_id(uid)
 
-    User ->> UI: Enter verification code
-    UI ->> Auth: Verify code
-
-    alt Code is Correct
-        Auth ->> DB: Store user details
-        DB ->> Auth: Confirm storage
-        Auth ->> UI: Show "Email verified. Registration successful."
-        UI ->> User: Display success message
-    else Code is Incorrect
-        Auth ->> UI: Show "Invalid verification code."
-        UI ->> User: Display "Incorrect code. Please try again."
+    alt User exists and token is valid
+        Auth ->> Token: check_token(user, token)
+        Token -->> Auth: token valid
+        Auth ->> DB: user.is_active = True
+        DB -->> Auth: User saved
+        Auth ->> UI: Return success response
+        UI ->> User: Display "Email verified. Registration successful."
+    else Invalid token or user not found
+        Auth ->> UI: Return error response
+        UI ->> User: Display "Invalid or expired verification link"
     end
+
+
+
 ```
 
 
@@ -37,26 +47,30 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     participant User
-    participant UI as Web App
-    participant Auth as Auth Service
-    participant DB as Database
+    participant UI as Web App (LoginView)
+    participant Auth as LoginService
+    participant DB as Django ORM
 
-    User ->> UI: Enter username & password
-    UI ->> Auth: Authenticate user
-    Auth ->> DB: Verify credentials
+    User ->> UI: Submit login form (username, password)
+    UI ->> Auth: user_login(request)
+    Auth ->> DB: get_user_by_username(username)
+    DB -->> Auth: user found
 
-    alt Correct Password
-        DB ->> Auth: Return success
-        Auth ->> UI: Send login success
-        UI ->> User: Display dashboard
-    else Wrong Password
-        DB ->> Auth: Return failure
-        Auth ->> UI: Send error message
-        UI ->> User: Display "Incorrect password" message
-    else User Not Found
-        DB ->> Auth: Return failure
-        Auth ->> UI: Send error message
-        UI ->> User: Display "User does not exist" message
+    alt User exists and password is correct
+        Auth ->> DB: Check user.is_active
+        DB -->> Auth: user.is_active (True/False)
+        
+        alt User is active
+            Auth ->> UI: Return success response (login successful)
+            UI ->> User: Display "Login successful."
+        else User not active
+            Auth ->> UI: Return error response (verify email)
+            UI ->> User: Display "Please verify your email first."
+        end
+
+    else Invalid credentials
+        Auth ->> UI: Return error response (invalid credentials)
+        UI ->> User: Display "Invalid credentials."
     end
 ```
 
@@ -66,37 +80,34 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     participant User
-    participant UI as Web App
-    participant Auth as Auth Service
-    participant DB as Database
-    participant Email as Email Service
+    participant UI as Web App (PasswordResetView)
+    participant Auth as PasswordResetService
+    participant Email as Django Email Backend
+    participant Token as Token Utility
 
-    User ->> UI: Click "Forgot Password"
-    UI ->> Auth: Request password reset
-    Auth ->> DB: Check if user exists
+    User ->> UI: Submit password reset form (email)
+    UI ->> Auth: request_password_reset(email)
+    Auth ->> Token: generate_password_reset_token(user)
+    Token -->> Auth: return token
+    Auth ->> Email: send_mail(email, password_reset_link_with_token)
+    Email ->> User: Email with password reset link
 
-    alt User Exists
-        DB ->> Auth: Return user data
-        Auth ->> Email: Send verification code
-        Email ->> User: Receive verification code
-        User ->> UI: Enter verification code
-        UI ->> Auth: Verify code
+    User ->> UI: Click password reset link (uidb64, token)
+    UI ->> Auth: reset_password(uidb64, token, new_password)
+    Auth ->> Token: decode_uid(uidb64)
+    Token -->> Auth: return uid
+    Auth ->> DB: get_user_by_id(uid)
 
-        alt Code is Correct
-            Auth ->> UI: "Verification successful. Enter new password."
-            UI ->> User: Open password reset page
-            User ->> UI: Enter new password
-            UI ->> Auth: Send new password
-            Auth ->> DB: Update password
-            DB ->> Auth: Confirm update
-            Auth ->> UI: Show "Password successfully reset"
-            UI ->> User: Display "Password reset successful. You can now log in."
-        else Code is Incorrect
-            Auth ->> UI: Show "Invalid verification code. Password reset failed."
-            UI ->> User: Display "Incorrect verification code. Please restart the process."
-        end
-    else User Not Found
-        Auth ->> UI: Show "User not found. Please check your username."
-        UI ->> User: Display "Incorrect username. Please try again."
+    alt User exists and token is valid
+        Auth ->> Token: check_token(user, token)
+        Token -->> Auth: token valid
+        Auth ->> DB: update_password(user, new_password)
+        DB -->> Auth: Password updated
+        Auth ->> UI: Return success response
+        UI ->> User: Display "Password reset successful."
+    else Invalid token or user not found
+        Auth ->> UI: Return error response
+        UI ->> User: Display "Invalid or expired password reset link"
     end
+
 ```
