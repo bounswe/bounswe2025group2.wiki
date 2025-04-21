@@ -80,7 +80,7 @@
 |Meeting7|Attended the meeting and took the notes for it|1 hour|Task| [Meeting 7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7)
 
 #### Attended meetings
-- [Meeting 7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7) as the note taker.
+- [Meeting 7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7) as the note taker
 
 </details>
 
@@ -90,7 +90,7 @@
 
 | Task | Description | Duration | Type of Work | Issues/Links |
 |------|-------------|----------|--------------|--------------|
-|  |  |  |  |  |
+|Meeting8|Attended the meeting|1 hour|Task|[Meeting 8](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-8)
 
 #### Attended meetings
 - [Meeting 8](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-8)
@@ -103,7 +103,7 @@
 
 | Task | Description | Duration | Type of Work | Issues/Links |
 |------|-------------|----------|--------------|--------------|
-|  |  |  |  |  |
+|Meeting 9|Attended the meeting|1 hour|Task|[Meeting 9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9)
 
 #### Attended meetings
 - [Meeting 9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9:-20%E2%80%9003%E2%80%902025)
@@ -116,7 +116,7 @@
 
 | Task | Description | Duration | Type of Work | Issues/Links |
 |------|-------------|----------|--------------|--------------|
-|  |  |  |  |  |
+|Issue reviewing|Reviewed my teammates issues|20 mins|Task| [#70](https://github.com/bounswe/bounswe2025group2/issues/70) [#72](https://github.com/bounswe/bounswe2025group2/issues/72)
 
 
 </details>
@@ -135,10 +135,29 @@
 
 | Task | Description | Duration | Type of Work | Issues/Links |
 |------|-------------|----------|--------------|--------------|
-|  |  |  |  |  |
+|Weekly effort|Created the weekly effort table for myself|2 hours|Task|[#65](https://github.com/bounswe/bounswe2025group2/issues/65)|
+|Meeting 11|Attended the meeting|1 hour|Task|[Meeting 11]((https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11%E2%80%9004%E2%80%902025))
+|Backend Meeting 1|Attended the meeting and took the notes for it|1 hour|Task|[Backend Team Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-1)
+
 
 #### Attended meetings
 - [Meeting 11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11%E2%80%9004%E2%80%902025)
-- [Backend Team Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-1)
+- [Backend Team Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-1) as the note taker
+
+</details>
+
+<!-- =======================  WEEK 10  ======================= -->
+<details>
+  <summary>Week 10 (19/04/25 - 26/04/25)</summary>
+
+| Task | Description | Duration | Type of Work | Issues/Links |
+|------|-------------|----------|--------------|--------------|
+|Meeting 12|Attended the meeting|1 hour|Task|[Meeting 12](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19%E2%80%9004%E2%80%902025)
+|Backend Meeting 2|Attended the back end meeting|1 hour|Task|[Backend Team Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-1)
+
+
+#### Attended meetings
+- [Meeting 12](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19%E2%80%9004%E2%80%902025)
+- [Backend Team Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-2)
 
 </details>
