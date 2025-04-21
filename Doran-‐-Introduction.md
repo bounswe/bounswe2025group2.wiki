@@ -30,7 +30,9 @@
 
 | Task | Description | Duration | Type of Work | Issues/Links |
 |------|-------------|----------|--------------|--------------|
-|  |  |  |  |  |
+|Learning Markdown|Learned Markdown and created a Markdown introduction page.|2 hours|Research| [#5](https://github.com/bounswe/bounswe2025group2/issues/5)
+|Issue reviewing|Reviewed my teammates issues|20 mins|Task| [#17](https://github.com/bounswe/bounswe2025group2/issues/17)
+|Meeting1|Attended our first and last face-to-face meeting|1 hour|Task| [Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1)
 
 #### Attended meetings
 - [Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1)
@@ -43,7 +45,8 @@
 
 | Task | Description | Duration | Type of Work | Issues/Links |
 |------|-------------|----------|--------------|--------------|
-|  |  |  |  |  |
+|Learning Git&GitHub|Learned Git&Github and showcased my favorite repo.|1 hour|Research| [#19](https://github.com/bounswe/bounswe2025group2/issues/19)
+|Meeting 3&4|Attended to the meetings|2 hours|Task|[Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3) [Meeting 4](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4)|
 
 #### Attended meetings
 - [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3)
@@ -57,7 +60,9 @@
 
 | Task | Description | Duration | Type of Work | Issues/Links |
 |------|-------------|----------|--------------|--------------|
-|  |  |  |  |  |
+|Profile & Account Requirements|Created the Profile & Account part of our requirements|2 hours|Task|[#30](https://github.com/bounswe/bounswe2025group2/issues/30)
+|Meeting 6 & Customer meeting|Attended to the meetings|1 hour|Task| [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6) [Customer Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Meeting-1)
+|Issue reviewing|Reviewed my teammates issues|20 mins|Task| [#31](https://github.com/bounswe/bounswe2025group2/issues/31) [#42](https://github.com/bounswe/bounswe2025group2/issues/42)
 
 #### Attended meetings
 - [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)
@@ -71,7 +76,8 @@
 
 | Task | Description | Duration | Type of Work | Issues/Links |
 |------|-------------|----------|--------------|--------------|
-|  |  |  |  |  |
+|Create the class diagrams|We need class diagrams for planning|4 hours|Task|[#56](https://github.com/bounswe/bounswe2025group2/issues/31)|
+|Meeting7|Attended the meeting and took the notes for it|1 hour|Task| [Meeting 7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7)
 
 #### Attended meetings
 - [Meeting 7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7) as the note taker.
