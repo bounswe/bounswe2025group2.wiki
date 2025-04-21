@@ -147,5 +147,6 @@ I love movies and games. I also enjoy writing short stories, especially for game
 | Task  | Description | Duration  | Type of Work  | Issues |
 |-------|------------|-----------|--------------|--------|
 | Review Tasks | Our issues needs a reviewer to mark it as complete. | 30 min | Reviewer | [#109](https://github.com/bounswe/bounswe2025group2/issues/109), [#119](https://github.com/bounswe/bounswe2025group2/issues/119) |
+| Connect endpoints for Login and Registration - Web | Our website needs to be connected with our API. This is for initializing that and applying it for the Login and Registration operations. | 3 hours | Implementation | [#137](https://github.com/bounswe/bounswe2025group2/issues/137), [PR #138](https://github.com/bounswe/bounswe2025group2/pull/138) |
 
 </details>
