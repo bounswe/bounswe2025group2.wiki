@@ -50,6 +50,7 @@
   - [Use Case Diagram: Login & Registration](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-:-Login-&-Registration)
   - [Sequence Diagram: Login & Registration](https://github.com/bounswe/bounswe2025group2/wiki/Sequence-Diagram:-Login-and-Registration)
   - [Class Diagram](https://github.com/bounswe/bounswe2025group2/wiki/Class-Diagram)
+  - [ER Diagram](https://github.com/bounswe/bounswe2025group2/wiki/ER-diagram-based-on-Class-diagram)
 
 </details>
 
