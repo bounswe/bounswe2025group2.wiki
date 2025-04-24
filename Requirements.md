@@ -36,6 +36,7 @@
 
 | Name | Date | Reason for Change | Version | 
 |------|------|-------------------|---------|
+| revisit login requirements  | 24/04/2025 | Instructor feedback | 1.1.2 |
 | add project name | 15/04/25 | added project name | 1.3.3 |
 | links fix | 01/04/25 | fixed the links of revision history and requirements on the table of contents | 1.3.2 |
 | revision history rework | 01/04/25 | seperated the table before and after 1.0 and put pre-1.0 in a dropdown to simplify the page | 1.3.1 |
