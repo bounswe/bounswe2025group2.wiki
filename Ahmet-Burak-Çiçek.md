@@ -57,7 +57,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 ## Weekly Effort
 
 <details>  
-  <summary>Week 1</summary>  
+  <summary>Week 1(13.02-20.02)</summary>  
 
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
@@ -73,7 +73,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 </details>  
 
 <details>  
-  <summary>Week 2</summary>  
+  <summary>Week 2(20.02-27.02)</summary>  
 
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
@@ -86,7 +86,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 </details>  
 
 <details>  
-  <summary>Week 3</summary>  
+  <summary>Week 3(27.02-06.03)</summary>  
 
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
@@ -97,7 +97,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 </details>  
 
 <details>  
-  <summary>Week 4</summary>  
+  <summary>Week 4(06.03-13.03)</summary>  
 
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
@@ -107,13 +107,68 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 </details>  
 
 <details>  
-  <summary>Week 5</summary>  
+  <summary>Week 5(13.03-20.03)</summary>  
 
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
 | Create weekly effort table for my wiki page | 1 hour | Documentation | [#75](https://github.com/bounswe/bounswe2025group2/issues/75) |
 
 </details>  
+
+<details>  
+  <summary>Week 6(20.03-27.03)</summary>  
+
+| Task  | Duration  | Type of Work  | Issues |
+|-------|-----------|--------------|--------|
+| Create weekly effort table for my wiki page | 1 hour | Documentation | [#75](https://github.com/bounswe/bounswe2025group2/issues/75) |
+
+</details>  
+
+<details>  
+  <summary>Week 7(27.03-03.04)</summary>  
+
+| Task  | Duration  | Type of Work  | Issues |
+|-------|-----------|--------------|--------|
+| Create weekly effort table for my wiki page | 1 hour | Documentation | [#75](https://github.com/bounswe/bounswe2025group2/issues/75) |
+
+</details>  
+
+<details>  
+  <summary>Week 8(03.04-10.04)</summary>  
+
+| Task  | Duration  | Type of Work  | Issues |
+|-------|-----------|--------------|--------|
+| Create weekly effort table for my wiki page | 1 hour | Documentation | [#75](https://github.com/bounswe/bounswe2025group2/issues/75) |
+
+</details>  
+
+<details>  
+  <summary>Week 9(10.04-17.04)</summary>  
+
+| Task  | Duration  | Type of Work  | Issues |
+|-------|-----------|--------------|--------|
+| Research Django and React | 6 hours | Research | [#107](https://github.com/bounswe/bounswe2025group2/issues/107) |
+
+</details>  
+
+<details>  
+  <summary>Week 10(17.04-24.04)</summary>  
+
+| Task  | Duration  | Type of Work  | Issues |
+|-------|-----------|--------------|--------|
+| Create a functional remember me button for the web frontend | 2 hours | Implementation | [#120](https://github.com/bounswe/bounswe2025group2/issues/120) |
+| Revis login&singup requirements to fix the problems based on the feedback given by the teaching assistant| 1 hour | Documentation | [#108](https://github.com/bounswe/bounswe2025group2/issues/108) |
+
+</details>  
+
+<details>  
+  <summary>Week 11(17.04-24.04)</summary>  
+
+| Task  | Duration  | Type of Work  | Issues |
+|-------|-----------|--------------|--------|
+| Create weekly effort table for my wiki page | 1 hour | Documentation | [#75](https://github.com/bounswe/bounswe2025group2/issues/75) |
+
+</details> 
 
 
 
