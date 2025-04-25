@@ -155,6 +155,9 @@
 |Meeting 12|Attended the meeting|1 hour|Task|[Meeting 12](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19%E2%80%9004%E2%80%902025)
 |Backend Meeting 2|Attended the back end meeting|1 hour|Task|[Backend Team Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-1)
 |ER Diagram|Created the ER diagram and PostgreSQL initial draft based on class diagram|2 hours|Task|[#111](https://github.com/bounswe/bounswe2025group2/issues/111)
+|Learning Backend&Django|Started a tutorial about Backend&Django, will finish the tutorial in the following weeks|2 hours|Learning|[#143](https://github.com/bounswe/bounswe2025group2/issues/143)
+|Implementing the API for Goals|We implemented the goals part of our backend with [@berkaybgk](https://github.com/bounswe/bounswe2025group2/wiki/Berkay-Buğra-Gök)|4 hours|Feature|[#145](https://github.com/bounswe/bounswe2025group2/issues/145)
+|PR Review: Profile backend implementation|Did my first PR review and merged it successfully, yey!|2 hours|Review|[PR 153](https://github.com/bounswe/bounswe2025group2/pull/153)
 
 
 #### Attended meetings
