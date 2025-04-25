@@ -158,7 +158,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 |-------|-----------|--------------|--------|
 | Create a functional remember me button for the web frontend | 2 hours | Implementation | [#120](https://github.com/bounswe/bounswe2025group2/issues/120) |
 | Revis login&singup requirements to fix the problems based on the feedback given by the teaching assistant| 1 hour | Documentation | [#108](https://github.com/bounswe/bounswe2025group2/issues/108) |
-| Implement a functional profile page for the web frontend| 4 hours | Implementation | [#135] (https://github.com/bounswe/bounswe2025group2/issues/135) | 
+| Implement a functional profile page for the web frontend| 4 hours | Implementation | [#135](https://github.com/bounswe/bounswe2025group2/issues/135) | 
 | Connect the endpoints of notifications page and sidebar| 4 hours | Implementation | [#141](https://github.com/bounswe/bounswe2025group2/issues/141)|
 
 </details>  
