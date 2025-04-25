@@ -17,7 +17,7 @@
 
   - **Team Meetings**
     - [Meeting 1: 2025-04-17](https://github.com/bounswe/bounswe2025group2/wiki/Web%E2%80%90Frontend-Meeting-1-Notes)
-
+    - [Meeting 2: 2025-04_25](https://github.com/bounswe/bounswe2025group2/wiki/Web%E2%80%90Frontend-Meeting-2-Notes)
 </details>
 
 <details open>
