@@ -162,7 +162,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 | Revis login&singup requirements to fix the problems based on the feedback given by the teaching assistant| 1 hour | Documentation | [#108](https://github.com/bounswe/bounswe2025group2/issues/108) |
 | Implement a functional profile page for the web frontend| 4 hours | Implementation | [#135](https://github.com/bounswe/bounswe2025group2/issues/135) | 
 | Connect the endpoints of notifications page and sidebar| 4 hours | Implementation | [#141](https://github.com/bounswe/bounswe2025group2/issues/141)|
-| Attend the weekly meetings | 2 hours | Documentation | [#Meeting12](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19%E2%80%9004%E2%80%902025)
+| Attend the weekly meeting | 1 hour | Documentation | [Meeting 12](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19%E2%80%9004%E2%80%902025)
 
 </details>  
 
