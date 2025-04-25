@@ -198,7 +198,16 @@ We have decided to conduct our weekly meetings on saturdays from now on, so the 
 <details>  
   <summary>Week 10 (19/03/25 - 26/04/25)</summary>  
 
-WIP
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+| Add a pr template | I added a pr template as requested in the [meeting](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19%E2%80%9004%E2%80%902025#action-items) | 45 minutes | Feature | [#151](https://github.com/bounswe/bounswe2025group2/issues/151) |
+| Set Up Profile API | I set up the api regarding the profile in the light of profile [requirements.](https://github.com/bounswe/bounswe2025group2/wiki/Requirements#11-user-requirements) | 7 hours | Task | [#147](https://github.com/bounswe/bounswe2025group2/issues/147) |
+| **Pull Request Created:** _Create PULL_REQUEST_TEMPLATE.md_ | I have created a pull request for the pr template | 15 minutes | Pull Request | [#152](https://github.com/bounswe/bounswe2025group2/pull/152) |
+| **Pull Request Created:** _Backend profile impl_ | After implementing the API for the profile, i have created a pull request to merge it's branch to its parent branch. | 1 hour | Pull Request | [#153](https://github.com/bounswe/bounswe2025group2/pull/153) |
+| **Pull Request Reviewed:** _Goal endpoints added to the API_ | I reviewed and gave feedback about this PR regarding adding the goal mechanism api. | 1 hour | PR Review | [#149](https://github.com/bounswe/bounswe2025group2/pull/149) |
+| **Issue Review:** _Backend meeting 2 notes_ | Reviewed Yusuf's notes about the meeting, gave feedback | 20 minutes | Review | [#131](https://github.com/bounswe/bounswe2025group2/issues/131) |
+| **Issue Review:** _Create ER diagram_ | Reviewed Doran's er diagram and sql code regarding the class diagram, gave feedback | 30 minutes | Review | [#111](https://github.com/bounswe/bounswe2025group2/issues/111) |
+
 
 #### Attended meetings
 
