@@ -137,8 +137,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 <details>  
   <summary>Week 8</summary>  
 
-| Task  | Duration  | Type of Work  | Issues |
-|-------|-----------|--------------|--------|
+Ramadan Break
 
 
 </details>  
