@@ -139,7 +139,6 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
-| Create weekly effort table for my wiki page | 1 hour | Documentation | [#75](https://github.com/bounswe/bounswe2025group2/issues/75) |
 
 
 </details>  
@@ -166,15 +165,5 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 | Attend the weekly meetings | 2 hours | Documentation | [#12](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19%E2%80%9004%E2%80%902025)
 
 </details>  
-
-<details>  
-  <summary>Week 11(24.04-01.05)</summary>  
-
-| Task  | Duration  | Type of Work  | Issues |
-|-------|-----------|--------------|--------|
-| Create weekly effort table for my wiki page | 1 hour | Documentation | [#75](https://github.com/bounswe/bounswe2025group2/issues/75) |
-
-</details> 
-
 
 
