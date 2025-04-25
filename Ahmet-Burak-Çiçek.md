@@ -163,6 +163,8 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 | Implement a functional profile page for the web frontend| 4 hours | Implementation | [#135](https://github.com/bounswe/bounswe2025group2/issues/135) | 
 | Connect the endpoints of notifications page and sidebar| 4 hours | Implementation | [#141](https://github.com/bounswe/bounswe2025group2/issues/141)|
 | Attend the weekly meeting | 1 hour | Documentation | [Meeting 12](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19%E2%80%9004%E2%80%902025)
+| Create a pull request for the notification and sidebar endpoints and merge with the main branch | 1 hour | Pull Request | [#PR146](https://github.com/bounswe/bounswe2025group2/pull/146) |
+| Create a pull request for the remember me button of web frontend login page and merge with the main | 1 hour | Pull Request | [#PR133](https://github.com/bounswe/bounswe2025group2/pull/133) |, [#PR127](https://github.com/bounswe/bounswe2025group2/pull/127) 
 
 </details>  
 
