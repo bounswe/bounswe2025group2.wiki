@@ -57,7 +57,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 ## Weekly Effort
 
 <details>  
-  <summary>Week 1(13.02-20.02)</summary>  
+  <summary>Week 1</summary>  
 
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
@@ -73,7 +73,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 </details>  
 
 <details>  
-  <summary>Week 2(20.02-27.02)</summary>  
+  <summary>Week 2</summary>  
 
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
@@ -86,7 +86,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 </details>  
 
 <details>  
-  <summary>Week 3(27.02-06.03)</summary>  
+  <summary>Week 3</summary>  
 
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
@@ -97,7 +97,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 </details>  
 
 <details>  
-  <summary>Week 4(06.03-13.03)</summary>  
+  <summary>Week 4</summary>  
 
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
@@ -107,7 +107,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 </details>  
 
 <details>  
-  <summary>Week 5(13.03-20.03)</summary>  
+  <summary>Week 5</summary>  
 
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
@@ -116,45 +116,45 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 </details>  
 
 <details>  
-  <summary>Week 6(20.03-27.03)</summary>  
+  <summary>Week 6</summary>  
 
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
-| Attend the weekly meeting | 1 hour | Documentation | [#9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9:-20%E2%80%9003%E2%80%902025) |
+| Attend the weekly meeting | 1 hour | Documentation | [Meeting 9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9:-20%E2%80%9003%E2%80%902025) |
 
 </details>  
 
 <details>  
-  <summary>Week 7(27.03-03.04)</summary>  
+  <summary>Week 7</summary>  
 
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
-| Attend the weekly meeting | 1 hour | Documentation | [#10](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10:-27%E2%80%9003%E2%80%902025) |
-
-
-</details>  
-
-<details>  
-  <summary>Week 8(03.04-10.04)</summary>  
-
-| Task  | Duration  | Type of Work  | Issues |
-|-------|-----------|--------------|--------|
+| Attend the weekly meeting | 1 hour | Documentation | [Meeting 10](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10:-27%E2%80%9003%E2%80%902025) |
 
 
 </details>  
 
 <details>  
-  <summary>Week 9(10.04-17.04)</summary>  
+  <summary>Week 8</summary>  
+
+| Task  | Duration  | Type of Work  | Issues |
+|-------|-----------|--------------|--------|
+
+
+</details>  
+
+<details>  
+  <summary>Week 9</summary>  
 
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
 | Research Django and React | 6 hours | Research | [#107](https://github.com/bounswe/bounswe2025group2/issues/107) |
-| Attend the weekly meetings | 1 hour | Documentation | [#11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11%E2%80%9004%E2%80%902025), [#F1](https://github.com/bounswe/bounswe2025group2/wiki/Web%E2%80%90Frontend-Meeting-1-Notes) |
+| Attend the weekly meetings | 1 hour | Documentation | [Meeting 11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11%E2%80%9004%E2%80%902025), [#F1](https://github.com/bounswe/bounswe2025group2/wiki/Web%E2%80%90Frontend-Meeting-1-Notes) |
 
 </details>  
 
 <details>  
-  <summary>Week 10(17.04-24.04)</summary>  
+  <summary>Week 10</summary>  
 
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
@@ -162,7 +162,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 | Revis login&singup requirements to fix the problems based on the feedback given by the teaching assistant| 1 hour | Documentation | [#108](https://github.com/bounswe/bounswe2025group2/issues/108) |
 | Implement a functional profile page for the web frontend| 4 hours | Implementation | [#135](https://github.com/bounswe/bounswe2025group2/issues/135) | 
 | Connect the endpoints of notifications page and sidebar| 4 hours | Implementation | [#141](https://github.com/bounswe/bounswe2025group2/issues/141)|
-| Attend the weekly meetings | 2 hours | Documentation | [#12](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19%E2%80%9004%E2%80%902025)
+| Attend the weekly meetings | 2 hours | Documentation | [#Meeting12](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19%E2%80%9004%E2%80%902025)
 
 </details>  
 
