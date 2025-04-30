@@ -67,7 +67,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 | Make research on how to use Git&GitHub | 2 hours | Research | [#4](https://github.com/bounswe/bounswe2025group2/issues/4) |
 | Create personal wiki page | 1 hour | Documentation | [#10](https://github.com/bounswe/bounswe2025group2/issues/10) | 
 | Create weekly effort template | 1 hour | Documentation | [#15](https://github.com/bounswe/bounswe2025group2/issues/15) |
-| Attend the weekly meeting | 1 hour | Project Management | [Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1)
+| Attend the weekly meeting | 1 hour | Meeting | [Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1)
 | Add the meeting notes for the first meeting | 15 minutes |Documentation | [#3](https://github.com/bounswe/bounswe2025group2/issues/3) | 
 
 </details>  
@@ -78,7 +78,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
 | Create a wiki page for 'Fun Facts About GitHub'  | 2 hours | Documentation | [#22](https://github.com/bounswe/bounswe2025group2/issues/22) |
-| Attend the weekly meeting | 3 hours | Project Management | [Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2) [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3) [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4) |
+| Attend the weekly meeting | 3 hours | Meeting | [Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2) [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3) [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4) |
 | Review the GitHub introduction page | 15 minutes | Review | [#18](https://github.com/bounswe/bounswe2025group2/issues/18) |
 | Implement a collapsible list feature for the sidebar of Wiki the page | 30 minutes | Documentation  | NA | 
 | Review research part of the Wiki | 15 minutes | Review | [#16](https://github.com/bounswe/bounswe2025group2/issues/16#issuecomment-2671015318) | 
@@ -90,7 +90,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
-| Attend the weekly meeting  | 2 hours | Project Management | [Meeting 5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5) [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)|
+| Attend the weekly meeting  | 2 hours | Meeting| [Meeting 5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5) [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)|
 | Write login& signup requirements | 2 hours | Documentation | [#38](https://github.com/bounswe/bounswe2025group2/issues/38) |
 | Write social interaction requirements | 1 hour | Documentation | [#39](https://github.com/bounswe/bounswe2025group2/issues/39) | 
 
@@ -102,7 +102,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
 | Create use case diagrams for login& registration | 2 hours | Documentation | [#63](https://github.com/bounswe/bounswe2025group2/issues/63) |
-| Attend the weekly meeting | 1 hour | Documentation | [Meeting 7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7) | 
+| Attend the weekly meeting | 1 hour | Meeting | [Meeting 7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7) | 
 
 </details>  
 
@@ -120,7 +120,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
-| Attend the weekly meeting | 1 hour | Documentation | [Meeting 9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9:-20%E2%80%9003%E2%80%902025) |
+| Attend the weekly meeting | 1 hour | Meeting | [Meeting 9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9:-20%E2%80%9003%E2%80%902025) |
 
 </details>  
 
@@ -129,7 +129,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
-| Attend the weekly meeting | 1 hour | Documentation | [Meeting 10](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10:-27%E2%80%9003%E2%80%902025) |
+| Attend the weekly meeting | 1 hour | Meeting | [Meeting 10](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10:-27%E2%80%9003%E2%80%902025) |
 
 
 </details>  
@@ -148,7 +148,7 @@ Ramadan Break
 | Task  | Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
 | Research Django and React | 6 hours | Research | [#107](https://github.com/bounswe/bounswe2025group2/issues/107) |
-| Attend the weekly meetings | 1 hour | Documentation | [Meeting 11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11%E2%80%9004%E2%80%902025), [#F1](https://github.com/bounswe/bounswe2025group2/wiki/Web%E2%80%90Frontend-Meeting-1-Notes) |
+| Attend the weekly meetings | 1 hour | Meeting | [Meeting 11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11%E2%80%9004%E2%80%902025), [#F1](https://github.com/bounswe/bounswe2025group2/wiki/Web%E2%80%90Frontend-Meeting-1-Notes) |
 
 </details>  
 
@@ -161,7 +161,7 @@ Ramadan Break
 | Revis login&singup requirements to fix the problems based on the feedback given by the teaching assistant| 1 hour | Documentation | [#108](https://github.com/bounswe/bounswe2025group2/issues/108) |
 | Implement a functional profile page for the web frontend| 4 hours | Implementation | [#135](https://github.com/bounswe/bounswe2025group2/issues/135) | 
 | Connect the endpoints of notifications page and sidebar| 4 hours | Implementation | [#141](https://github.com/bounswe/bounswe2025group2/issues/141)|
-| Attend the weekly meeting | 1 hour | Documentation | [Meeting 12](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19%E2%80%9004%E2%80%902025)
+| Attend the weekly meeting | 1 hour | Meeting | [Meeting 12](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19%E2%80%9004%E2%80%902025)
 | Create a pull request for the notification and sidebar endpoints and merge with the main branch | 1 hour | Pull Request | [#PR146](https://github.com/bounswe/bounswe2025group2/pull/146) |
 | Create a pull request for the remember me button of web frontend login page and merge with the main | 1 hour | Pull Request | [#PR133](https://github.com/bounswe/bounswe2025group2/pull/133), [#PR127](https://github.com/bounswe/bounswe2025group2/pull/127) |
 
