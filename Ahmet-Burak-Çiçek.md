@@ -175,6 +175,7 @@ Ramadan Break
 | Delete the merged branches | 2 minutes | Documentation | [#161](https://github.com/bounswe/bounswe2025group2/issues/161) |
 |Adding begin and end dates for all my issues on GitHub projects | 20 minutes | Documentation | [#162](https://github.com/bounswe/bounswe2025group2/issues/162) | 
 | Create a pull request for the profile page, resolve the conflicts and merge with main | 30 minutes | Pull request | [PR](https://github.com/bounswe/bounswe2025group2/pull/159) | 
+| Attend the weekly meeting | 1 hour | Meeting | [Meeting 13](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-13) |
 | Issue reviews | 30 minutes | Review | [#151](https://github.com/bounswe/bounswe2025group2/issues/151#issuecomment-2830898671), [#100](https://github.com/bounswe/bounswe2025group2/issues/100#event-17439065597), [#128](https://github.com/bounswe/bounswe2025group2/issues/128#event-17439070632) |
  
 
