@@ -32,4 +32,4 @@ Determining the key points of Forum and Messaging features of our application. T
 
 ## Action Items
 - Research and implementation of our real time chat functionality (Berkay Buğra Gök)
-- Design and implementation of our forum functionality (Doran Pamukçu, Alperen Akyol, Yusuf Akdoğan)
+- [#165](https://github.com/bounswe/bounswe2025group2/issues/165) [#166](https://github.com/bounswe/bounswe2025group2/issues/166) Design and implementation of our forum functionality (Doran Pamukçu, Alperen Akyol, Yusuf Akdoğan)
