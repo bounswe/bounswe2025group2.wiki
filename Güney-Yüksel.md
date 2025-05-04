@@ -157,6 +157,6 @@ I love movies and games. I also enjoy writing short stories, especially for game
 | Task  | Description | Duration  | Type of Work  | Issues |
 |-------|------------|-----------|--------------|--------|
 | Review Tasks | Our issues needs a reviewer to mark it as complete. | 15 min | Reviewer | [#156](https://github.com/bounswe/bounswe2025group2/issues/156)|
-| Web - Cleanup Faulty Endpoints | I'll remove every faulty endpoint that is currently in the app. | 3 hours | Bugfix | [#157](https://github.com/bounswe/bounswe2025group2/issues/157)|
+| Web - Cleanup Faulty Endpoints | I'll remove every faulty endpoint that is currently in the app. | 3 hours | Bugfix | [#157](https://github.com/bounswe/bounswe2025group2/issues/157), [PR #158](https://github.com/bounswe/bounswe2025group2/pull/158)|
 
 </details>
