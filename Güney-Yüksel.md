@@ -150,3 +150,12 @@ I love movies and games. I also enjoy writing short stories, especially for game
 | Connect endpoints for Login and Registration - Web | Our website needs to be connected with our API. This is for initializing that and applying it for the Login and Registration operations. | 3 hours | Implementation | [#137](https://github.com/bounswe/bounswe2025group2/issues/137), [PR #138](https://github.com/bounswe/bounswe2025group2/pull/138) |
 
 </details>
+
+<details>  
+  <summary>Week 12</summary>  
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+| Review Tasks | Our issues needs a reviewer to mark it as complete. | 15 min | Reviewer | [#156](https://github.com/bounswe/bounswe2025group2/issues/156)|
+
+</details>
