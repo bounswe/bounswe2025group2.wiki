@@ -148,14 +148,7 @@ I love movies and games. I also enjoy writing short stories, especially for game
 |-------|------------|-----------|--------------|--------|
 | Review Tasks | Our issues needs a reviewer to mark it as complete. | 30 min | Reviewer | [#109](https://github.com/bounswe/bounswe2025group2/issues/109), [#119](https://github.com/bounswe/bounswe2025group2/issues/119) |
 | Connect endpoints for Login and Registration - Web | Our website needs to be connected with our API. This is for initializing that and applying it for the Login and Registration operations. | 3 hours | Implementation | [#137](https://github.com/bounswe/bounswe2025group2/issues/137), [PR #138](https://github.com/bounswe/bounswe2025group2/pull/138) |
-
-</details>
-
-<details>  
-  <summary>Week 12</summary>  
-
-| Task  | Description | Duration  | Type of Work  | Issues |
-|-------|------------|-----------|--------------|--------|
+| Meeting | We hold weekly meetings. | 60 minutes | Moderator | [Meeting #13](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-13) |
 | Web - Cleanup Faulty Endpoints | I'll remove every faulty endpoint that is currently in the app. | 3 hours | Bugfix | [#157](https://github.com/bounswe/bounswe2025group2/issues/157), [PR #158](https://github.com/bounswe/bounswe2025group2/pull/158)|
 | Web - Settings Design | Implement the Settings screen design to the frontend. | 1 hour | Implementation | [#154](https://github.com/bounswe/bounswe2025group2/issues/154), [PR #155](https://github.com/bounswe/bounswe2025group2/pull/155)|
 
