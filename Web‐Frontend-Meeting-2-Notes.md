@@ -26,7 +26,7 @@
 ---
 
 ## Action Items
-- **Güney Yüksel:** Cleanup faulty endpoints in the web frontend.
+- [#157](https://github.com/bounswe/bounswe2025group2/issues/157) **Güney Yüksel:** Cleanup faulty endpoints in the web frontend.
 - **Ahmet Burak Çiçek:** Check the issues with the **Remember Me** button.  
 - **Ahmet Salih Türkel:** Continue working on the notification page and its underlying system.  
 - **Ali Ayhan Günder:** Fix the issues on the Goal page and remove the button animation.
