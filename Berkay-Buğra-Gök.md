@@ -127,11 +127,131 @@ Consider checking out my [portfolio website](https://www.berkaybgk.site/) and th
 | Contributing to discussion agenda | 30 minutes | [#60](https://github.com/bounswe/bounswe2025group2/discussions/60), [#74](https://github.com/bounswe/bounswe2025group2/discussions/74)|
 | Adding the weekly efforts | 2 hours | [#73](https://github.com/bounswe/bounswe2025group2/issues/73)|
 
-
-
 #### Attended meetings
 
 - [Meeting 8](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-8)
 
 
 </details>  
+
+
+<details>  
+  <summary>Week 6 (20/03/25 - 27/03/25)</summary>  
+<br>
+
+| Task | Duration  | Issues |
+|-------|-----------|-------|
+| - | - | [-]() |
+
+
+#### Attended meetings
+
+- [Meeting 9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9:-20%E2%80%9003%E2%80%902025)
+
+</details>  
+
+
+<details>  
+  <summary>Week 7 (27/03/25 - 03/04/25)</summary>  
+<br>
+
+| Task | Duration  | Issues |
+|-------|-----------|-------|
+| Creating and Updating the Requirements Parser | 3 Hours | [#93](https://github.com/bounswe/bounswe2025group2/issues/93) |
+
+
+
+#### Attended meetings
+
+- [Meeting 10](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10:-27%E2%80%9003%E2%80%902025)
+
+</details>  
+
+
+<details>  
+  <summary>Week 8 (04/04/25 - 11/04/25)</summary>  
+<br>
+
+| Task | Duration  | Issues |
+|-------|-----------|-------|
+| Organizing meeting notes | 30 minutes | [#98](https://github.com/bounswe/bounswe2025group2/issues/98) |
+
+
+#### Attended meetings
+
+- We have decided to conduct our weekly meetings on saturdays from now on, so the weeks will start and end on saturdays as well for my weekly effort table.
+- [Meeting 11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11%E2%80%9004%E2%80%902025)
+
+</details>  
+
+
+
+<details>  
+  <summary>Week 9 (11/04/25 - 19/04/25)</summary>  
+<br>
+
+| Task | Duration  | Issues/PRs |
+|-------|-----------|-------|
+| Reviewing Issues | 30 minutes | [#99](https://github.com/bounswe/bounswe2025group2/issues/99) |
+| Researching Django | 2 hours | [#101](https://github.com/bounswe/bounswe2025group2/issues/101) |
+| Researching APIs | 1 hour | [#102](https://github.com/bounswe/bounswe2025group2/issues/102) |
+| Make the Django setup (PostgreSQL etc.) | 5 hours | [#106](https://github.com/bounswe/bounswe2025group2/pull/106), [#104](https://github.com/bounswe/bounswe2025group2/issues/104) |
+| Implement custom user model and login/registration endpoints | 4 hours | [#109](https://github.com/bounswe/bounswe2025group2/issues/109) |
+| Review Notification Endpoints PR | 1 hour | [#110](https://github.com/bounswe/bounswe2025group2/issues/110) |
+| Merging the PR | 10 minutes| [#112](https://github.com/bounswe/bounswe2025group2/pull/112) |
+| Creating a PR to `main` | 30 minutes | [#115](https://github.com/bounswe/bounswe2025group2/pull/115) |
+| Giving a crash course to other back-enders | 90 minutes | [Back-end Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-1) |
+
+
+#### Attended meetings
+
+- [Meeting 11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11%E2%80%9004%E2%80%902025)
+- [Backend Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-1)
+
+</details>  
+
+
+
+<details>  
+  <summary>Week 10 (19/04/25 - 26/04/25)</summary>  
+<br>
+
+| Task | Duration  | Issues |
+|-------|-----------|-------|
+| Reviewing Issues | 1 hour | [#123](https://github.com/bounswe/bounswe2025group2/issues/123), [#143](https://github.com/bounswe/bounswe2025group2/issues/143), [#157](https://github.com/bounswe/bounswe2025group2/issues/157) |
+| Checked the reason of an integration problem in front-end | 30 minutes | [#134](https://github.com/bounswe/bounswe2025group2/issues/134) |
+| Reviewed and tried to fix broken front-end additions (Express Middleware etc.) | 4 hours | [#138](https://github.com/bounswe/bounswe2025group2/pull/138), [#144](https://github.com/bounswe/bounswe2025group2/pull/144) |
+| Goal functionality back-end implementation and testing | 3 Hours | [#145](https://github.com/bounswe/bounswe2025group2/issues/145) |
+| Resolved the integration problem for notifications on front-end | 4 Hours | [#146](https://github.com/bounswe/bounswe2025group2/pull/146), [#150](https://github.com/bounswe/bounswe2025group2/issues/150) |
+| Merged PRs | 20 minutes | [#158](https://github.com/bounswe/bounswe2025group2/pull/158) | 
+
+
+#### Attended meetings
+
+- [Meeting 12](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19%E2%80%9004%E2%80%902025)
+- [Back-end Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-2)
+
+</details>  
+
+
+
+<details>  
+  <summary>Week 11 (26/04/25 - 03/05/25)</summary>  
+<br>
+
+| Task | Duration  | Issues |
+|------|-----------|-------|
+| Review Issues,PRs | 2 hours | [#165](https://github.com/bounswe/bounswe2025group2/issues/165), [#168](https://github.com/bounswe/bounswe2025group2/pull/168), [#176](https://github.com/bounswe/bounswe2025group2/issues/176), [#178](https://github.com/bounswe/bounswe2025group2/pull/178) |
+| Add meeting notes | 20 minutes | [#163](https://github.com/bounswe/bounswe2025group2/issues/163) |
+| Implement real-time chatting front+back | 10 hours | [#164](https://github.com/bounswe/bounswe2025group2/issues/164), [#175](https://github.com/bounswe/bounswe2025group2/pull/175) |
+| Located a bug in profile page on front-end, worked on it | 3 Hours | [#177](https://github.com/bounswe/bounswe2025group2/issues/177) |
+
+
+
+#### Attended meetings
+- [Back-end Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-3)
+
+</details>  
+
+
+
