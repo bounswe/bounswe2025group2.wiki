@@ -165,3 +165,22 @@
 - [Backend Team Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-2)
 
 </details>
+
+<!-- =======================  WEEK 11  ======================= -->
+<details>
+  <summary>Week 10 (26/04/25 - 03/05/25)</summary>
+
+| Task | Description | Duration | Type of Work | Issues/Links |
+|------|-------------|----------|--------------|--------------|
+|Meeting 13|Attended the meeting|1 hour|Task|[Meeting 13](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-13)
+|Backend Meeting 3|Attended the back end meeting|1 hour|Task|[Backend Team Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-3)
+|Learning Backend&Django|Finished watching the tutorial about Backend&Django|2 hours|Learning|[#143](https://github.com/bounswe/bounswe2025group2/issues/143)
+|||||
+
+
+
+#### Attended meetings
+- [Meeting 13](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-13)
+- [Backend Team Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-3)
+
+</details>
