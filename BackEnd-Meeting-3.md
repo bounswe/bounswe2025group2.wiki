@@ -7,9 +7,9 @@
 Determining the key points of Forum and Messaging features of our application. Then, distributing the work for our next ween tasks.
 
 ## Attendees
-- [x] Yusuf Akdoğan (Note taker)
+- [x] Yusuf Akdoğan 
 - [x] Alperen Akyol  
-- [x] Berkay Buğra Gök 
+- [x] Berkay Buğra Gök (Note taker)
 - [x] Doran Pamukçu 
 
 ## Discussion Points
