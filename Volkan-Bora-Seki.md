@@ -23,3 +23,94 @@
 ### Contact Information
 [www.linkedin.com/in/volkan-bora-seki-9b8ba2251](Linkedin)
 
+# Weekly Effort – Volkan Bora Seki
+
+<details>
+  <summary>Week 1</summary>
+
+| Task  | Description | Duration | Type of Work | Issues |
+|-------|-------------|----------|--------------|--------|
+| Task1 | Created personal wiki page. Practiced Markdown syntax and GitHub wiki navigation. | 1 hour | Task | #11 |
+| Task2 | Prepared a GitHub tools introduction page to assist team members. | 2 hours | Task | #20 |
+</details>
+
+<details>
+  <summary>Week 2</summary>
+
+| Task  | Description | Duration | Type of Work | Issues |
+|-------|-------------|----------|--------------|--------|
+| Task1 | Conducted research on GitHub workflows, issues, project boards, and PRs. | 1.5 hours | Research | — |
+</details>
+
+<details>
+  <summary>Week 3</summary>
+
+| Task  | Description | Duration | Type of Work | Issues |
+|-------|-------------|----------|--------------|--------|
+| Task1 | Researched use case scenarios and documented formats. | 2 hours | Research | #37 |
+</details>
+
+<details>
+  <summary>Week 4</summary>
+
+| Task  | Description | Duration | Type of Work | Issues |
+|-------|-------------|----------|--------------|--------|
+| Task1 | Wrote and reviewed user scenarios 4 and 1, structured interaction flows. | 2 hours | Documentation | #49 |
+| Task2 | Created use case diagrams for the system based on requirements. | 2 hours | Documentation | #62 |
+</details>
+
+<details>
+  <summary>Week 5</summary>
+
+| Task  | Description | Duration | Type of Work | Issues |
+|-------|-------------|----------|--------------|--------|
+| Task1 | Explored basics of React Native components and mobile development flow. | 1.5 hours | Research | — |
+</details>
+
+<details>
+  <summary>Week 6</summary>
+
+| Task  | Description | Duration | Type of Work | Issues |
+|-------|-------------|----------|--------------|--------|
+| Task1 | Added functional requirements for the rewarding system. | 2 hours | Task | #83 |
+| Task2 | Created a mock-up for the finding program UI and user interaction. | 2 hours | Task | #82 |
+| Task3 | Designed mockups for the rewarding system page with basic flow. | 2 hours | Task | #81 |
+| Task4 | Created and formatted personal weekly effort tracking page. | 1 hour | Documentation | #87 |
+</details>
+
+<details>
+  <summary>Week 7</summary>
+
+| Task  | Description | Duration | Type of Work | Issues |
+|-------|-------------|----------|--------------|--------|
+| Task1 | Researched mobile UI/UX best practices for Android interfaces. | 1.5 hours | Research | — |
+</details>
+
+<details>
+  <summary>Week 8</summary>
+
+| Task  | Description | Duration | Type of Work | Issues |
+|-------|-------------|----------|--------------|--------|
+| Task1 | Documented mobile team roles and contributions on the project wiki. | 2 hours | Documentation | #97 |
+</details>
+
+<details>
+  <summary>Week 9</summary>
+
+| Task  | Description | Duration | Type of Work | Issues |
+|-------|-------------|----------|--------------|--------|
+| Task1 | Planned emulator setup strategy for testing. | 1.5 hours | Setup | — |
+</details>
+
+<details>
+  <summary>Week 10</summary>
+
+| Task  | Description | Duration | Type of Work | Issues |
+|-------|-------------|----------|--------------|--------|
+| Task1 | Installed and configured React Native framework. | 2 hours | Setup | #124 |
+| Task2 | Installed and tested Android emulator. | 1 hour | Setup | #125 |
+| Task3 | Designed login and registration page for mobile UI. | 2 hours | Implementation | #126 |
+| Task4 | Implemented goals page functionality on mobile. | 2 hours | Implementation | #142 |
+</details>
+
+
