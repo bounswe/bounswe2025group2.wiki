@@ -168,15 +168,16 @@
 
 <!-- =======================  WEEK 11  ======================= -->
 <details>
-  <summary>Week 10 (26/04/25 - 03/05/25)</summary>
+  <summary>Week 11 (26/04/25 - 03/05/25)</summary>
 
 | Task | Description | Duration | Type of Work | Issues/Links |
 |------|-------------|----------|--------------|--------------|
 |Meeting 13|Attended the meeting|1 hour|Task|[Meeting 13](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-13)
 |Backend Meeting 3|Attended the back end meeting|1 hour|Task|[Backend Team Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-3)
 |Learning Backend&Django|Finished watching the tutorial about Backend&Django|2 hours|Learning|[#143](https://github.com/bounswe/bounswe2025group2/issues/143)
-|||||
-
+|Forum and thread model implementation for forum|We divided the forum backend models into 3 parts and I implemented the forum and thread models|5 hours|Feature|[#167](https://github.com/bounswe/bounswe2025group2/issues/167), [PR 171](https://github.com/bounswe/bounswe2025group2/pull/171)
+|Backend Forum implementation|After dividing the forum task, we merged our code and tested all the features|7 hours|Feature|[#165](https://github.com/bounswe/bounswe2025group2/issues/165), [PR 168](https://github.com/bounswe/bounswe2025group2/pull/168)
+|Issue&PR Review|Reviewed the backend related issue and merged the related PR|Task|20 minutes|[#169](https://github.com/bounswe/bounswe2025group2/issues/169), [PR 172](https://github.com/bounswe/bounswe2025group2/pull/172)
 
 
 #### Attended meetings
