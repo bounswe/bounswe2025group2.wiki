@@ -42,18 +42,19 @@ You can find our profiles and weekly efforts from our individual pages:
 
 We hold our casual meetings every Thursday night. You can check our recent progress and goals from our last meetings. Here are the meeting notes:
 
+  - [Meeting 14](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-14:-06%E2%80%9005%E2%80%902025)
   - [Meeting 13](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-13)
   - [Meeting 12](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19‐04‐2025)
   - [Meeting 11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11%E2%80%9004%E2%80%902025)
   - [Meeting 10](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10:-27%E2%80%9003%E2%80%902025)
-  - [Meeting 9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9:-20%E2%80%9003%E2%80%902025)
+
   
 
 
 
 <details>
   <summary>Previous meetings</summary>
-
+  - [Meeting 9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9:-20%E2%80%9003%E2%80%902025)
   - [Meeting 8](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-8)
   - [Meeting 7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7)
   - [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)
