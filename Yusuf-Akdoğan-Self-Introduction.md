@@ -113,7 +113,7 @@
 </details>
 
 <details>  
-  <summary>(In Progress) Week 6 (20/03/25 - 27/03/25)</summary>  
+  <summary> Week 6 (20/03/25 - 27/03/25)</summary>  
 <br>
 
 | Task | Duration  | Issues |
@@ -124,7 +124,104 @@
 
 <!-- #### Attended meetings -->
 
+</details>  
+
+<details>  
+  <summary> Week 7 (27/03/25 - 03/04/25)</summary>  
+<br>
+
+| Task | Duration  | Issues |
+|-------|-----------|-------|
+| Updated user scenarios 5 and 6 | 1 hour | [#77](https://github.com/bounswe/bounswe2025group2/issues/77)|
+| Created mockups for registration and leaderboard  | 4 hours | [#88](https://github.com/bounswe/bounswe2025group2/issues/88) |
+
+
+<!-- #### Attended meetings -->
+
+- [Meeting 10](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10:-27%E2%80%9003%E2%80%902025)
+</details>  
+
+
+<details>  
+  <summary> Week 8 (03/04/25 - 11/04/25)</summary>  
+<br>
+
+| Task | Duration  | Issues |
+|-------|-----------|-------|
+| Backend and Django Research | 6 hours | No issue opened
+
+<!-- #### Attended meetings -->
+- From now on the meetings will be done on saturdays so will weekly reports end
+- [Meeting 11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11%E2%80%9004%E2%80%902025)
+</details>  
+
+<details>  
+  <summary> Week 9 (11/04/25 - 19/04/25)</summary>  
+<br>
+
+| Task | Duration  | Issues |
+|-------|-----------|-------|
+| Updating Sequence Diagram Based On Class Diagram Changes | 1 hour | [#105](https://github.com/bounswe/bounswe2025group2/issues/105)
+| Backend implementation for notifications | 6 hours | [#110](https://github.com/bounswe/bounswe2025group2/issues/110)
+
+<!-- #### Attended meetings -->
+
+- [Meeting 12](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19%E2%80%9004%E2%80%902025)
+- [Backend meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-1)
+
+</details>  
+
+<details>  
+  <summary> Week 10 (19/04/25 - 26/04/25)</summary>  
+<br>
+
+| Task | Duration  | Issues / PRs |
+|-------|-----------|-------|
+| Reviewed meeting notes 12 | 10 minutes | [#130](https://github.com/bounswe/bounswe2025group2/issues/130)
+| Added backend meeting notes 2 | 30 minutes | [#131](https://github.com/bounswe/bounswe2025group2/issues/131)
+| Backend implementation for profile API | 7 hours | [#147](https://github.com/bounswe/bounswe2025group2/issues/147)
+| Pull Request for profile API | 30 minutes | [#153](https://github.com/bounswe/bounswe2025group2/pull/153)
+| Reviewing issues and PRs | 1 hour | [#132](https://github.com/bounswe/bounswe2025group2/issues/132), [#152](https://github.com/bounswe/bounswe2025group2/pull/152) 
+
+<!-- #### Attended meetings -->
+
+- [Meeting 13](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-13)
+- [Backend meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-2)
+
+</details>  
+
+<details>  
+  <summary> Week 11 (26/04/25 - 03/04/25)</summary>  
+<br>
+
+| Task | Duration  | Issues / PRs |
+|-------|-----------|-------|
+| Backend implementation for Comments and Subcomments | 7 hours | [#169](https://github.com/bounswe/bounswe2025group2/issues/169)
+| Pull Request for Comments and Subcomments | 30 minutes | [#172](https://github.com/bounswe/bounswe2025group2/pull/172)
+| Reviewing issues and PRs | 4 hours | [#166](https://github.com/bounswe/bounswe2025group2/issues/166), [#170](https://github.com/bounswe/bounswe2025group2/pull/170), [#145](https://github.com/bounswe/bounswe2025group2/issues/145), [#164](https://github.com/bounswe/bounswe2025group2/issues/164), [#175](https://github.com/bounswe/bounswe2025group2/pull/175
+ 
+
+<!-- #### Attended meetings -->
+
+- The team meeting is done in the next tuesday
+- [Backend meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-3)
 
 </details>  
 
 
+<details>  
+  <summary> Week 12 (03/04/25 - 10/04/25)</summary>  
+<br>
+
+| Task | Duration  | Issues / PRs |
+|-------|-----------|-------|
+| Weekly effort tables update | 1 hour | [#199](https://github.com/bounswe/bounswe2025group2/issues/199)
+
+ 
+
+<!-- #### Attended meetings -->
+
+- [Meeting 14](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-14:-06%E2%80%9005%E2%80%902025)
+- [Backend meeting 4](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-4)
+
+</details>  
