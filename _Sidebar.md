@@ -36,6 +36,7 @@
     - [Back-end Team Meeting 1: 2025-04-15](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-1)
     - [Back-end Team Meeting 2: 2025-04-19](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-2)
     - [Back-end Team Meeting 3: 2025-04-27](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-3)
+    - [Back-end Team Meeting 4: 2025-05-06](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-4)
 
   - **Drafts**
     - [PostgreSQL Initial Draft](https://github.com/bounswe/bounswe2025group2/wiki/PostgreSQL-16-Prototype-based-on-ER-diagram)
