@@ -1,0 +1,29 @@
+# Backend Meeting Notes
+
+**Date:** 2025-05-06
+**Time:** 22:30 - 23:00
+
+## Agenda
+Decideing on the which parts of the app will be implemented and assigning people on those tasks.
+
+## Attendees
+- [x] Yusuf Akdoğan 
+- [x] Alperen Akyol (Note taker)
+- [x] Berkay Buğra Gök 
+- [x] Doran Pamukçu 
+
+## Discussion Points
+
+- We discussed that whether we should implement the last weeks functionality (challanges, search directory) given that the front end might not catch up until the deadline, decided on implementing it with 2 people
+
+- We discussed the deployment procedures since the project should be on the cloud by the 15th of May, decided on 2 people should look onto it.
+
+- Finally we discussed about unit test creation, decided on that ever member of back end should implement one examplary unit test that can be used as a guidence by front end while they are implementing their own unit tests.
+
+
+
+
+## Action Items
+- Deployment to the server (Berkay Buğra Gök, Alperen Akyol)
+- Challanges and interactive search directiory feature (Doran Pamukçu, Yusuf Akdoğan)
+- Unit tests (Everyone) 
