@@ -191,7 +191,7 @@
 </details>  
 
 <details>  
-  <summary> Week 11 (26/04/25 - 03/04/25)</summary>  
+  <summary> Week 11 (26/04/25 - 03/05/25)</summary>  
 <br>
 
 | Task | Duration  | Issues / PRs |
@@ -210,12 +210,13 @@
 
 
 <details>  
-  <summary> Week 12 (03/04/25 - 10/04/25)</summary>  
+  <summary> Week 12 (03/05/25 - 10/05/25)</summary>  
 <br>
 
 | Task | Duration  | Issues / PRs |
 |-------|-----------|-------|
 | Weekly effort tables update | 1 hour | [#199](https://github.com/bounswe/bounswe2025group2/issues/199)
+| Settings backend implementation | 5 hours | [#148](https://github.com/bounswe/bounswe2025group2/issues/148)
 
  
 
