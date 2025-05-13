@@ -120,7 +120,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 
 | Task  | Description |Duration  | Type of Work  | Issues |
 |-------|-------------|-----------|--------------|--------|
-| Attend the weekly meeting | 1 hour | Meeting | [Meeting 9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9:-20%E2%80%9003%E2%80%902025) |
+| Attend the weekly meeting | Attend the regular weekly meeting | 1 hour | Meeting | [Meeting 9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9:-20%E2%80%9003%E2%80%902025) |
 
 </details>  
 
