@@ -240,7 +240,7 @@
 | Implement Challenges in backend | 6 hours | [#198](https://github.com/bounswe/bounswe2025group2/issues/198)
 | Adding Notifications for comments and subcomments | 2 hours | [#229-249](https://github.com/bounswe/bounswe2025group2/issues/229?issue=bounswe%7Cbounswe2025group2%7C249)
 | Implement Mentor logic in backend | 7 hours | [#245](https://github.com/bounswe/bounswe2025group2/issues/245)
-| Reviewing issues and PRs | 7 hours | [#214](https://github.com/bounswe/bounswe2025group2/issues/214), [#200](https://github.com/bounswe/bounswe2025group2/issues/200), [#197](https://github.com/bounswe/bounswe2025group2/issues/197), [#227](https://github.com/bounswe/bounswe2025group2/pull/227), [#232](https://github.com/bounswe/bounswe2025group2/pull/232), [#233](https://github.com/bounswe/bounswe2025group2/pull/233), [#195](https://github.com/bounswe/bounswe2025group2/issues/195)
+| Reviewing issues and PRs | 3 hours | [#214](https://github.com/bounswe/bounswe2025group2/issues/214), [#200](https://github.com/bounswe/bounswe2025group2/issues/200), [#197](https://github.com/bounswe/bounswe2025group2/issues/197), [#227](https://github.com/bounswe/bounswe2025group2/pull/227), [#232](https://github.com/bounswe/bounswe2025group2/pull/232), [#233](https://github.com/bounswe/bounswe2025group2/pull/233), [#195](https://github.com/bounswe/bounswe2025group2/issues/195)
  
 
 
