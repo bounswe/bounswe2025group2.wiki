@@ -224,3 +224,179 @@ Ramadan Break
 | Add a description of the Nutritionix API to my wiki profile page | Inclusion of a description of the Nutritionix API, which I previously integrated in the app, to my wiki page | 1 hour | Documentation |[#261](https://github.com/bounswe/bounswe2025group2/issues/261) |
   
 </details> 
+
+## Nutritionix API
+### Functionalities Introduced
+
+- Users can input any meal or food item in natural language via the homepage.
+- The application processes the input and displays detailed nutritional data.
+- Nutrient information includes:
+  - Calories
+  - Protein
+  - Carbohydrates
+  - Fat
+- This feature is available at the bottom section of the home page under the title **Nutrition Analyzer**.
+
+### About the External API
+
+**API Name:** Nutritionix API  
+**Provider:** https://developer.nutritionix.com  
+**Authentication:** API Key and App ID via custom headers
+
+**Key Endpoint Used:**
+POST https://trackapi.nutritionix.com/v2/natural/nutrients
+
+**Request Example:**
+
+```json
+{
+  "query": "1 banana and 2 boiled eggs"
+}
+```
+Response example
+```
+{
+  "foods": [
+    {
+      "food_name": "banana",
+      "nf_calories": 105,
+      "nf_protein": 1.3,
+      "nf_total_carbohydrate": 27,
+      "nf_total_fat": 0.3
+    },
+    {
+      "food_name": "boiled egg",
+      "nf_calories": 78,
+      "nf_protein": 6.3,
+      "nf_total_carbohydrate": 0.6,
+      "nf_total_fat": 5.3
+    }
+  ]
+}
+```
+
+### Django Backend Changes
+
+**New Endpoint Added:** POST /api/parse-food/
+
+
+**Description:**  
+Accepts a food input string in plain English from the frontend, sends it to the Nutritionix API, and returns structured nutritional data.
+
+**Sample Request (from frontend):**
+
+```json
+{
+  "query": "2 eggs and a toast"
+}
+```
+
+### Implementation
+
+`separate_views/parse_food.py`
+
+```
+from rest_framework.decorators import api_view
+from django.http import JsonResponse
+import requests
+import os
+
+@api_view(['POST'])
+def parse_food(request):
+    APP_ID = os.getenv("NUTRITIONIX_APP_ID")
+    APP_KEY = os.getenv("NUTRITIONIX_APP_KEY")
+    user_input = request.data.get("query")
+
+    try:
+        response = requests.post(
+            "https://trackapi.nutritionix.com/v2/natural/nutrients",
+            json={"query": user_input},
+            headers={
+                "x-app-id": APP_ID,
+                "x-app-key": APP_KEY,
+                "Content-Type": "application/json"
+            }
+        )
+        return JsonResponse(response.json(), safe=False)
+    except Exception as e:
+        return JsonResponse({"error": str(e)}, status=500)
+```
+
+### Security
+- API credentials (NUTRITIONIX_APP_ID, NUTRITIONIX_APP_KEY) are stored in environment variables.
+- They are loaded from a .env file using python-dotenv.
+
+### Environment Setup
+In the `.env.example` file 
+
+```
+NUTRITIONIX_APP_ID=NUTRITIONIX_API_ID
+NUTRITIONIX_APP_KEY=NUTRITIONIX_API_PASSWORD
+```
+In the `settings.py`  
+```
+from dotenv import load_dotenv
+load_dotenv()
+```
+
+### React Frontend Changes
+
+**Component Added:**
+
+`src/components/food-logger.tsx`
+
+**Description:**  
+
+A new form-based component that allows the user to input a food description, sends it to the backend, and displays the resulting nutrition data.
+
+**Code:** 
+`food_logger.tsx`  
+
+```
+import { useState } from "react";
+import { cn } from "@/lib/utils";
+import { useTheme } from "@/theme/ThemeContext";
+
+export function FoodLogger() {
+  const [query, setQuery] = useState("");
+  const [foods, setFoods] = useState([]);
+  const { theme } = useTheme();
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    const res = await fetch("http://localhost:8000/api/parse-food/", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ query }),
+    });
+    const data = await res.json();
+    setFoods(data.foods || []);
+  };
+
+  return (
+    <section className="mt-8">
+      <h2>Nutrition Analyzer</h2>
+      <form onSubmit={handleSubmit}>
+        <input
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          placeholder="e.g. 2 eggs and toast"
+        />
+        <button type="submit">Analyze</button>
+      </form>
+
+      {foods.length > 0 && (
+        <ul>
+          {foods.map((food, index) => (
+            <li key={index}>
+              <strong>{food.food_name}</strong> – {food.nf_calories} cal, {food.nf_protein}g protein
+            </li>
+          ))}
+        </ul>
+      )}
+    </section>
+  );
+}
+```
+
+
