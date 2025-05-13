@@ -155,15 +155,15 @@ Ramadan Break
 <details>  
   <summary>Week 10</summary>  
 
-| Task  | Duration  | Type of Work  | Issues |
-|-------|-----------|--------------|--------|
-| Create a functional remember me button for the web frontend | 2 hours | Implementation | [#120](https://github.com/bounswe/bounswe2025group2/issues/120) |
-| Revis login&singup requirements to fix the problems based on the feedback given by the teaching assistant| 1 hour | Documentation | [#108](https://github.com/bounswe/bounswe2025group2/issues/108) |
-| Implement a functional profile page for the web frontend| 4 hours | Implementation | [#135](https://github.com/bounswe/bounswe2025group2/issues/135) | 
-| Connect the endpoints of notifications page and sidebar| 4 hours | Implementation | [#141](https://github.com/bounswe/bounswe2025group2/issues/141)|
-| Attend the weekly meeting | 1 hour | Meeting | [Meeting 12](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19%E2%80%9004%E2%80%902025)
-| Create a pull request for the notification and sidebar endpoints and merge with the main branch | 1 hour | Pull Request | [#PR146](https://github.com/bounswe/bounswe2025group2/pull/146) |
-| Create a pull request for the remember me button of web frontend login page and merge with the main | 1 hour | Pull Request | [#PR133](https://github.com/bounswe/bounswe2025group2/pull/133), [#PR127](https://github.com/bounswe/bounswe2025group2/pull/127) |
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|--------------|-----------|--------------|--------|
+| Create a remember me button for the web frontend profile page| Implement a 'Remember Me' button that allows users to stay logged in across sessions | 2 hours | Implementation | [#120](https://github.com/bounswe/bounswe2025group2/issues/120) |
+| Revise the requirements | Revise login&singup requirements to fix the problems based on the feedback given by the teaching assistant| 1 hour | Documentation | [#108](https://github.com/bounswe/bounswe2025group2/issues/108) |
+| Implement a functional profile page for the web frontend| Create a profile page that displays user information and allows for editing and updating account details. | 4 hours | Implementation | [#135](https://github.com/bounswe/bounswe2025group2/issues/135) | 
+| Connect the endpoints of notifications page and sidebar| Integrate the notifications page with the sidebar, ensuring seamless navigation and data flow. | 4 hours | Implementation | [#141](https://github.com/bounswe/bounswe2025group2/issues/141)|
+| Attend the weekly meeting | Attend the regular weekly meeting |1 hour | Meeting | [Meeting 12](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19%E2%80%9004%E2%80%902025)
+| **Pull request created**: Notification and sidebar endpoints | Create a pull request for the notification and sidebar endpoints for the web frontend and merge with the main branch | 1 hour | Pull Request | [#PR146](https://github.com/bounswe/bounswe2025group2/pull/146) |
+| **Pull request created**: Remember me button | Implementation of a 'Remember Me' button that allows users to stay logged in across sessions | 1 hour | Pull Request | [#PR133](https://github.com/bounswe/bounswe2025group2/pull/133), [#PR127](https://github.com/bounswe/bounswe2025group2/pull/127) |
 
 </details>  
 
