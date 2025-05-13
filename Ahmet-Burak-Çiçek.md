@@ -186,7 +186,7 @@ Ramadan Break
 | Task  | Description | Duration  | Type of Work | Issues |
 |-------| ----------- |-----------|--------------|--------|
 |Debug the bug in the profile page| Debug the routing bug on the profile page to ensure smooth navigation. | 6 hours | Bug/Implementation | [#177](https://github.com/bounswe/bounswe2025group2/issues/177) 
-|Connect the endpoints for the messaging feature| Connect the messaging feature endpoints to ensure smooth data flow. | 3 hours | Implementation | [#182](https://github.com/bounswe/bounswe2025group2/issues/177)
+|Connect the endpoints for the messaging feature| Connect the messaging feature endpoints to ensure smooth data flow. | 3 hours | Implementation | [#182](https://github.com/bounswe/bounswe2025group2/issues/182)
 |Complete the weekly effort table adding| Complete the weekly effort table by adding the missing effort data from previous weeks to ensure accurate tracking. |2 hours | Wiki | [#203](https://github.com/bounswe/bounswe2025group2/issues/203)
 |**Pull request created**: Review the profile page and fix the problem about routing | Pull request created to review the profile page and fix the routing issue caused by backend and frontend running on different ports. |1 hour | Bug/Implementation| [#178](https://github.com/bounswe/bounswe2025group2/pull/178)|
 |Attend the weekly meeting| Attended regular team meeting | 1 hour | Planning | [#14](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-14:-06%E2%80%9005%E2%80%902025) |
