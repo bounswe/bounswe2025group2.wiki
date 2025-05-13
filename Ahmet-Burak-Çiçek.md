@@ -226,6 +226,8 @@ Ramadan Break
 </details> 
 
 ## Nutritionix API
+<details>
+
 As part of our fitness application, I have integrated the **Nutritionix API** to provide users with real-time **nutritional analysis** of foods they consume.
 
 This enhancement allows users to input meals in natural language (e.g., “2 eggs and a banana”) and receive structured nutritional information, including calories, protein, fats, and carbohydrates.
@@ -404,5 +406,6 @@ export function FoodLogger() {
   );
 }
 ```
+</details>
 
 
