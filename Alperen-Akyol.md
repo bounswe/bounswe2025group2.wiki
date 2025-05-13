@@ -196,7 +196,7 @@ We have decided to conduct our weekly meetings on saturdays from now on, so the 
 </details>  
 
 <details>  
-  <summary>Week 10 (19/03/25 - 26/04/25)</summary>  
+  <summary>Week 10 (19/04/25 - 26/04/25)</summary>  
 
 | Task  | Description | Duration  | Type of Work  | Issues |
 |-------|------------|-----------|--------------|--------|
@@ -216,5 +216,70 @@ We have decided to conduct our weekly meetings on saturdays from now on, so the 
 
 </details>  
 
+<details>  
+  <summary>Week 11 (26/04/25 - 03/05/25)</summary>  
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+| Backend Vote Implementation | I implemented the voting mechanism that will be used inside the forum as decided in the main https://github.com/bounswe/bounswe2025group2/issues/165 of the forum implementation. | 7 hours | Task | [#166](https://github.com/bounswe/bounswe2025group2/issues/166) |
+| Backend Forum Implementation | We implemented the forum features with Doran and Yusuf alltogether, by first implementing the seperate features alone, then merging all of them and testing together. | 5 hours | Feature | [#165](https://github.com/bounswe/bounswe2025group2/issues/165) |
+| **Pull Request Created:** _Back end vote implementation for forum_ | I have created a pull request for the vote implementation for the forum that is merged with other forum features | 1 hour | Pull Request | [#170](https://github.com/bounswe/bounswe2025group2/pull/170) |
+| **Pull Request Created:** _Backend Forum Implementation_ | I have created a pull request for merging the the forum features that we have implemented with Doran and Yusuf into main . | 3 hours | Pull Request | [#168](https://github.com/bounswe/bounswe2025group2/pull/168) |
+| **Pull Request Reviewed:** _Backend Forum&Thread implementation for forum_ | I reviewed and gave feedback about this PR regarding adding the forum and thread implementation of Doran. | 1 hour | PR Review | [#171](https://github.com/bounswe/bounswe2025group2/pull/171) |
+| **Issue Review:** _Forum and thread model implementation for forum_ | I reviewed and gave feedback about this issue regarding adding the forum and thread implementation of Doran. | 1 hour | Review | [#167](https://github.com/bounswe/bounswe2025group2/issues/167) |
+
+
+#### Attended meetings
+
+- [Meeting 13](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-13)
+- [Back-end Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-3)
+
+</details>  
+
+<details>  
+  <summary>Week 12 (03/05/25 - 10/05/25)</summary>  
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+| Meeting Notes for Back end meeting 4 | I summarized the back end meeting 4 in the [wiki page](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-4). | 45 minutes | Task | [#193](https://github.com/bounswe/bounswe2025group2/issues/193) |
+| Learn and write an examplary unit test | I implemented a unit test about profile since we all required to implement one. | 3 hours | Feature | [#194](https://github.com/bounswe/bounswe2025group2/issues/194) |
+| Containerize and research deployment options | Me and Berkay researched deployment options and containerization since the project is required to be deployed in cloud. | 12 hours | Feature | [#195](https://github.com/bounswe/bounswe2025group2/issues/195) |
+| **Pull Request Created:** _profile overhaul and testing added_ | I have created a pull request for profile unit test, test automation, and some profile changes | 2 hours | Pull Request | [#216](https://github.com/bounswe/bounswe2025group2/pull/216) |
+| **Pull Request Created:** _Containerization deployment_ | I have created a pull request for containerization that will be used to deploy the project in the cloud using docker compose and digitalocean | 3 hours | Pull Request | [#210](https://github.com/bounswe/bounswe2025group2/pull/210) |
+| **Issue Review:** _Add Meeting 14 Notes_ | Reviewed Berkays's notes about the meeting, gave feedback | 20 minutes | Review | [#190](https://github.com/bounswe/bounswe2025group2/issues/190) |
+
+
+#### Attended meetings
+
+- [Meeting 14](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-14:-06%E2%80%9005%E2%80%902025)
+- [Back-end Meeting 4](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-4)
+
+</details>  
+
+<details>  
+  <summary>Week 13 (10/05/25 - 17/05/25)</summary>  
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+| External API for motivational quotes | I used an external api called zenquotes that is used on getting motivational quotes and write endpoints for it. Also wrote front end for it | 4 hours | Feature | [#220](https://github.com/bounswe/bounswe2025group2/issues/220) |
+| docker compose improvement | I added a documentation on how to run the docker compose, and also change the population file to have real names, and change its prints to not to show while docker composing. | 2 hours | Task | [#228](https://github.com/bounswe/bounswe2025group2/issues/228) |
+| Notifications connections | As back end team we made sure that the notifications are working correctly in the models we have implemented. | 3 hours | Task | [#229](https://github.com/bounswe/bounswe2025group2/issues/229) |
+| notifications for votes | I inserted the notif system to the votes using signals, also changed the populate-db since now notifs are automatic. | 3 hours | Task | [#239](https://github.com/bounswe/bounswe2025group2/issues/239) |
+| **Pull Request Created:** _Ext api zenquotes_ | I have created a pull request for the external api that i have used. | 1 hour | Pull Request | [#223](https://github.com/bounswe/bounswe2025group2/pull/223) |
+| **Pull Request Created:** _Dockercomp doc population fixes_ | I have created a pull request for the fixes regarding docker compose. | 2 hours | Pull Request | [#237](https://github.com/bounswe/bounswe2025group2/pull/237) |
+| **Pull Request Created:** _Added notification for votes, deleted manula notif creation in db pop..._ | I have created a pull request for the notifications integration in votes and db populate overhaul. | 2 hours | Pull Request | [#241](https://github.com/bounswe/bounswe2025group2/pull/241) |
+| **Pull Request Reviewed:** _Unit tests for login added_ | I reviewed and gave feedback about this PR adding unit tests for login. | 1 hour | PR Review | [#212](https://github.com/bounswe/bounswe2025group2/pull/212) |
+| **Pull Request Reviewed:** _Unit tests for login added_ | I reviewed and gave feedback about this PR that adds unit tests for login. | 1 hour | PR Review | [#212](https://github.com/bounswe/bounswe2025group2/pull/212) |
+| **Pull Request Reviewed:** _Ai tutor is added using external groq api_ | I reviewed and gave feedback about this PR that adds an well done ai chatbot to the chats page. | 2 hours | PR Review | [#215](https://github.com/bounswe/bounswe2025group2/pull/215) |
+| **Pull Request Reviewed:** _added local hour fetching & some cleanups to web fronend_ | I reviewed and gave feedback about this PR that adds local hour component using an external ai. | 3 hours | PR Review | [#240](https://github.com/bounswe/bounswe2025group2/pull/240) |
+| **Issue Review:** _fix reg error on server_ | Reviewed this issue regarding fixing some bug that is in the server while registration | 2 hours | Review | [#218](https://github.com/bounswe/bounswe2025group2/issues/218) |
+| **Issue Review:** _Notifications connections_ | Reviewed this issue regarding making sure that notifs are working correctly for all the aspets of the app | 1 hour | Review | [#229](https://github.com/bounswe/bounswe2025group2/issues/229) |
+| **Issue Review:** _Fix ongoing problems in the goals page_ | Reviewed this issue regarding fixing goal issues such as adding progress | 30 minutes | Review | [#230](https://github.com/bounswe/bounswe2025group2/issues/230) |
+
+#### Attended meetings
+
+- [Meeting 15](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-15-Notes)
+
+</details>  
 
 > *“Here’s the thing kid, we don’t get to choose how we start in this life. Real greatness is what you do with the hand your dealt”*
