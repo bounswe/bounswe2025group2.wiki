@@ -89,7 +89,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
   <summary>Week 3</summary>  
 
 | Task  | Description |Duration  | Type of Work  | Issues |
-|-------|-----------|--------------|--------|
+|-------|-------------|-----------|--------------|--------|
 | Attend the weekly meeting  | Attend the regular weekly meeting |2 hours | Meeting| [Meeting 5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5) [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)|
 | Write login& signup requirements | Define and write requirements for login and signup features, specifying fields, validation rules, error handling, and security measures | 2 hours | Documentation | [#38](https://github.com/bounswe/bounswe2025group2/issues/38) |
 | Write social interaction requirements | Define requirements for social interactions, including features like friend requests, messaging, notifications, and privacy settings | 1 hour | Documentation | [#39](https://github.com/bounswe/bounswe2025group2/issues/39) | 
