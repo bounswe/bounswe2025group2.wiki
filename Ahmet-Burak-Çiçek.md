@@ -226,6 +226,7 @@ Ramadan Break
 </details> 
 
 ## Nutritionix API
+
 <details>
 
 As part of our fitness application, I have integrated the **Nutritionix API** to provide users with real-time **nutritional analysis** of foods they consume.
