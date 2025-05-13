@@ -183,8 +183,8 @@ Ramadan Break
 <details>  
   <summary>Week 12</summary>  
 
-| Task  | Description | |Duration  | Type of Work  | Issues |
-|-------| ------------- |-----------|--------------|--------|
+| Task  | Description | Duration  | Type of Work | Issues |
+|-------| ----------- |-----------|--------------|--------|
 |Debug the bug related to routing in the profile page| Debug the routing bug on the profile page to ensure smooth navigation and proper link functionality. | 6 hours | Bug/Implementation | [#177](https://github.com/bounswe/bounswe2025group2/issues/177) 
 |Connect the endpoints for the messaging feature| Connect the messaging feature endpoints to ensure smooth data flow, enabling reliable communication between users. | 3 hours | Implementation | [#182](https://github.com/bounswe/bounswe2025group2/issues/177)
 |Complete the weekly effort table adding the missing efforts of the previous weeks| Complete the weekly effort table by adding the missing effort data from previous weeks to ensure accurate tracking and reporting. |2 hours | Wiki | [#203](https://github.com/bounswe/bounswe2025group2/issues/203)
