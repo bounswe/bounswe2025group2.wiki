@@ -205,11 +205,11 @@ Ramadan Break
 | Make research on unit tests | 1 hour | Planning/Learning | [#234](https://github.com/bounswe/bounswe2025group2/issues/234) |
 | Integrate Nutritionix API into the app | 2 hours | Implementation | [#248](https://github.com/bounswe/bounswe2025group2/issues/248)|
 | Integrate Zenquotes API into the app(cancelled)| 2 hours | Implementation | [#243](https://github.com/bounswe/bounswe2025group2/issues/243) |
-| Pull request created | 10 minutes | Pull Request | [PR247](https://github.com/bounswe/bounswe2025group2/pull/247) |
-| Pull request created | 10 minutes | Pull Request | [PR244](https://github.com/bounswe/bounswe2025group2/pull/244)|
-| Pull request created | 10 minutes | Pull Request | [PR236](https://github.com/bounswe/bounswe2025group2/pull/236) |
-| Pull request created | 10 minutes | Pull Request | [PR226](https://github.com/bounswe/bounswe2025group2/pull/226) |
-| Pull request created | 10 minutes | Pull Request | [PR225](https://github.com/bounswe/bounswe2025group2/pull/225) |
+| Pull request created: External API Nutritionix integrated  | 10 minutes | Pull Request | [PR247](https://github.com/bounswe/bounswe2025group2/pull/247) |
+| Pull request created: External API Zenquotes integrated | 10 minutes | Pull Request | [PR244](https://github.com/bounswe/bounswe2025group2/pull/244)|
+| Pull request created: Chat functionality implemented | 10 minutes | Pull Request | [PR236](https://github.com/bounswe/bounswe2025group2/pull/236) |
+| Pull request created: Edit Profile section on profile page debugged| 10 minutes | Pull Request | [PR226](https://github.com/bounswe/bounswe2025group2/pull/226) |
+| Pull request created: Active goals section on profile page debugged | 10 minutes | Pull Request | [PR225](https://github.com/bounswe/bounswe2025group2/pull/225) |
 | Issue reviewed | 20 minutes | Review | [#221](https://github.com/bounswe/bounswe2025group2/issues/221)
 | Issue reviewed | 30 minutes | Review | [#209](https://github.com/bounswe/bounswe2025group2/issues/209)
 | Issue reviewed | 30 minutes | Review | [#195](https://github.com/bounswe/bounswe2025group2/issues/195) |  
