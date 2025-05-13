@@ -99,27 +99,27 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 <details>  
   <summary>Week 4</summary>  
 
-| Task  | Duration  | Type of Work  | Issues |
-|-------|-----------|--------------|--------|
-| Create use case diagrams for login& registration | 2 hours | Documentation | [#63](https://github.com/bounswe/bounswe2025group2/issues/63) |
-| Attend the weekly meeting | 1 hour | Meeting | [Meeting 7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7) | 
+| Task  | Description |Duration  | Type of Work  | Issues |
+|-------|-------------|-----------|--------------|--------|
+| Create use case diagrams for login& registration | Design use case diagrams outlining the processes and interactions for user login and registration flows |2 hours | Documentation | [#63](https://github.com/bounswe/bounswe2025group2/issues/63) |
+| Attend the weekly meeting | Attend the regular weekly meeting |1 hour | Meeting | [Meeting 7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7) | 
 
 </details>  
 
 <details>  
   <summary>Week 5</summary>  
 
-| Task  | Duration  | Type of Work  | Issues |
-|-------|-----------|--------------|--------|
-| Create weekly effort table for my wiki page | 1 hour | Documentation | [#75](https://github.com/bounswe/bounswe2025group2/issues/75) |
+| Task  | Description |Duration  | Type of Work  | Issues |
+|-------|-------------|-----------|--------------|--------|
+| Create weekly effort table for my wiki page | Create a table on the wiki page to track and display weekly project efforts and tasks | 1 hour | Documentation | [#75](https://github.com/bounswe/bounswe2025group2/issues/75) |
 
 </details>  
 
 <details>  
   <summary>Week 6</summary>  
 
-| Task  | Duration  | Type of Work  | Issues |
-|-------|-----------|--------------|--------|
+| Task  | Description |Duration  | Type of Work  | Issues |
+|-------|-------------|-----------|--------------|--------|
 | Attend the weekly meeting | 1 hour | Meeting | [Meeting 9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9:-20%E2%80%9003%E2%80%902025) |
 
 </details>  
@@ -127,9 +127,9 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 <details>  
   <summary>Week 7</summary>  
 
-| Task  | Duration  | Type of Work  | Issues |
-|-------|-----------|--------------|--------|
-| Attend the weekly meeting | 1 hour | Meeting | [Meeting 10](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10:-27%E2%80%9003%E2%80%902025) |
+| Task  | Description |Duration  | Type of Work  | Issues |
+|-------|-------------|-----------|--------------|--------|
+| Attend the weekly meeting | Attend the regular weekly meeting |1 hour | Meeting | [Meeting 10](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10:-27%E2%80%9003%E2%80%902025) |
 
 
 </details>  
@@ -145,10 +145,10 @@ Ramadan Break
 <details>  
   <summary>Week 9</summary>  
 
-| Task  | Duration  | Type of Work  | Issues |
-|-------|-----------|--------------|--------|
-| Research Django and React | 6 hours | Research | [#107](https://github.com/bounswe/bounswe2025group2/issues/107) |
-| Attend the weekly meetings | 1 hour | Meeting | [Meeting 11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11%E2%80%9004%E2%80%902025), [#F1](https://github.com/bounswe/bounswe2025group2/wiki/Web%E2%80%90Frontend-Meeting-1-Notes) |
+| Task  | Description |Duration  | Type of Work  | Issues |
+|-------|-------------|-----------|--------------|--------|
+| Research Django and React | Research Django for backend API development and React for building the interactive frontend components | 6 hours | Research | [#107](https://github.com/bounswe/bounswe2025group2/issues/107) |
+| Attend the weekly meetings | Attend the regular weekly |1 hour | Meeting | [Meeting 11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11%E2%80%9004%E2%80%902025), [#F1](https://github.com/bounswe/bounswe2025group2/wiki/Web%E2%80%90Frontend-Meeting-1-Notes) |
 
 </details>  
 
