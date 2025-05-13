@@ -175,8 +175,10 @@ Ramadan Break
 | Delete the merged branches | Delete the merged branches to keep the repository clean and organized. | 2 minutes | Documentation | [#161](https://github.com/bounswe/bounswe2025group2/issues/161) |
 |Adding begin and end dates for all my issues on GitHub projects | Add begin and end dates for all issues on GitHub projects as decided in the weekly meeting | 20 minutes | Documentation | [#162](https://github.com/bounswe/bounswe2025group2/issues/162) | 
 | **Pull request created**: Web profile page updated | The View Profile button on the home page is now linked to the personal profile page. The endpoints for fetching, uploading, and deleting the profile photo, as well as fetching goals, are all connected. | 30 minutes | Pull request | [PR](https://github.com/bounswe/bounswe2025group2/pull/159) | 
-| Attend the weekly meeting | 1 hour | Meeting | [Meeting 13](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-13) |
-| Issue reviews | 30 minutes | Review | [#151](https://github.com/bounswe/bounswe2025group2/issues/151#issuecomment-2830898671), [#100](https://github.com/bounswe/bounswe2025group2/issues/100#event-17439065597), [#128](https://github.com/bounswe/bounswe2025group2/issues/128#event-17439070632) |
+| Attend the weekly meeting | Attended the regular weekly meeting | 1 hour | Meeting | [Meeting 13](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-13) |
+| Issue reviewed: PR template | Issue reviewed for creating or updating the pull request template to ensure consistency. | 30 minutes | Review | [#151](https://github.com/bounswe/bounswe2025group2/issues/151) |
+| Issue reviewed: Research React | Research React for web frontend development. Learn its core concepts and how to use it effectively | 2 minutes | Review | [#100](https://github.com/bounswe/bounswe2025group2/issues/100) |
+| Issue reviewed: Rewieving Web Frontend | I will review the pull requests, provide feedback, and fix any errors I encounter. | 2 minutes | Review | [#128](https://github.com/bounswe/bounswe2025group2/issues/128) | 
  
 </details>  
 
