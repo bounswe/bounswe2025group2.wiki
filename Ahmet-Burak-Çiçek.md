@@ -200,19 +200,19 @@ Ramadan Break
 <details>  
   <summary>Week 13</summary>  
 
-| Task  | Duration  | Type of Work  | Issues |
-|-------|-----------|--------------|--------|
-| Make research on unit tests | 1 hour | Planning/Learning | [#234](https://github.com/bounswe/bounswe2025group2/issues/234) |
-| Integrate Nutritionix API into the app | 2 hours | Implementation | [#248](https://github.com/bounswe/bounswe2025group2/issues/248)|
-| Integrate Zenquotes API into the app(cancelled)| 2 hours | Implementation | [#243](https://github.com/bounswe/bounswe2025group2/issues/243) |
-| **Pull request created**: External API Nutritionix integrated  | 10 minutes | Pull Request | [PR247](https://github.com/bounswe/bounswe2025group2/pull/247) |
-| **Pull request created**: External API Zenquotes integrated | 10 minutes | Pull Request | [PR244](https://github.com/bounswe/bounswe2025group2/pull/244)|
-| **Pull request created**: Chat functionality implemented | 10 minutes | Pull Request | [PR236](https://github.com/bounswe/bounswe2025group2/pull/236) |
-| **Pull request created**: Edit Profile section on profile page debugged| 10 minutes | Pull Request | [PR226](https://github.com/bounswe/bounswe2025group2/pull/226) |
-| **Pull request created**: Active goals section on profile page debugged | 10 minutes | Pull Request | [PR225](https://github.com/bounswe/bounswe2025group2/pull/225) |
-| **Issue reviewed**: LLM feature on challenges page added | 20 minutes | Review | [#221](https://github.com/bounswe/bounswe2025group2/issues/221)
-| **Issue reviewed**: Weekly effort table updated | 30 minutes | Review | [#209](https://github.com/bounswe/bounswe2025group2/issues/209)
-| **Issue reviewed**: Containerize and research deployment options | 30 minutes | Review | [#195](https://github.com/bounswe/bounswe2025group2/issues/195) |  
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|--------------|-----------|--------------|--------|
+| Make research on unit tests | Conduct research on unit tests to understand their purpose, techniques, and best practices. |1 hour | Planning/Learning | [#234](https://github.com/bounswe/bounswe2025group2/issues/234) |
+| Integrate Nutritionix API into the app | Nutritionix API integration to fetch and display nutritional data within the app. |2 hours | Implementation | [#248](https://github.com/bounswe/bounswe2025group2/issues/248)|
+| Integrate Zenquotes API into the app(cancelled)| Zenquotes API integration into the app to show quotes on home page |2 hours | Implementation | [#243](https://github.com/bounswe/bounswe2025group2/issues/243) |
+| **Pull request created**: External API Nutritionix integrated | Pull request created to integrate Nutritionix API, enabling nutritional data fetching in the app. | 10 minutes | Pull Request | [PR247](https://github.com/bounswe/bounswe2025group2/pull/247) |
+| **Pull request created**: External API Zenquotes integrated | Pull request created to integrate Zenquotes API, adding inspirational quotes functionality to the app. |10 minutes | Pull Request | [PR244](https://github.com/bounswe/bounswe2025group2/pull/244)|
+| **Pull request created**: Chat functionality implemented | Pull request created to implement chat functionality, enabling real-time messaging within the app. |10 minutes | Pull Request | [PR236](https://github.com/bounswe/bounswe2025group2/pull/236) |
+| **Pull request created**: Edit Profile section on profile page debugged| Pull request created to debug and fix issues in the Edit Profile section on the profile page. |10 minutes | Pull Request | [PR226](https://github.com/bounswe/bounswe2025group2/pull/226) |
+| **Pull request created**: Active goals section on profile page debugged | Pull request created to debug and resolve issues in the Active Goals section on the profile page. | 10 minutes | Pull Request | [PR225](https://github.com/bounswe/bounswe2025group2/pull/225) |
+| **Issue reviewed**: LLM feature on challenges page added | Issue reviewed and LLM feature successfully added to the challenges page for enhanced functionality. | 20 minutes | Review | [#221](https://github.com/bounswe/bounswe2025group2/issues/221)
+| **Issue reviewed**: Weekly effort table updated | Issue reviewed and weekly effort table updated for improved data tracking and display. | 30 minutes | Review | [#209](https://github.com/bounswe/bounswe2025group2/issues/209)
+| **Issue reviewed**: Containerize and research deployment options | Issue reviewed to containerize the application and explore deployment options for better scalability. | 30 minutes | Review | [#195](https://github.com/bounswe/bounswe2025group2/issues/195) |  
 
   
 </details> 
