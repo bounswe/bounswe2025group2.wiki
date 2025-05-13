@@ -185,11 +185,11 @@ Ramadan Break
 
 | Task  | Description | Duration  | Type of Work | Issues |
 |-------| ----------- |-----------|--------------|--------|
-|Debug the bug related to routing in the profile page| Debug the routing bug on the profile page to ensure smooth navigation. | 6 hours | Bug/Implementation | [#177](https://github.com/bounswe/bounswe2025group2/issues/177) 
+|Debug the bug related in the profile page| Debug the routing bug on the profile page to ensure smooth navigation. | 6 hours | Bug/Implementation | [#177](https://github.com/bounswe/bounswe2025group2/issues/177) 
 |Connect the endpoints for the messaging feature| Connect the messaging feature endpoints to ensure smooth data flow. | 3 hours | Implementation | [#182](https://github.com/bounswe/bounswe2025group2/issues/177)
 |Complete the weekly effort table adding the missing efforts of the previous weeks| Complete the weekly effort table by adding the missing effort data from previous weeks to ensure accurate tracking. |2 hours | Wiki | [#203](https://github.com/bounswe/bounswe2025group2/issues/203)
 |Pull request created: Review the profile page and fix the problem about routing | Pull request created to review the profile page and fix the routing issue caused by backend and frontend running on different ports. |1 hour | Bug/Implementation| [#178](https://github.com/bounswe/bounswe2025group2/pull/178)|
-|Attend the weekly meeting| 1 hour | Planning | [#14](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-14:-06%E2%80%9005%E2%80%902025) |
+|Attend the weekly meeting| Attended regular team meeting | 1 hour | Planning | [#14](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-14:-06%E2%80%9005%E2%80%902025) |
 |Pull request created: Created a pull request and merged the relevant branch with main | Pull request created to merge the Messaging Feature frontend branch with main for code review. | 30 minutes | Implementation | [#181](https://github.com/bounswe/bounswe2025group2/pull/181),[#173](https://github.com/bounswe/bounswe2025group2/issues/173)|
 |Code review| 30 minutes | Review/Implementation | [#201](https://github.com/bounswe/bounswe2025group2/issues/201),[#202](https://github.com/bounswe/bounswe2025group2/pull/202), [#195](https://github.com/bounswe/bounswe2025group2/issues/195) |
 |Debug the problem with Active Goals section on the profile page| Debug the Active Goals section on the profile page, fixing the hardcoded feature to make it functional. | 2 hours | Bug/Implementation | [#204](https://github.com/bounswe/bounswe2025group2/issues/204), [#225](https://github.com/bounswe/bounswe2025group2/pull/225) |
