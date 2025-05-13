@@ -217,6 +217,10 @@ Ramadan Break
 | **Issue reviewed**: LLM feature on challenges page added | Issue reviewed and LLM feature successfully added to the challenges page for enhanced functionality. | 20 minutes | Review | [#221](https://github.com/bounswe/bounswe2025group2/issues/221)
 | **Issue reviewed**: Weekly effort table updated | Issue reviewed and weekly effort table updated for improved data tracking and display. | 30 minutes | Review | [#209](https://github.com/bounswe/bounswe2025group2/issues/209)
 | **Issue reviewed**: Containerize and research deployment options | Issue reviewed to containerize the application and explore deployment options for better scalability. | 30 minutes | Review | [#195](https://github.com/bounswe/bounswe2025group2/issues/195) |  
-
+| **Issue reviewed**: Unit tests for LocalTime Api | Reviewing the issues about unit tests for the LocalTime API to ensure functionality and correctness |20 minutes | Review | [#254](https://github.com/bounswe/bounswe2025group2/issues/254) |
+| Perform unit tests for Nutritionix API | Performing unit tests for the Nutritionix API to verify its functionality and accuracy | 2 hours | Documentation | [#258](https://github.com/bounswe/bounswe2025group2/issues/258) |
+| Include a link to the associated meeting in all of my issues | Including a link to the associated meeting in all issues to ensure easy access and reference | 2 hours | Documentation | [#259](https://github.com/bounswe/bounswe2025group2/issues/259) | 
+| Perform unit tests for the web profile page | Performing unit tests for the web profile page to verify its functionality and accuracy | 2 hours | [#260](https://github.com/bounswe/bounswe2025group2/issues/260) |
+| Add a description of the Nutritionix API to my wiki profile page | Inclusion of a description of the Nutritionix API, which I previously integrated in the app, to my wiki page | 1 hour | [#261](https://github.com/bounswe/bounswe2025group2/issues/261) |
   
 </details> 
