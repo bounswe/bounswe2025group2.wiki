@@ -59,40 +59,40 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 <details>  
   <summary>Week 1</summary>  
 
-| Task  | Duration  | Type of Work  | Issues |
-|-------|-----------|--------------|--------|
-| Make research on Markdown | 2 hours | Research | NA |
-| Create issue template | 30 minutes | Documentation | [#2](https://github.com/bounswe/bounswe2025group2/issues/2) |
-| Create meeting note template | 30 minutes | Documentation | [#3](https://github.com/bounswe/bounswe2025group2/issues/3) | 
-| Make research on how to use Git&GitHub | 2 hours | Research | [#4](https://github.com/bounswe/bounswe2025group2/issues/4) |
-| Create personal wiki page | 1 hour | Documentation | [#10](https://github.com/bounswe/bounswe2025group2/issues/10) | 
-| Create weekly effort template | 1 hour | Documentation | [#15](https://github.com/bounswe/bounswe2025group2/issues/15) |
-| Attend the weekly meeting | 1 hour | Meeting | [Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1)
-| Add the meeting notes for the first meeting | 15 minutes |Documentation | [#3](https://github.com/bounswe/bounswe2025group2/issues/3) | 
+| Task  | Description |Duration  | Type of Work  | Issues |
+|-------|-------------|-----------|--------------|--------|
+| Make research on Markdown | Conduct research on Markdown syntax, its uses, and best practices for formatting content in documentation | 2 hours | Research | NA |
+| Create issue template | Create an issue template to standardize bug reports and feature requests, ensuring clear descriptions and required information | 30 minutes | Documentation | [#2](https://github.com/bounswe/bounswe2025group2/issues/2) |
+| Create meeting note template | Create a meeting note template to capture key discussions, action items, and assigned responsibilities during meetings | 30 minutes | Documentation | [#3](https://github.com/bounswe/bounswe2025group2/issues/3) | 
+| Make research on how to use Git&GitHub | Conduct research on Git and GitHub usage, covering basic commands, version control workflows, and collaboration features | 2 hours | Research | [#4](https://github.com/bounswe/bounswe2025group2/issues/4) |
+| Create personal wiki page | Create a personal wiki page to showcase your profile, skills, projects, and other relevant information | 1 hour | Documentation | [#10](https://github.com/bounswe/bounswe2025group2/issues/10) | 
+| Create weekly effort template | Create a weekly effort template to track tasks, time spent, and progress for the week | 1 hour | Documentation | [#15](https://github.com/bounswe/bounswe2025group2/issues/15) |
+| Attend the weekly meeting | Attend the regular weekly meeting | 1 hour | Meeting | [Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1)
+| Add the meeting notes for the first meeting | Add the meeting notes for the first meeting using the meeting templated created | 15 minutes |Documentation | [#3](https://github.com/bounswe/bounswe2025group2/issues/3) | 
 
 </details>  
 
 <details>  
   <summary>Week 2</summary>  
 
-| Task  | Duration  | Type of Work  | Issues |
-|-------|-----------|--------------|--------|
-| Create a wiki page for 'Fun Facts About GitHub'  | 2 hours | Documentation | [#22](https://github.com/bounswe/bounswe2025group2/issues/22) |
-| Attend the weekly meeting | 3 hours | Meeting | [Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2) [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3) [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4) |
-| Review the GitHub introduction page | 15 minutes | Review | [#18](https://github.com/bounswe/bounswe2025group2/issues/18) |
-| Implement a collapsible list feature for the sidebar of Wiki the page | 30 minutes | Documentation  | NA | 
-| Review research part of the Wiki | 15 minutes | Review | [#16](https://github.com/bounswe/bounswe2025group2/issues/16#issuecomment-2671015318) | 
+| Task  | Description |Duration  | Type of Work  | Issues |
+|-------|-------------|-----------|--------------|--------|
+| Create a wiki page for 'Fun Facts About GitHub'  | Create a wiki page that highlights interesting and lesser-known facts about GitHub, its features, and history |2 hours | Documentation | [#22](https://github.com/bounswe/bounswe2025group2/issues/22) |
+| Attend the weekly meeting | Attend the regular weekly meeting |3 hours | Meeting | [Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2) [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3) [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4) |
+| Review the GitHub introduction page | Review the GitHub introduction page to ensure accuracy |15 minutes | Review | [#18](https://github.com/bounswe/bounswe2025group2/issues/18) |
+| Implement a collapsible list feature for the sidebar of Wiki the page | Implement a collapsible list feature in the wiki sidebar to organize content and improve navigation |30 minutes | Documentation  | NA | 
+| Review research part of the Wiki | Review the research section of the wiki to ensure accuracy | 15 minutes | Review | [#16](https://github.com/bounswe/bounswe2025group2/issues/16#issuecomment-2671015318) | 
 
 </details>  
 
 <details>  
   <summary>Week 3</summary>  
 
-| Task  | Duration  | Type of Work  | Issues |
+| Task  | Description |Duration  | Type of Work  | Issues |
 |-------|-----------|--------------|--------|
-| Attend the weekly meeting  | 2 hours | Meeting| [Meeting 5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5) [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)|
-| Write login& signup requirements | 2 hours | Documentation | [#38](https://github.com/bounswe/bounswe2025group2/issues/38) |
-| Write social interaction requirements | 1 hour | Documentation | [#39](https://github.com/bounswe/bounswe2025group2/issues/39) | 
+| Attend the weekly meeting  | Attend the regular weekly meeting |2 hours | Meeting| [Meeting 5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5) [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)|
+| Write login& signup requirements | Define and write requirements for login and signup features, specifying fields, validation rules, error handling, and security measures | 2 hours | Documentation | [#38](https://github.com/bounswe/bounswe2025group2/issues/38) |
+| Write social interaction requirements | Define requirements for social interactions, including features like friend requests, messaging, notifications, and privacy settings | 1 hour | Documentation | [#39](https://github.com/bounswe/bounswe2025group2/issues/39) | 
 
 </details>  
 
