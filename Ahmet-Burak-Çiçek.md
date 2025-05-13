@@ -330,7 +330,7 @@ def parse_food(request):
 
 ### Security
 - API credentials (NUTRITIONIX_APP_ID, NUTRITIONIX_APP_KEY) are stored in environment variables.
-- They are loaded from a .env file using python-dotenv.
+- They are loaded from the `.env.example` file using `python-dotenv`.
 
 ### Environment Setup
 In the `.env.example` file 
