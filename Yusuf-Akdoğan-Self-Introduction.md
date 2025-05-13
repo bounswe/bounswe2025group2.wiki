@@ -198,7 +198,7 @@
 |-------|-----------|-------|
 | Backend implementation for Comments and Subcomments | 7 hours | [#169](https://github.com/bounswe/bounswe2025group2/issues/169)
 | Pull Request for Comments and Subcomments | 30 minutes | [#172](https://github.com/bounswe/bounswe2025group2/pull/172)
-| Reviewing issues and PRs | 4 hours | [#166](https://github.com/bounswe/bounswe2025group2/issues/166), [#170](https://github.com/bounswe/bounswe2025group2/pull/170), [#145](https://github.com/bounswe/bounswe2025group2/issues/145), [#164](https://github.com/bounswe/bounswe2025group2/issues/164), [#175](https://github.com/bounswe/bounswe2025group2/pull/175
+| Reviewing issues and PRs | 4 hours | [#166](https://github.com/bounswe/bounswe2025group2/issues/166), [#170](https://github.com/bounswe/bounswe2025group2/pull/170), [#145](https://github.com/bounswe/bounswe2025group2/issues/145), [#164](https://github.com/bounswe/bounswe2025group2/issues/164), [#175](https://github.com/bounswe/bounswe2025group2/pull/175)
  
 
 <!-- #### Attended meetings -->
@@ -216,13 +216,32 @@
 | Task | Duration  | Issues / PRs |
 |-------|-----------|-------|
 | Weekly effort tables update | 1 hour | [#199](https://github.com/bounswe/bounswe2025group2/issues/199)
-| Settings backend implementation | 5 hours | [#148](https://github.com/bounswe/bounswe2025group2/issues/148)
+| Profile Settings backend implementation | 5 hours | [#148](https://github.com/bounswe/bounswe2025group2/issues/148)
+| Reviewing issues and PRs after Profile Settings | 1 hour | [#issue-206](https://github.com/bounswe/bounswe2025group2/issues/206), [#corresponding-pr-207](https://github.com/bounswe/bounswe2025group2/pull/207)
 
  
 
 <!-- #### Attended meetings -->
 
 - [Meeting 14](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-14:-06%E2%80%9005%E2%80%902025)
+- [Meeting 15](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-15-Notes)
 - [Backend meeting 4](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-4)
 
 </details>  
+
+
+
+<details>  
+  <summary> Week 13 (10/05/25 - 14/05/25)</summary>  
+<br>
+
+| Task | Duration  | Issues / PRs |
+|-------|-----------|-------|
+| Implement Challenges in backend | 6 hours | [#198](https://github.com/bounswe/bounswe2025group2/issues/198)
+| Adding Notifications for comments and subcomments | 2 hours | [#229-249](https://github.com/bounswe/bounswe2025group2/issues/229?issue=bounswe%7Cbounswe2025group2%7C249)
+| Implement Mentor logic in backend | 7 hours | [#245](https://github.com/bounswe/bounswe2025group2/issues/245)
+| Reviewing issues and PRs | 7 hours | [#214](https://github.com/bounswe/bounswe2025group2/issues/214), [#200](https://github.com/bounswe/bounswe2025group2/issues/200), [#197](https://github.com/bounswe/bounswe2025group2/issues/197), [#227](https://github.com/bounswe/bounswe2025group2/pull/227), [#232](https://github.com/bounswe/bounswe2025group2/pull/232), [#233](https://github.com/bounswe/bounswe2025group2/pull/233), [#195](https://github.com/bounswe/bounswe2025group2/issues/195)
+ 
+
+
+</details> 
