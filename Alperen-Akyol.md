@@ -221,7 +221,7 @@ We have decided to conduct our weekly meetings on saturdays from now on, so the 
 
 | Task  | Description | Duration  | Type of Work  | Issues |
 |-------|------------|-----------|--------------|--------|
-| Backend Vote Implementation | I implemented the voting mechanism that will be used inside the forum as decided in the main https://github.com/bounswe/bounswe2025group2/issues/165 of the forum implementation. | 7 hours | Task | [#166](https://github.com/bounswe/bounswe2025group2/issues/166) |
+| Backend Vote Implementation | I implemented the voting mechanism that will be used inside the forum as decided in the main [issue](https://github.com/bounswe/bounswe2025group2/issues/165) of the forum implementation. | 7 hours | Task | [#166](https://github.com/bounswe/bounswe2025group2/issues/166) |
 | Backend Forum Implementation | We implemented the forum features with Doran and Yusuf alltogether, by first implementing the seperate features alone, then merging all of them and testing together. | 5 hours | Feature | [#165](https://github.com/bounswe/bounswe2025group2/issues/165) |
 | **Pull Request Created:** _Back end vote implementation for forum_ | I have created a pull request for the vote implementation for the forum that is merged with other forum features | 1 hour | Pull Request | [#170](https://github.com/bounswe/bounswe2025group2/pull/170) |
 | **Pull Request Created:** _Backend Forum Implementation_ | I have created a pull request for merging the the forum features that we have implemented with Doran and Yusuf into main . | 3 hours | Pull Request | [#168](https://github.com/bounswe/bounswe2025group2/pull/168) |
