@@ -148,7 +148,7 @@ Ramadan Break
 | Task  | Description |Duration  | Type of Work  | Issues |
 |-------|-------------|-----------|--------------|--------|
 | Research Django and React | Research Django for backend API development and React for building the interactive frontend components | 6 hours | Research | [#107](https://github.com/bounswe/bounswe2025group2/issues/107) |
-| Attend the weekly meetings | Attend the regular weekly |1 hour | Meeting | [Meeting 11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11%E2%80%9004%E2%80%902025), [#F1](https://github.com/bounswe/bounswe2025group2/wiki/Web%E2%80%90Frontend-Meeting-1-Notes) |
+| Attend the weekly meetings | Attend the regular weekly meeting |1 hour | Meeting | [Meeting 11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11%E2%80%9004%E2%80%902025), [#F1](https://github.com/bounswe/bounswe2025group2/wiki/Web%E2%80%90Frontend-Meeting-1-Notes) |
 
 </details>  
 
