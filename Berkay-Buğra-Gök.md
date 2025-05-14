@@ -297,6 +297,7 @@ Consider checking out my [portfolio website](https://www.berkaybgk.site/) and th
 | Fixing CORS related issues | 2 Hours | [#289](https://github.com/bounswe/bounswe2025group2/issues/289)|
 | Fixing home page | 3 Hours | [#283](https://github.com/bounswe/bounswe2025group2/pull/283)|
 | Working on Dockerization | 4 Hours | [#228](https://github.com/bounswe/bounswe2025group2/issues/228)|
+| Deploy the project on Digital Ocean | 4 Hours | [#303](https://github.com/bounswe/bounswe2025group2/issues/303)|
 
 
 
