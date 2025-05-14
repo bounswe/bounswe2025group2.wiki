@@ -159,7 +159,7 @@ I love movies and games. I also enjoy writing short stories, especially for game
 
 | Task  | Description | Duration  | Type of Work  | Issues |
 |-------|------------|-----------|--------------|--------|
-| Review Tasks | Our issues needs a reviewer to mark it as complete. | 15 min | Reviewer | [#156](https://github.com/bounswe/bounswe2025group2/issues/156)|
+| Review Tasks | Our issues needs a reviewer to mark it as complete. | 15 min | Reviewer | [#156](https://github.com/bounswe/bounswe2025group2/issues/156), [PR #174](https://github.com/bounswe/bounswe2025group2/pull/174)|
 
 </details>
 
@@ -178,5 +178,6 @@ I love movies and games. I also enjoy writing short stories, especially for game
 | Task  | Description | Duration  | Type of Work  | Issues |
 |-------|------------|-----------|--------------|--------|
 | Meeting | We hold weekly meetings. | 60 minutes | Moderator | [Meeting #16](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-16-Notes) |
+| Review Tasks | Our issues needs a reviewer to mark it as complete. | 15 min | Reviewer | [#184](https://github.com/bounswe/bounswe2025group2/issues/184), [#185](https://github.com/bounswe/bounswe2025group2/issues/185), [#186](https://github.com/bounswe/bounswe2025group2/issues/186), [#187](https://github.com/bounswe/bounswe2025group2/issues/187), [#188](https://github.com/bounswe/bounswe2025group2/issues/188), [#189](https://github.com/bounswe/bounswe2025group2/issues/189), [#272](https://github.com/bounswe/bounswe2025group2/issues/272)|
 
 </details>
