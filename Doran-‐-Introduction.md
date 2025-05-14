@@ -22,8 +22,8 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-blue?logo=github)](https://github.com/doran2728)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/doran-pamukçu-471293330/)
 
-
-# The external api I have used for this project
+<details>
+<summary> The external api I have used for this project</summary>
           
 ## Using Nominatim Geocoding Service for Challenge Location Search
 
@@ -114,7 +114,10 @@ def calculate_distance(lat1, lon1, lat2, lon2):
 
 This implementation provides an efficient way to search for nearby challenges while respecting the Nominatim usage policy and handling geographic calculations accurately.
 
-# The unit test that I have implemented 
+</details>
+
+<details>
+<summary> The unit test that I have implemented </summary>
       
 ## Search Challenges Test Documentation
 
@@ -192,6 +195,7 @@ The test suite (`SearchChallengesAPITest`) sets up:
 
 This test suite ensures the robustness of the challenge search functionality, covering all major filtering options and edge cases.
     
+</details>
 
 ## Weekly Efforts
 
