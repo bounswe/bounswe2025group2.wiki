@@ -24,7 +24,7 @@ in my free time, i like to play guitar, video games or work on personal programm
 
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
-| Task1 | Created personal wiki page. Practiced Markdown syntax and GitHub wiki navigation. | 1 hour | Task | #14 |
+| Task1 | Created personal wiki page. Practiced Markdown syntax and GitHub wiki navigation. | 1 hour | Task | [#14](https://github.com/bounswe/bounswe2025group2/issues/14) |
 | Task2 | Conducted research on GitHub Actions, wiki, Security, and Settings functions | 2 hours | Research | - |
 | Task3 | Attended Weekly Meeting | 1 hours | Task | — |
 </details>
@@ -42,7 +42,7 @@ in my free time, i like to play guitar, video games or work on personal programm
 
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
-| Task1 | written Nonfunctional requirements for the application of our team's choice | 2 hours | Research | #29 |
+| Task1 | written Nonfunctional requirements for the application of our team's choice | 2 hours | Research | [#29](https://github.com/bounswe/bounswe2025group2/issues/29) |
 | Task2 | Attended Weekly Meeting | 1 hours | Task | — |
 </details>
 
@@ -51,7 +51,7 @@ in my free time, i like to play guitar, video games or work on personal programm
 
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
-| Task1 | designed the use case diagram number 3 | 2 hours | Planning | #59 |
+| Task1 | designed the use case diagram number 3 | 2 hours | Planning | [#59](https://github.com/bounswe/bounswe2025group2/issues/59) |
 | Task2 | Attended Weekly Meeting | 1 hours | Task | — |
 </details>
 
@@ -60,7 +60,7 @@ in my free time, i like to play guitar, video games or work on personal programm
 
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
-| Task1 | refined use case diagram number 3  | 1.5 hours | Planning | #59 |
+| Task1 | refined use case diagram number 3  | 1.5 hours | Planning | [#59](https://github.com/bounswe/bounswe2025group2/issues/59) |
 | Task2 | Attended Weekly Meeting | 1 hours | Task | — |
 </details>
 
@@ -99,7 +99,7 @@ in my free time, i like to play guitar, video games or work on personal programm
 
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
-| Task1 | Added Notifications Page into the Web App | 2 hours | Implementation | #119 |
+| Task1 | Added Notifications Page into the Web App | 2 hours | Implementation | [#119](https://github.com/bounswe/bounswe2025group2/issues/119) |
 | Task2 | Created pull request for the page & merged into the main branch | 2 hours | Implementation | - |
 | Task3 | Attended Weekly Meeting | 1 hours | Task | — |
 </details>
@@ -110,7 +110,7 @@ in my free time, i like to play guitar, video games or work on personal programm
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
 | Task1 | Deleted Unused Branches | 2 hours | Implementation | - |
-| Task2 | Implemented Part Of the profile page | 2 hours | Implementation | #135 |
+| Task2 | Implemented Part Of the profile page | 2 hours | Implementation | [#135](https://github.com/bounswe/bounswe2025group2/issues/135) |
 | Task3 | Attended Weekly Meeting | 1 hours | Task | — |
 </details>
 
@@ -119,7 +119,7 @@ in my free time, i like to play guitar, video games or work on personal programm
 
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
-| Task1 | Write a frontend page for the chatting between users | 2 hours | Implementation | #173 |
+| Task1 | Write a frontend page for the chatting between users | 2 hours | Implementation | [#173](https://github.com/bounswe/bounswe2025group2/issues/173) |
 | Task2 | Attended Weekly Meeting | 1 hours | Task | — |
 </details>
  
@@ -128,9 +128,9 @@ in my free time, i like to play guitar, video games or work on personal programm
 
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
-| Task1 | Resolved Conflicts in a pull request of Ayhan who is also from web frontend | 1 hours | Task | #191 |
+| Task1 | Resolved Conflicts in a pull request of Ayhan who is also from web frontend | 1 hours | Task | [#191](https://github.com/bounswe/bounswe2025group2/issues/191) |
 | Task2 | Attended Weekly Meeting | 1 hours | Task | — |
-| Task3 | Debugged some issues we had regarding uploading and Fetching of users on profile page | 3 hours | Debugging | #201 |
+| Task3 | Debugged some issues we had regarding uploading and Fetching of users on profile page | 3 hours | Debugging | [#201](https://github.com/bounswe/bounswe2025group2/issues/201) |
 </details>
 
 <details>
@@ -138,14 +138,14 @@ in my free time, i like to play guitar, video games or work on personal programm
 
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
-| Task1 | Tasked with getting forums page on web app from ground app, turnd out more challengingthan it looked as i had to write pretty much everything from scratch | 8 hours | Task | #211 |
+| Task1 | Tasked with getting forums page on web app from ground app, turnd out more challengingthan it looked as i had to write pretty much everything from scratch | 8 hours | Task | [#211](https://github.com/bounswe/bounswe2025group2/issues/211) |
 | Task2 | Attended Weekly Meeting | 1 hours | Task | — |
-| Task3 | Used External api's in code to get local time on backend ( and also the user location on frontend) | 2 hours | Implementation | #238 |
-| Task4 | added my endpoint to the backend of the app, ( see documentation below )| 2 hours | Implementation | #235 |
-| Task5 | implemented and tested unit tests for the functionality i have implemented | 2 hours | Implementation | #254 |
-| Task6 | added fix to the issue when the page components were not refreshing as intended | 2 hours | Debug | #264 |
-| Task7 | added extra feature to cancel your votes you gave on forum | 1 hours | Implementation | #278 |
-| Task8 | merged pull request #277 into main branch | 1 hours | merge | #277 |
+| Task3 | Used External api's in code to get local time on backend ( and also the user location on frontend) | 2 hours | Implementation | [#238](https://github.com/bounswe/bounswe2025group2/issues/238) |
+| Task4 | added my endpoint to the backend of the app, ( see documentation below )| 2 hours | Implementation | [#235](https://github.com/bounswe/bounswe2025group2/issues/235) |
+| Task5 | implemented and tested unit tests for the functionality i have implemented | 2 hours | Implementation | [#254](https://github.com/bounswe/bounswe2025group2/issues/254) |
+| Task6 | added fix to the issue when the page components were not refreshing as intended | 2 hours | Debug | [#264](https://github.com/bounswe/bounswe2025group2/issues/264) |
+| Task7 | added extra feature to cancel your votes you gave on forum | 1 hours | Implementation | [#278](https://github.com/bounswe/bounswe2025group2/issues/278) |
+| Task8 | merged pull request #277 into main branch | 1 hours | merge | [#277](https://github.com/bounswe/bounswe2025group2/pull/277) |
 </details>
 
 
