@@ -310,7 +310,7 @@ class ChallengeCreationTests(TestCase):
         self.client.force_authenticate(self.regular)
         res = self.client.post(self.url, json.dumps(self.payload), "application/json")
         self.assertEqual(res.status_code, status.HTTP_403_FORBIDDEN)
-
+```
 
 </details>
 
@@ -325,11 +325,13 @@ class ChallengeCreationTests(TestCase):
  <summary> Weekly Effort Table </summary>  
 
 
-<details>  
- <summary>Week 1</summary>  
+## 📅 Weekly Effort Table
+
+<details>
+  <summary>Week 1</summary>
 
 | Task                             | Description                                 | Duration | Type    | Issue                                                                    |
-| -------------------------------- | ------------------------------------------- | -------- | ------- | ------------------------------------------------------------------------ |
+|----------------------------------|---------------------------------------------|----------|---------|--------------------------------------------------------------------------|
 | Group Meeting                    | Initial group meeting                       | 60 min   | Meeting | [Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1) |
 | Trying Git Features              | Testing various Git commands                | 120 min  | Task    | [#12](https://github.com/bounswe/bounswe2025group2/issues/12)            |
 | Learning Git and GitHub          | Understanding basic Git and GitHub features | 90 min   | Task    | [#12](https://github.com/bounswe/bounswe2025group2/issues/12)            |
@@ -337,11 +339,11 @@ class ChallengeCreationTests(TestCase):
 
 </details>
 
-<details>  
- <summary>Week 2</summary>  
+<details>
+  <summary>Week 2</summary>
 
 | Task                                   | Description                             | Duration | Type    | Issue                                                                    |
-| -------------------------------------- | --------------------------------------- | -------- | ------- | ------------------------------------------------------------------------ |
+|----------------------------------------|-----------------------------------------|----------|---------|--------------------------------------------------------------------------|
 | Group Meeting                          | Discuss project progression             | 60 min   | Meeting | [Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2) |
 | Group Meeting                          | Planning session                        | 60 min   | Meeting | [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3) |
 | Group Meeting                          | Weekly synchronization                  | 60 min   | Meeting | [Meeting 4](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4) |
@@ -350,22 +352,22 @@ class ChallengeCreationTests(TestCase):
 
 </details>
 
-<details>  
- <summary>Week 3</summary>  
+<details>
+  <summary>Week 3</summary>
 
 | Task                                 | Description                            | Duration | Type    | Issue                                                                    |
-| ------------------------------------ | -------------------------------------- | -------- | ------- | ------------------------------------------------------------------------ |
+|--------------------------------------|----------------------------------------|----------|---------|--------------------------------------------------------------------------|
 | Group Meeting                        | Extended project discussion            | 120 min  | Meeting | [Meeting 5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5) |
 | Research on Creating Proper Scenario | Research methods for scenario creation | 120 min  | Task    | [#36](https://github.com/bounswe/bounswe2025group2/issues/36)            |
 | Drafting Scenarios 3 and 6           | Initial draft for specific scenarios   | 120 min  | Task    | [#36](https://github.com/bounswe/bounswe2025group2/issues/36)            |
 
 </details>
 
-<details>  
- <summary>Week 4</summary>  
+<details>
+  <summary>Week 4</summary>
 
 | Task                                | Description                                | Duration | Type    | Issue                                                                                      |
-| ----------------------------------- | ------------------------------------------ | -------- | ------- | ------------------------------------------------------------------------------------------ |
+|-------------------------------------|--------------------------------------------|----------|---------|--------------------------------------------------------------------------------------------|
 | Creating Wiki Pages About Scenarios | Documenting scenarios                      | 120 min  | Task    | [#36](https://github.com/bounswe/bounswe2025group2/issues/36)                              |
 | Group Meeting                       | Routine weekly meeting                     | 60 min   | Meeting | [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)                   |
 | Customer Meeting                    | Meeting with customer for project insights | 120 min  | Meeting | [Customer Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Meeting-1) |
@@ -375,11 +377,11 @@ class ChallengeCreationTests(TestCase):
 
 </details>
 
-<details>  
- <summary>Week 5</summary>  
+<details>
+  <summary>Week 5</summary>
 
 | Task                                    | Description                                  | Duration | Type    | Issue                                                                    |
-| --------------------------------------- | -------------------------------------------- | -------- | ------- | ------------------------------------------------------------------------ |
+|-----------------------------------------|----------------------------------------------|----------|---------|--------------------------------------------------------------------------|
 | Learning Basics of Class Diagrams       | Understanding UML class diagram fundamentals | 90 min   | Task    | [#56](https://github.com/bounswe/bounswe2025group2/issues/56)            |
 | Revising Scenarios 3 and 6              | Updating scenarios based on feedback         | 120 min  | Task    | [#50](https://github.com/bounswe/bounswe2025group2/issues/50)            |
 | Group Meeting                           | Weekly sync-up meeting                       | 60 min   | Meeting | [Meeting 8](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-8) |
@@ -388,23 +390,23 @@ class ChallengeCreationTests(TestCase):
 
 </details>
 
-<details>  
- <summary>Week 6</summary>  
+<details>
+  <summary>Week 6</summary>
 
 | Task                                          | Description                          | Duration | Type    | Issue                                                                    |
-| --------------------------------------------- | ------------------------------------ | -------- | ------- | ------------------------------------------------------------------------ |
-| Adding Mockup to Mentor Registration Scenario | Designing mentor registration mockup | 120 min  | Feature  | [#85](https://github.com/bounswe/bounswe2025group2/issues/85)            |
-| Adding Mockup to User Mentor Contact Scenario | Designing user-mentor contact mockup | 120 min  | Feature  | [#86](https://github.com/bounswe/bounswe2025group2/issues/86)            |
+|-----------------------------------------------|--------------------------------------|----------|---------|--------------------------------------------------------------------------|
+| Adding Mockup to Mentor Registration Scenario | Designing mentor registration mockup | 120 min  | Feature | [#85](https://github.com/bounswe/bounswe2025group2/issues/85)            |
+| Adding Mockup to User Mentor Contact Scenario | Designing user-mentor contact mockup | 120 min  | Feature | [#86](https://github.com/bounswe/bounswe2025group2/issues/86)            |
 | Group Meeting                                 | Weekly team meeting                  | 60 min   | Meeting | [Meeting 9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9) |
 | Creating Group Photo                          | Arranging and taking group photo     | 180 min  | Task    | [#69](https://github.com/bounswe/bounswe2025group2/issues/69)            |
 
 </details>
 
-<details>  
- <summary>Week 7</summary>  
+<details>
+  <summary>Week 7</summary>
 
 | Task                                               | Description                       | Duration | Type    | Issue                                                                      |
-| -------------------------------------------------- | --------------------------------- | -------- | ------- | -------------------------------------------------------------------------- |
+|----------------------------------------------------|-----------------------------------|----------|---------|----------------------------------------------------------------------------|
 | Research React for Starting Implementation         | Exploring React basics            | 180 min  | Task    | [#100](https://github.com/bounswe/bounswe2025group2/issues/100)            |
 | Preparing Myself for Implementing the Web App Part | Learning web app requirements     | 240 min  | Task    | [#100](https://github.com/bounswe/bounswe2025group2/issues/100)            |
 | Group Meeting                                      | Weekly team meeting               | 60 min   | Meeting | [Meeting 10](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10) |
@@ -412,28 +414,28 @@ class ChallengeCreationTests(TestCase):
 
 </details>
 
-<details>  
- <summary>Week 8</summary>  
+<details>
+  <summary>Week 8</summary>
 
 Ramadan Feast Holiday — no scheduled activities.
 
 </details>
 
-<details>  
- <summary>Week 9</summary>  
+<details>
+  <summary>Week 9</summary>
 
 | Task                              | Description           | Duration | Type    | Issue                                                                      |
-| --------------------------------- | --------------------- | -------- | ------- | -------------------------------------------------------------------------- |
+|-----------------------------------|-----------------------|----------|---------|----------------------------------------------------------------------------|
 | Group Meeting                     | Weekly sync meeting   | 60 min   | Meeting | [Meeting 11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11) |
 | Working on the Design of Web Part | Designing frontend UI | 180 min  | Task    | [#128](https://github.com/bounswe/bounswe2025group2/issues/128)            |
 
 </details>
 
-<details>  
- <summary>Week 10</summary>  
+<details>
+  <summary>Week 10</summary>
 
 | Task                               | Description                      | Duration | Type    | Issue                                                                                            |
-| ---------------------------------- | -------------------------------- | -------- | ------- | ------------------------------------------------------------------------------------------------ |
+|------------------------------------|----------------------------------|----------|---------|--------------------------------------------------------------------------------------------------|
 | Group Meeting                      | Weekly sync meeting              | 60 min   | Meeting | [Meeting 12](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12)                       |
 | Web Group Meeting                  | Frontend-focused meeting         | 60 min   | Meeting | [Web Meeting #1](https://github.com/bounswe/bounswe2025group2/wiki/Web‐Frontend-Meeting-1-Notes) |
 | Note Taking in Meeting             | Documenting meeting notes        | 60 min   | Task    | [#114](https://github.com/bounswe/bounswe2025group2/issues/114)                                  |
@@ -442,32 +444,33 @@ Ramadan Feast Holiday — no scheduled activities.
 
 </details>
 
-<details>  
- <summary>Week 11</summary>  
+<details>
+  <summary>Week 11</summary>
 
-| Task                                              | Description                       | Duration | Type    | Issue                                                                                            |
-| ------------------------------------------------- | --------------------------------- | -------- | ------- | ------------------------------------------------------------------------------------------------ |
-| Reviewing Web Frontend                            | Reviewing frontend code           | 120 min  | Bug  | [#128](https://github.com/bounswe/bounswe2025group2/issues/128)                                  |
-| Web Meeting Taking Notes                          | Note-taking for web meeting       | 60 min   | Meeting | [#156](https://github.com/bounswe/bounswe2025group2/wiki/156)                                    |
-| Web Meeting Notes Adding to Wiki                  | Publishing meeting notes to wiki  | 60 min   | Task    | [#156](https://github.com/bounswe/bounswe2025group2/wiki/156)                                    |
-| Web Group Meeting 2                               | Continued frontend meeting        | 60 min   | Meeting | [Web Meeting #2](https://github.com/bounswe/bounswe2025group2/wiki/Web‐Frontend-Meeting-2-Notes) |
-| Group [Meeting 13](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-13)                                  | Weekly sync meeting               | 60 min   | Meeting | [Meeting 13](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-13)                       |
-| Debugging Issues in Frontend Web About Migrations | Fixing migration bugs in frontend | 120 min  | Bug     | [#208](https://github.com/bounswe/bounswe2025group2/issues/208)                                  |
-| Updating Weekly Effort Table                      | Updating the table for accuracy   | 120 min  | Wiki    | [#209](https://github.com/bounswe/bounswe2025group2/issues/209)                                  |
+| Task                                             | Description                       | Duration | Type    | Issue                                                                                            |
+|--------------------------------------------------|-----------------------------------|----------|---------|--------------------------------------------------------------------------------------------------|
+| Reviewing Web Frontend                           | Reviewing frontend code           | 120 min  | Bug     | [#128](https://github.com/bounswe/bounswe2025group2/issues/128)                                  |
+| Web Meeting Taking Notes                         | Note-taking for web meeting       | 60 min   | Meeting | [#156](https://github.com/bounswe/bounswe2025group2/wiki/156)                                    |
+| Web Meeting Notes Adding to Wiki                 | Publishing meeting notes to wiki  | 60 min   | Task    | [#156](https://github.com/bounswe/bounswe2025group2/wiki/156)                                    |
+| Web Group Meeting 2                              | Continued frontend meeting        | 60 min   | Meeting | [Web Meeting #2](https://github.com/bounswe/bounswe2025group2/wiki/Web‐Frontend-Meeting-2-Notes) |
+| Group Meeting 13                                 | Weekly sync meeting               | 60 min   | Meeting | [Meeting 13](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-13)                       |
+| Debugging Issues in Frontend Web About Migrations| Fixing migration bugs in frontend | 120 min  | Bug     | [#208](https://github.com/bounswe/bounswe2025group2/issues/208)                                  |
+| Updating Weekly Effort Table                     | Updating the table for accuracy   | 120 min  | Wiki    | [#209](https://github.com/bounswe/bounswe2025group2/issues/209)                                  |
 
 </details>
 
-<details>  
- <summary>Week 12</summary>  
+<details>
+  <summary>Week 12</summary>
 
-| Task                                   | Description                      | Duration | Type    | Issue                                                                      |
-| -------------------------------------- | -------------------------------- | -------- | ------- | -------------------------------------------------------------------------- |
-| Group Meeting                          | Weekly sync meeting              | 60 min   | Meeting | [Meeting 14](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-14) |
-| Adding Challenges Page to Web Frontend | Developing challenges page       | 120 min  | Task    | [#213](https://github.com/bounswe/bounswe2025group2/issues/213)            |
-| Learn How to Write Unit Tests          | Studying unit testing techniques | 120 min  | Task    | [#219](https://github.com/bounswe/bounswe2025group2/issues/219)            |
-| Implement Unit Tests                   | Writing initial unit tests       | 120 min  | Feature  | [#219](https://github.com/bounswe/bounswe2025group2/issues/219)            |
-| Adding LLM api to challenges page | I decide to add helper chatbot to quide users in creating challenge. | 150 min | Feature  | [#221](https://github.com/bounswe/bounswe2025group2/issues/221)
-| Research about preparing milestones | I made a research about writing milestone report | 120 min | Task  | [#253](https://github.com/bounswe/bounswe2025group2/issues/253)
+| Task                             | Description                       | Duration | Type     | Issue                                                                    |
+|----------------------------------|-----------------------------------|----------|----------|--------------------------------------------------------------------------|
+| Group Meeting                    | Weekly sync meeting               | 60 min   | Meeting  | [Meeting 14](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-14) |
+| Adding Challenges Page to Web    | Developing challenges page        | 120 min  | Task     | [#213](https://github.com/bounswe/bounswe2025group2/issues/213)            |
+| Learn How to Write Unit Tests    | Studying unit testing techniques  | 120 min  | Task     | [#219](https://github.com/bounswe/bounswe2025group2/issues/219)            |
+| Implement Unit Tests             | Writing initial unit tests        | 120 min  | Feature  | [#219](https://github.com/bounswe/bounswe2025group2/issues/219)            |
+| Adding LLM API to Challenges Page| Adding helper chatbot to guide users | 150 min| Feature | [#221](https://github.com/bounswe/bounswe2025group2/issues/221)            |
+| Research About Milestones        | Research on writing milestone reports | 120 min| Task    | [#253](https://github.com/bounswe/bounswe2025group2/issues/253)            |
+
 </details>
 
 
