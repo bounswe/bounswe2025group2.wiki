@@ -358,7 +358,7 @@ load_dotenv()
 
 **Component Added:**
 
-`src/components/ui/food-logger.tsx`
+`src/components/ui/food_logger.tsx`
 
 **Description:**  
 
