@@ -441,6 +441,7 @@ Ramadan Feast Holiday — no scheduled activities.
 | Note Taking in Meeting             | Documenting meeting notes        | 60 min   | Task    | [#114](https://github.com/bounswe/bounswe2025group2/issues/114)                                  |
 | Preparing Notes Section in Wiki    | Adding notes to wiki             | 40 min   | Task    | [#114](https://github.com/bounswe/bounswe2025group2/issues/114)                                  |
 | Adding Functionality to Goals Page | Implementing goals page features | 180 min  | Task    | [#134](https://github.com/bounswe/bounswe2025group2/issues/134)                                  |
+| Goal Functionality System Construction | Implementing goals page's functionality | 180 min  | PR TASK  | [#PR136](https://github.com/bounswe/bounswe2025group2/pull/136)                                  |
 
 </details>
 
@@ -454,8 +455,7 @@ Ramadan Feast Holiday — no scheduled activities.
 | Web Meeting Notes Adding to Wiki                 | Publishing meeting notes to wiki  | 60 min   | Task    | [#156](https://github.com/bounswe/bounswe2025group2/wiki/156)                                    |
 | Web Group Meeting 2                              | Continued frontend meeting        | 60 min   | Meeting | [Web Meeting #2](https://github.com/bounswe/bounswe2025group2/wiki/Web‐Frontend-Meeting-2-Notes) |
 | Group Meeting 13                                 | Weekly sync meeting               | 60 min   | Meeting | [Meeting 13](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-13)                       |
-| Debugging Issues in Frontend Web About Migrations| Fixing migration bugs in frontend | 120 min  | Bug     | [#208](https://github.com/bounswe/bounswe2025group2/issues/208)                                  |
-| Updating Weekly Effort Table                     | Updating the table for accuracy   | 120 min  | Wiki    | [#209](https://github.com/bounswe/bounswe2025group2/issues/209)                                  |
+| Goal Page Added new Features | Implementing goals page's new features  | 120 min  | PR TASK   | [#PR174](https://github.com/bounswe/bounswe2025group2/pull/174)     
 
 </details>
 
@@ -465,14 +465,28 @@ Ramadan Feast Holiday — no scheduled activities.
 | Task                             | Description                       | Duration | Type     | Issue                                                                    |
 |----------------------------------|-----------------------------------|----------|----------|--------------------------------------------------------------------------|
 | Group Meeting                    | Weekly sync meeting               | 60 min   | Meeting  | [Meeting 14](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-14) |
+| Debugging Issues in Frontend Web About Migrations| Fixing migration bugs in frontend | 120 min  | Bug     | [#208](https://github.com/bounswe/bounswe2025group2/issues/208)                                  |
+| Updating Weekly Effort Table                     | Updating the table for accuracy   | 120 min  | Wiki    | [#209](https://github.com/bounswe/bounswe2025group2/issues/209)                                  |
 | Adding Challenges Page to Web    | Developing challenges page        | 120 min  | Task     | [#213](https://github.com/bounswe/bounswe2025group2/issues/213)            |
+| Goal & Challenge Features Enhancement | Goal & Challenge page bug fix & enhancement | 150 min  | PR BUG  | [#PR242](https://github.com/bounswe/bounswe2025group2/pull/242)     
+
+</details>
+
+<details>
+  <summary>Week 13</summary>
+
+| Task                             | Description                       | Duration | Type     | Issue                                                                    |
+|----------------------------------|-----------------------------------|----------|----------|--------------------------------------------------------------------------|
+| Group Meeting                    | Weekly sync meeting               | 90 min   | Meeting  | [Meeting 15](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-15) |
+| Group Meeting                    | Weekly sync meeting               | 90 min   | Meeting  | [Meeting 16](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-16) |
 | Learn How to Write Unit Tests    | Studying unit testing techniques  | 120 min  | Task     | [#219](https://github.com/bounswe/bounswe2025group2/issues/219)            |
 | Implement Unit Tests             | Writing initial unit tests        | 120 min  | Feature  | [#219](https://github.com/bounswe/bounswe2025group2/issues/219)            |
 | Adding LLM API to Challenges Page| Adding helper chatbot to guide users | 150 min| Feature | [#221](https://github.com/bounswe/bounswe2025group2/issues/221)            |
 | Research About Milestones        | Research on writing milestone reports | 120 min| Task    | [#253](https://github.com/bounswe/bounswe2025group2/issues/253)            |
+| Unit tests added  | Unit tests added to goals and challenges page | 150 min  | PR TASK  | [#PR267](https://github.com/bounswe/bounswe2025group2/pull/267)   
+| Edge case hot fix  | Goal creating edge case error fixed | 90 min  | PR BUG  | [#PR277](https://github.com/bounswe/bounswe2025group2/pull/277)   
 
 </details>
-
 
 
 </details>
