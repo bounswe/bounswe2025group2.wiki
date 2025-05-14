@@ -367,18 +367,6 @@ classDiagram
         + getDuration() int
     }
 
-    class ChallengeParticipant {
-        - double current_value
-        - DateTime joined_at
-        - DateTime last_updated
-        - DateTime finish_date
-        + updateProgress(double added_value) void
-        + getCurrentProgress() double
-        + getCompletionPercentage() double
-        + hasCompleted() boolean
-        + getDaysParticipating() int
-    }
-
     class Forum {
         - String title
         - String description
@@ -494,38 +482,39 @@ classDiagram
     }
 
     %% One-to-One Relationships
-    UserWithType "1" --* "1" Profile : has
+    UserWithType "1" *--* "1" Profile : has
 
     %% One-to-Many Relationships
-    UserWithType "1" --o "*" FitnessGoal : has
-    UserWithType "1" --o "*" Challenge : creates
-    UserWithType "1" --o "*" Thread : authors
-    UserWithType "1" --o "*" Comment : writes
-    UserWithType "1" --o "*" Subcomment : writes
-    UserWithType "1" --o "*" Vote : makes
-    UserWithType "1" --o "*" Notification : receives
-    UserWithType "1" --o "*" AiTutorChat : has
+    UserWithType "1" -- "*" FitnessGoal : has
+    UserWithType "1" -- "*" Challenge : creates
+    UserWithType "1" -- "*" Thread : authors
+    UserWithType "1" -- "*" Comment : writes
+    UserWithType "1" -- "*" Subcomment : writes
+    UserWithType "1" -- "*" Vote : makes
+    UserWithType "1" -- "*" Notification : receives
+    UserWithType "1" -- "*" AiTutorChat : has
 
-    %% Many-to-Many Relationships (through ChallengeParticipant)
-    Challenge "1" --o "*" ChallengeParticipant : has
-    ChallengeParticipant "*" --o "1" UserWithType : participates
+    %% Enum relationships
+    FitnessGoal --> goal_type : uses
+    Vote --> vote_type : uses
+    Notification --> notification_type : uses
 
     %% One-to-Many Forum Relationships
-    Forum "1" --o "*" Thread : contains
-    Thread "1" --o "*" Comment : has
-    Comment "1" --o "*" Subcomment : has
+    Forum "1" *-- "*" Thread : contains
+    Thread "1" *-- "*" Comment : has
+    Comment "1" *-- "*" Subcomment : has
 
     %% One-to-Many AI Chat Relationships
-    AiTutorChat "1" --o "*" UserAiMessage : contains
-    AiTutorChat "1" --o "*" AiTutorResponse : contains
+    AiTutorChat "1" *-- "*" UserAiMessage : contains
+    AiTutorChat "1" *-- "*" AiTutorResponse : contains
 
-    class Vote {
+    class vote_type {
         <<enumeration>>
         UPVOTE
         DOWNVOTE
     }
 
-    class Notification {
+    class notification_type  {
         <<enumeration>>
         LIKE
         COMMENT
@@ -540,7 +529,7 @@ classDiagram
         GOAL_INACTIVE
     }
 
-    class FitnessGoal {
+    class goal_type {
         <<enumeration>>
         WALKING_RUNNING
         WORKOUT
@@ -548,6 +537,7 @@ classDiagram
         SWIMMING
         SPORTS
     }
+
 
 ```
 
