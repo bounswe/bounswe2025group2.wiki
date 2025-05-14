@@ -30,8 +30,8 @@
 
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
-| Task1 | Created personal wiki page. Practiced Markdown syntax and GitHub wiki navigation. | 1 hour | Task | #11 |
-| Task2 | Prepared a GitHub tools introduction page to assist team members. | 2 hours | Task | #20 |
+| Task1 | Created personal wiki page. Practiced Markdown syntax and GitHub wiki navigation. | 1 hour | Task | [11](https://github.com/bounswe/bounswe2025group2/issues/11) |
+| Task2 | Prepared a GitHub tools introduction page to assist team members. | 2 hours | Task | [20](https://github.com/bounswe/bounswe2025group2/issues/20) |
 </details>
 
 <details>
@@ -47,7 +47,7 @@
 
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
-| Task1 | Researched use case scenarios and documented formats. | 2 hours | Research | #37 |
+| Task1 | Researched use case scenarios and documented formats. | 2 hours | Research | [37](https://github.com/bounswe/bounswe2025group2/issues/37)|
 </details>
 
 <details>
@@ -55,8 +55,8 @@
 
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
-| Task1 | Wrote and reviewed user scenarios 4 and 1, structured interaction flows. | 2 hours | Documentation | #49 |
-| Task2 | Created use case diagrams for the system based on requirements. | 2 hours | Documentation | #62 |
+| Task1 | Wrote and reviewed user scenarios 4 and 1, structured interaction flows. | 2 hours | Documentation | [49](https://github.com/bounswe/bounswe2025group2/issues/49)|
+| Task2 | Created use case diagrams for the system based on requirements. | 2 hours | Documentation | #[62](https://github.com/bounswe/bounswe2025group2/issues/62) |
 </details>
 
 <details>
@@ -72,10 +72,10 @@
 
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
-| Task1 | Added functional requirements for the rewarding system. | 2 hours | Task | #83 |
-| Task2 | Created a mock-up for the finding program UI and user interaction. | 2 hours | Task | #82 |
-| Task3 | Designed mockups for the rewarding system page with basic flow. | 2 hours | Task | #81 |
-| Task4 | Created and formatted personal weekly effort tracking page. | 1 hour | Documentation | #87 |
+| Task1 | Added functional requirements for the rewarding system. | 2 hours | Task | #[83](https://github.com/bounswe/bounswe2025group2/issues/83) |
+| Task2 | Created a mock-up for the finding program UI and user interaction. | 2 hours | Task | [82](https://github.com/bounswe/bounswe2025group2/issues/82) |
+| Task3 | Designed mockups for the rewarding system page with basic flow. | 2 hours | Task | #[81](https://github.com/bounswe/bounswe2025group2/issues/81) |
+| Task4 | Created and formatted personal weekly effort tracking page. | 1 hour | Documentation | [87](https://github.com/bounswe/bounswe2025group2/issues/87) |
 </details>
 
 <details>
@@ -84,7 +84,7 @@
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
 | Task1 | Researched mobile UI/UX best practices for Android interfaces. | 1.5 hours | Research | — |
-| Task2 | Adding requirements part on Sport program scenario | 2 hours | Wiki | #84 |
+| Task2 | Adding requirements part on Sport program scenario | 2 hours | Wiki | [84](https://github.com/bounswe/bounswe2025group2/issues/84) |
 
 </details>
 
@@ -93,7 +93,7 @@
 
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
-| Task1 | Documented mobile team roles and contributions on the project wiki. | 2 hours | Documentation | #97 |
+| Task1 | Documented mobile team roles and contributions on the project wiki. | 2 hours | Documentation | [97](https://github.com/bounswe/bounswe2025group2/issues/97) |
 </details>
 
 <details>
@@ -109,10 +109,10 @@
 
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
-| Task1 | Installed and configured React Native framework. | 2 hours | Setup | #124 |
-| Task2 | Installed and tested Android emulator. | 1 hour | Setup | #125 |
-| Task3 | Designed login and registration page for mobile UI. | 2 hours | Implementation | #126 |
-| Task4 | Implemented goals page functionality on mobile. | 2 hours | Implementation | #142 |
+| Task1 | Installed and configured React Native framework. | 2 hours | Setup | [124](https://github.com/bounswe/bounswe2025group2/issues/124) |
+| Task2 | Installed and tested Android emulator. | 1 hour | Setup | [125](https://github.com/bounswe/bounswe2025group2/issues/125) |
+| Task3 | Designed login and registration page for mobile UI. | 2 hours | Implementation | [126](https://github.com/bounswe/bounswe2025group2/issues/126)|
+| Task4 | Implemented goals page functionality on mobile. | 2 hours | Implementation | [142](https://github.com/bounswe/bounswe2025group2/issues/142) |
 </details>
 
 <details>
@@ -120,9 +120,9 @@
 
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
-| Task1 | Adding second type of goals on page | 1 hours | Implementation | #184 |
-| Task2 | Goal counter and numbers shown is done | 1 hour | Implementation | #185 |
-| Task3 | Added deadline logic to goal page. | 2 hours | Implementation | #186 |
+| Task1 | Adding second type of goals on page | 1 hours | Implementation | [184](https://github.com/bounswe/bounswe2025group2/issues/184) |
+| Task2 | Goal counter and numbers shown is done | 1 hour | Implementation | [185](https://github.com/bounswe/bounswe2025group2/issues/185) |
+| Task3 | Added deadline logic to goal page. | 2 hours | Implementation | [186](https://github.com/bounswe/bounswe2025group2/issues/186)|
 </details>
 
 
@@ -131,11 +131,11 @@
 
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
-| Task1 | Designed a mock profile page | 1 hour | Implementation | #187 |
-| Task2 | Designing a Mock chat | 1 hours | Implementation | #188 |
-| Task3 | Adding chat feature text only | 1 hours | Implementation | #189 |
-| Task4 | Designing a Mock add new page | 1 hours | Implementation | #294 |
-| Task5 | Installing a img chooser library and adding to add new and chat pages| 2 hours | Implementation | #295 |
+| Task1 | Designed a mock profile page | 1 hour | Implementation |[187](https://github.com/bounswe/bounswe2025group2/issues/187)|
+| Task2 | Designing a Mock chat | 1 hours | Implementation | [188](https://github.com/bounswe/bounswe2025group2/issues/188) |
+| Task3 | Adding chat feature text only | 1 hours | Implementation | [189](https://github.com/bounswe/bounswe2025group2/issues/189) |
+| Task4 | Designing a Mock add new page | 1 hours | Implementation | [294](https://github.com/bounswe/bounswe2025group2/issues/294) |
+| Task5 | Installing a img chooser library and adding to add new and chat pages| 2 hours | Implementation | [295](https://github.com/bounswe/bounswe2025group2/issues/295) |
 
 </details>
 
@@ -144,10 +144,10 @@
 
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
-| Task1 | Added cat fact external api | 2 hours | implementation | #281 |
-| Task2 | Resolving conflicts on PR | 0.5 hour | Bug fix | #298 |
-| Task3 |Adding goal statistics on goal page and rate bar | 1 hours | Implementation | #300 |
-| Task4 |Re designing profile page | 1 hours | Implementation | #272|
+| Task1 | Added cat fact external api | 2 hours | implementation | [281](https://github.com/bounswe/bounswe2025group2/issues/281)|
+| Task2 | Resolving conflicts on PR | 0.5 hour | Bug fix |[298](https://github.com/bounswe/bounswe2025group2/issues/298) |
+| Task3 |Adding goal statistics on goal page and rate bar | 1 hours | Implementation | [300](https://github.com/bounswe/bounswe2025group2/issues/300) |
+| Task4 |Re designing profile page | 1 hours | Implementation | [272](https://github.com/bounswe/bounswe2025group2/issues/272)|
 
 </details>
 
