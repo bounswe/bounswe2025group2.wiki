@@ -45,7 +45,7 @@
   - Forum Page
   - Profile Page
   - Challanges Page
-- Class Diagram Overhaul (Doran)
+- Class Diagram Overhaul (Doran) [#256](https://github.com/bounswe/bounswe2025group2/issues/256)
 - Requirements Overhaul (Alperen and Yusuf)
 - Video (Alperen and Berkay for front) (Güney for mobile)
 - Adding Milestone (Ayhan and Alperen)
