@@ -188,6 +188,7 @@ I love movies and games. I also enjoy writing short stories, especially for game
 | Mobile - Connect Forum APIs | Connecting the Forum design and add new thread design to our backend. | 4 hours | Implementation | [#296](https://github.com/bounswe/bounswe2025group2/issues/296), [PR #287](https://github.com/bounswe/bounswe2025group2/pull/287)|
 | Mobile - Secondary attempts at login bugfix | We had a bug that complicated the login process after the first attempts. | 3 hours | Bugfix | [#297](https://github.com/bounswe/bounswe2025group2/issues/297), [PR #231](https://github.com/bounswe/bounswe2025group2/pull/231)|
 | Location Based API | Per our milestone assignment we're required to add one external API. | 4 hours | Implementation | [#299](https://github.com/bounswe/bounswe2025group2/issues/299), [PR #268](https://github.com/bounswe/bounswe2025group2/pull/268)|
+| Mobile - Connect Chat APIs | Connecting the chat design to our backend. | 2 hours | Implementation | [#301](https://github.com/bounswe/bounswe2025group2/issues/301), [PR #302](https://github.com/bounswe/bounswe2025group2/pull/302)|
 
 </details>
 
