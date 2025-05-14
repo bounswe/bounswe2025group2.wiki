@@ -34,7 +34,7 @@
     - pretty much all functions are completed on the program except the items on programmed last week
     - what's left are : 
         - addition of unit tests
-        - challenges and interactive directory
+        - challenges and interactive directory [#198](https://github.com/bounswe/bounswe2025group2/issues/198), [#200](https://github.com/bounswe/bounswe2025group2/issues/200)
 - briefly discussed how would the presentation be made
 - discussed what external api's will be used for, some suggestions:
     - fetching motivational quotes about sports for each day
