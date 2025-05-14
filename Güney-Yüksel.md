@@ -190,3 +190,7 @@ I love movies and games. I also enjoy writing short stories, especially for game
 | Location Based API | Per our milestone assignment we're required to add one external API. | 4 hours | Implementation | [#299](https://github.com/bounswe/bounswe2025group2/issues/299), [PR #268](https://github.com/bounswe/bounswe2025group2/pull/268)|
 
 </details>
+
+### External API in 352 Milestone | ip-api
+
+This is a simple AI that takes the IP address as input and returns a body filled with info about the location of that IP. Currently, my version gets the user IP, returns the region of the server if the IP it got is private. Since the server for mobile is local, this is still accurate. But this would be vulnerable in a shipped product.
