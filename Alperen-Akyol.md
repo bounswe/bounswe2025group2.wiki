@@ -111,6 +111,54 @@ def get_daily_quote(request):
         })
 ```
 
+- URL : `/api/quotes/daily/`
+- Method : GET
+- Authentication : Required
+- Caching : Cached for the entire day
+
+### Helper Functions
+#### 1. Random Quote Fetching
+
+```python
+def fetch_and_cache_quote():
+    try:
+        recent_quote = Quote.objects.filter(
+            fetched_at__gte=timezone.now() - timedelta(seconds=15)
+        ).first()
+        
+        if recent_quote:
+            return recent_quote
+        
+        response = requests.get(f"{ZENQUOTES_API_URL}/random")
+```
+
+- Checks for quotes fetched in the last 15 seconds
+- If none found, fetches new quote from ZenQuotes API
+- Stores quote in database for caching
+- Falls back to most recent quote if API call fails
+
+#### 2. Daily Quote Fetching
+
+```python
+def fetch_daily_quote():
+    try:
+        today_start = timezone.now().replace(hour=0, minute=0, second=0, microsecond=0)
+        daily_quote = Quote.objects.filter(fetched_at__gte=today_start).first()
+```
+
+- Checks for quotes fetched today
+- If none found, fetches new daily quote from ZenQuotes API
+- Stores quote in database for daily caching
+- Falls back to most recent quote if API call fails
+
+### Error Handling
+- Returns 503 Service Unavailable if quote fetching fails
+- Implements fallback mechanism to use cached quotes
+- Gracefully handles API timeouts and connection issues
+
+### Integration
+The quotes API is integrated with the GenFit application to provide motivational content throughout the user experience, such as daily motivation on the main page.
+
 ## Weekly Efforts
 
 <details>  
