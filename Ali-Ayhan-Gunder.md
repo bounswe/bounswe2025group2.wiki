@@ -468,7 +468,8 @@ Ramadan Feast Holiday — no scheduled activities.
 | Debugging Issues in Frontend Web About Migrations| Fixing migration bugs in frontend | 120 min  | Bug     | [#208](https://github.com/bounswe/bounswe2025group2/issues/208)                                  |
 | Updating Weekly Effort Table                     | Updating the table for accuracy   | 120 min  | Wiki    | [#209](https://github.com/bounswe/bounswe2025group2/issues/209)                                  |
 | Adding Challenges Page to Web    | Developing challenges page        | 120 min  | Task     | [#213](https://github.com/bounswe/bounswe2025group2/issues/213)            |
-| Goal & Challenge Features Enhancement | Goal & Challenge page bug fix & enhancement | 150 min  | PR BUG  | [#PR242](https://github.com/bounswe/bounswe2025group2/pull/242)     
+| Goal & Challenge Features Enhancement | Goal & Challenge page bug fix & enhancement | 150 min  | PR BUG  | [#PR242](https://github.com/bounswe/bounswe2025group2/pull/242)  
+| Review the profile page | As a reviewer I tested profile page | 50 min  | Review  | [#204](https://github.com/bounswe/bounswe2025group2/pull/204)     
 
 </details>
 
@@ -482,7 +483,10 @@ Ramadan Feast Holiday — no scheduled activities.
 | Learn How to Write Unit Tests    | Studying unit testing techniques  | 120 min  | Task     | [#219](https://github.com/bounswe/bounswe2025group2/issues/219)            |
 | Implement Unit Tests             | Writing initial unit tests        | 120 min  | Feature  | [#219](https://github.com/bounswe/bounswe2025group2/issues/219)            |
 | Adding LLM API to Challenges Page| Adding helper chatbot to guide users | 150 min| Feature | [#221](https://github.com/bounswe/bounswe2025group2/issues/221)            |
+| Review zenquotes api    | Reviewed the api implementation as rewiever  | 40 min| Review   | [#243](https://github.com/bounswe/bounswe2025group2/issues/243)            |
 | Research About Milestones        | Research on writing milestone reports | 120 min| Task    | [#253](https://github.com/bounswe/bounswe2025group2/issues/253)            |
+| Reviewed Unit Tests   | Reviewed Nutritionix API's unit tests as rewiever | 30 min| Review | [#258](https://github.com/bounswe/bounswe2025group2/issues/258)            |
+| Rewieved Unit Tests   | Reviewed cck's unit tests as rewiever | 30 min| Review   | [#260](https://github.com/bounswe/bounswe2025group2/issues/260)            |
 | Unit tests added  | Unit tests added to goals and challenges page | 150 min  | PR TASK  | [#PR267](https://github.com/bounswe/bounswe2025group2/pull/267)   
 | Edge case hot fix  | Goal creating edge case error fixed | 90 min  | PR BUG  | [#PR277](https://github.com/bounswe/bounswe2025group2/pull/277)   
 
