@@ -114,7 +114,84 @@ def calculate_distance(lat1, lon1, lat2, lon2):
 
 This implementation provides an efficient way to search for nearby challenges while respecting the Nominatim usage policy and handling geographic calculations accurately.
 
-        
+# The unit test that I have implemented 
+      
+## Search Challenges Test Documentation
+
+## Overview
+This test file implements comprehensive unit and integration tests for the `search_challenges` view in the GenFit Django application. The tests verify the functionality of challenge filtering based on various criteria.
+
+## Test Setup
+The test suite (`SearchChallengesAPITest`) sets up:
+
+1. **Time References**
+   - Current time (`now`)
+   - Past time (10 days ago)
+   - Future time (10 days ahead)
+
+2. **Test Users**
+   - A coach user (user_type="Coach")
+   - A regular user (user_type="User")
+
+3. **Sample Challenges**
+   - Active challenge (currently running)
+   - Past challenge (already ended)
+   - Test participation data
+
+## Test Cases
+
+### Authentication
+- `test_requires_authentication`
+  - Verifies that unauthenticated users cannot access the search endpoint
+  - Expects 401 or 403 response status
+
+### Activity Status Filtering
+- `test_filter_active_true_returns_only_current`
+  - Tests filtering for currently active challenges
+  - Verifies that only ongoing challenges are returned
+
+- `test_filter_active_false_returns_past_and_future`
+  - Tests filtering for inactive challenges
+  - Ensures past challenges are included in results
+
+### User Participation Filtering
+- `test_filter_user_participating_true`
+  - Verifies filtering for challenges the user is participating in
+  - Checks that only joined challenges are returned
+
+- `test_filter_user_participating_false`
+  - Tests filtering for challenges the user is not participating in
+  - Ensures joined challenges are excluded
+
+### Age Range Filtering
+- `test_age_range_filter`
+  - Tests age restriction filtering with three test cases:
+    1. Age within range (15-25)
+    2. Age too high (21-30)
+    3. Age too low (10-19)
+  - Verifies correct filtering for a 20-year-old user
+
+### Location-based Filtering
+- `test_location_radius_filter`
+  - Tests geographical proximity filtering
+  - Uses mocked geocoding (41.0, 29.0 coordinates)
+  - Verifies challenges within 5km radius are included
+  - Confirms far-away challenges are excluded
+
+### Error Handling
+- `test_invalid_radius_returns_400`
+  - Tests error handling for invalid radius parameter
+  - Expects 400 Bad Request response for non-numeric radius
+
+## Testing Methodology
+- Uses Django's APITestCase
+- Implements mock for geocoding service
+- Follows AAA (Arrange-Act-Assert) pattern
+- Uses helper method `_get` for DRY principle
+- Proper test isolation through setUp method
+
+This test suite ensures the robustness of the challenge search functionality, covering all major filtering options and edge cases.
+    
 
 ## Weekly Efforts
 
