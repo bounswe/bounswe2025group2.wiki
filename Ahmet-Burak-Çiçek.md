@@ -314,23 +314,27 @@ import os
 
 @api_view(['POST'])
 def parse_food(request):
-    APP_ID = os.getenv("NUTRITIONIX_APP_ID")
-    APP_KEY = os.getenv("NUTRITIONIX_APP_KEY")
-    user_input = request.data.get("query")
+    APP_ID = "57eefa2c"
+    APP_KEY = "3f4e4b38dcc594441858a7811ebcb747"
+
+    user_input = request.data.get('query')    
+   
+    if not user_input:
+        return Response({'error': 'Missing query'}, status=status.HTTP_400_BAD_REQUEST)
 
     try:
         response = requests.post(
-            "https://trackapi.nutritionix.com/v2/natural/nutrients",
-            json={"query": user_input},
+            'https://trackapi.nutritionix.com/v2/natural/nutrients',
+            json={'query': user_input},
             headers={
-                "x-app-id": APP_ID,
-                "x-app-key": APP_KEY,
-                "Content-Type": "application/json"
+                'x-app-id': APP_ID,
+                'x-app-key': APP_KEY,
+                'Content-Type': 'application/json'
             }
         )
-        return JsonResponse(response.json(), safe=False)
+        return Response(response.json(), status=response.status_code)
     except Exception as e:
-        return JsonResponse({"error": str(e)}, status=500)
+        return Response({'error': str(e)}, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
 ```
 
 ### Security
