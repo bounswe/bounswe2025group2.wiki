@@ -254,4 +254,53 @@ Consider checking out my [portfolio website](https://www.berkaybgk.site/) and th
 </details>  
 
 
+<details>  
+  <summary>Week 12 (03/05/25 - 10/05/25)</summary>  
+<br>
+
+| Task | Duration  | Issues |
+|------|-----------|-------|
+| Reviewing the and contributing to PRs | 1 hour | [#180](https://github.com/bounswe/bounswe2025group2/pull/180), |
+| Adding weekly effort | 1 hour | [#179](https://github.com/bounswe/bounswe2025group2/issues/179) |
+| Keeping track of the project, dealing with overall progress | 2 hours | [#182](https://github.com/bounswe/bounswe2025group2/issues/182) |
+| Note taking and preparing meeting notes | 1 hour | [#190](https://github.com/bounswe/bounswe2025group2/issues/190) |
+| Learning and Writing Unit Tests | 2 Hours | [#192](https://github.com/bounswe/bounswe2025group2/issues/192)|
+| Reviewing Issues | 1 hour | [#193](https://github.com/bounswe/bounswe2025group2/issues/193), [#194](https://github.com/bounswe/bounswe2025group2/issues/194)|
+
+
+
+#### Attended meetings
+- [Meeting 14](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-14:-06%E2%80%9005%E2%80%902025)
+- [Meeting 15](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-15-Notes)
+
+
+</details>  
+
+
+
+
+
+<details>  
+  <summary>Week 13 (10/05/25 - 14/05/25)</summary>  
+<br>
+
+| Task | Duration  | Issues |
+|------|-----------|-------|
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+
+
+
+#### Attended meetings
+- [Meeting 16](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-16-Notes)
+
+</details>  
+
+
 
