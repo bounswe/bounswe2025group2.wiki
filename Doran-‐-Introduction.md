@@ -177,7 +177,7 @@
 |Learning Backend&Django|Finished watching the tutorial about Backend&Django|2 hours|Learning|[#143](https://github.com/bounswe/bounswe2025group2/issues/143)
 |Forum and thread model implementation for forum|We divided the forum backend models into 3 parts and I implemented the forum and thread models|5 hours|Feature|[#167](https://github.com/bounswe/bounswe2025group2/issues/167), [PR 171](https://github.com/bounswe/bounswe2025group2/pull/171)
 |Backend Forum implementation|After dividing the forum task, we merged our code and tested all the features|7 hours|Feature|[#165](https://github.com/bounswe/bounswe2025group2/issues/165), [PR 168](https://github.com/bounswe/bounswe2025group2/pull/168)
-|Issue&PR Review|Reviewed the backend related issue and merged the related PR|Task|20 minutes|[#169](https://github.com/bounswe/bounswe2025group2/issues/169), [PR 172](https://github.com/bounswe/bounswe2025group2/pull/172)
+|Issue&PR Review|Reviewed the backend related issue and merged the related PR|20 minutes|Task|[#169](https://github.com/bounswe/bounswe2025group2/issues/169), [PR 172](https://github.com/bounswe/bounswe2025group2/pull/172)
 
 
 #### Attended meetings
@@ -195,7 +195,7 @@
 |Attended Meeting 14 | Attended the meeting | 1 hour | Task | [Meeting 14](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-14:-06%E2%80%9005%E2%80%902025)
 |Learn and implement unit testing| We have to implement a unit test per person | 3 hours | Task | [#197](https://github.com/bounswe/bounswe2025group2/issues/197)
 |Backend Interactive Search Directory Implementation | Implemented the filtering apis, wrote my unit test and used Nominatim geocoding service from OpenStreetMap as an external api | 7 hours | Feature | [#200](https://github.com/bounswe/bounswe2025group2/issues/200), [PR 227](https://github.com/bounswe/bounswe2025group2/pull/227)
-|Issue&PR Review|Reviewed the backend related issues and merged the related PR|Task|20 minutes|[#192](https://github.com/bounswe/bounswe2025group2/issues/192), [#198](https://github.com/bounswe/bounswe2025group2/issues/198), [PR 217](https://github.com/bounswe/bounswe2025group2/pull/217)
+|Issue&PR Review|Reviewed the backend related issues and merged the related PR|20 minutes|Task|[#192](https://github.com/bounswe/bounswe2025group2/issues/192), [#198](https://github.com/bounswe/bounswe2025group2/issues/198), [PR 217](https://github.com/bounswe/bounswe2025group2/pull/217)
 
 #### Attended meetings
 
