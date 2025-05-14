@@ -4,8 +4,8 @@
 **Software Requirements Specification for**
  
  - **Project Name:** _GenFit_
- - **Version:** 1.3.5
- - **Date:** 27/04/25
+ - **Version:** 2.0.0
+ - **Date:** 14/05/25
 
 **Prepared by:** [bounswe2025group2](https://github.com/bounswe/bounswe2025group2)
  - [Ahmet Burak Çiçek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
@@ -36,6 +36,7 @@
 
 | Name | Date | Reason for Change | Version | 
 |------|------|-------------------|---------|
+| **requirements overhaul after imp**  | 14/05/2025 | changes made on the project during the implementation | 2.0.0 |
 | versioning fix  | 27/04/2025 | flawed versioning | 1.3.5 |
 | revisit login requirements  | 24/04/2025 | Instructor feedback | 1.3.4 |
 | add project name | 15/04/25 | added project name | 1.3.3 |
@@ -123,18 +124,20 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 <details><summary>1.1.1. Account and Profile</summary><blockquote>
 
 - 1.1.1.1. Users shall be able to create an account by providing a unique username, a valid email address, and a password.
-- 1.1.1.2. All users shall start as **regular users (trainees)** upon registration.
-- 1.1.1.3. Users shall have the option to apply for a **mentor/coach role** through their profile settings.
-- 1.1.1.4. Once approved, mentors and coaches shall gain additional permissions such as:
+- 1.1.1.2. Users can either register as a normal user or a coach upon registration.
+- 1.1.1.3. Users shall be able to send a mentor-mentee relatitionship request to another user to be their mentors or mentees via their profile.
+- 1.1.1.4. Once approved, mentors shall gain additional permissions such as:
      - 1.1.1.4.1. Setting fitness goals for mentees.
      - 1.1.1.4.2. Tracking mentee progress.
      - 1.1.1.4.3. Providing structured feedback and training tips.
-     - 1.1.1.4.4. Gaining a **verified badge** displayed on their profile.
-- 1.1.1.5. Each user shall have a profile that includes their username, profile picture, and a short bio.
-- 1.1.1.6. Users shall be able to edit their profile details, including their name, bio, and profile picture.
-- 1.1.1.7. Users shall be able to set their preferred sports categories and fitness interests.
-- 1.1.1.8. The profile shall display earned badges, fitness goals, and progress updates.
-- 1.1.1.9. Users shall be able to adjust their profile visibility settings (public, private, or visible only to friends/mentors).
+- 1.1.1.5. Once approved, coaches shall gain additional permissions such as:
+     - 1.1.1.5.1. Gaining a **verified badge** displayed on their profile.
+     - 1.1.1.5.2. Creating customized challanges.
+- 1.1.1.6. Each user shall have a profile that includes their username, profile picture, location, birth date, short bio, and age.
+- 1.1.1.7. Users shall be able to edit their profile details, including their name, surname, bio, birth date, location, and profile picture.
+- 1.1.1.8. Users shall be able to set their preferred sports categories and fitness interests.
+- 1.1.1.9. The profile shall display earned badges, fitness goals, and progress updates.
+- 1.1.1.10. Users shall be able to adjust their profile visibility settings (public, private, or visible only to friends/mentors).
 </blockquote>
 </details>
 
@@ -152,21 +155,20 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 
 <details><summary>1.1.3. Forum Requirements</summary><blockquote>
 
-- 1.1.3.1. Users shall be able to create new forum threads.
-- 1.1.3.2. Users shall be able to view forum threads and bookmark them for later.
-- 1.1.3.3. Users shall be able to reply to existing discussion threads.
-- 1.1.3.4. Users shall be able to upvote or downvote posts and comments.
-- 1.1.3.5. Users shall be able to report inappropriate content.
-- 1.1.3.6. Users shall be able to follow specific threads to get notifications on replies.
-- 1.1.3.7. Users shall be able to tag posts with relevant categories.
-- 1.1.3.8. Users shall be able to use search and filtering options to find relevant discussions.
+- 1.1.3.1. Users shall be able to create new forum threads under specific forum categories.
+- 1.1.3.2. Users shall be able to view forum threads.
+- 1.1.3.3. Users shall be able to bookmark forum threads to access them later by using a bookmarks page.
+- 1.1.3.4. Users shall be able to reply to existing forum threads.
+- 1.1.3.5. Users shall be able to upvote or downvote threads and comments.
+- 1.1.3.6. Users shall be able to report inappropriate content.
+- 1.1.3.7. Users shall be able to follow specific threads to get notifications on replies.
+- 1.1.3.8. Users shall be able to use search and filtering options to find relevant threads.
 - 1.1.3.9. Users shall be able to edit or delete their own posts.
 - 1.1.3.10. Users shall be able to earn reputation badges based on the number of upvotes they receive (e.g., Beginner, Contributor, Expert).
 - 1.1.3.11. Users shall be able to view the reputation badges of other members.
-- 1.1.3.12. Users shall be able to identify verified coaches and mentors through a special badge displayed on their profiles, posts, replies, and next to usernames to establish trust.
+- 1.1.3.12. Users shall be able to identify verified coaches through a special badge displayed on their profiles, posts, replies, and next to usernames to establish trust.
 - 1.1.3.13. Coaches shall be able to upload a proof of their coach status in the sign up process to gain their special badge.
-- 1.1.3.14. Mentors shall be able to check a box stating that they are a mentor in the sign up process to gain their special badge.
-- 1.1.3.15. Users shall be able to visit profiles of people tagged in posts
+- 1.1.3.14. Users shall be able to visit profiles of people tagged in posts
 </blockquote>
 </details>
 
@@ -178,18 +180,18 @@ The project will utilize a robust tech stack to ensure seamless performance and 
      - 1.1.4.2.2. Workout
      - 1.1.4.2.3. Cycling
      - 1.1.4.2.4. Swimming
-     - 1.1.4.2.5. Sports - (Category)
+     - 1.1.4.2.5. Sports
 - 1.1.4.3. Depending on the type of the goal, users shall be able to set measurable limits on the goals like durations, distance etc.
 - 1.1.4.4. The user shall be able to update or restart the set goals.
 - 1.1.4.5. The user shall be able to track and see goal progress on his/her profile.
-- 1.1.4.6. The mentors and coaches shall be able to set goals for their mentees and trainees and track their progress.
+- 1.1.4.6. The mentors shall be able to set goals for their mentees and track their progress.
 </blockquote>
 </details>
 
 <details><summary>1.1.5. Notifications Requirements</summary><blockquote>
 
 - 1.1.5.1. Users shall be able to enable or disable notifications through their settings.
-- 1.1.5.2. Users shall reach a notification tab in the web-based platform to track all notifications.
+- 1.1.5.2. Users shall reach a notification tab in the web-based platform to track all notifications and mark them as read.
 </blockquote>
 </details>
 
@@ -198,49 +200,41 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 
 <details><summary>1.2.1. Account and Profile</summary><blockquote>
 
-- 1.2.1.1. The system shall implement a **verification process** for mentor/coach applications.
+- 1.2.1.1. The system shall implement a **verification process** for coach applications.
 </blockquote>
 </details>
 
 <details><summary>1.2.2. Goals & Rewards Requirements</summary><blockquote>
 
 - 1.2.2.1. The system shall offer rewards for the Goal Milestones which are badges to display on profile cover photo.
-- 1.2.2.2. The system shall send notifications for the inactive goals.
+- 1.2.2.2. The system shall send notifications for the goals that have reached their deadlines.
 - 1.2.2.3. The system shall send notifications to encourage users to set a goal if they haven't done so in the last week.
 </blockquote>
 </details>
 
 <details><summary>1.2.3. Search and Interactive Directory</summary><blockquote>
 
-- 1.2.3.1. The system shall allow users to search for sports programs, mentors, challenges, and forum discussions.
+- 1.2.3.1. The system shall allow users to search for mentors, challenges, and forum discussions.
 - 1.2.3.2. The search bar shall be accessible through the main page.
 - 1.2.3.3. The system shall allow users to filter search results based on:
      - 1.2.3.3.1. Age group
      - 1.2.3.3.2. Location
      - 1.2.3.3.3. Sport type
-- 1.2.3.4. The system shall display a categorized directory of sports programs.
-     - 1.2.3.4.1. Each program shall include information such as name, location, sport type, and targeted age groups.
-- 1.2.3.5. The system shall allow users to bookmark sports programs for later.
-- 1.2.3.6. The system shall provide a directory for verified coaches and mentors.
+- 1.2.3.4. The system shall allow users to bookmark challenges for later accession from bookmarks page.
 </blockquote>
 </details>
 
 <details><summary>1.2.4. Challenges and Leaderboards</summary><blockquote>
 
-- 1.2.4.1. The system shall allow users to participate in virtual fitness challenges. These challenges can be things like:
-     - 1.2.4.1.1. Daily/Weekly/Monthly step count
-     - 1.2.4.1.2. Daily/Weekly/Monthly workout duration
-     - 1.2.4.1.3. Daily/Weekly/Monthly calories burned
-- 1.2.4.2. The system should enable users to create and invite others to custom challenges.
-- 1.2.4.3. The system shall automatically track challenge progress based on integrated fitness data.
-- 1.2.4.4. The system shall display and notify users of challenge updates, achievements, and deadlines.
-- 1.2.4.5. The system shall allow users to view challenge history and achievements.
-- 1.2.4.6. The system shall maintain a leaderboard ranking participants based on challenge performance.
+- 1.2.4.1. The system shall allow users to join virtual fitness challenges.
+- 1.2.4.2. The system shall allow coaches to create virtual fitness challenges.
+- 1.2.4.3. The system shall automatically track challenge progress based on manual user input.
+- 1.2.4.4. The system shall display and notify users on challenge deadlines.
+- 1.2.4.5. The system shall allow users to view challenge history.
+- 1.2.4.6. The system shall maintain a leaderboard ranking participants based on challenge performance. --------
 - 1.2.4.7. The system shall support different ranking criteria.
-- 1.2.4.8. The system shall update the leaderboard in real-time or at set intervals.
-- 1.2.4.9. The system shall allow users to filter the leaderboard by challenge type, age group, and location.
-- 1.2.4.10. The system shall display users their rankings along with progress statistics.
-- 1.2.4.11. The system shall allow users to share their rankings on the forum and social media.
+- 1.2.4.8. The system shall update the leaderboard in real-time.
+- 1.2.4.9. The system shall display users their rankings along with their progress in leaderboard.
 </blockquote>
 </details>
 
@@ -249,15 +243,11 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 - 1.2.5.1. The system shall notify users when someone likes or comments on their posts.
 - 1.2.5.2. The system shall notify users when they are tagged in a forum thread or comment.
 - 1.2.5.3. The system shall notify users when someone replies to their posts or comments.
-- 1.2.5.4. The system shall notify users when they are invited to a challenge.
-- 1.2.5.5. The system shall send updates on users’ challenge progress, achievements, and deadlines.
-- 1.2.5.6. The system shall notify users when they earn a badge or reward.
-- 1.2.5.7. The system shall notify trainees when a mentor sets a new goal for them.
-- 1.2.5.8. The system shall notify trainees when a mentor gives them feedback.
-- 1.2.5.9. The system shall send pop-up notifications on mobile devices.
-- 1.2.5.10. The system shall send goal-oriented email notifications based on user activity and progress.
-- 1.2.5.11. The system shall send lead emails encouraging inactive users to return to the platform.
-- 1.2.5.12. The system shall make users automatically follow threads they comment on and receive notifications for new replies.
+- 1.2.5.4. The system shall send updates on users’ challenge and goal deadlines.
+- 1.2.5.5. The system shall notify users when they earn a badge or reward.
+- 1.2.5.6. The system shall notify mentees when a mentor sets a new goal for them.
+- 1.2.5.7. The system shall send pop-up notifications on mobile devices.
+- 1.2.5.8. The system shall send lead emails encouraging inactive users to return to the platform.
 </blockquote>
 </details>
 
@@ -265,7 +255,7 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 # 2. Non-functional Requirements
 <details><summary>2.1. Performance</summary><blockquote>
 
-- 2.1.1. The system should support up to 1000 concurrent users
+- 2.1.1. The system should support up to 1000 concurrent users.
 - 2.1.2. The main page should load within 1 second under normal network conditions
 - 2.1.3. The main page of application & web page should load within 1 second under normal network conditions
 - 2.1.4. logging in to an account should take at most 3 seconds under normal network conditions
@@ -294,8 +284,7 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 
 - 2.4.1. The platform should allow users to navigate to any primary feature within 3 clicks.
 - 2.4.2. The interactable UI elements should support scaling.
-- 2.4.3. There should be an optional onboarding guide on startup for older users.
-- 2.4.4. Each page shall be loaded within 3 seconds under normal internet conditions.
+- 2.4.3. Each page shall be loaded within 3 seconds under normal internet conditions.
 </blockquote>
 </details>
 
@@ -327,35 +316,31 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 ## Appendix A: Glossary
 
 * **User:** A person that decided to use our software for their benefit.
-* **Goal:** An objective set by the user to reach some level of effort.
-* **Profile:** A piece of data that belongs to a user and contains relevant information such as their username, profile picture, bio, fitness goals, achievements, badges.
-* **Challenge:** A virtual fitness activity that users can participate in to achieve specific fitness goals, such as step count, workout duration, or calories. burned.
+* **Coach:** A special type of user that has privilage to create custom virtual challanges via our software.
+* **Mentor:** A type of user that can set and view goals to their mentees in their mentor-mentee relations.
+* **Mentee:** A type of user that can get goals from their mentors in their mentor-mentee relations.
+* **Goal:** An objective set by the user or their mentor to reach some level of effort.
+* **Profile:** A piece of data that belongs to a user and contains relevant information such as their username, profile picture, bio, birth date, age, fitness goals, and badges.
+* **Challenge:** A virtual fitness activity that created by coaches so that users can participate in to achieve specific fitness goals, such as step count, workout duration, or calories burned.
 * **Leaderboard**: A ranking system that displays participants’ performance in ongoing or completed challenges based on predefined criteria.
-* **Ranking Criteria:** Metrics used for ranking (e.g., steps, points, workout time).
-* **Fitness Data Integration:** The connection between the system and external tracking tools (e.g., step counters, fitness apps) to collect challenge-related data.
-* **Mentor/Coach:** A special type of user that has knowledge about a sport and is willing to help their mentee/trainee via our software.
-* **Mentee/Trainee:** A regular user that wants to get knowledge about a sport and is willing to get help from a mentor/coach.
 * **(Goal) Progress:** Development on the goal, reaching a more advanced condition on it.
-* **(Goal) Milestone:** A significant stage in the user’s progress on his/her goal.
 * **Badge:** A small icon to display in profile which can be earned by completing goals or challenges.
-* **Primary Feature:** Pages about sports directory, search, challenges, forums, and profiles.
+* **Primary Feature:** Pages about goals, challenges, forums, and profiles.
 * **Normal Internet Conditions:** Any internet connection over 10 Mbps speed.
 * **Interactable UI Elements:** Any clickable element and any texts
 * **Private Account:** An account where any data besides username and profile picture is not visible to the public and any users not connected to this account.
 * **Error Logs:** A log that includes timestamps, error codes, and the most recent user activities without exposing sensitive data.
-* **Forum thread:** A forum post that contains text, images, videos (that are up to 10 seconds max), labels (for filtering), and users tagged; created for sharing training tips, motivation, success stories, and asking fitness-related questions.
+* **Forum thread:** A forum post that contains text, labels (for filtering), and users tagged; created for sharing training tips, motivation, success stories, and asking fitness-related questions.
 * **Bookmark:** A user action to save forum threads for easier access
-* Upvote: A point given by users to forum threads to indicate that the thread is useful.
+* **Upvote**: A point given by users to forum threads to indicate that the thread is useful.
 * **Downvote:** A point given by users to forum threads to indicate that the thread is not useful.
-* **Forum admin**: A privileged user that is responsible for managing and overseeing the forum. Their duties include moderating discussions, enforcing community guidelines, handling user disputes, and maintaining the forum’s structure.
-* **Report:** A user action to report inappropriate posts for inspection by forum admins.
+* **Report:** A user action to report inappropriate posts for inspection.
 * **Tag:** A label used to categorize forum posts for better classification.
 * **Reputation Badge:** An indicator displayed next to usernames that represents the number of upvotes they have received.
-* **Verified Badges:** A special badge that indicates a user is a verified mentor or coach.
-* **Inappropriate Content**: Any forum post or comment that contains offensive, harmful, or rule-violating image or text, such as spam, harassment, hate speech, misinformation, or explicit content. Users can report inappropriate content for review by forum admins.
+* **Verified Badges:** A special badge that indicates a user is a verified coach.
+* **Inappropriate Content**: Any forum post or comment that contains offensive, harmful, or rule-violating image or text, such as spam, harassment, hate speech, misinformation, or explicit content.
 * **Notification Tab:** A dedicated section within the web-based platform where users can view all their notifications, including interactions, challenge updates, goal progress, and system alerts.
 * **Pop-up Notification:** A real-time alert that appears on a user’s mobile device to inform them about important activities such as likes, comments, challenge invitations, or mentor feedback.
-* **Goal-Oriented Email Notification:** An automated email sent to users based on their activity and progress, providing updates on goals, milestones, and achievements.
 * **Lead Email:** A reminder email sent to inactive users, encouraging them to return to the platform and re-engage with its features.
 </details>
 
