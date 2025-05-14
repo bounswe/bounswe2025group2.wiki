@@ -48,7 +48,7 @@ You can also check [my first web project](https://world-clock-sigma.vercel.app) 
 ## 📖 Quote API Documentation
 
 ### Overview
-The Quotes API provides motivational quotes functionality for the GenFit application, offering both random and daily quotes to authenticated users. The implementation consists of a Django model and corresponding API views.
+The Quotes API provides motivational quotes functionality for the GenFit application fetching motivational quotes from the [ZenQuotes API](https://zenquotes.io/), offering both random and daily quotes to authenticated users. The implementation consists of a Django model and corresponding API views.
 
 ### File Structure
 - Model Definition: `/backend/genfit_django/api/models.py`
