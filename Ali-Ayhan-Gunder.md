@@ -100,8 +100,8 @@
 
 | Task                                          | Description                          | Duration | Type    | Issue                                                                    |
 | --------------------------------------------- | ------------------------------------ | -------- | ------- | ------------------------------------------------------------------------ |
-| Adding Mockup to Mentor Registration Scenario | Designing mentor registration mockup | 120 min  | Task    | [#85](https://github.com/bounswe/bounswe2025group2/issues/85)            |
-| Adding Mockup to User Mentor Contact Scenario | Designing user-mentor contact mockup | 120 min  | Task    | [#86](https://github.com/bounswe/bounswe2025group2/issues/86)            |
+| Adding Mockup to Mentor Registration Scenario | Designing mentor registration mockup | 120 min  | Feature  | [#85](https://github.com/bounswe/bounswe2025group2/issues/85)            |
+| Adding Mockup to User Mentor Contact Scenario | Designing user-mentor contact mockup | 120 min  | Feature  | [#86](https://github.com/bounswe/bounswe2025group2/issues/86)            |
 | Group Meeting                                 | Weekly team meeting                  | 60 min   | Meeting | [Meeting 9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9) |
 | Creating Group Photo                          | Arranging and taking group photo     | 180 min  | Task    | [#69](https://github.com/bounswe/bounswe2025group2/issues/69)            |
 
@@ -154,7 +154,7 @@ Ramadan Feast Holiday — no scheduled activities.
 
 | Task                                              | Description                       | Duration | Type    | Issue                                                                                            |
 | ------------------------------------------------- | --------------------------------- | -------- | ------- | ------------------------------------------------------------------------------------------------ |
-| Reviewing Web Frontend                            | Reviewing frontend code           | 120 min  | Task    | [#128](https://github.com/bounswe/bounswe2025group2/issues/128)                                  |
+| Reviewing Web Frontend                            | Reviewing frontend code           | 120 min  | Bug  | [#128](https://github.com/bounswe/bounswe2025group2/issues/128)                                  |
 | Web Meeting Taking Notes                          | Note-taking for web meeting       | 60 min   | Meeting | [#156](https://github.com/bounswe/bounswe2025group2/wiki/156)                                    |
 | Web Meeting Notes Adding to Wiki                  | Publishing meeting notes to wiki  | 60 min   | Task    | [#156](https://github.com/bounswe/bounswe2025group2/wiki/156)                                    |
 | Web Group Meeting 2                               | Continued frontend meeting        | 60 min   | Meeting | [Web Meeting #2](https://github.com/bounswe/bounswe2025group2/wiki/Web‐Frontend-Meeting-2-Notes) |
@@ -172,7 +172,7 @@ Ramadan Feast Holiday — no scheduled activities.
 | Group Meeting                          | Weekly sync meeting              | 60 min   | Meeting | [Meeting 14](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-14) |
 | Adding Challenges Page to Web Frontend | Developing challenges page       | 120 min  | Task    | [#213](https://github.com/bounswe/bounswe2025group2/issues/213)            |
 | Learn How to Write Unit Tests          | Studying unit testing techniques | 120 min  | Task    | [#219](https://github.com/bounswe/bounswe2025group2/issues/219)            |
-| Implement Unit Tests                   | Writing initial unit tests       | 120 min  | Task    | [#219](https://github.com/bounswe/bounswe2025group2/issues/219)            |
-| Adding LLM api to challenges page | I decide to add helper chatbot to quide users in creating challenge. | [#221](https://github.com/bounswe/bounswe2025group2/issues/221)
-| Research about preparing milestones | I made a research about writing milestone report | [#253](https://github.com/bounswe/bounswe2025group2/issues/253)
+| Implement Unit Tests                   | Writing initial unit tests       | 120 min  | Feature  | [#219](https://github.com/bounswe/bounswe2025group2/issues/219)            |
+| Adding LLM api to challenges page | I decide to add helper chatbot to quide users in creating challenge. | 150 min | Feature  | [#221](https://github.com/bounswe/bounswe2025group2/issues/221)
+| Research about preparing milestones | I made a research about writing milestone report | 120 min | Task  | [#253](https://github.com/bounswe/bounswe2025group2/issues/253)
 </details>
