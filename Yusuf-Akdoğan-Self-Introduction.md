@@ -240,8 +240,104 @@
 | Implement Challenges in backend | 6 hours | [#198](https://github.com/bounswe/bounswe2025group2/issues/198)
 | Adding Notifications for comments and subcomments | 2 hours | [#229-249](https://github.com/bounswe/bounswe2025group2/issues/229?issue=bounswe%7Cbounswe2025group2%7C249)
 | Implement Mentor logic in backend | 7 hours | [#245](https://github.com/bounswe/bounswe2025group2/issues/245)
+| Checked requirements | 3 hours | [#274](https://github.com/bounswe/bounswe2025group2/issues/274)
 | Reviewing issues and PRs | 3 hours | [#214](https://github.com/bounswe/bounswe2025group2/issues/214), [#200](https://github.com/bounswe/bounswe2025group2/issues/200), [#197](https://github.com/bounswe/bounswe2025group2/issues/197), [#227](https://github.com/bounswe/bounswe2025group2/pull/227), [#232](https://github.com/bounswe/bounswe2025group2/pull/232), [#233](https://github.com/bounswe/bounswe2025group2/pull/233), [#195](https://github.com/bounswe/bounswe2025group2/issues/195)
  
+
+
+</details> 
+
+<details> 
+  <summary> External API Doc</summary>  
+<br>
+
+
+## Geocoding Integration in Challenge
+
+### Purpose
+
+As part of the project requirement to integrate an external API, I chose to use **Nominatim’s Geocoding API** (by OpenStreetMap). The goal was to automatically resolve user-provided location names into geographic coordinates (latitude and longitude), which are used to tag challenges with a specific physical location.
+
+---
+
+### Utility Function: `geocode_location`
+
+```python
+def geocode_location(query):
+    url = "https://nominatim.openstreetmap.org/search"
+    params = {
+        "q": query,
+        "format": "json",
+        "limit": 1,
+    }
+    headers = {
+        "User-Agent": "ChallengeApp/1.0 (a.akdogan101@gmail.com)"
+    }
+
+    try:
+        response = requests.get(url, params=params, headers=headers)
+        response.raise_for_status()
+        data = response.json()
+        if data:
+            return float(data[0]["lat"]), float(data[0]["lon"])
+    except:
+        return None, None
+```
+
+* **Input**: A location query string (e.g., `"İstanbul, Sarıyer, Boğaziçi University"`).
+* **Output**: A tuple of `(latitude, longitude)` if found, otherwise `(None, None)`.
+* **API Used**: [Nominatim OpenStreetMap API](https://nominatim.openstreetmap.org/).
+* **Reason for Custom Header**: To comply with Nominatim usage policy which requires a valid user-agent string.
+
+---
+
+### Usage in ChallengeSerializer
+
+```python
+class ChallengeSerializer(serializers.ModelSerializer):
+    is_active = serializers.SerializerMethodField()
+
+    class Meta:
+        model = Challenge
+        fields = '__all__'
+        read_only_fields = ['coach', 'created_at', 'is_active']
+
+    def get_is_active(self, obj):
+        return obj.is_active()
+
+    def create(self, validated_data):
+        ...
+        location = validated_data.get('location')
+        if (not validated_data.get('latitude') or not validated_data.get('longitude')) and location:
+            lat, lon = geocode_location(location)
+            validated_data['latitude'] = lat
+            validated_data['longitude'] = lon
+        return super().create(validated_data)
+
+    def update(self, instance, validated_data):
+        ...
+        location = validated_data.get('location', instance.location)
+        lat = validated_data.get('latitude', instance.latitude)
+        lon = validated_data.get('longitude', instance.longitude)
+        if (lat is None or lon is None) and location:
+            lat, lon = geocode_location(location)
+            validated_data['latitude'] = lat
+            validated_data['longitude'] = lon
+        return super().update(instance, validated_data)
+```
+
+* **When creating or updating a challenge**, if the user provides a location name but no latitude or longitude:
+
+  * The system calls `geocode_location()` to fetch the coordinates automatically.
+  * This ensures that all location-tagged challenges are geospatially consistent even if the user only provides a place name.
+
+---
+
+### Benefits
+
+* **Improved user experience**: Users can simply type a location name instead of looking up coordinates.
+* **Reliable location tagging**: Ensures coordinates are consistently derived from the same geocoding service.
+* **API usage**: Fulfills the requirement to integrate and utilize an external API in the project.
 
 
 </details> 
