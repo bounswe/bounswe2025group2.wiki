@@ -145,6 +145,7 @@ in my free time, i like to play guitar, video games or work on personal programm
 | Task5 | implemented and tested unit tests for the functionality i have implemented | 2 hours | Implementation | #254 |
 | Task6 | added fix to the issue when the page components were not refreshing as intended | 2 hours | Debug | #264 |
 | Task7 | added extra feature to cancel your votes you gave on forum | 1 hours | Implementation | #278 |
+| Task8 | merged pull request #277 into main branch | 1 hours | merge | #277 |
 </details>
 
 
