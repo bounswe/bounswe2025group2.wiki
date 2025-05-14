@@ -202,4 +202,21 @@
 - [Meeting 14](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-14:-06%E2%80%9005%E2%80%902025)
 - [Back-end Meeting 4](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-4)
 
+</details>
+
+<details>  
+  <summary>Week 13 (10/05/25 - 17/05/25)</summary>  
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+|Attended Meeting 15 | Attended the meeting | 1 hour | Task | [Meeting 15](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-15-Notes)
+|Update class diagram| Our initial class diagram is outdated, so we need a newer version for the submission | 2 hours | Task | [#256](https://github.com/bounswe/bounswe2025group2/issues/256)
+|Notification system update| We need to update our notification system to include chat, goal and challenge notifications | 2 hours | Feature| [#255](https://github.com/bounswe/bounswe2025group2/issues/255), [PR 279](https://github.com/bounswe/bounswe2025group2/pull/279)
+|Issue&PR Review|Reviewed the backend related issues and merged the related PR|20 minutes|Task| [#228](https://github.com/bounswe/bounswe2025group2/issues/228), [PR 237](https://github.com/bounswe/bounswe2025group2/pull/237)
+
+#### Attended meetings
+
+- [Meeting 15](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-15-Notes)
+
 </details>  
+ 
