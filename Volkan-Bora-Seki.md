@@ -113,4 +113,37 @@
 | Task4 | Implemented goals page functionality on mobile. | 2 hours | Implementation | #142 |
 </details>
 
+<details>
+  <summary>Week 11</summary>
+
+| Task  | Description | Duration | Type of Work | Issues |
+|-------|-------------|----------|--------------|--------|
+| Task1 | Adding second type of goals on page | 1 hours | Implementation | #184 |
+| Task2 | Goal counter and numbers shown is done | 1 hour | Implementation | #185 |
+| Task3 | Added deadline logic to goal page. | 2 hours | Implementation | #186 |
+</details>
+
+
+<details>
+  <summary>Week 12</summary>
+
+| Task  | Description | Duration | Type of Work | Issues |
+|-------|-------------|----------|--------------|--------|
+| Task1 | Designed a mock profile page | 1 hour | Implementation | #187 |
+| Task2 | Designing a Mock chat | 1 hours | Implementation | #188 |
+| Task3 | Adding chat feature text only | 1 hours | Implementation | #189 |
+| Task4 | Designing a Mock add new page | 1 hours | Implementation | #294 |
+| Task5 | Installing a img chooser library and adding to add new and chat pages| 2 hours | Implementation | #295 |
+
+</details>
+
+<details>
+  <summary>Week 13</summary>
+
+| Task  | Description | Duration | Type of Work | Issues |
+|-------|-------------|----------|--------------|--------|
+| Task1 | Added cat fact external api | 2 hours | implementation | #281 |
+| Task2 | Resolving conflicts on PR | 0.5 hour | Bug fix | #298 |
+| Task3 |Adding goal statistics on goal page and rate bar | 1 hours | Implementation | #300 |
+</details>
 
