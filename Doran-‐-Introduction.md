@@ -185,3 +185,21 @@
 - [Backend Team Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-3)
 
 </details>
+
+<details>  
+  <summary>Week 12 (03/05/25 - 10/05/25)</summary>  
+
+| Task  | Description | Duration  | Type of Work  | Issues |
+|-------|------------|-----------|--------------|--------|
+|Attended Back end meeting 4 | Attended the meeting | 45 minutes | Task | [Back-end Meeting 4](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-4) 
+|Attended Meeting 14 | Attended the meeting | 1 hour | Task | [Meeting 14](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-14:-06%E2%80%9005%E2%80%902025)
+|Learn and implement unit testing| We have to implement a unit test per person | 3 hours | Task | [#197](https://github.com/bounswe/bounswe2025group2/issues/197)
+|Backend Interactive Search Directory Implementation | Implemented the filtering apis, wrote my unit test and used Nominatim geocoding service from OpenStreetMap as an external api | 7 hours | Feature | [#200](https://github.com/bounswe/bounswe2025group2/issues/200), [PR 227](https://github.com/bounswe/bounswe2025group2/pull/227)
+|Issue&PR Review|Reviewed the backend related issues and merged the related PR|Task|20 minutes|[#192](https://github.com/bounswe/bounswe2025group2/issues/192), [#198](https://github.com/bounswe/bounswe2025group2/issues/198), [PR 217](https://github.com/bounswe/bounswe2025group2/pull/217)
+
+#### Attended meetings
+
+- [Meeting 14](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-14:-06%E2%80%9005%E2%80%902025)
+- [Back-end Meeting 4](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-4)
+
+</details>  
