@@ -76,7 +76,7 @@
 | Creating Wiki Pages About Scenarios | Documenting scenarios                      | 120 min  | Task    | [#36](https://github.com/bounswe/bounswe2025group2/issues/36)                              |
 | Group Meeting                       | Routine weekly meeting                     | 60 min   | Meeting | [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)                   |
 | Customer Meeting                    | Meeting with customer for project insights | 120 min  | Meeting | [Customer Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Meeting-1) |
-| Group Meeting                       | Discussion on recent activities            | 60 min   | Meeting | [Meeting 7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7)](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7)                   |
+| Group Meeting                       | Discussion on recent activities            | 60 min   | Meeting | [Meeting 7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7)                   |
 | Updating the Wiki Main Page         | Updating primary wiki documentation        | 60 min   | Task    | [#41](https://github.com/bounswe/bounswe2025group2/issues/41)                              |
 | Reviewing Notes From Meeting 6      | Reviewing and finalizing meeting notes     | 60 min   | Task    | [#48](https://github.com/bounswe/bounswe2025group2/issues/48)                              |
 
@@ -173,5 +173,6 @@ Ramadan Feast Holiday — no scheduled activities.
 | Adding Challenges Page to Web Frontend | Developing challenges page       | 120 min  | Task    | [#213](https://github.com/bounswe/bounswe2025group2/issues/213)            |
 | Learn How to Write Unit Tests          | Studying unit testing techniques | 120 min  | Task    | [#219](https://github.com/bounswe/bounswe2025group2/issues/219)            |
 | Implement Unit Tests                   | Writing initial unit tests       | 120 min  | Task    | [#219](https://github.com/bounswe/bounswe2025group2/issues/219)            |
-
+| Adding LLM api to challenges page | I decide to add helper chatbot to quide users in creating challenge. | [#221](https://github.com/bounswe/bounswe2025group2/issues/221)
+| Research about preparing milestones | I made a research about writing milestone report | [#253](https://github.com/bounswe/bounswe2025group2/issues/253)
 </details>
