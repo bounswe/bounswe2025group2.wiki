@@ -1,6 +1,6 @@
 # Meeting Notes
 
-**Date:** 2025-04-26
+**Date:** 2025-05-10
 **Time:** 20:30 - 21:15 
 
 ## Agenda
