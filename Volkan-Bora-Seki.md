@@ -84,6 +84,8 @@
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
 | Task1 | Researched mobile UI/UX best practices for Android interfaces. | 1.5 hours | Research | — |
+| Task2 | Adding requirements part on Sport program scenario | 2 hours | Wiki | #84 |
+
 </details>
 
 <details>
@@ -145,5 +147,7 @@
 | Task1 | Added cat fact external api | 2 hours | implementation | #281 |
 | Task2 | Resolving conflicts on PR | 0.5 hour | Bug fix | #298 |
 | Task3 |Adding goal statistics on goal page and rate bar | 1 hours | Implementation | #300 |
+| Task4 |Re designing profile page | 1 hours | Implementation | #272|
+
 </details>
 
