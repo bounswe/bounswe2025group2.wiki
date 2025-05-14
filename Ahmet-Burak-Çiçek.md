@@ -223,6 +223,7 @@ Ramadan Break
 | Include a link to the associated meeting in all of my issues | Including a link to the associated meeting in all issues to ensure easy access and reference | 2 hours | Documentation | [#259](https://github.com/bounswe/bounswe2025group2/issues/259) | 
 | Perform unit tests for the web profile page | Performing unit tests for the web profile page to verify its functionality and accuracy | 2 hours | Documentation |[#260](https://github.com/bounswe/bounswe2025group2/issues/260) |
 | Add a description of the Nutritionix API to my wiki profile page | Inclusion of a description of the Nutritionix API, which I previously integrated in the app, to my wiki page | 1 hour | Documentation |[#261](https://github.com/bounswe/bounswe2025group2/issues/261) |
+| Add start and end date for all my issues and pull requests | Add start and end date for all my issues and pull requests upon the feedback provided by the instructor | 1 hour | Planning | [#285](https://github.com/bounswe/bounswe2025group2/issues/285) |
   
 </details> 
 
