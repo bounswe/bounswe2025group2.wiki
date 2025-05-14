@@ -159,7 +159,7 @@ I love movies and games. I also enjoy writing short stories, especially for game
 
 | Task  | Description | Duration  | Type of Work  | Issues |
 |-------|------------|-----------|--------------|--------|
-| Review Tasks | Our issues needs a reviewer to mark it as complete. | 15 min | Reviewer | [#156](https://github.com/bounswe/bounswe2025group2/issues/156), [PR #174](https://github.com/bounswe/bounswe2025group2/pull/174)|
+| Review Tasks | Our issues needs a reviewer to mark it as complete. | 30 min | Reviewer | [#156](https://github.com/bounswe/bounswe2025group2/issues/156), [PR #174](https://github.com/bounswe/bounswe2025group2/pull/174)|
 
 </details>
 
@@ -169,6 +169,7 @@ I love movies and games. I also enjoy writing short stories, especially for game
 | Task  | Description | Duration  | Type of Work  | Issues |
 |-------|------------|-----------|--------------|--------|
 | Meeting | We hold weekly meetings. | 2 hours | Moderator | [Meeting #14](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-14:-06‐05‐2025), [Meeting #15](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-15-Notes) |
+| Mobile - Connect Login & Registration Endpoints | We need to connect our login & registration with our backend. | 2 hours | Implementation | [#288](https://github.com/bounswe/bounswe2025group2/issues/288), [PR #183](https://github.com/bounswe/bounswe2025group2/pull/183)|
 
 </details>
 
@@ -179,5 +180,13 @@ I love movies and games. I also enjoy writing short stories, especially for game
 |-------|------------|-----------|--------------|--------|
 | Meeting | We hold weekly meetings. | 60 minutes | Moderator | [Meeting #16](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-16-Notes) |
 | Review Tasks | Our issues needs a reviewer to mark it as complete. | 105 min | Reviewer | [#184](https://github.com/bounswe/bounswe2025group2/issues/184), [#185](https://github.com/bounswe/bounswe2025group2/issues/185), [#186](https://github.com/bounswe/bounswe2025group2/issues/186), [#187](https://github.com/bounswe/bounswe2025group2/issues/187), [#188](https://github.com/bounswe/bounswe2025group2/issues/188), [#189](https://github.com/bounswe/bounswe2025group2/issues/189), [#272](https://github.com/bounswe/bounswe2025group2/issues/272)|
+| Mobile - CORS CSRF bugfix | We had a bug that complicated the login process | 2 hours | Bugfix | [#289](https://github.com/bounswe/bounswe2025group2/issues/289), [PR #222](https://github.com/bounswe/bounswe2025group2/pull/222)|
+| Mobile - CSRF token bugfix | There is a bug stemming from our handling of CSRF tokens that is preventing us to connect with the backend. | 3 hours | Bugfix | [#290](https://github.com/bounswe/bounswe2025group2/issues/290), [PR #252](https://github.com/bounswe/bounswe2025group2/pull/252)|
+| Mobile - Connect Goal APIs | Connecting the goal design to our backend. | 2 hours | Implementation | [#291](https://github.com/bounswe/bounswe2025group2/issues/291), [PR #252](https://github.com/bounswe/bounswe2025group2/pull/252)|
+| Mobile - Connect Settings APIs | Connecting the settings design to our backend. | 2 hours | Implementation | [#292](https://github.com/bounswe/bounswe2025group2/issues/292), [PR #286](https://github.com/bounswe/bounswe2025group2/pull/286)|
+| Mobile - Connect Profile APIs | Connecting the profile design to our backend. | 3 hours | Implementation | [#293](https://github.com/bounswe/bounswe2025group2/issues/293), [PR #286](https://github.com/bounswe/bounswe2025group2/pull/286)|
+| Mobile - Connect Forum APIs | Connecting the Forum design and add new thread design to our backend. | 4 hours | Implementation | [#296](https://github.com/bounswe/bounswe2025group2/issues/296), [PR #287](https://github.com/bounswe/bounswe2025group2/pull/287)|
+| Mobile - Secondary attempts at login bugfix | We had a bug that complicated the login process after the first attempts. | 3 hours | Bugfix | [#297](https://github.com/bounswe/bounswe2025group2/issues/297), [PR #231](https://github.com/bounswe/bounswe2025group2/pull/231)|
+| Location Based API | Per our milestone assignment we're required to add one external API. | 4 hours | Implementation | [#299](https://github.com/bounswe/bounswe2025group2/issues/299), [PR #268](https://github.com/bounswe/bounswe2025group2/pull/268)|
 
 </details>
