@@ -40,14 +40,15 @@
 ## Action Items
 
 - Everyone will complete unit tests.
-- Everyone will complete external apis and their endpoints.
+- [#220](https://github.com/bounswe/bounswe2025group2/issues/220) Everyone will complete external apis and their endpoints.
 - Front end fixes for anyone that can do it:
-  - Forum Page
+  - [#262](https://github.com/bounswe/bounswe2025group2/issues/262) [#270](https://github.com/bounswe/bounswe2025group2/issues/270) [#250](https://github.com/bounswe/bounswe2025group2/issues/250) [#278](https://github.com/bounswe/bounswe2025group2/issues/278) Forum Page
   - Profile Page
   - Challanges Page
 - Class Diagram Overhaul (Doran) [#256](https://github.com/bounswe/bounswe2025group2/issues/256)
-- Requirements Overhaul (Alperen and Yusuf)
+- [#274](https://github.com/bounswe/bounswe2025group2/issues/274) Requirements Overhaul (Alperen and Yusuf)
 - Video (Alperen and Berkay for front) (Güney for mobile)
 - Adding Milestone (Ayhan and Alperen)
-- Comm plan documentation (Alperen)
-- Introducing their external apis on their wiki page (Everyone)
+- [#271](https://github.com/bounswe/bounswe2025group2/issues/271) Comm plan documentation (Alperen)
+- [#275](https://github.com/bounswe/bounswe2025group2/issues/275) Introducing their external apis on their wiki page (Everyone)
+- Final Deployment (Berkay and Alperen)
