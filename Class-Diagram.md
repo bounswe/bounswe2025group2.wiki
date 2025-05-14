@@ -609,18 +609,4 @@ classDiagram
 - Removed redundant mail system
 - Streamlined mentor/mentee relationship
 - Removed unnecessary inheritance complexity
-
-## 8. Relationship Changes
-### Cardinality
-- More explicit relationship definitions
-- Clear one-to-one relationships
-- Proper many-to-many handling
-- Intermediate model relationships
-
-### Structure
-- Better defined aggregation vs composition
-- Clearer intermediate model relationships
-- Enhanced model dependencies
-- Improved data integrity constraints
-
         
