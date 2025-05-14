@@ -35,12 +35,17 @@ You can find our profiles and weekly efforts from our individual pages:
   - [Volkan Bora Seki](https://github.com/bounswe/bounswe2025group2/wiki/Volkan-Bora-Seki)
   - [Yusuf Akdoğan](https://github.com/bounswe/bounswe2025group2/wiki/Yusuf-Akdo%C4%9Fan-Self-Introduction)
 
+## Communication plan
 
+Until Week 9, our group meetings were held every Thursday night online via Google Meet. Starting from Week 9, we decided to move the weekly meetings to Thursday nights to give teams more time to implement weekly features and discuss the progress of that week.
 
+Team meetings are typically held immediately after the group meetings to ensure that every team member is assigned a task for the upcoming week. Additional meetings can be arranged as needed to address specific issues or requirements.
+
+For faster and more efficient communication, we use WhatsApp groups—one for the overall group and one for each of the three teams (four in total).
 
 ## Our Recent Meetings
 
-We hold our casual meetings every Thursday night. You can check our recent progress and goals from our last meetings. Here are the meeting notes:
+You can check our recent progress and goals from our last meetings. Here are the meeting notes:
 
   - [Meeting 16](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-16-Notes)
   - [Meeting 15](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-15-Notes)
