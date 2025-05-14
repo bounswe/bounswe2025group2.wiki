@@ -1,4 +1,5 @@
 **Note:** You can reach my weekly efforts at the [bottom](https://github.com/bounswe/bounswe2025group2/wiki/Alperen-Akyol#weekly-efforts) of this page.
+
 **Note 2:** You can reach my description about the external api that i have used at the [bottom](https://github.com/bounswe/bounswe2025group2/wiki/Alperen-Akyol#-quote-api-documentation) of this page.
 
 ## Regarding Me...
