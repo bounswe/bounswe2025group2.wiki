@@ -37,7 +37,7 @@ You can find our profiles and weekly efforts from our individual pages:
 
 ## Communication plan
 
-Until Week 9, our group meetings were held every Thursday night online via Google Meet. Starting from Week 9, we decided to move the weekly meetings to Thursday nights to give teams more time to implement weekly features and discuss the progress of that week.
+Until Week 9, our group meetings were held every Thursday night online via Google Meet. Starting from Week 9, we decided to move the weekly meetings to Saturday nights to give teams more time to implement weekly features and discuss the progress of that week.
 
 Team meetings are typically held immediately after the group meetings to ensure that every team member is assigned a task for the upcoming week. Additional meetings can be arranged as needed to address specific issues or requirements.
 
