@@ -286,19 +286,25 @@ Consider checking out my [portfolio website](https://www.berkaybgk.site/) and th
 
 | Task | Duration  | Issues |
 |------|-----------|-------|
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Reviewing PRs and contributions (a lot since I was active in both front and back) and become a "bridge" after some point  | 20 Hours | [#200](https://github.com/bounswe/bounswe2025group2/issues/200), [#204](https://github.com/bounswe/bounswe2025group2/issues/204), [#205](https://github.com/bounswe/bounswe2025group2/issues/205), [#206](https://github.com/bounswe/bounswe2025group2/issues/206), [#208](https://github.com/bounswe/bounswe2025group2/issues/208), [#216](https://github.com/bounswe/bounswe2025group2/pull/216), [#221](https://github.com/bounswe/bounswe2025group2/issues/221), [#222](https://github.com/bounswe/bounswe2025group2/pull/222), [#223](https://github.com/bounswe/bounswe2025group2/pull/223), [#236](https://github.com/bounswe/bounswe2025group2/pull/236), [#239](https://github.com/bounswe/bounswe2025group2/issues/239), [#241](https://github.com/bounswe/bounswe2025group2/pull/241), [#242](https://github.com/bounswe/bounswe2025group2/pull/242), [#245](https://github.com/bounswe/bounswe2025group2/issues/245), [#246](https://github.com/bounswe/bounswe2025group2/pull/246), [#247](https://github.com/bounswe/bounswe2025group2/pull/247), [#248](https://github.com/bounswe/bounswe2025group2/issues/248), [#249](https://github.com/bounswe/bounswe2025group2/issues/249), [#251](https://github.com/bounswe/bounswe2025group2/pull/251), [#255](https://github.com/bounswe/bounswe2025group2/issues/255), [#262](https://github.com/bounswe/bounswe2025group2/issues/262), [#265](https://github.com/bounswe/bounswe2025group2/pull/265), [#268](https://github.com/bounswe/bounswe2025group2/pull/268), [#277](https://github.com/bounswe/bounswe2025group2/pull/277), [#278](https://github.com/bounswe/bounswe2025group2/issues/278), [#279](https://github.com/bounswe/bounswe2025group2/pull/279), [#280](https://github.com/bounswe/bounswe2025group2/pull/280) |
+| Fixing and updating profile page | 4 Hours | [#207](https://github.com/bounswe/bounswe2025group2/pull/207), [#210](https://github.com/bounswe/bounswe2025group2/pull/210), [#220](https://github.com/bounswe/bounswe2025group2/issues/220)|
+| Writing Unit tests for Login | 1 Hour | [#212](https://github.com/bounswe/bounswe2025group2/pull/212) |
+| Integrating an AI Tutor using an external API | 4 Hours | [#214](https://github.com/bounswe/bounswe2025group2/issues/214), [#215](https://github.com/bounswe/bounswe2025group2/pull/215) |
+| Identifying Bugs and issues | 4 Hours | [#218](https://github.com/bounswe/bounswe2025group2/issues/218), [#250](https://github.com/bounswe/bounswe2025group2/issues/250), [#263](https://github.com/bounswe/bounswe2025group2/issues/263), [#270](https://github.com/bounswe/bounswe2025group2/issues/270) |
+| Notifications implementation | 1 Hour | [#229](https://github.com/bounswe/bounswe2025group2/issues/229) |
+| Fixing Goals Page | 6 Hours | [#230](https://github.com/bounswe/bounswe2025group2/issues/230), [#233](https://github.com/bounswe/bounswe2025group2/pull/233) |
+| Reviewing other issues | 30 minutes | [#274](https://github.com/bounswe/bounswe2025group2/issues/274), [#281](https://github.com/bounswe/bounswe2025group2/issues/281), [#284](https://github.com/bounswe/bounswe2025group2/pull/284) |
+| Fixing CORS related issues | 2 Hours | [#289](https://github.com/bounswe/bounswe2025group2/issues/289)|
+| Fixing home page | 3 Hours | [#283](https://github.com/bounswe/bounswe2025group2/pull/283)|
+| Working on Dockerization | 4 Hours | [#228](https://github.com/bounswe/bounswe2025group2/issues/228)|
 
 
 
 #### Attended meetings
 - [Meeting 16](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-16-Notes)
+
+
+#### I know it looks kind of weird but I was all over the place in this last week. I generally worked on front/back integration related issues and kept the project's state ready to deploy.
 
 </details>  
 
