@@ -265,6 +265,7 @@ We have decided to conduct our weekly meetings on saturdays from now on, so the 
 | docker compose improvement | I added a documentation on how to run the docker compose, and also change the population file to have real names, and change its prints to not to show while docker composing. | 2 hours | Task | [#228](https://github.com/bounswe/bounswe2025group2/issues/228) |
 | Notifications connections | As back end team we made sure that the notifications are working correctly in the models we have implemented. | 3 hours | Task | [#229](https://github.com/bounswe/bounswe2025group2/issues/229) |
 | notifications for votes | I inserted the notif system to the votes using signals, also changed the populate-db since now notifs are automatic. | 3 hours | Task | [#239](https://github.com/bounswe/bounswe2025group2/issues/239) |
+| Fix forums are missing in some occations | I fixed the missing forums bug by inserting a location hook. | 4 hours | Bug | [#262](https://github.com/bounswe/bounswe2025group2/issues/262) |
 | **Pull Request Created:** _Ext api zenquotes_ | I have created a pull request for the external api that i have used. | 1 hour | Pull Request | [#223](https://github.com/bounswe/bounswe2025group2/pull/223) |
 | **Pull Request Created:** _Dockercomp doc population fixes_ | I have created a pull request for the fixes regarding docker compose. | 2 hours | Pull Request | [#237](https://github.com/bounswe/bounswe2025group2/pull/237) |
 | **Pull Request Created:** _Added notification for votes, deleted manula notif creation in db pop..._ | I have created a pull request for the notifications integration in votes and db populate overhaul. | 2 hours | Pull Request | [#241](https://github.com/bounswe/bounswe2025group2/pull/241) |
@@ -274,6 +275,7 @@ We have decided to conduct our weekly meetings on saturdays from now on, so the 
 | **Issue Review:** _fix reg error on server_ | Reviewed this issue regarding fixing some bug that is in the server while registration | 2 hours | Review | [#218](https://github.com/bounswe/bounswe2025group2/issues/218) |
 | **Issue Review:** _Notifications connections_ | Reviewed this issue regarding making sure that notifs are working correctly for all the aspets of the app | 1 hour | Review | [#229](https://github.com/bounswe/bounswe2025group2/issues/229) |
 | **Issue Review:** _Fix ongoing problems in the goals page_ | Reviewed this issue regarding fixing goal issues such as adding progress | 30 minutes | Review | [#230](https://github.com/bounswe/bounswe2025group2/issues/230) |
+| **Issue Review:** _Fix downvote not turning blue_ | Reviewed this issue regarding fixing downvote not turning blue when downvoting comments first time | 2 hours | Review | [#264](https://github.com/bounswe/bounswe2025group2/issues/264) |
 
 #### Attended meetings
 
