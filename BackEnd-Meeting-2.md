@@ -50,6 +50,6 @@
 
 
 ## Action Items
-- **Implementing back-end for goal mechanism entirely. (Berkay Buğra Gök, Doran Pamukçu)
+- [#145](https://github.com/bounswe/bounswe2025group2/issues/145)**Implementing back-end for goal mechanism entirely. (Berkay Buğra Gök, Doran Pamukçu)
 - [#147](https://github.com/bounswe/bounswe2025group2/issues/147) **Implementing back-end for profile. (Alperen Akyol)
 - **Implementing back-end for settings. (Yusuf Akdoğan)
