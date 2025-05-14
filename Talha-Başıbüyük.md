@@ -113,7 +113,7 @@ But I have experience with these as well: C, C++, C#, SQL, HTML/CSS, RISC-V Asse
 </details>
 
 <details>  
-  <summary>(In Progress) Week 6 (20/03/25 - 27/03/25)</summary>  
+  <summary> Week 6 (20/03/25 - 27/03/25)</summary>  
 <br>
 
 | Task | Duration  | Issues |
@@ -139,9 +139,8 @@ But I have experience with these as well: C, C++, C#, SQL, HTML/CSS, RISC-V Asse
 <!-- #### Attended meetings -->
 
 - [Meeting 10](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10:-27%E2%80%9003%E2%80%902025)
-</details>  
 - [Mobile Team Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-notes-2025‐03‐31)
-
+</details>
 
 <details>  
   <summary> Week 8 (03/04/25 - 11/04/25)</summary>  
@@ -227,6 +226,9 @@ Same for this week, I mostly tried to catch up with other coursework and reviewe
 
 </details> 
 
+## External API
+I use the Giphy API to fetch a random fitness-themed GIF for motivation.  
+It leverages the Random GIF endpoint (`/v1/gifs/random`) with my API key and the `tag=fitness` parameter.
 
 
 
