@@ -44,6 +44,73 @@ You can also check [my first web project](https://world-clock-sigma.vercel.app) 
 - LinkedIn: [link](https://www.linkedin.com/in/alperenakyol/)
 - You can always find me around the CmpE building in the North Campus :)
 
+
+## 📖 Quote API Documentation
+
+### Overview
+The Quotes API provides motivational quotes functionality for the GenFit application, offering both random and daily quotes to authenticated users. The implementation consists of a Django model and corresponding API views.
+
+### File Structure
+- Model Definition: `/backend/genfit_django/api/models.py`
+- API Views: `/backend/genfit_django/api/separate_views/quote_views.py`
+
+### Model Structure
+
+```python
+class Quote(models.Model):
+    text = models.TextField()
+    author = models.CharField(max_length=100)
+    fetched_at = models.DateTimeField(default=timezone.now)
+    
+    class Meta:
+        ordering = ['-fetched_at']
+    
+    def __str__(self):
+        return f'"{self.text}" - {self.author}'
+```
+
+The Quote model includes:
+
+- `text` : The content of the quote (TextField)
+- `author` : The name of the quote's author (CharField, max 100 characters)
+- `fetched_at` : Timestamp of when the quote was fetched (DateTimeField)
+- Automatic ordering by most recent quotes first
+- String representation combining quote text and author
+
+### API Endpoints
+#### 1. Random Quote Endpoint
+
+```python
+@api_view(['GET'])
+@permission_classes([IsAuthenticated])
+def get_random_quote(request):
+    quote = fetch_and_cache_quote()
+    if quote:
+        return Response({
+            'text': quote.text,
+            'author': quote.author
+        })
+```
+
+- URL : `/api/quotes/random/`
+- Method : GET
+- Authentication : Required
+- Caching : 15-second cache to prevent excessive API calls
+
+#### 2. Daily Quote Endpoint
+
+```python
+@api_view(['GET'])
+@permission_classes([IsAuthenticated])
+def get_daily_quote(request):
+    quote = fetch_daily_quote()
+    if quote:
+        return Response({
+            'text': quote.text,
+            'author': quote.author
+        })
+```
+
 ## Weekly Efforts
 
 <details>  
