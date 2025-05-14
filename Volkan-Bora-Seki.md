@@ -151,3 +151,33 @@
 
 </details>
 
+# What the Cat API Does
+
+## Endpoint:
+```
+http://10.0.2.2:8000/api/cats/fact/
+```
+
+## Purpose:
+When you make a `GET` request to this endpoint, it returns a random cat fact as a JSON response.
+
+## How it’s used in your app:
+The `ApiDemoScreen` component fetches a random cat fact from this API and displays it on the screen.  
+There’s also a button to fetch another fact.
+
+## Example Response:
+```json
+{
+  "fact": "Cats sleep for 70% of their lives."
+}
+```
+
+## Summary:
+The Cat API is a simple demonstration API that provides random cat facts for fun or for testing API calls in your app.
+
+If you want to see the code, check out:
+```
+src/Pages/ApiDemoScreen.tsx
+```
+
+
