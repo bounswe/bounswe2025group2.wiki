@@ -22,6 +22,100 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-blue?logo=github)](https://github.com/doran2728)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/doran-pamukçu-471293330/)
 
+
+# The external api I have used for this project
+          
+## Using Nominatim Geocoding Service for Challenge Location Search
+
+## Overview
+The challenge search functionality uses OpenStreetMap's Nominatim service to convert location names into coordinates and calculate distances between locations. Here's a detailed breakdown of how it works.
+
+## Geocoding Process
+
+### 1. Location to Coordinates Conversion
+```python
+def geocode_location(query):
+    url = "https://nominatim.openstreetmap.org/search"
+    params = {
+        "q": query,          # Location query string
+        "format": "json",    # Response format
+        "limit": 1,          # Only get the top result
+    }
+    headers = {
+        "User-Agent": "ChallengeApp/1.0 (a.akdogan101@gmail.com)"  # Required by Nominatim
+    }
+
+    try:
+        response = requests.get(url, params=params, headers=headers)
+        response.raise_for_status()
+        data = response.json()
+        if data:
+            return float(data[0]["lat"]), float(data[0]["lon"])
+    except:
+        return None, None
+```
+
+### 2. Distance Calculation
+Once we have the coordinates, we use the Haversine formula to calculate the exact distance between two points on Earth:
+
+```python
+def calculate_distance(lat1, lon1, lat2, lon2):
+    R = 6371  # Earth's radius in kilometers
+    lat1, lon1, lat2, lon2 = map(radians, [lat1, lon1, lat2, lon2])
+    dlat = lat2 - lat1
+    dlon = lon2 - lon1
+    a = sin(dlat/2)**2 + cos(lat1) * cos(lat2) * sin(dlon/2)**2
+    c = 2 * atan2(sqrt(a), sqrt(1-a))
+    return R * c
+```
+
+## Search Process Flow
+
+1. **Get Location Query**
+   - User provides a location name and radius (default 10km)
+   - System calls Nominatim API to convert location to coordinates
+
+2. **Initial Filter**
+   - Convert search radius to approximate degrees
+   - Filter challenges within a rectangular bounding box
+   ```python
+   radius_deg = float(radius_km) / 111.32  # Approximate conversion
+   challenges = challenges.filter(
+       latitude__range=(lat - radius_deg, lat + radius_deg),
+       longitude__range=(lon - radius_deg, lon + radius_deg)
+   )
+   ```
+
+3. **Precise Distance Filter**
+   - Calculate exact distance using Haversine formula
+   - Filter challenges within exact radius
+   ```python
+   challenges = [
+       challenge for challenge in challenges
+       if calculate_distance(lat, lon, challenge.latitude, challenge.longitude) <= float(radius_km)
+   ]
+   ```
+
+## Important Notes
+
+1. **API Usage**
+   - Free to use but requires proper attribution
+   - Includes User-Agent header as required by Nominatim
+   - Has rate limiting (not implemented in code)
+
+2. **Error Handling**
+   - Returns None for failed geocoding
+   - Validates radius input
+   - Handles missing coordinates gracefully
+
+3. **Performance Considerations**
+   - Uses initial bounding box filter for efficiency
+   - Performs exact distance calculation only on pre-filtered results
+
+This implementation provides an efficient way to search for nearby challenges while respecting the Nominatim usage policy and handling geographic calculations accurately.
+
+        
+
 ## Weekly Efforts
 
 <!-- =======================  WEEK 1  ======================= -->
