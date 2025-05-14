@@ -30,7 +30,300 @@
 ## ✨ Quotes / Inspiration  
 > **"The one who loves his country the most is the one who performs his duty best."** – Mustafa Kemal Atatürk  
 
+--------------------------------------------------------------------------------------------------------------
+
+# API Documentation
+
+<details>
+<summary>API Documentation</summary>
+
+# Cohere LLM Integration – GenFit Challenges
+
+## Overview
+GenFit uses **Cohere’s Large Language Model (LLM)** to power the chatbot on the **Challenges** page. The bot gives smart, context-aware help so users can join, follow, and complete fitness challenges with less friction.
+
+---
+
+## Key Features
+
+### 1. Challenge Info on Demand
+The bot can:
+- Explain rules and requirements  
+- Show details of active challenges  
+- Answer questions about goals, metrics, dates and rewards
+
+### 2. Natural-Language Progress Updates
+Users update progress with simple sentences:
+```text
+I just ran 5 kilometres for the marathon challenge.
+Add 45 minutes of cycling to my cardio challenge.
+```
+The LLM detects intent and calls the `update_progress` API with the right fields.
+
+### 3. Leaderboard Insights
+- Show the user’s rank and gap to next place  
+- Compare the user with friends or the full group  
+- Give quick stats (avg. pace, total time, etc.)
+
+### 4. Smart Challenge Suggestions
+Using past activity, the bot recommends:
+- Challenges that fit the user’s goals  
+- Complementary challenges that build on current ones  
+- Local events (if the user shares location)
+
+---
+
+## Technical Details
+
+### SDK Setup
+We call Cohere from the web app with their **JavaScript SDK**:
+```js
+import Cohere from 'cohere-ai';
+
+Cohere.init({ apiKey: COHERE_API_KEY });
+```
+
+### Authentication
+The API key lives in secure server storage and is sent only from the backend over HTTPS.
+
+### Cohere Model Choice
+| Model | Purpose | Context Window |
+|-------|---------|----------------|
+| `command-r-plus` | Main chat replies | 32 k tokens |
+| `embed-english-v3` | Similarity search for challenges | 4 k tokens |
+
+> **Tip:** Stay below 75 % of the max context (≈24 k tokens) to keep latency low.
+
+### Typical Generation Parameters
+```json
+{
+  "model": "command-r-plus",
+  "max_tokens": 200,
+  "temperature": 0.3,
+  "p": 0.95,
+  "frequency_penalty": 0,
+  "presence_penalty": 0
+}
+```
+- **max_tokens** – size of the answer  
+- **temperature / p** – creativity vs. control  
+- **penalties** – reduce repetition
+
+### Connected GenFit Endpoints
+| Endpoint | Action |
+|----------|--------|
+| `update_progress` | Save new workout data |
+| `challenge_leaderboard` | Get leaderboard rows |
+| `get_challenge_detail` | Fetch one challenge |
+| `search_challenges` | List matching challenges |
+
+### Context Handling
+We pass the last **10 chat turns** to Cohere (`messages` array). Older turns are summarised when the total token count nears the limit.
+
+### Error & Rate-Limit Handling
+| HTTP code | Meaning | Bot action |
+|-----------|---------|-----------|
+| 401 | Bad / missing key | Show “login again” prompt |
+| 429 | Rate limit hit | Retry with exponential back-off |
+| 5xx | Cohere server error | Apologise and try once more |
+
+Cohere’s free tier allows ~90 requests / minute. Higher tiers raise this cap.
+
+---
+
+## Privacy
+
+- **Ephemeral chat logs** – stored only for the session  
+- **GDPR/CCPA compliant** – fitness data kept inside GenFit  
+- **No personal data** sent for model training
+
+---
+
+## Tips for Users
+
+| Do | Why |
+|----|-----|
+| “Tell me about the **Spring Marathon Challenge**.” | Names remove doubt |
+| “Add **5.2 km** to my running challenge.” | Exact numbers update correctly |
+| “Am I in the **top 10** for weight-loss?” | Targets a clear answer |
+
+---
+
+## Known Limits
+
+- Only coaches can change challenge settings  
+- The bot may ask for clarifications on vague requests  
+- Voice control is still experimental
+
+---
+
+## Roadmap
+
+- Full voice control  
+- AI-based workout plans  
+- Multi-language chat  
+- Deeper analytics and weekly reports
+
+---
+
+**Learn more:** Cohere API docs → <https://docs.cohere.com/reference/about>
+
+</details>
+
+---------------------------------------------------------------------------------------------------------------------------------
+# Unit Test Documentation
+
+<details>
+<summary> Unit Test Documentation </summary>
+
+# Unit Tests – Challenge Creation
+
+## Overview
+These unit tests make sure that **only coaches can create challenges**, important fields are present, business rules hold, and the API answers with the right status codes.
+
+---
+
+## Table of Contents
+1. [Authorisation Tests](#authorisation-tests)  
+2. [Data Validation Tests](#data-validation-tests)  
+3. [Business-Logic Tests](#business-logic-tests)  
+4. [Location Tests](#location-tests)  
+5. [Edge-Case Tests](#edge-case-tests)  
+6. [Implementation Example](#implementation-example)  
+7. [Running the Tests](#running-the-tests)  
+8. [Best Practices](#best-practices)  
+9. [CI Integration](#continuous-integration)  
+
+---
+
+## Authorisation Tests
+
+### `test_coach_can_create_challenge`
+|            | Detail |
+|------------|--------------------------------------------------------------|
+| **Purpose**| Coaches can create challenges.                              |
+| **Setup**  | User with `user_type='Coach'`.                              |
+| **Action** | `POST /api/challenges/create/` with valid data.             |
+| **Assert** | **201 Created** and challenge stored with coach’s ID.       |
+
+### `test_non_coach_cannot_create_challenge`
+|            | Detail |
+|------------|--------------------------------------------------------------|
+| **Purpose**| Block regular users.                                        |
+| **Setup**  | User with `user_type='Regular'`.                            |
+| **Action** | Same POST call.                                             |
+| **Assert** | **403 Forbidden** and error “Only coaches can create…”.     |
+
+---
+
+## Data Validation Tests
+
+### `test_challenge_creation_requires_mandatory_fields`
+Checks that missing required fields return **400 Bad Request** with field errors.
+
+### `test_challenge_creation_with_valid_data`
+Valid payload returns **201 Created** and DB row equals request.
+
+---
+
+## Business-Logic Tests
+
+| Test                                   | Rule                                   | Expected |
+|----------------------------------------|----------------------------------------|----------|
+| `test_challenge_dates_validation`      | `end_date` after `start_date`          | **400** |
+| `test_challenge_age_range_validation`  | `min_age` < `max_age`                 | **400** |
+| `test_challenge_target_value_validation` | `target_value` > 0                    | **400** |
+
+---
+
+## Location Tests
+
+### `test_challenge_creation_with_location`
+Valid coordinates + name → challenge saved with location data.
+
+### `test_challenge_creation_with_invalid_coordinates`
+Lat outside ±90 or lon outside ±180 → **400** with error.
+
+---
+
+## Edge-Case Tests
+
+| Scenario                               | Expected |
+|----------------------------------------|----------|
+| Max-length title/description           | **201** |
+| Only required fields present           | **201** & defaults added |
+
+---
+
+## Implementation Example
+```python
+from django.test import TestCase
+from django.urls import reverse
+from django.contrib.auth import get_user_model
+from rest_framework.test import APIClient
+from rest_framework import status
+from ..models import Challenge
+from datetime import datetime, timedelta
+import json
+
+User = get_user_model()
+
+class ChallengeCreationTests(TestCase):
+    def setUp(self):
+        self.coach = User.objects.create_user(
+            username="coach_test",
+            email="coach@test.com",
+            password="securepassword",
+            user_type="Coach"
+        )
+        self.regular = User.objects.create_user(
+            username="regular_test",
+            email="regular@test.com",
+            password="securepassword",
+            user_type="Regular"
+        )
+        self.client = APIClient()
+        self.url = reverse("create_challenge")
+        self.payload = {
+            "title": "Test Challenge",
+            "description": "This is a test challenge",
+            "challenge_type": "Running",
+            "target_value": 100,
+            "unit": "km",
+            "start_date": (datetime.now() + timedelta(days=1)).isoformat(),
+            "end_date": (datetime.now() + timedelta(days=30)).isoformat(),
+            "min_age": 18,
+            "max_age": 65,
+            "is_public": True,
+            "latitude": 41.0082,
+            "longitude": 28.9784,
+            "location_name": "Istanbul"
+        }
+
+    def test_coach_can_create_challenge(self):
+        self.client.force_authenticate(self.coach)
+        res = self.client.post(self.url, json.dumps(self.payload), "application/json")
+        self.assertEqual(res.status_code, status.HTTP_201_CREATED)
+        self.assertTrue(Challenge.objects.filter(title="Test Challenge").exists())
+
+    def test_non_coach_cannot_create_challenge(self):
+        self.client.force_authenticate(self.regular)
+        res = self.client.post(self.url, json.dumps(self.payload), "application/json")
+        self.assertEqual(res.status_code, status.HTTP_403_FORBIDDEN)
+
+
+</details>
+
+----------------------------------------------------------------------------------------------------------------------------------
+
 # Weekly Effort Table
+
+
+
+
+<details>  
+ <summary> Weekly Effort Table </summary>  
+
 
 <details>  
  <summary>Week 1</summary>  
@@ -176,3 +469,173 @@ Ramadan Feast Holiday — no scheduled activities.
 | Adding LLM api to challenges page | I decide to add helper chatbot to quide users in creating challenge. | 150 min | Feature  | [#221](https://github.com/bounswe/bounswe2025group2/issues/221)
 | Research about preparing milestones | I made a research about writing milestone report | 120 min | Task  | [#253](https://github.com/bounswe/bounswe2025group2/issues/253)
 </details>
+
+
+
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
