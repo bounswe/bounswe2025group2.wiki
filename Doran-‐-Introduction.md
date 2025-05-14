@@ -23,7 +23,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/doran-pamukçu-471293330/)
 
 <details>
-<summary> The external api I have used for this project</summary>
+<summary><strong><big>The external api I have used for this project</big></strong></summary>
           
 ## Using Nominatim Geocoding Service for Challenge Location Search
 
@@ -117,7 +117,7 @@ This implementation provides an efficient way to search for nearby challenges wh
 </details>
 
 <details>
-<summary> The unit test that I have implemented </summary>
+<summary><strong><big>The unit test that I have implemented</big></strong></summary>
       
 ## Search Challenges Test Documentation
 
