@@ -29,7 +29,7 @@
         - Profile Page
         - Challenges Page
 - **Where we are at backend** :
-    - Everything is finished except some notificaitons connections.
+    - Everything is finished except some notificaitons connections. [#229](https://github.com/bounswe/bounswe2025group2/issues/229)
     - Back end team will handle most of the groups deliverables such as requiremets overhaul, video, class diagream overhaul, front end fixes
 - Set deadlines for each part:
     - Back end: 1 pm 14/05
