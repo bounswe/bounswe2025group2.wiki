@@ -407,6 +407,7 @@ We have decided to conduct our weekly meetings on saturdays from now on, so the 
 #### Attended meetings
 
 - [Meeting 15](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-15-Notes)
+- [Meeting 16](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-16-Notes)
 
 </details>  
 
