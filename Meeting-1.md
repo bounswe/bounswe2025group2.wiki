@@ -9,7 +9,7 @@
 
 ## Attendees
 - [x] Yusuf Akdoğan  
-- [x] Alperen Akyol  
+- [x] Alperen Akyol (Moderator)
 - [x] Muhammet Talha Başibüyük  
 - [x] Ahmet Burak Çiçek  
 - [x] Berkay Buğra Gök  
