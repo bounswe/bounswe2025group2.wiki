@@ -25,5 +25,5 @@ Decideing on the which parts of the app will be implemented and assigning people
 
 ## Action Items
 - [#195](https://github.com/bounswe/bounswe2025group2/issues/195) Deployment to the server (Berkay Buğra Gök, Alperen Akyol)
-- Challanges and interactive search directiory feature (Doran Pamukçu, Yusuf Akdoğan)
+- [#200](https://github.com/bounswe/bounswe2025group2/issues/200), [#198](https://github.com/bounswe/bounswe2025group2/issues/198)Challanges and interactive search directiory feature (Doran Pamukçu, Yusuf Akdoğan)
 - [#194](https://github.com/bounswe/bounswe2025group2/issues/194) Unit tests (Everyone) 
