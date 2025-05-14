@@ -440,6 +440,7 @@ Ramadan Feast Holiday — no scheduled activities.
 | Web Group Meeting                  | Frontend-focused meeting         | 60 min   | Meeting | [Web Meeting #1](https://github.com/bounswe/bounswe2025group2/wiki/Web‐Frontend-Meeting-1-Notes) |
 | Note Taking in Meeting             | Documenting meeting notes        | 60 min   | Task    | [#114](https://github.com/bounswe/bounswe2025group2/issues/114)                                  |
 | Preparing Notes Section in Wiki    | Adding notes to wiki             | 40 min   | Task    | [#114](https://github.com/bounswe/bounswe2025group2/issues/114)                                  |
+| Review the theme | Review the web frontends new theme  | 40 min   | Review  | [#117](https://github.com/bounswe/bounswe2025group2/issues/117)                                  |
 | Adding Functionality to Goals Page | Implementing goals page features | 180 min  | Task    | [#134](https://github.com/bounswe/bounswe2025group2/issues/134)                                  |
 | Goal Functionality System Construction | Implementing goals page's functionality | 180 min  | PR TASK  | [#PR136](https://github.com/bounswe/bounswe2025group2/pull/136)                                  |
 
@@ -451,8 +452,9 @@ Ramadan Feast Holiday — no scheduled activities.
 | Task                                             | Description                       | Duration | Type    | Issue                                                                                            |
 |--------------------------------------------------|-----------------------------------|----------|---------|--------------------------------------------------------------------------------------------------|
 | Reviewing Web Frontend                           | Reviewing frontend code           | 120 min  | Bug     | [#128](https://github.com/bounswe/bounswe2025group2/issues/128)                                  |
-| Web Meeting Taking Notes                         | Note-taking for web meeting       | 60 min   | Meeting | [#156](https://github.com/bounswe/bounswe2025group2/wiki/156)                                    |
-| Web Meeting Notes Adding to Wiki                 | Publishing meeting notes to wiki  | 60 min   | Task    | [#156](https://github.com/bounswe/bounswe2025group2/wiki/156)                                    |
+| Review Setting Design | Review the implementation of settings page  | 60 min   | Review | [#154](https://github.com/bounswe/bounswe2025group2/issues/154)                                    |
+| Web Meeting Taking Notes                         | Note-taking for web meeting       | 60 min   | Meeting | [#156](https://github.com/bounswe/bounswe2025group2/issues/156)                                    |
+| Web Meeting Notes Adding to Wiki                 | Publishing meeting notes to wiki  | 60 min   | Task    | [#156](https://github.com/bounswe/bounswe2025group2/issues/156)                                    |
 | Web Group Meeting 2                              | Continued frontend meeting        | 60 min   | Meeting | [Web Meeting #2](https://github.com/bounswe/bounswe2025group2/wiki/Web‐Frontend-Meeting-2-Notes) |
 | Group Meeting 13                                 | Weekly sync meeting               | 60 min   | Meeting | [Meeting 13](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-13)                       |
 | Goal Page Added new Features | Implementing goals page's new features  | 120 min  | PR TASK   | [#PR174](https://github.com/bounswe/bounswe2025group2/pull/174)     
@@ -469,7 +471,7 @@ Ramadan Feast Holiday — no scheduled activities.
 | Updating Weekly Effort Table                     | Updating the table for accuracy   | 120 min  | Wiki    | [#209](https://github.com/bounswe/bounswe2025group2/issues/209)                                  |
 | Adding Challenges Page to Web    | Developing challenges page        | 120 min  | Task     | [#213](https://github.com/bounswe/bounswe2025group2/issues/213)            |
 | Goal & Challenge Features Enhancement | Goal & Challenge page bug fix & enhancement | 150 min  | PR BUG  | [#PR242](https://github.com/bounswe/bounswe2025group2/pull/242)  
-| Review the profile page | As a reviewer I tested profile page | 50 min  | Review  | [#204](https://github.com/bounswe/bounswe2025group2/pull/204)     
+| Review the profile page | As a reviewer I tested profile page | 50 min  | Review  | [#204](https://github.com/bounswe/bounswe2025group2/issues/204)     
 
 </details>
 
