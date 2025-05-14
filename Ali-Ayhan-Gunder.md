@@ -410,7 +410,7 @@ class ChallengeCreationTests(TestCase):
 | Research React for Starting Implementation         | Exploring React basics            | 180 min  | Task    | [#100](https://github.com/bounswe/bounswe2025group2/issues/100)            |
 | Preparing Myself for Implementing the Web App Part | Learning web app requirements     | 240 min  | Task    | [#100](https://github.com/bounswe/bounswe2025group2/issues/100)            |
 | Group Meeting                                      | Weekly team meeting               | 60 min   | Meeting | [Meeting 10](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10) |
-| Implementing the Basics of Web Part                | Initial coding of frontend basics | 300 min  | Task    | –                                                                          |
+| Implementing the Basics of Web Part                | Initial coding of frontend basics | 300 min  | Task    | [Commit](https://github.com/bounswe/bounswe2025group2/commit/ee641318e0ffb96935bd5b1da7ce7c16c35cc9ad)                                                                          |
 
 </details>
 
