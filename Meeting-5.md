@@ -19,7 +19,7 @@
 - [X] Ali Ayhan Günder  
 - [X] Ekin Menken  
 - [ ] Doran Pamukçu  
-- [X] Volkan Bora Seki  
+- [X] Volkan Bora Seki (Notetaker) 
 - [X] Ahmet Salih Türkel  
 - [X] Güney Yüksel  
 
