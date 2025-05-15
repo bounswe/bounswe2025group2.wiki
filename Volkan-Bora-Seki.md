@@ -40,6 +40,8 @@
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
 | Task1 | Conducted research on GitHub workflows, issues, project boards, and PRs. | 1.5 hours | Research | — |
+| Task2 | Taking meeting 3 notes and recording according to template | 0.5 hours | Wiki | [304](https://github.com/bounswe/bounswe2025group2/issues/304 |
+
 </details>
 
 <details>
@@ -48,7 +50,7 @@
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
 | Task1 | Researched use case scenarios and documented formats. | 2 hours | Research | [37](https://github.com/bounswe/bounswe2025group2/issues/37)|
-</details>
+| Task2 | Taking meeting 5 notes and recording according to template | 0.5 hours | Wiki | [305](https://github.com/bounswe/bounswe2025group2/issues/305 |
 
 <details>
   <summary>Week 4</summary>
@@ -65,6 +67,8 @@
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
 | Task1 | Explored basics of React Native components and mobile development flow. | 1.5 hours | Research | — |
+| Task2 |Reviewing issue 24 and 25 | 0.5 hours | - | — |
+
 </details>
 
 <details>
@@ -76,6 +80,7 @@
 | Task2 | Created a mock-up for the finding program UI and user interaction. | 2 hours | Task | [82](https://github.com/bounswe/bounswe2025group2/issues/82) |
 | Task3 | Designed mockups for the rewarding system page with basic flow. | 2 hours | Task | #[81](https://github.com/bounswe/bounswe2025group2/issues/81) |
 | Task4 | Created and formatted personal weekly effort tracking page. | 1 hour | Documentation | [87](https://github.com/bounswe/bounswe2025group2/issues/87) |
+| Task5 | Taking meeting 9 notes and recording according to template | 0.5 hours | Wiki | [306](https://github.com/bounswe/bounswe2025group2/issues/306 |
 </details>
 
 <details>
@@ -85,6 +90,8 @@
 |-------|-------------|----------|--------------|--------|
 | Task1 | Researched mobile UI/UX best practices for Android interfaces. | 1.5 hours | Research | — |
 | Task2 | Adding requirements part on Sport program scenario | 2 hours | Wiki | [84](https://github.com/bounswe/bounswe2025group2/issues/84) |
+| Task3 | Taking mobil meeting 1 notes and recording according to template | 0.5 hours | Wiki | [307](https://github.com/bounswe/bounswe2025group2/issues/307 |
+| Task4 |Reviewing issue 40 | 0.5 hours | - | — |
 
 </details>
 
@@ -102,6 +109,9 @@
 | Task  | Description | Duration | Type of Work | Issues |
 |-------|-------------|----------|--------------|--------|
 | Task1 | Planned emulator setup strategy for testing. | 1.5 hours | Setup | — |
+| Task2 | Taking mobil meeting 2 notes and recording according to template | 0.5 hours | Wiki | [308](https://github.com/bounswe/bounswe2025group2/issues/308 |
+| Task3 |Reviewing issue 116 | 0.5 hours | - | — |
+
 </details>
 
 <details>
@@ -113,6 +123,8 @@
 | Task2 | Installed and tested Android emulator. | 1 hour | Setup | [125](https://github.com/bounswe/bounswe2025group2/issues/125) |
 | Task3 | Designed login and registration page for mobile UI. | 2 hours | Implementation | [126](https://github.com/bounswe/bounswe2025group2/issues/126)|
 | Task4 | Implemented goals page functionality on mobile. | 2 hours | Implementation | [142](https://github.com/bounswe/bounswe2025group2/issues/142) |
+| Task5 |Reviewing issue 90 and 108 | 0.5 hours | - | — |
+
 </details>
 
 <details>
@@ -136,6 +148,7 @@
 | Task3 | Adding chat feature text only | 1 hours | Implementation | [189](https://github.com/bounswe/bounswe2025group2/issues/189) |
 | Task4 | Designing a Mock add new page | 1 hours | Implementation | [294](https://github.com/bounswe/bounswe2025group2/issues/294) |
 | Task5 | Installing a img chooser library and adding to add new and chat pages| 2 hours | Implementation | [295](https://github.com/bounswe/bounswe2025group2/issues/295) |
+| Task6 | Doing goal added PR PR number 183 | Implementation | [183](https://github.com/bounswe/bounswe2025group2/pull/183)
 
 </details>
 
@@ -148,6 +161,12 @@
 | Task2 | Resolving conflicts on PR | 0.5 hour | Bug fix |[298](https://github.com/bounswe/bounswe2025group2/issues/298) |
 | Task3 |Adding goal statistics on goal page and rate bar | 1 hours | Implementation | [300](https://github.com/bounswe/bounswe2025group2/issues/300) |
 | Task4 |Re designing profile page | 1 hours | Implementation | [272](https://github.com/bounswe/bounswe2025group2/issues/272)|
+| Task5 |Reviewing issue 140 and 301 | 0.5 hours | - | — |
+| Task6 | Doing profile page PR number 273 | Implementation | [273](https://github.com/bounswe/bounswe2025group2/pull/273)
+| Task7 | Doing cat api PR number 280 | Implementation | [273](https://github.com/bounswe/bounswe2025group2/pull/280)
+| Task8 |Completing weekly effort table  | 2 hours | - |  [309](https://github.com/bounswe/bounswe2025group2/issues/309)| |
+
+
 
 </details>
 
