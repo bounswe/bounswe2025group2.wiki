@@ -112,6 +112,8 @@
 | Task1 | Planned emulator setup strategy for testing. | 1.5 hours | Setup | — |
 | Task2 | Taking mobil meeting 2 notes and recording according to template | 0.5 hours | Wiki | [308](https://github.com/bounswe/bounswe2025group2/issues/308 |
 | Task3 |Reviewing issue 116 | 0.5 hours | - | — |
+| Task4 | Reviewing PR 121 | - | [121](https://github.com/bounswe/bounswe2025group2/pull/121)
+
 
 </details>
 
