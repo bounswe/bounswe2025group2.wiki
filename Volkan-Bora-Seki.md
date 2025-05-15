@@ -171,7 +171,7 @@ https://github.com/bounswe/bounswe2025group2/pull/252
 | Task9 | Doing add new design to pr level PR number 287 | Implementation | [286](https://github.com/bounswe/bounswe2025group2/pull/287)
 | Task10 | Finalized chat on pr 302 | Implementation | [302](https://github.com/bounswe/bounswe2025group2/pull/302)
 | Task11 | Reviewing PR 310 | - | [310](https://github.com/bounswe/bounswe2025group2/pull/310)
-| Task9 |Completing weekly effort table  | 2 hours | - |  [309](https://github.com/bounswe/bounswe2025group2/issues/309)| |
+| Task12 |Completing weekly effort table  | 2 hours | - |  [309](https://github.com/bounswe/bounswe2025group2/issues/309)| |
 
 
 
