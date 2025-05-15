@@ -51,6 +51,7 @@
 |-------|-------------|----------|--------------|--------|
 | Task1 | Researched use case scenarios and documented formats. | 2 hours | Research | [37](https://github.com/bounswe/bounswe2025group2/issues/37)|
 | Task2 | Taking meeting 5 notes and recording according to template | 0.5 hours | Wiki | [305](https://github.com/bounswe/bounswe2025group2/issues/305 |
+</details>
 
 <details>
   <summary>Week 4</summary>
