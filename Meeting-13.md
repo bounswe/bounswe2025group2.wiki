@@ -37,3 +37,4 @@
 - **Deleting Merged Branches** : It was Decided to delete merged feature branches (Everybody) 
 - **Feature Implementation: Messaging** : implementation of messaging between users, further details are to be decided in teams (Everybody)  
 - **Feature Implementation: Forums** : implementation of forums feature, further details are to be decided in teams (Everybody)
+- [**Back end Meeting**](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-3)
