@@ -149,7 +149,9 @@
 | Task3 | Adding chat feature text only | 1 hours | Implementation | [189](https://github.com/bounswe/bounswe2025group2/issues/189) |
 | Task4 | Designing a Mock add new page | 1 hours | Implementation | [294](https://github.com/bounswe/bounswe2025group2/issues/294) |
 | Task5 | Installing a img chooser library and adding to add new and chat pages| 2 hours | Implementation | [295](https://github.com/bounswe/bounswe2025group2/issues/295) |
-| Task6 | Doing goal added PR PR number 183 | Implementation | [183](https://github.com/bounswe/bounswe2025group2/pull/183)
+| Task6 | Doing goal mock and login added PR PR number 183 | Implementation | [183](https://github.com/bounswe/bounswe2025group2/pull/183)
+| Task7 | Implementing goal logic added PR PR number 252 | Implementation | [252](https://github.com/bounswe/bounswe2025group2/pull/252)
+https://github.com/bounswe/bounswe2025group2/pull/252
 
 </details>
 
@@ -164,8 +166,12 @@
 | Task4 |Re designing profile page | 1 hours | Implementation | [272](https://github.com/bounswe/bounswe2025group2/issues/272)|
 | Task5 |Reviewing issue 140 and 301 | 0.5 hours | - | — |
 | Task6 | Doing profile page PR number 273 | Implementation | [273](https://github.com/bounswe/bounswe2025group2/pull/273)
-| Task7 | Doing cat api PR number 280 | Implementation | [273](https://github.com/bounswe/bounswe2025group2/pull/280)
-| Task8 |Completing weekly effort table  | 2 hours | - |  [309](https://github.com/bounswe/bounswe2025group2/issues/309)| |
+| Task7 | Doing cat api PR number 280 | Implementation | [280](https://github.com/bounswe/bounswe2025group2/pull/280)
+| Task8 | Doing chat design and contributed PR number 286 | Implementation | [286](https://github.com/bounswe/bounswe2025group2/pull/286)
+| Task9 | Doing add new design to pr level PR number 287 | Implementation | [286](https://github.com/bounswe/bounswe2025group2/pull/287)
+| Task10 | Finalized chat on pr 302 | Implementation | [302](https://github.com/bounswe/bounswe2025group2/pull/302)
+| Task11 | Reviewing PR 310 | - | [310](https://github.com/bounswe/bounswe2025group2/pull/310)
+| Task9 |Completing weekly effort table  | 2 hours | - |  [309](https://github.com/bounswe/bounswe2025group2/issues/309)| |
 
 
 
