@@ -60,6 +60,87 @@ The biggest challange for me was the 403 error code we got on Login operations. 
 
 <details><summary>Ali Ayhan Gunder</summary><blockquote>
 
+## Individual Contribution Report
+
+### Overview
+
+This report details my contributions throughout the duration of the project. It highlights my involvement in meetings, documentation, coding, feature implementations, pull requests, API integration, issue handling, and extensive unit testing.
+
+### Contributions by Activity Type
+
+#### Meetings
+
+* Regular attendance and active participation in weekly synchronization meetings and special sessions such as customer meetings and web-focused discussions.
+* Engaged actively in project planning, synchronization activities, and progress discussions.
+
+#### Documentation
+
+* Created detailed documentation covering advanced Git topics, scenarios, and meeting notes.
+* Maintained and updated various Wiki pages including personal effort tracking and API documentation.
+* Produced comprehensive documentation for Cohere LLM integration including technical setup, API endpoints, and privacy considerations.
+
+#### Research & Learning
+
+* Conducted extensive research on effective scenario creation methods and UML class diagram fundamentals.
+* Studied React for frontend development and learned web app implementation practices.
+* Researched and learned the methodologies for writing effective unit tests and milestone reports.
+
+#### Implementation & Coding
+
+* Developed critical frontend web components, specifically focusing on the Goals and Challenges pages.
+* Integrated LLM API chatbot functionality into the Challenges page to enhance user interaction.
+* Implemented advanced features and contributed significantly to frontend system construction.
+* Managed mockup design tasks for user interaction scenarios, specifically mentor registration and mentor-user contact.
+
+#### Pull Requests
+
+* **#PR136:** Developed the core functionality for the Goals page, enabling dynamic interactions and tracking.
+* **#PR174:** Enhanced the Goals page with additional user-friendly features, significantly improving usability.
+* **#PR242:** Addressed bugs and enhanced the functionality for the Goals and Challenges pages, improving reliability and user experience.
+* **#PR267:** Added robust unit tests for the Goals and Challenges pages to ensure software quality and reliability.
+* **#PR277:** Quickly resolved an edge case bug that occurred during goal creation, ensuring seamless operation.
+
+#### Issues
+
+* **#208:** Fixed migration-related bugs in the frontend web part.
+* **#213:** Developed the Challenges page functionality.
+* **#219:** Learned and implemented unit tests effectively.
+* **#221:** Integrated the LLM chatbot for guiding users on the Challenges page.
+* **#253:** Conducted research about milestone reporting.
+
+#### API Implementation
+
+* Successfully integrated the Cohere LLM API, adding intelligent chatbot support for fitness challenges. Documented technical details including SDK setup, API authentication, and generation parameters.
+* Ensured robust error handling and context management for the Cohere API integration, optimizing performance and user experience.
+
+#### Unit Tests
+
+* Implemented comprehensive unit tests to validate functionality and ensure code quality.
+* Wrote detailed unit tests covering authorization rules, data validation, business logic validations, and edge cases.
+* Conducted rigorous reviews of unit tests written by teammates, focusing on API implementations such as Zenquotes and Nutritionix.
+* Added targeted unit tests to validate critical functionalities of Goals and Challenges pages, significantly improving code reliability.
+
+#### Reviews & Bug Fixing
+
+* Regularly conducted thorough code and design reviews for frontend implementations, API integrations, and test coverage.
+* Actively debugged and resolved migration issues and frontend bugs, ensuring stable deployment and operation.
+* Contributed significantly to bug identification and resolution, improving the overall software quality and reliability.
+
+### Highlighted Contributions
+
+* **Weeks 7 & 10:** Led coding efforts for web application setup, initial implementations, and extensive feature development for the Goals page.
+* **Weeks 12 & 13:** Dedicated extensive efforts towards bug resolution, unit testing, and feature enhancements, ensuring high standards for the project.
+* **Week 13:** Conducted significant API implementation and comprehensive testing to guarantee robust and reliable software functionality.
+
+### Overall Effort
+
+* Maintained consistent and proactive weekly contributions across multiple project roles.
+* Demonstrated substantial growth in technical expertise, specifically in web frontend technologies, API integrations, and unit testing practices.
+
+### Conclusion
+
+My consistent efforts and proactive approach significantly contributed to the project's progress. My focus on detailed documentation, thorough code reviews, robust API integrations, and comprehensive testing underscore my commitment to delivering high-quality software solutions.
+
 
 </blockquote>
 </details>
