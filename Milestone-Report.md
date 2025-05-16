@@ -9,6 +9,14 @@
 ### Backend
 
 ### Fronted
+- [Ali Ayhan Gunder](https://github.com/bounswe/bounswe2025group2/wiki/Ali-Ayhan-Gunder)
+- [Guney Yuksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
+- [Ahmet Salih Turkel](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Salih-Turkel-%E2%80%90-Introduction)
+- [Ahmet Burak Cicek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
+
+The Web_Frontend part of the bounswe/bounswe2025group2 project is a modern web application built with React and TypeScript. It uses Vite for fast development and build processes, and Tailwind CSS for styling. The project structure includes separate directories for the client (frontend), server (backend/API), and shared code. It also supports containerized deployment via Docker.
+
+
 
 ### Mobile (settings.py part needs expansion)
 - [Ekin Menken](https://github.com/bounswe/bounswe2025group2/wiki/Ekin-Menken)
@@ -50,11 +58,39 @@ The biggest challange for me was the 403 error code we got on Login operations. 
 </blockquote>
 </details>
 
+<details><summary>Ali Ayhan Gunder</summary><blockquote>
+
+
+</blockquote>
+</details>
+
 # Evaluation of Tools & Processes
 
 ## Backend
 
 ## Frontend
+
+**React & TypeScript:**  
+Learning React with TypeScript was initially challenging, especially getting used to strong typing and component-based structure. However, once the fundamentals were grasped, developing became much more manageable and maintainable. The clear type definitions helped catch bugs early and made the codebase easier to navigate.
+
+**Vite & Build Tools:**  
+Setting up Vite as the development server and build tool was smooth and provided fast feedback during development. The hot reloading and fast builds improved productivity. However, integrating some plugins required additional configuration, particularly when combining with Tailwind CSS and TypeScript.
+
+**Tailwind CSS & UI Libraries:**  
+Integrating Tailwind CSS sped up the design process, though learning its utility-first approach took some adjustment. Using Ant Design and Radix UI provided ready-to-use components, but customizing them to fit the project’s theme sometimes added complexity. Overall, these tools made it easier to build a consistent and visually appealing UI.
+
+**State Management & Data Handling:**  
+React Query and Drizzle ORM made managing server state and database interactions straightforward, but required a good understanding of async patterns and hooks. The learning curve for Drizzle ORM was steeper compared to more mainstream ORMs, but once set up, it was efficient.
+
+**Working with Backend:**  
+The backend team provided clear documentation for API endpoints, which made integration easier. Still, running both the frontend and backend locally was resource-intensive, especially when Docker containers were involved. Often, multiple terminals and tools (Vite server, API server, Docker, IDE, browser, and database clients like DBeaver) had to be open, which could slow down less powerful machines.
+
+**Docker & Deployment:**  
+Dockerizing the frontend made deployment on different environments consistent. However, initial setup and troubleshooting Docker-specific issues (e.g., networking, cross-platform compatibility) took some effort.
+
+**General Developer Experience:**  
+Once the initial setup hurdles were overcome, the development process became efficient. Modern tools and clear structure contributed to a developer-friendly experience, but the number of moving parts (frontend, backend, Docker, DB, etc.) made onboarding new developers a bit daunting.
+
 
 ## Mobile
 **React Native:** Learning React Native was challanging because of its component-based structure. But after the learning curve, it was a relatively developer-friendly code due to how easy it is to read and write.
