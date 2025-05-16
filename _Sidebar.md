@@ -13,6 +13,13 @@
 </details>
 
 <details open>
+  <summary>CMPE352 Milestone 1</summary>
+
+  - [Milestone Report](https://github.com/bounswe/bounswe2025group2/wiki/Milestone-Report)
+
+</details>
+
+<details open>
   <summary>🕸 Web </summary>
 
   - **Team Meetings**
