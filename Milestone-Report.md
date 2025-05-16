@@ -145,6 +145,44 @@ My consistent efforts and proactive approach significantly contributed to the pr
 </blockquote>
 </details>
 
+<details><summary>Ahmet Salih Turkel</summary>
+
+### Overview
+- Actively participated in weekly meetings.
+- conducted initial research & reported for the team for some advanced functionality github offers ([issue #18](https://github.com/bounswe/bounswe2025group2/issues/18))
+- Designed the use case diagram [no:3](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-3:-Claiming-Reward-through-Leaderboard)
+- Took part in writing the nonfunctional parts of the requirements, along with Guney ([issue: #29](https://github.com/bounswe/bounswe2025group2/issues/29)).
+- Took part in frontend web programming group. most of the report is about this part on following section:
+
+### Contributions to Project
+- As i was a part of frontend group, i took part in website's design
+- I have Implemented the Forum & Threads on website and also took responsibility of it's maintenance, 
+    - pull requests related to those contributions: [implementation of forum page #224](https://github.com/bounswe/bounswe2025group2/pull/224), [Debugging 1 #266](https://github.com/bounswe/bounswe2025group2/pull/266), [Debugging 2 #276](https://github.com/bounswe/bounswe2025group2/pull/276) 
+- I took part on implementation & maintenance of the web Profile Page, along with Ahmet Burak
+    - pull request & issues related to my contributions: [Initial version of profile page #159](https://github.com/bounswe/bounswe2025group2/pull/159), [Debugging #202](https://github.com/bounswe/bounswe2025group2/pull/202)
+- I also co-implemented the notifications page along with Guney
+    - pull reuqest related to this: [Designing of notifications page #113](https://github.com/bounswe/bounswe2025group2/pull/113)
+- I wrote some web page for chatting purposes, but as chat used some more different techniques in order to ensure real time communication, berkay designed his own version of the page to speed things up, and as it was ready to use & performed well, we have used that implementation
+    - the issue relating to this (though that is not merged into main): [some version for chat page #173](https://github.com/bounswe/bounswe2025group2/issues/173) 
+- Most of the pull requests shown above impy some sort of code review by other team members.
+- in my team I gave Code reviews for some pull requests & issues in the project: ([#277](https://github.com/bounswe/bounswe2025group2/pull/277)) & resolved some conflicts: ([#191](https://github.com/bounswe/bounswe2025group2/issues/191)) when required
+- I also collaborated with bakcend team to solve issues arise on front([#266](https://github.com/bounswe/bounswe2025group2/pull/266)) and backend ([#276](https://github.com/bounswe/bounswe2025group2/pull/276)) side of code when needed
+#### Endpoints & Unit Testing
+- as i was a part of frontend team, endpoint i have implemented was a simpler one, i write /api/localtime to fetch local time of the user of the app.
+- i also used an external api to locate the end user from it's api on frontend, though i have not opened an issue about it
+- the pull request related to this api can be seen here [#240](https://github.com/bounswe/bounswe2025group2/pull/240)
+- i also implemented some unit tests to ensure that this api was working properly & handling edge cases as expected, this helperd me refine the api and possibly made the backend app a little bit more robust, 
+    - pr related to this: [#257](https://github.com/bounswe/bounswe2025group2/pull/257)
+- you can refer to my personal wiki [page](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Salih-Turkel-%E2%80%90-Introduction#local-time-api) for a more detailed documentation of this endpoint
+
+### Conclusion
+- though most of the work i've done that affected the end version of the project can be seen above, there may be some stuff left or not coming in my ming for the moment, for a more detailed report, you can refer to
+    - my personal wiki page [here](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Salih-Turkel-%E2%80%90-Introduction)
+    - my issues [here](https://github.com/bounswe/bounswe2025group2/issues?q=is%3Aissue%20state%3Aclosed%20assignee%3Aast12233344444)
+    - and my pull requests [here](https://github.com/bounswe/bounswe2025group2/pulls?q=is%3Apr+is%3Aclosed+assignee%3Aast12233344444)
+
+</details>
+
 # Evaluation of Tools & Processes
 
 ## Backend
