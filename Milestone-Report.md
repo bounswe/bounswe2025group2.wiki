@@ -9,10 +9,10 @@
 ### Backend
 
 ### Fronted
-- [Ali Ayhan Gunder](https://github.com/bounswe/bounswe2025group2/wiki/Ali-Ayhan-Gunder)
-- [Guney Yuksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
-- [Ahmet Salih Turkel](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Salih-Turkel-%E2%80%90-Introduction)
-- [Ahmet Burak Cicek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
+- [Ali Ayhan Günder](https://github.com/bounswe/bounswe2025group2/wiki/Ali-Ayhan-Gunder)
+- [Güney Yüksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
+- [Ahmet Salih Türkel](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Salih-Turkel-%E2%80%90-Introduction)
+- [Ahmet Burak Çicek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
 
 The Web_Frontend part of the Genfit project is a modern web application built with React and TypeScript. It uses Vite for fast development and build processes, and Tailwind CSS for styling. The project structure includes separate directories for the client (frontend), server (backend/API), and shared code. It also supports containerized deployment via Docker.
 
@@ -58,7 +58,7 @@ The biggest challange for me was the 403 error code we got on Login operations. 
 </blockquote>
 </details>
 
-<details><summary>Ali Ayhan Gunder</summary><blockquote>
+<details><summary>Ali Ayhan Günder</summary><blockquote>
 
 ## Individual Contribution Report
 
