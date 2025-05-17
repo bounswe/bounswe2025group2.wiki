@@ -30,7 +30,7 @@ The Web_Frontend part of the Genfit project is a modern web application built wi
 - [Talha Başıbüyük](https://github.com/bounswe/bounswe2025group2/wiki/Talha-Ba%C5%9F%C4%B1b%C3%BCy%C3%BCk)
 - [Volkan Bora Seki](https://github.com/bounswe/bounswe2025group2/wiki/Volkan-Bora-Seki)
 
-Entire project is built with React Native. Currently the app has almost all of the necessary funcitons of an MVP. But it lacks any function related to Challanges & Leaderboards. It has 2 non-domain-specific external APIs accessible; one returns random cat facts and other returns your location based on your IP. Contrary to the frontend, the mobile works with a local server. Before setting up the server, the settings.py inside backend folder needs to be altered.
+Entire project is built with React Native. Currently the app has almost all of the necessary funcitons of an MVP. But it lacks any function related to Challanges & Leaderboards. It has 2 non-domain-specific external APIs accessible; one returns random cat facts and other returns your location based on your IP. Contrary to the frontend, the mobile works with a local server. Since the docker-file is configured to work on the server we deployed our front and back end servers, in order to run the mobile app, before setting up the server, the settings.py inside backend folder needs to be altered and the back-end server must be configured to work on `localhost` by changing the hostname from ***postgres*** to ***localhost***.
 
 
 
@@ -685,6 +685,55 @@ The biggest lesson I learned from this project was that we should always keep ou
 </details>
 
 
+<details>
+<summary>Berkay Buğra Gök</summary>
+
+- Actively participated in the meetings and discussions, and shared my ideas and suggestions with the team as well as taking notes and documenting the meetings.
+- Took part in writing the Requirements of the project's Goal functionality and reviewing the Requirements of the other functionalities.
+- Provided the infrastructure to effectively collaborate while writing the Requirements by providing a document parser.
+- Took part in writing the sequence diagrams of the Goal functionality and reviewing the Class Diagram and the Use Case Diagrams.
+- Since I had experience with Django, I was able to guide the back-end team on the overall architecture of the project and demonstrate the back-end implementation process. Thanks to their active collaboration, we were able to implement the back-end in a short time and with high quality. [[Django Introduction](https://github.com/bounswe/bounswe2025group2/wiki/BackEnd-Meeting-1)]
+- Took roles on all aspects of the project, except for mobile development
+- Handled relatively complex tasks which required a little more expertise and attention such as
+    - Setting up the Django app, and configuring settings and database [[#106](https://github.com/bounswe/bounswe2025group2/pull/106)]
+    - Writing custom User model and authentication [[#115](https://github.com/bounswe/bounswe2025group2/pull/115)]
+    - Writing the specific API endpoints along with the rest of the back-end team such as
+        - User goals [[#149](https://github.com/bounswe/bounswe2025group2/pull/149)]
+        - Real-time messaging with other users and AI, front-end and back-end [[#175](https://github.com/bounswe/bounswe2025group2/pull/175), [#215](https://github.com/bounswe/bounswe2025group2/pull/215)]
+    - Dockerizing the application [[#210](https://github.com/bounswe/bounswe2025group2/pull/210)]
+    - Deploying the application [[#303](https://github.com/bounswe/bounswe2025group2/issues/303)]
+- Worked on refining and fixing the front-end code since it was implemented prematurely, once the back-end team and tasks were in a good state
+- Identified and fixed bugs in the front-end code such as
+    - Unnecessary use of Express middleware for authentication (which was used outside of our decision and caused the front-end server to not being able to use authentication correctly) [[#138](https://github.com/bounswe/bounswe2025group2/pull/138)]
+    - Complex implementation of queryClient which caused our front-end server to be unable to connect to the back-end server [[#144](https://github.com/bounswe/bounswe2025group2/pull/144)]
+    - Wrong and mis-configured API endpoints in the front-end code [[#150](https://github.com/bounswe/bounswe2025group2/issues/150)]
+    - Reworked almost all front-end pages since they were prematurely written and not well thought out, the reworked pages are:
+        - Home page [[#283](https://github.com/bounswe/bounswe2025group2/pull/283)]
+        - Goals page [[#233](https://github.com/bounswe/bounswe2025group2/pull/233)]
+        - Challenges page [[#265](https://github.com/bounswe/bounswe2025group2/pull/265)]
+        - Profile page [[#180](https://github.com/bounswe/bounswe2025group2/pull/180)]
+        - Notifications page [[Commit link](https://github.com/bounswe/bounswe2025group2/commit/2adb8af887df1be00b3e60b4a2704a3386024ae9)]
+#### Note: As you can see, The front-end of our project had major issues (I believe it still has) and although I focused on delivering high-quality work, I had to spent most of my time trying to fix the front-end code and making it work with the back-end server. I believe that if I had the chance of spending more time on the back-end, while we had a solid front-end, we could have delivered a much better product.
+Here, I am linking the commit that caused us to bleed time and effort until the end of the project: [Commit which supposed to make our life easier and pushed in day 0](https://github.com/bounswe/bounswe2025group2/commit/ee641318e0ffb96935bd5b1da7ce7c16c35cc9ad)
+
+The tasks I have done each week can be found in [the weekly effort table](https://github.com/bounswe/bounswe2025group2/wiki/Berkay-Bu%C4%9Fra-G%C3%B6k#weekly-efforts) with more details.
+
+The biggest challenge I faced was when I was sure that the back-end server was working as intended and the front-end server was not able to connect to it. I spent a lot of time trying to figure out what was wrong with the front-end code and why it was not able to connect to the back-end server. I had to go through the front-end code line by line and try to understand what was going on. I also had to communicate with the front-end team and try to understand their thought process and why they implemented the code in that way. In the end, I was able to identify most of the issues and fix them, but it took a lot of time and effort.
+
+- [Commits](https://github.com/bounswe/bounswe2025group2/commits/main/?author=berkaybgk)
+- [Pull Requests](https://github.com/bounswe/bounswe2025group2/pulls?q=is%3Apr+assignee%3Aberkaybgk)
+- [Unit Tests](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_auth.py)
+- [External API Description](https://github.com/bounswe/bounswe2025group2/wiki/Berkay-Bu%C4%9Fra-G%C3%B6k#api-integration)
+- [External API PR](https://github.com/bounswe/bounswe2025group2/pull/215)
+- I have also tried to keep project's state in a good shape by watching the other people's contributions and making sure that the main branch is always working and ready to be deployed. I have created issues for the problems I found and tried to help the other team members to solve them.
+
+
+
+
+</details>
+
+
+
 # Evaluation of Tools & Processes
 
 ## Backend
@@ -748,4 +797,4 @@ Once the initial setup hurdles were overcome, the development process became eff
 
 **Metro & Emulator:** Installing it was difficult due to the specific configurations needed. Even after installing there were some issues. Building the app took upto an hour on some occasions. But the devtools of Metro was really helpful for logging and debugging.
 
-**Working with server:** Our backend team did an excellent job on writing documentations on building the server and connecting to endpoints. But working with it was really hard on the computer's RAMs. When we're working on the mobile code we needed to keep a lot of windows open. 2 terminals for emulator, metro terminal, app running terminal, Docker, server running terminal, dbeaver, IDE, browser if needed. These are not including any extra tabs on browsers, background apps unrelated to our app, file explorers, or any other software for personal use.
+**Working with server:** Our backend team did an excellent job on writing documentations on building the server and connecting to endpoints. But working with it was really hard on the computer's RAMs. When we're working on the mobile code we needed to keep a lot of windows open. 2 terminals for emulator, metro terminal, app running terminal, Docker, server running terminal, DBeaver, IDE, browser if needed. These are not including any extra tabs on browsers, background apps unrelated to our app, file explorers, or any other software for personal use.
