@@ -157,6 +157,45 @@ My consistent efforts and proactive approach significantly contributed to the pr
 </blockquote>
 </details>
 
+
+
+<details><summary>Yusuf Akdoğan</summary>
+
+### Overview
+
+This report outlines my individual contributions to the project, including participation in meetings, documentation efforts, software development, API design and integration, testing, and issue tracking. My responsibilities were primarily centered around backend development and used framework was django.
+
+### Planning Phase:
+
+I wrote 2 user scenarios ([scenario 5](https://github.com/bounswe/bounswe2025group2/wiki/Scenario-about-Leaderboards-and-Goals) and [scenario 6](https://github.com/bounswe/bounswe2025group2/wiki/User-Registiration-Scenario)) along with their mock-ups and a [sequence diagram](https://github.com/bounswe/bounswe2025group2/wiki/Sequence-Diagram:-Login-and-Registration). 
+
+### İmplementation Phase:
+
+I focused primarily on backend development using Django and Django REST Framework, API design and integration, feature implementation, testing, and collaborative planning. I was also actively involved in designing and developing key system modules such as 
+- [The notification system](https://github.com/bounswe/bounswe2025group2/issues/110),
+- [Profile](https://github.com/bounswe/bounswe2025group2/issues/147) and [Profile Settings](https://github.com/bounswe/bounswe2025group2/issues/148),
+- [Comments and Subcomments for forum](https://github.com/bounswe/bounswe2025group2/issues/169),
+- [the Challenge System and Leaderboard Mechanics](https://github.com/bounswe/bounswe2025group2/issues/198) and used an external API to get challenge locations as geocoded (a documentation can be found in [my self-intro wiki page](https://github.com/bounswe/bounswe2025group2/wiki/Yusuf-Akdo%C4%9Fan-Self-Introduction#geocoding-integration-in-challenge),
+- [Mentor-Mentee Relationship and Their Goal Management along with their unit tests](https://github.com/bounswe/bounswe2025group2/issues/245)
+- [Adding notifications for Comments and Subcomments along with their unit tests](https://github.com/bounswe/bounswe2025group2/issues/229?issue=bounswe%7Cbounswe2025group2%7C249)
+
+**Note:** Some of those feature are not included in the final project since their front is abondoned.
+
+### Conclusion:
+Most of the work can be found in the following pages:
+
+- [my personal wiki page](https://github.com/bounswe/bounswe2025group2/wiki/Yusuf-Akdo%C4%9Fan-Self-Introduction)
+- [my issues](https://github.com/bounswe/bounswe2025group2/issues?q=is%3Aissue%20state%3Aclosed%20assignee%3Ayusufakdogan0)
+- [my pull requests](https://github.com/bounswe/bounswe2025group2/pulls?q=is%3Apr+is%3Aclosed+assignee%3Ayusufakdogan0)
+
+</details>
+
+
+
+
+
+
+
 <details><summary>Ahmet Salih Turkel</summary>
 
 ### Overview
