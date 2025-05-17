@@ -109,10 +109,10 @@ Wrote a comprehensive **`SearchChallengesAPITest`** suite (file: `backend/genfit
 ---
 
 ### Quick Links  
-- **All issues:** <https://github.com/bounswe/bounswe2025group2/issues?q=author:‹your-github›>  
-- **All PRs:** <https://github.com/bounswe/bounswe2025group2/pulls?q=author:‹your-github›>  
+- **All issues:** <https://github.com/bounswe/bounswe2025group2/issues?q=author:doran2728>  
+- **All PRs:** <https://github.com/bounswe/bounswe2025group2/pulls?q=author:doran2728>  
 - **Unit-test file:** [`test_challenge_search.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_challenge_search.py)  
-- **External-API wiki section:** <link-to-wiki-section>
+- **External-API wiki section:** <[link-to-wiki-section](https://github.com/bounswe/bounswe2025group2/wiki/Doran-%E2%80%90-Introduction)>
 
 </blockquote></details>
 
