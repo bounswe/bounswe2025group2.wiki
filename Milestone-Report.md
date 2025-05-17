@@ -192,7 +192,7 @@ On the documentation side, I wrote and revised functional and nonfunctional requ
 
 In terms of development, I implemented features in the web frontend such as the "Remember Me" button, profile page functionality, and integration of the notification page with the sidebar. I also debugged multiple issues on the profile page, including routing problems and incorrect endpoint connections for profile sections like Active Goals and Edit Profile.  I connected the endpoints for chat feature, even if it was cancelled as we decided to keep the first design, I completed its PR. 
 
-I integrated external APIs like Nutritionix and Zenquotes into the app, and authored unit tests for Nutritionix to ensure the endpoints worked as expected. While the Zenquotes integration was later canceled, I completed its initial PR. I have conducted unit tests on Nutritionix API, which I integrated into the app.  
+I integrated external APIs like Nutritionix and Zenquotes into the app, and authored unit tests for Nutritionix to ensure the endpoints worked as expected. While the Zenquotes integration was later canceled, I completed its initial PR. I have conducted unit tests on Nutritionix API, which I integrated into the app. The corresponding issue and PR about the unit test I conducted can be found [here](https://github.com/bounswe/bounswe2025group2/issues/258) and [here](https://github.com/bounswe/bounswe2025group2/pull/284). 
 
 One of the biggest challenges I faced was resolving a routing problem in the profile page, which was caused by an incorrect initial setup. It took me hours to identify the issue, and it was finally resolved by the help of other team members. 
 
