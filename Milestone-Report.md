@@ -1,10 +1,6 @@
 # Executive Summary
 
-## Current Status
-
-### Requirements
-
-
+## Current Status of Requirements
 
 * **Fully Implemented** → ✅ **(Implemented)**
 * **Partially Implemented** → 🟡 **(Partially Implemented)**
@@ -12,9 +8,9 @@
 
 ---
 
-# 1. Functional Requirements (System Features)
+### 1. Functional Requirements (System Features)
 
-## 1.1. User Requirements
+#### 1.1. User Requirements
 
 <details><summary> 1.1.1. Account and Profile </summary><blockquote>
 
@@ -108,7 +104,7 @@
 
 ---
 
-## 1.2. System Requirements
+#### 1.2. System Requirements
 
 <details><summary> 1.2.1. Account and Profile </summary><blockquote>
 
@@ -178,7 +174,7 @@
 
 ---
 
-# 2. Non-Functional Requirements
+### 2. Non-Functional Requirements
 
 <details><summary> 2.1. Performance </summary><blockquote>
 
