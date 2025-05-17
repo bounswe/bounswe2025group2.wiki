@@ -44,6 +44,8 @@ Entire project is built with React Native. Currently the app has almost all of t
 
 <details><summary>Doran Pamukçu</summary><blockquote>
 
+[My wiki page](https://github.com/bounswe/bounswe2025group2/wiki/Doran-%E2%80%90-Introduction)
+
 ### Overview  
 I mainly worked on **back-end design & implementation**, contributed to **project planning and diagrams**, and ensured robust **search functionality** through an external geocoding API backed by an extensive unit-test suite. I also reviewed teammates’ PRs and took minutes for several meetings.
 
