@@ -5,7 +5,6 @@
 ### Requirements
 
 
-<blockquote>
 
 * **Fully Implemented** → ✅ **(Implemented)**
 * **Partially Implemented** → 🟡 **(Partially Implemented)**
@@ -17,7 +16,7 @@
 
 ## 1.1. User Requirements
 
-### 1.1.1. Account and Profile
+<details><summary> 1.1.1. Account and Profile </summary><blockquote>
 
 * 1.1.1.1. Users shall be able to create an account by providing a unique username, a valid email address, and a password. ✅ (Implemented)
 * 1.1.1.2. Users can either register as a normal user or a coach upon registration. ✅ (Implemented)
@@ -37,9 +36,12 @@
 * 1.1.1.9. The profile shall display earned badges, fitness goals, and progress updates. ❌ (Not Implemented)
 * 1.1.1.10. Users shall be able to adjust their profile visibility settings (public, private, or visible only to friends/mentors). ❌ (Not Implemented)
 
+</blockquote>
+</details>
+
 ---
 
-### 1.1.2. Login and Registration
+<details><summary> 1.1.2. Login and Registration </summary><blockquote>
 
 * 1.1.2.1. Users shall be able to sign up, log in and log out. ✅ (Implemented)
 * 1.1.2.2. Users shall provide an appropriate and unique username along with a unique email address among all users, and a password to sign up. Passwords shall not need to be unique. ✅ (Implemented)
@@ -49,9 +51,12 @@
 * 1.1.2.6. Users shall be able to change their password via a confirmation email, sent to the email address provided during registration. This can also be used when users forget their password. ❌ (Not Implemented)
 * 1.1.2.7. The system shall provide a persistent login feature that allows users to remain logged in across sessions without re-entering their credentials, if they have previously opted in. ✅ (Implemented)
 
+</blockquote>
+</details>
+
 ---
 
-### 1.1.3. Forum Requirements
+<details><summary> 1.1.3. Forum Requirements </summary><blockquote>
 
 * 1.1.3.1. Users shall be able to create new forum threads under specific forum categories. ✅ (Implemented)
 * 1.1.3.2. Users shall be able to view forum threads. ✅ (Implemented)
@@ -68,9 +73,12 @@
 * 1.1.3.13. Coaches shall be able to upload a proof of their coach status in the sign-up process to gain their special badge. ✅ (Implemented)
 * 1.1.3.14. Users shall be able to visit profiles of people tagged in posts. ❌ (Not Implemented)
 
+</blockquote>
+</details>
+
 ---
 
-### 1.1.4. Goals & Rewards Requirements
+<details><summary> 1.1.4. Goals & Rewards Requirements </summary><blockquote>
 
 * 1.1.4.1. The users shall be able to set personal fitness goals. ✅ (Implemented)
 * 1.1.4.2. Fitness goals shall have pre-defined types like: ✅ (Implemented)
@@ -85,9 +93,11 @@
 * 1.1.4.5. The user shall be able to track and see goal progress on their profile. ✅ (Implemented)
 * 1.1.4.6. Mentors shall be able to set goals for their mentees and track their progress. 🟡 (Partially Implemented)
 
+</blockquote>
+</details>
 ---
 
-### 1.1.5. Notifications Requirements
+<details><summary> 1.1.5. Notifications Requirements </summary><blockquote>
 
 * 1.1.5.1. Users shall be able to enable or disable notifications through their settings. ❌ (Not Implemented)
 * 1.1.5.2. Users shall reach a notification tab in the web-based platform to track all notifications and mark them as read. ✅ (Implemented)
@@ -96,13 +106,13 @@
 
 ## 1.2. System Requirements
 
-### 1.2.1. Account and Profile
+<details><summary> 1.2.1. Account and Profile </summary><blockquote>
 
 * 1.2.1.1. The system shall implement a **verification process** for coach applications. ✅ (Implemented)
 
 ---
 
-### 1.2.2. Goals & Rewards Requirements
+<details><summary> 1.2.2. Goals & Rewards Requirements </summary><blockquote>
 
 * 1.2.2.1. The system shall offer rewards for Goal Milestones which are badges to display on profile cover photo. ❌ (Not Implemented)
 * 1.2.2.2. The system shall send notifications for the goals that have reached their deadlines. ✅ (Implemented)
@@ -110,7 +120,7 @@
 
 ---
 
-### 1.2.3. Search and Interactive Directory
+<details><summary> 1.2.3. Search and Interactive Directory </summary><blockquote>
 
 * 1.2.3.1. The system shall allow users to search for mentors, challenges, and forum discussions. ❌ (Not Implemented)
 * 1.2.3.2. The search bar shall be accessible through the main page. ✅ (Implemented)
@@ -123,7 +133,7 @@
 
 ---
 
-### 1.2.4. Challenges and Leaderboards
+<details><summary> 1.2.4. Challenges and Leaderboards </summary><blockquote>
 
 * 1.2.4.1. The system shall allow users to join virtual fitness challenges. ✅ (Implemented)
 * 1.2.4.2. The system shall allow coaches to create virtual fitness challenges. ✅ (Implemented)
@@ -137,7 +147,7 @@
 
 ---
 
-### 1.2.5. Notifications Requirements
+<details><summary> 1.2.5. Notifications Requirements </summary><blockquote>
 
 * 1.2.5.1. The system shall notify users when someone likes or comments on their posts. ✅ (Implemented)
 * 1.2.5.2. The system shall notify users when they are tagged in a forum thread or comment. ❌ (Not Implemented)
@@ -152,7 +162,7 @@
 
 # 2. Non-Functional Requirements
 
-### 2.1. Performance
+<details><summary> 2.1. Performance </summary><blockquote>
 
 * 2.1.1. The system should support up to 1000 concurrent users. ✅ (Implemented)
 * 2.1.2. The main page should load within 1 second under normal network conditions. ✅ (Implemented)
@@ -162,32 +172,36 @@
 
 ---
 
-### 2.2. Reliability
+<details><summary> 2.2. Reliability </summary><blockquote>
 
 * 2.2.1. The system should have at least 99.9% monthly uptime. ❌ (Not Implemented)
 * 2.2.2. The system shall backup its database every 24 hours. ❌ (Not Implemented)
 * 2.2.3. Data restoration should occur within an hour in case of a system failure. ❌ (Not Implemented)
 
+</blockquote>
+</details>
 ---
 
-### 2.3. Compatibility
+<details><summary> 2.3. Compatibility </summary><blockquote>
 
 * 2.3.1. The webpage should be compatible with Google Chrome (version 115+), Mozilla Firefox (Version 115+) and Apple Safari (Version 16+). ✅ (Implemented)
 * 2.3.2. The Mobile App shall be compatible with Android 12 and above. ✅ (Implemented)
 * 2.3.3. The Mobile App should support portrait orientation. ✅ (Implemented)
 * 2.3.4. Both Web and Mobile apps should support resolutions 720p (1280x720) and above. ✅ (Implemented)
-
+</blockquote>
+</details>
 ---
 
-### 2.4. User Friendliness and Usability
+<details><summary> 2.4. User Friendliness and Usability </summary><blockquote>
 
 * 2.4.1. The platform should allow users to navigate to any primary feature within 3 clicks. ✅ (Implemented)
 * 2.4.2. The interactable UI elements should support scaling. ✅ (Implemented)
 * 2.4.3. Each page shall be loaded within 3 seconds under normal internet conditions. ✅ (Implemented)
-
+</blockquote>
+</details>
 ---
 
-### 2.5. Privacy and Data Related
+<details><summary> 2.5. Privacy and Data Related </summary><blockquote>
 
 * 2.5.1. All sensitive data should be stored securely with encryption. ✅ (Implemented)
 * 2.5.2. All data transmissions should be secured with secure communication protocols. ❌ (Not Implemented)
@@ -195,11 +209,11 @@
 * 2.5.4. The platform shall require guardian consent for users under 13 years old. ❌ (Not Implemented)
 * 2.5.5. The platform should allow users to switch onto a "private" setting. ❌ (Not Implemented)
 * 2.5.6. The platform should comply with KVKK by allowing users to access, correct, and delete their personal data upon request. ❌ (Not Implemented)
-
+</blockquote>
+</details>
 ---
 
 
-</blockquote>
 
 
 
