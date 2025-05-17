@@ -94,19 +94,19 @@ This report details my contributions throughout the duration of the project. It 
 
 #### Pull Requests
 
-* **#PR136:** Developed the core functionality for the Goals page, enabling dynamic interactions and tracking.
-* **#PR174:** Enhanced the Goals page with additional user-friendly features, significantly improving usability.
-* **#PR242:** Addressed bugs and enhanced the functionality for the Goals and Challenges pages, improving reliability and user experience.
-* **#PR267:** Added robust unit tests for the Goals and Challenges pages to ensure software quality and reliability.
-* **#PR277:** Quickly resolved an edge case bug that occurred during goal creation, ensuring seamless operation.
+* **[#PR136](https://github.com/bounswe/bounswe2025group2/pull/136):** Developed the core functionality for the Goals page, enabling dynamic interactions and tracking.
+* **[#PR174](https://github.com/bounswe/bounswe2025group2/pull/174):** Enhanced the Goals page with additional user-friendly features, significantly improving usability.
+* **[#PR242](https://github.com/bounswe/bounswe2025group2/pull/242):** Addressed bugs and enhanced the functionality for the Goals and Challenges pages, improving reliability and user experience.
+* **[#PR267](https://github.com/bounswe/bounswe2025group2/pull/267):** Added robust unit tests for the Goals and Challenges pages to ensure software quality and reliability.
+* **[#PR277](https://github.com/bounswe/bounswe2025group2/pull/277):** Quickly resolved an edge case bug that occurred during goal creation, ensuring seamless operation.
 
 #### Issues
 
-* **#208:** Fixed migration-related bugs in the frontend web part.
-* **#213:** Developed the Challenges page functionality.
-* **#219:** Learned and implemented unit tests effectively.
-* **#221:** Integrated the LLM chatbot for guiding users on the Challenges page.
-* **#253:** Conducted research about milestone reporting.
+* **[#208](https://github.com/bounswe/bounswe2025group2/issues/208):** Fixed migration-related bugs in the frontend web part.
+* **[#213](https://github.com/bounswe/bounswe2025group2/issues/213):** Developed the Challenges page functionality.
+* **[#219](https://github.com/bounswe/bounswe2025group2/issues/219):** Learned and implemented unit tests effectively.
+* **[#221](https://github.com/bounswe/bounswe2025group2/issues/221):** Integrated the LLM chatbot for guiding users on the Challenges page.
+* **[#253](https://github.com/bounswe/bounswe2025group2/issues/253):** Conducted research about milestone reporting.
 
 #### API Implementation
 
