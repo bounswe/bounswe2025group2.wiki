@@ -61,10 +61,10 @@ I mainly worked on **back-end design & implementation**, contributed to **projec
 ### Back-end Development  
 | Feature | Description | Issue / PR |
 |---------|-------------|------------|
-| **Goals API** | Co-implemented full CRUD + business logic for user goals. | #145 |
-| **Forum & Thread models** | Designed and implemented core forum entities; integrated with the rest of the forum back-end. | [#167](https://github.com/bounswe/bounswe2025group2/issues/167) • PR #171 ; [#165](https://github.com/bounswe/bounswe2025group2/issues/167) • PR #165 |
-| **Interactive Search Directory** | Added powerful filtering endpoints (text, age, participation, and geo-radius). | [#200](https://github.com/bounswe/bounswe2025group2/issues/200) • PR #227 |
-| **Notification updates** | Extended the notification system to support chat, goal and challenge events. | [#255](https://github.com/bounswe/bounswe2025group2/issues/255) • PR #279 |
+| **Goals API** | Co-implemented full CRUD + business logic for user goals. | [#145](https://github.com/bounswe/bounswe2025group2/issues/145) |
+| **Forum & Thread models** | Designed and implemented core forum entities; integrated with the rest of the forum back-end. | [#167](https://github.com/bounswe/bounswe2025group2/issues/167) • [PR #171](https://github.com/bounswe/bounswe2025group2/pull/171) ; [#165](https://github.com/bounswe/bounswe2025group2/issues/167) • [PR #165](https://github.com/bounswe/bounswe2025group2/pull/165) |
+| **Interactive Search Directory** | Added powerful filtering endpoints (text, age, participation, and geo-radius). | [#200](https://github.com/bounswe/bounswe2025group2/issues/200) • [PR #227](https://github.com/bounswe/bounswe2025group2/pull/227) |
+| **Notification updates** | Extended the notification system to support chat, goal and challenge events. | [#255](https://github.com/bounswe/bounswe2025group2/issues/255) • [PR #279](https://github.com/bounswe/bounswe2025group2/pull/279) |
 
 ---
 
