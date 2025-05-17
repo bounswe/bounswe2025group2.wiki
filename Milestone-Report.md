@@ -274,7 +274,6 @@ The Web_Frontend part of the Genfit project is a modern web application built wi
 
 Entire project is built with React Native. Currently the app has almost all of the necessary funcitons of an MVP. But it lacks any function related to Challanges & Leaderboards. It has 2 non-domain-specific external APIs accessible; one returns random cat facts and other returns your location based on your IP. Contrary to the frontend, the mobile works with a local server. Before setting up the server, the settings.py inside backend folder needs to be altered.
 
-## Project Plan
 
 # Individual Contribution
 
