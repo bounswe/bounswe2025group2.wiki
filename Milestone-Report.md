@@ -1,10 +1,208 @@
 # Executive Summary
 
-## Current Status (Just bulletpoints, needs change/expansion)
-- Wiki pages like designs & requirements ✔
-- External APIs ✔
-- Most basic functions of the MVP ✔
-- Mentor functions ╳
+## Current Status
+
+### Requirements
+
+
+<blockquote>
+
+* **Fully Implemented** → ✅ **(Implemented)**
+* **Partially Implemented** → 🟡 **(Partially Implemented)**
+* **Not Yet Implemented** → ❌ **(Not Implemented)**
+
+---
+
+# 1. Functional Requirements (System Features)
+
+## 1.1. User Requirements
+
+### 1.1.1. Account and Profile
+
+* 1.1.1.1. Users shall be able to create an account by providing a unique username, a valid email address, and a password. ✅ (Implemented)
+* 1.1.1.2. Users can either register as a normal user or a coach upon registration. ✅ (Implemented)
+* 1.1.1.3. Users shall be able to send a mentor-mentee relationship request to another user to be their mentor or mentee via their profile. 🟡 (Partially Implemented)
+* 1.1.1.4. Once approved, mentors shall gain additional permissions such as: 🟡 (Partially Implemented)
+
+  * 1.1.1.4.1. Setting fitness goals for mentees.
+  * 1.1.1.4.2. Tracking mentee progress.
+  * 1.1.1.4.3. Providing structured feedback and training tips.
+* 1.1.1.5. Once approved, coaches shall gain additional permissions such as: ✅ (Implemented)
+
+  * 1.1.1.5.1. Gaining a **verified badge** displayed on their profile.
+  * 1.1.1.5.2. Creating customized challenges.
+* 1.1.1.6. Each user shall have a profile that includes their username, profile picture, location, birth date, short bio, and age. ✅ (Implemented)
+* 1.1.1.7. Users shall be able to edit their profile details, including their name, surname, bio, birth date, location, and profile picture. ✅ (Implemented)
+* 1.1.1.8. Users shall be able to set their preferred sports categories and fitness interests. ❌ (Not Implemented)
+* 1.1.1.9. The profile shall display earned badges, fitness goals, and progress updates. ❌ (Not Implemented)
+* 1.1.1.10. Users shall be able to adjust their profile visibility settings (public, private, or visible only to friends/mentors). ❌ (Not Implemented)
+
+---
+
+### 1.1.2. Login and Registration
+
+* 1.1.2.1. Users shall be able to sign up, log in and log out. ✅ (Implemented)
+* 1.1.2.2. Users shall provide an appropriate and unique username along with a unique email address among all users, and a password to sign up. Passwords shall not need to be unique. ✅ (Implemented)
+* 1.1.2.3. Usernames shall meet the security criteria. Usernames must start with a lowercase letter, they shall consist only of alphanumeric characters, and contain at least one digit and one letter. Additionally, they shall be able to include characters only from the English alphabet. ✅ (Implemented)
+* 1.1.2.4. Email address provided by the user during registration shall be confirmed via a confirmation email. 🟡 (Partially Implemented)
+* 1.1.2.5. User passwords shall be strong, meeting the security criteria. Passwords must be at least 8 characters long, they can only include alphanumeric characters, and contain at least one letter and one digit. 🟡 (Partially Implemented)
+* 1.1.2.6. Users shall be able to change their password via a confirmation email, sent to the email address provided during registration. This can also be used when users forget their password. ❌ (Not Implemented)
+* 1.1.2.7. The system shall provide a persistent login feature that allows users to remain logged in across sessions without re-entering their credentials, if they have previously opted in. ✅ (Implemented)
+
+---
+
+### 1.1.3. Forum Requirements
+
+* 1.1.3.1. Users shall be able to create new forum threads under specific forum categories. ✅ (Implemented)
+* 1.1.3.2. Users shall be able to view forum threads. ✅ (Implemented)
+* 1.1.3.3. Users shall be able to bookmark forum threads to access them later by using a bookmarks page. ❌ (Not Implemented)
+* 1.1.3.4. Users shall be able to reply to existing forum threads. ✅ (Implemented)
+* 1.1.3.5. Users shall be able to upvote or downvote threads and comments. ✅ (Implemented)
+* 1.1.3.6. Users shall be able to report inappropriate content. ❌ (Not Implemented)
+* 1.1.3.7. Users shall be able to follow specific threads to get notifications on replies. ✅ (Implemented)
+* 1.1.3.8. Users shall be able to use search and filtering options to find relevant threads. ❌ (Not Implemented)
+* 1.1.3.9. Users shall be able to edit or delete their own posts. ✅ (Implemented)
+* 1.1.3.10. Users shall be able to earn reputation badges based on the number of upvotes they receive (e.g., Beginner, Contributor, Expert). ❌ (Not Implemented)
+* 1.1.3.11. Users shall be able to view the reputation badges of other members. ❌ (Not Implemented)
+* 1.1.3.12. Users shall be able to identify verified coaches through a special badge displayed on their profiles, posts, replies, and next to usernames to establish trust. ✅ (Implemented)
+* 1.1.3.13. Coaches shall be able to upload a proof of their coach status in the sign-up process to gain their special badge. ✅ (Implemented)
+* 1.1.3.14. Users shall be able to visit profiles of people tagged in posts. ❌ (Not Implemented)
+
+---
+
+### 1.1.4. Goals & Rewards Requirements
+
+* 1.1.4.1. The users shall be able to set personal fitness goals. ✅ (Implemented)
+* 1.1.4.2. Fitness goals shall have pre-defined types like: ✅ (Implemented)
+
+  * 1.1.4.2.1. Walking/Running
+  * 1.1.4.2.2. Workout
+  * 1.1.4.2.3. Cycling
+  * 1.1.4.2.4. Swimming
+  * 1.1.4.2.5. Sports
+* 1.1.4.3. Depending on the type of the goal, users shall be able to set measurable limits on the goals like durations, distance etc. ✅ (Implemented)
+* 1.1.4.4. The user shall be able to update or restart the set goals. ✅ (Implemented)
+* 1.1.4.5. The user shall be able to track and see goal progress on their profile. ✅ (Implemented)
+* 1.1.4.6. Mentors shall be able to set goals for their mentees and track their progress. 🟡 (Partially Implemented)
+
+---
+
+### 1.1.5. Notifications Requirements
+
+* 1.1.5.1. Users shall be able to enable or disable notifications through their settings. ❌ (Not Implemented)
+* 1.1.5.2. Users shall reach a notification tab in the web-based platform to track all notifications and mark them as read. ✅ (Implemented)
+
+---
+
+## 1.2. System Requirements
+
+### 1.2.1. Account and Profile
+
+* 1.2.1.1. The system shall implement a **verification process** for coach applications. ✅ (Implemented)
+
+---
+
+### 1.2.2. Goals & Rewards Requirements
+
+* 1.2.2.1. The system shall offer rewards for Goal Milestones which are badges to display on profile cover photo. ❌ (Not Implemented)
+* 1.2.2.2. The system shall send notifications for the goals that have reached their deadlines. ✅ (Implemented)
+* 1.2.2.3. The system shall send notifications to encourage users to set a goal if they haven't done so in the last week. ❌ (Not Implemented)
+
+---
+
+### 1.2.3. Search and Interactive Directory
+
+* 1.2.3.1. The system shall allow users to search for mentors, challenges, and forum discussions. ❌ (Not Implemented)
+* 1.2.3.2. The search bar shall be accessible through the main page. ✅ (Implemented)
+* 1.2.3.3. The system shall allow users to filter search results based on: 🟡 (Partially Implemented)
+
+  * 1.2.3.3.1. Age group
+  * 1.2.3.3.2. Location
+  * 1.2.3.3.3. Sport type
+* 1.2.3.4. The system shall allow users to bookmark challenges for later accession from bookmarks page. ❌ (Not Implemented)
+
+---
+
+### 1.2.4. Challenges and Leaderboards
+
+* 1.2.4.1. The system shall allow users to join virtual fitness challenges. ✅ (Implemented)
+* 1.2.4.2. The system shall allow coaches to create virtual fitness challenges. ✅ (Implemented)
+* 1.2.4.3. The system shall automatically track challenge progress based on manual user input. ✅ (Implemented)
+* 1.2.4.4. The system shall display and notify users on challenge deadlines. ✅ (Implemented)
+* 1.2.4.5. The system shall allow users to view challenge history. ✅ (Implemented)
+* 1.2.4.6. The system shall maintain a leaderboard ranking participants based on challenge performance. 🟡 (Partially Implemented)
+* 1.2.4.7. The system shall support different ranking criteria. 🟡 (Partially Implemented)
+* 1.2.4.8. The system shall update the leaderboard in real-time. ✅ (Implemented)
+* 1.2.4.9. The system shall display users their rankings along with their progress in leaderboard. 🟡 (Partially Implemented)
+
+---
+
+### 1.2.5. Notifications Requirements
+
+* 1.2.5.1. The system shall notify users when someone likes or comments on their posts. ✅ (Implemented)
+* 1.2.5.2. The system shall notify users when they are tagged in a forum thread or comment. ❌ (Not Implemented)
+* 1.2.5.3. The system shall notify users when someone replies to their posts or comments. ✅ (Implemented)
+* 1.2.5.4. The system shall send updates on users’ challenge and goal deadlines. ✅ (Implemented)
+* 1.2.5.5. The system shall notify users when they earn a badge or reward. ❌ (Not Implemented)
+* 1.2.5.6. The system shall notify mentees when a mentor sets a new goal for them. 🟡 (Partially Implemented)
+* 1.2.5.7. The system shall send pop-up notifications on mobile devices. ❌ (Not Implemented)
+* 1.2.5.8. The system shall send lead emails encouraging inactive users to return to the platform. ❌ (Not Implemented)
+
+---
+
+# 2. Non-Functional Requirements
+
+### 2.1. Performance
+
+* 2.1.1. The system should support up to 1000 concurrent users. ✅ (Implemented)
+* 2.1.2. The main page should load within 1 second under normal network conditions. ✅ (Implemented)
+* 2.1.3. The main page of application & web page should load within 1 second under normal network conditions. ✅ (Implemented)
+* 2.1.4. Logging into an account should take at most 3 seconds under normal network conditions. ✅ (Implemented)
+* 2.1.5. Upon completion of a challenge, the leaderboard should take at most 1 minute to be updated. ✅ (Implemented)
+
+---
+
+### 2.2. Reliability
+
+* 2.2.1. The system should have at least 99.9% monthly uptime. ❌ (Not Implemented)
+* 2.2.2. The system shall backup its database every 24 hours. ❌ (Not Implemented)
+* 2.2.3. Data restoration should occur within an hour in case of a system failure. ❌ (Not Implemented)
+
+---
+
+### 2.3. Compatibility
+
+* 2.3.1. The webpage should be compatible with Google Chrome (version 115+), Mozilla Firefox (Version 115+) and Apple Safari (Version 16+). ✅ (Implemented)
+* 2.3.2. The Mobile App shall be compatible with Android 12 and above. ✅ (Implemented)
+* 2.3.3. The Mobile App should support portrait orientation. ✅ (Implemented)
+* 2.3.4. Both Web and Mobile apps should support resolutions 720p (1280x720) and above. ✅ (Implemented)
+
+---
+
+### 2.4. User Friendliness and Usability
+
+* 2.4.1. The platform should allow users to navigate to any primary feature within 3 clicks. ✅ (Implemented)
+* 2.4.2. The interactable UI elements should support scaling. ✅ (Implemented)
+* 2.4.3. Each page shall be loaded within 3 seconds under normal internet conditions. ✅ (Implemented)
+
+---
+
+### 2.5. Privacy and Data Related
+
+* 2.5.1. All sensitive data should be stored securely with encryption. ✅ (Implemented)
+* 2.5.2. All data transmissions should be secured with secure communication protocols. ❌ (Not Implemented)
+* 2.5.3. The system should delete accounts with users' requests within 14 days. ❌ (Not Implemented)
+* 2.5.4. The platform shall require guardian consent for users under 13 years old. ❌ (Not Implemented)
+* 2.5.5. The platform should allow users to switch onto a "private" setting. ❌ (Not Implemented)
+* 2.5.6. The platform should comply with KVKK by allowing users to access, correct, and delete their personal data upon request. ❌ (Not Implemented)
+
+---
+
+
+</blockquote>
+
+
+
 
 ### Backend
 
