@@ -684,6 +684,29 @@ The biggest lesson I learned from this project was that we should always keep ou
 
 </details>
 
+<details><summary>Talha Başıbüyük</summary>
+<br/>This is my report about my contributions.
+  
+#### Research/Planning Phase
+
+* Researched Markdown and added a personal page on the project wiki: Investigated best practices for Markdown syntax and created my personal wiki page. [#13](https://github.com/bounswe/bounswe2025group2/issues/13).
+* Researched Git & GitHub alternatives and authored an Exemplary Repos page: Gave an example for an exemplary repository for team reference. Issue: [#19](https://github.com/bounswe/bounswe2025group2/issues/19).
+* Defined Challenges & Leaderboard requirements: Drafted the feature specification for gamification challenges and leaderboard mechanics. Issue: [#32](https://github.com/bounswe/bounswe2025group2/issues/32).
+* Revised and refined project requirements: Updated requirement section I originally wrote to reflect customer feedback. Issue: [#53](https://github.com/bounswe/bounswe2025group2/issues/53).
+* Modeled “Claiming a Reward” sequence diagram: Created and documented the UML sequence diagram for the reward-claiming workflow via the leaderboard. Diagram available in the repo. Issue: [#64](https://github.com/bounswe/bounswe2025group2/issues/64).
+* Updated the Sequence Diagram after feedback: Incorporated review comments and enhanced the diagram for clarity. Issue: [#132](https://github.com/bounswe/bounswe2025group2/issues/132).
+
+Reviewed issues: Verified and reviewed issues, ensuring that each reflected completed work before closure. Reviewed: [#7](https://github.com/bounswe/bounswe2025group2/issues/7), [#33](https://github.com/bounswe/bounswe2025group2/issues/33), [#34](https://github.com/bounswe/bounswe2025group2/issues/34), [#45](https://github.com/bounswe/bounswe2025group2/issues/45), [#48](https://github.com/bounswe/bounswe2025group2/issues/48), [#59](https://github.com/bounswe/bounswe2025group2/issues/59), [#73](https://github.com/bounswe/bounswe2025group2/issues/73), [#76](https://github.com/bounswe/bounswe2025group2/issues/76), [#88](https://github.com/bounswe/bounswe2025group2/issues/88), [#95](https://github.com/bounswe/bounswe2025group2/issues/95), [#104](https://github.com/bounswe/bounswe2025group2/issues/104), [#105](https://github.com/bounswe/bounswe2025group2/issues/105), [#199](https://github.com/bounswe/bounswe2025group2/issues/199).
+
+#### Implementation Phase
+
+I developed the mobile frontend’s notification system and created an API endpoint (with accompanying unit test) to integrate the Giphy API. Although the backend integration succeeded and I could fetch GIF url data on the frontend, I encountered compatibility issues with React Native’s image handling—specifically, I couldn’t use the Fast Image component due to version mismatches—so I was unable to render the GIFs in the app. I had also planned to contribute to the challenge feature, but technical constraints (running the Android Studio emulator, Metro and npx terminals, Gradle builds, Docker-hosted server, and my IDE concurrently) limited my efficiency.
+
+* Implemented mobile notifications feature: [#140](https://github.com/bounswe/bounswe2025group2/issues/140), [#269](https://github.com/bounswe/bounswe2025group2/pull/269).
+* Reviewed and QA’d PRs for mobile: Provided code review for feature and bugfix PRs. [#231](https://github.com/bounswe/bounswe2025group2/issues/231), [#252](https://github.com/bounswe/bounswe2025group2/issues/252), [#268](https://github.com/bounswe/bounswe2025group2/pull/268), [#286](https://github.com/bounswe/bounswe2025group2/pull/286), [#287](https://github.com/bounswe/bounswe2025group2/pull/287).
+* External API Integration – Giphy: Integrated the Giphy Random GIF endpoint (`/v1/gifs/random?tag=fitness`) to fetch motivational fitness-themed GIFs.
+
+</details>
 
 <details>
 <summary>Berkay Buğra Gök</summary>
