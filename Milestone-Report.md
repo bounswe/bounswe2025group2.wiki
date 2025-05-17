@@ -687,6 +687,7 @@ The biggest lesson I learned from this project was that we should always keep ou
 
 <details>
 <summary>Berkay Buğra Gök</summary>
+<blockquote>
 
 - Actively participated in the meetings and discussions, and shared my ideas and suggestions with the team as well as taking notes and documenting the meetings.
 - Took part in writing the Requirements of the project's Goal functionality and reviewing the Requirements of the other functionalities.
@@ -729,7 +730,7 @@ The biggest challenge I faced was when I was sure that the back-end server was w
 
 
 
-
+</blockquote>
 </details>
 
 
