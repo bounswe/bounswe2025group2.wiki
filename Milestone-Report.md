@@ -662,6 +662,112 @@ Most of the work can be found in the following pages:
 
 </details>
 
+<details><summary>Volkan Bora Seki</summary><blockquote>
+
+## Individual Contribution Report
+
+### Overview
+
+This report outlines my contributions throughout the project, including documentation, research, mobile development, diagram creation, feature implementation, API integration, and code review efforts. It demonstrates my consistent involvement in both planning and execution stages, as well as my commitment to improving mobile app functionality and team documentation.
+
+### Contributions by Activity Type
+
+#### Documentation
+
+- Created a personal wiki page and prepared introductory materials on GitHub tools and Markdown usage.  
+- Maintained consistent meeting note-taking duties and documented team roles and mobile responsibilities.  
+- Wrote and refined user scenarios, and structured interaction flows.  
+- Created and updated personal weekly effort tracking documentation.
+
+#### Research & Learning
+
+- Researched GitHub workflows, project board usage, and pull request strategies.  
+- Explored React Native fundamentals, mobile UI/UX design, and emulator setup processes.  
+- Investigated best practices for Android interfaces and project-specific interface logic.  
+- Gained hands-on familiarity with API integration and mockup tools.
+
+#### Wiki Contributions
+
+- Documented weekly meetings (Week 3, 5, 6, 7, 9).  
+- Added requirements for the sports program scenario and recorded notes for mobile-focused meetings.  
+
+#### Diagrams & Scenario Development
+
+- Contributed use case diagrams based on evolving requirements.  
+- Designed user scenarios and mockups for reward systems and program finding features.
+
+#### Implementation & Coding
+
+- Installed and configured React Native and Android emulator for the mobile frontend.  
+- Designed and implemented mobile login, registration, and goals pages.  
+- Developed second goal types, counters, and deadline logic.  
+- Designed and implemented chat functionality, profile page, and add-new page interfaces.  
+- Integrated the Cat Fact external API and enhanced user experience with visual and functional updates.  
+- Designed and implemented key components including goal statistics and interactive elements.
+
+#### Pull Requests
+
+- [#183](https://github.com/bounswe/bounswe2025group2/pull/183): Initial mockups for goal and login features.  
+- [#252](https://github.com/bounswe/bounswe2025group2/pull/252): Implemented logic for goal functionality.  
+- [#273](https://github.com/bounswe/bounswe2025group2/pull/273): Finalized profile page design and integration.  
+- [#280](https://github.com/bounswe/bounswe2025group2/pull/280): Integrated external Cat API and demonstrated usage on demo page.  
+- [#286](https://github.com/bounswe/bounswe2025group2/pull/286): Contributed to chat feature interface and layout.  
+- [#287](https://github.com/bounswe/bounswe2025group2/pull/287): Designed and implemented add-new page.  
+- [#302](https://github.com/bounswe/bounswe2025group2/pull/302): Finalized chat feature implementation.  
+- [#310](https://github.com/bounswe/bounswe2025group2/pull/310): Reviewed and provided feedback for merged content.
+
+#### Issues
+
+- [#11](https://github.com/bounswe/bounswe2025group2/issues/11): Created personal wiki and onboarding documentation.  
+- [#20](https://github.com/bounswe/bounswe2025group2/issues/20): Provided tool introduction material.  
+- [#37](https://github.com/bounswe/bounswe2025group2/issues/37): Researched use case scenarios.  
+- [#49](https://github.com/bounswe/bounswe2025group2/issues/49): Scenario creation and documentation.  
+- [#62](https://github.com/bounswe/bounswe2025group2/issues/62): Drafted use case diagrams.  
+- [#81](https://github.com/bounswe/bounswe2025group2/issues/81): Designed mockups for reward systems.  
+- [#82](https://github.com/bounswe/bounswe2025group2/issues/82): UI mockup for program finder.  
+- [#83](https://github.com/bounswe/bounswe2025group2/issues/83): Added functional requirements.  
+- [#84](https://github.com/bounswe/bounswe2025group2/issues/84): Added requirement section for sports scenario.  
+- [#97](https://github.com/bounswe/bounswe2025group2/issues/97): Documented mobile team structure.  
+- [#124](https://github.com/bounswe/bounswe2025group2/issues/124): React Native setup.  
+- [#125](https://github.com/bounswe/bounswe2025group2/issues/125): Android emulator installation.  
+- [#126](https://github.com/bounswe/bounswe2025group2/issues/126): Login/registration page.  
+- [#142](https://github.com/bounswe/bounswe2025group2/issues/142): Goals page implementation.  
+- [#184](https://github.com/bounswe/bounswe2025group2/issues/184): Added second type of goals.  
+- [#185](https://github.com/bounswe/bounswe2025group2/issues/185): Goal counter implementation.  
+- [#186](https://github.com/bounswe/bounswe2025group2/issues/186): Deadline logic.  
+- [#187](https://github.com/bounswe/bounswe2025group2/issues/187): Profile page mockup.  
+- [#188](https://github.com/bounswe/bounswe2025group2/issues/188): Chat mock design.  
+- [#189](https://github.com/bounswe/bounswe2025group2/issues/189): Chat text implementation.  
+- [#294](https://github.com/bounswe/bounswe2025group2/issues/294): Add-new page mockup.  
+- [#295](https://github.com/bounswe/bounswe2025group2/issues/295): Image picker library integration.  
+- [#281](https://github.com/bounswe/bounswe2025group2/issues/281): Cat fact API.  
+- [#298](https://github.com/bounswe/bounswe2025group2/issues/298): Resolved PR conflicts.  
+- [#300](https://github.com/bounswe/bounswe2025group2/issues/300): Added goal statistics and rate bar.  
+- [#272](https://github.com/bounswe/bounswe2025group2/issues/272): Redesigned profile page.  
+- [#309](https://github.com/bounswe/bounswe2025group2/issues/309): Completed weekly report documentation.  
+
+#### Reviews & Bug Fixing
+
+- Reviewed multiple issues and PRs (e.g., #90, #108, #140, #301, #310).  
+- Resolved merge conflicts and assisted in integration processes.  
+- Provided final feedback and UI adjustments for multiple features prior to merging.
+
+### Highlighted Contributions
+
+- **Weeks 6–7:** Designed and implemented key interaction mockups and mobile interface diagrams.  
+- **Weeks 10–11:** Installed tools, developed core mobile pages (Goals, Login), and logic functions.  
+- **Weeks 12–13:** Completed Cat API integration, chat functionality, and multiple UI components; managed final PRs and reviews before the submission.
+
+### Overall Effort
+
+I contributed consistently across all weeks, balancing research, planning, development, and review responsibilities. My mobile development contributions, combined with extensive documentation and testing efforts, significantly advanced the frontend portion of our project.
+
+### Conclusion
+
+My work has spanned research, setup, interface design, functional logic, and cross-component testing. Through proactive learning and consistent task execution, I strengthened the mobile side of the project and improved collaborative development workflows.
+
+</blockquote></details>
+
 <details><summary>Ahmet Burak Çiçek</summary>
 
 I conducted extensive research on Markdown, [Git and GitHub](https://github.com/bounswe/bounswe2025group2/issues/4), [Django, React](https://github.com/bounswe/bounswe2025group2/issues/107), and [unit testing](https://github.com/bounswe/bounswe2025group2/issues/234). to support both my documentation and implementation tasks. Early in the project, I created templates for [issues](https://github.com/bounswe/bounswe2025group2/issues/2), [meeting notes](https://github.com/bounswe/bounswe2025group2/issues/3), and [weekly effort tracking](https://github.com/bounswe/bounswe2025group2/issues/15), which helped standardize and organize the team’s work.
