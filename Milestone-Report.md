@@ -183,6 +183,24 @@ My consistent efforts and proactive approach significantly contributed to the pr
 
 </details>
 
+<details><summary>Ahmet Burak Çiçek</summary>
+I conducted extensive research on Markdown, Git, GitHub, Django, React, and unit testing to support both my documentation and implementation tasks. Early in the project, I created templates for issues, meeting notes, and weekly effort tracking, which helped standardize and organize the team’s work.
+
+I actively participated in team meetings, contributing to planning and alignment discussions. I also maintained detailed meeting notes and updated them regularly to ensure clear records of decisions and action items.
+
+On the documentation side, I wrote and revised functional and nonfunctional requirements, including those for login/signup and social interaction features. I also created use case diagrams for login and registration flows and contributed to the design discussions by drafting and revising various wiki pages, such as “Fun Facts About GitHub” and the Nutritionix API description.
+
+In terms of development, I implemented features in the web frontend such as the "Remember Me" button, profile page functionality, and integration of the notification page with the sidebar. I also debugged multiple issues on the profile page, including routing problems and incorrect endpoint connections for profile sections like Active Goals and Edit Profile.  I connected the endpoints for chat feature, even if it was cancelled as we decided to keep the first design, I completed its PR. 
+
+I integrated external APIs like Nutritionix and Zenquotes into the app, and authored unit tests for Nutritionix to ensure the endpoints worked as expected. While the Zenquotes integration was later canceled, I completed its initial PR. I have conducted unit tests on Nutritionix API, which I integrated into the app.  
+
+One of the biggest challenges I faced was resolving a routing problem in the profile page, which was caused by an incorrect initial setup. It took me hours to identify the issue, and it was finally resolved by the help of other team members. 
+
+I created, reviewed, and merged numerous pull requests. A list of all the tasks I have completed can be found in the [weekly effort table](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek) in my wiki page, a list of all my issues can be found [here](https://github.com/bounswe/bounswe2025group2/issues?q=is%3Aissue%20state%3Aopen%20assignee%3Acck181851), and a list of all my pull requests can be found [here](https://github.com/bounswe/bounswe2025group2/pulls/assigned/cck181851)
+
+</details>
+
+
 # Evaluation of Tools & Processes
 
 ## Backend
