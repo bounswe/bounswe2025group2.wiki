@@ -184,9 +184,9 @@ My consistent efforts and proactive approach significantly contributed to the pr
 </details>
 
 <details><summary>Ahmet Burak Çiçek</summary>
-I conducted extensive research on Markdown, Git, GitHub, Django, React, and unit testing to support both my documentation and implementation tasks. Early in the project, I created templates for issues, meeting notes, and weekly effort tracking, which helped standardize and organize the team’s work.
+I conducted extensive research on Markdown, [Git, GitHub](https://github.com/bounswe/bounswe2025group2/issues/4), [Django, React](https://github.com/bounswe/bounswe2025group2/issues/107), and [unit testing](https://github.com/bounswe/bounswe2025group2/issues/234) to support both my documentation and implementation tasks. Early in the project, I created templates for [issues](https://github.com/bounswe/bounswe2025group2/issues/2), [meeting notes](https://github.com/bounswe/bounswe2025group2/issues/3), and [weekly effort tracking](https://github.com/bounswe/bounswe2025group2/issues/15), which helped standardize and organize the team’s work.
 
-I actively participated in team meetings, contributing to planning and alignment discussions. I also maintained detailed meeting notes and updated them regularly to ensure clear records of decisions and action items.
+I actively participated in team meetings, contributing to planning and alignment discussions. I also maintained detailed [meeting notes](https://github.com/bounswe/bounswe2025group2/issues/3) and updated them regularly to ensure clear records of decisions and action items.
 
 On the documentation side, I wrote and revised functional, including those for [login/signup](https://github.com/bounswe/bounswe2025group2/issues/38) and [social interaction features](https://github.com/bounswe/bounswe2025group2/issues/39). I also created [use case diagrams](https://github.com/bounswe/bounswe2025group2/issues/63) for login and registration flows and contributed to the design discussions by drafting and revising various wiki pages, such as [“Fun Facts About GitHub”](https://github.com/bounswe/bounswe2025group2/issues/22) and the Nutritionix API description.
 
