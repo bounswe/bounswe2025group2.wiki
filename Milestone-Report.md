@@ -42,6 +42,79 @@ Entire project is built with React Native. Currently the app has almost all of t
 
 # Individual Contribution
 
+<details><summary>Doran Pamukçu</summary><blockquote>
+
+### Overview  
+I mainly worked on **back-end design & implementation**, contributed to **project planning and diagrams**, and ensured robust **search functionality** through an external geocoding API backed by an extensive unit-test suite. I also reviewed teammates’ PRs and took minutes for several meetings.
+
+---
+
+### Planning & Documentation  
+- Wrote the **Profile & Account** section of the requirements  [#30](https://github.com/bounswe/bounswe2025group2/issues/30).  
+- Created the first version of the **class diagram** and later updated it to reflect new entities  [#56](https://github.com/bounswe/bounswe2025group2/issues/56)  [#256](https://github.com/bounswe/bounswe2025group2/issues/256).  
+- Produced the initial **ER diagram** and PostgreSQL draft  [#111](https://github.com/bounswe/bounswe2025group2/issues/111).
+
+---
+
+### Back-end Development  
+| Feature | Description | Issue / PR |
+|---------|-------------|------------|
+| **Goals API** | Co-implemented full CRUD + business logic for user goals. | #145 |
+| **Forum & Thread models** | Designed and implemented core forum entities; integrated with the rest of the forum back-end. | #167 • PR #171 ; #165 • PR #168 |
+| **Interactive Search Directory** | Added powerful filtering endpoints (text, age, participation, and geo-radius). | #200 • PR #227 |
+| **Notification updates** | Extended the notification system to support chat, goal and challenge events. | #255 • PR #279 |
+
+---
+
+### External API Integration (**mandatory**)  
+Implemented **location-aware challenge search** using the free **OpenStreetMap / Nominatim** geocoding service:
+
+- Converts a user-supplied place name into lat/lon, then filters challenges by a bounding box and finally by exact **Haversine** distance (code snippet in wiki).  
+- Added proper *User-Agent* header and graceful error handling to comply with Nominatim usage policy.  
+- Full technical write-up is available in the wiki section **“Using Nominatim Geocoding Service for Challenge Location Search.”**
+
+---
+
+### Unit Tests (**mandatory**)  
+Wrote a comprehensive **`SearchChallengesAPITest`** suite (file: `backend/genfit_django/api/tests/test_challenge_search.py`, merged with PR #227) that:
+
+- Covers **authentication**, **active/finished** filters, **user-participation** filters, **age-range** filters, **geo-radius** filters, and **error handling**.  
+- Uses **mocked geocoding** for deterministic results and follows the AAA pattern.  
+- Ensured >90 % coverage of the new search view before merge.
+
+---
+
+### Reviews & Code Quality  
+- First PR review & merge: **Profile back-end implementation**  PR #153.  
+- Additional reviews / merges: PR #172, PR #217, PR #237.  
+- Regularly commented on issues #169, #192, #198 to unblock teammates.
+
+---
+
+### Meetings & Coordination  
+| Date | Role |
+|------|------|
+| Meetings 7, 8, 9, 11 – 15 | Active participant |
+| Backend Meetings 1 – 4 | Took minutes for Meetings 1 & 4 |
+
+---
+
+### Challenges & Lessons Learned  
+- Balancing **Django learning curve** with tight feature deadlines.  
+- Handling **RAM-heavy local environment** (Docker + DB + Django + Vite) on a mid-range laptop—solved via lighter container profiles and swap.  
+- Realized early that keeping requirements & diagrams up-to-date avoids costly refactors.
+
+---
+
+### Quick Links  
+- **All issues:** <https://github.com/bounswe/bounswe2025group2/issues?q=author:‹your-github›>  
+- **All PRs:** <https://github.com/bounswe/bounswe2025group2/pulls?q=author:‹your-github›>  
+- **Unit-test file:** [`test_challenge_search.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_challenge_search.py)  
+- **External-API wiki section:** <link-to-wiki-section>
+
+</blockquote></details>
+
+
 <details><summary>Güney Yüksel</summary><blockquote>
 
 - Took on moderator role in our meetings.
