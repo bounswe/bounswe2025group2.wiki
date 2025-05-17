@@ -277,6 +277,106 @@ Entire project is built with React Native. Currently the app has almost all of t
 
 # Individual Contribution
 
+<details><summary>Alperen Akyol</summary><blockquote>
+
+### Alperen Akyol – Contribution Summary
+
+**Note**: You can check out my weekly efforts table from [here](https://github.com/bounswe/bounswe2025group2/wiki/Alperen-Akyol#weekly-efforts) to see extended descriptions for all of my contributions one by one.
+
+**Summary:** Throughout the project, I mainly took on the responsibilities of a backend developer. However, I also undertook a wide range of team-oriented and cross-functional tasks, including front-end bug fixes, deployment infrastructure setup, and team coordination efforts. Below is a detailed and verifiable breakdown of my contributions:
+
+---
+
+#### Backend Development
+
+- **Notification System API**: Designed and implemented the backend notification system according to our [requirements](https://github.com/bounswe/bounswe2025group2/wiki/Requirements#12-system-requirements).  
+  - API Implementation Issue: [#110](https://github.com/bounswe/bounswe2025group2/issues/110)  
+  - Merged PR: [#112](https://github.com/bounswe/bounswe2025group2/pull/112)  
+
+- **Profile Management API**: Implemented backend endpoints for profile operations.  
+  - API Implementation Issue: [#147](https://github.com/bounswe/bounswe2025group2/issues/147)  
+  - Merged PR: [#153](https://github.com/bounswe/bounswe2025group2/pull/153)
+
+- **Forum Module**: Collaboratively developed the forum module with Doran and Yusuf. I personally implemented the vote functionality and coordinated merging efforts.  
+  - Forum Feature Issue: [#165](https://github.com/bounswe/bounswe2025group2/issues/165)  
+  - Vote PR: [#170](https://github.com/bounswe/bounswe2025group2/pull/170)  
+  - Final Forum PR: [#168](https://github.com/bounswe/bounswe2025group2/pull/168)
+
+- **Unit Testing & Backend Fixes**: Implemented unit tests for the profile module, improved test automation, and contributed bug fixes.  
+  - Unit Test Issue: [#194](https://github.com/bounswe/bounswe2025group2/issues/194)  
+  - PR with Tests & Refactors: [#216](https://github.com/bounswe/bounswe2025group2/pull/216)
+
+---
+
+#### Infrastructure & Deployment
+
+- **Containerization and Deployment Research**: Collaborated with Berkay to explore cloud deployment strategies and containerized the entire system using Docker Compose.  
+  - Deployment Issue: [#195](https://github.com/bounswe/bounswe2025group2/issues/195)  
+  - Merged PR: [#210](https://github.com/bounswe/bounswe2025group2/pull/210)
+
+- **Docker Compose Improvement**: Added documentation and fixed database population noise to improve developer experience.  
+  - Improvement Issue: [#228](https://github.com/bounswe/bounswe2025group2/issues/228)  
+  - PR: [#237](https://github.com/bounswe/bounswe2025group2/pull/237)
+
+---
+
+#### Frontend & Cross-functional Work (Final Weeks)
+
+Although my main role was backend, I actively worked on frontend-related bugs and integrations during the final week to ensure smooth delivery:
+  
+- **External API Integration**: Integrated the [ZenQuotes API](https://zenquotes.io/) and implemented both backend and frontend functionalities.  
+  - Feature Issue: [#220](https://github.com/bounswe/bounswe2025group2/issues/220)  
+  - PR: [#223](https://github.com/bounswe/bounswe2025group2/pull/223)
+
+- **Bug Fixes in Frontend**:  
+  - Fixed missing forums issue using location hook: [#262](https://github.com/bounswe/bounswe2025group2/issues/262)  
+  - Resolved stale comment rendering in threads: [#270](https://github.com/bounswe/bounswe2025group2/issues/270)  
+  - Investigated and patched vote 404 issues: [#250](https://github.com/bounswe/bounswe2025group2/issues/250)  
+  - Added vote delete functionality with Ahmet: [#278](https://github.com/bounswe/bounswe2025group2/issues/278)
+
+---
+
+#### Team-based & Organizational Contributions
+
+- **Project Coordination**: Moderated some meetings, took notes, actively contributed in all of the meetings, and ensured wiki documentation is consistent and updated. Example: [Meeting 16 Notes](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-16-Notes)
+
+- **Requirements & Documentation**:  
+  - Led forum requirement drafting and iteration: [#35](https://github.com/bounswe/bounswe2025group2/issues/35), [#44](https://github.com/bounswe/bounswe2025group2/issues/44)  
+  - Co-authored final Requirements Overhaul with Yusuf: [#274](https://github.com/bounswe/bounswe2025group2/issues/274)  
+  - Documented [ZenQuotes API usage](https://github.com/bounswe/bounswe2025group2/wiki/Alperen-Akyol): [#275](https://github.com/bounswe/bounswe2025group2/issues/275)  
+  - Contributed to [Wiki Communication Plan](https://github.com/bounswe/bounswe2025group2/wiki#communication-plan): [#271](https://github.com/bounswe/bounswe2025group2/issues/271)
+
+- **Demo Video for Front-end**
+  -  With Berkay, we have set up a mock scenario and recorded a short [video](https://github.com/bounswe/bounswe2025group2/blob/main/demo_videos/front-demo-video.mp4) showcasing the application.
+
+---
+
+#### Code Reviews
+
+Performed extensive PR and issue reviews throughout the semester to ensure quality and consistency. Sample PRs reviewed:
+
+- Login Unit Tests: [#212](https://github.com/bounswe/bounswe2025group2/pull/212)  
+- AI Tutor Integration: [#215](https://github.com/bounswe/bounswe2025group2/pull/215)  
+- Forum Delete Functionality: [#276](https://github.com/bounswe/bounswe2025group2/pull/276)  
+- Downvote Bug Fix: [#266](https://github.com/bounswe/bounswe2025group2/pull/266)  
+- Home Page Enhancements: [#283](https://github.com/bounswe/bounswe2025group2/pull/283)
+
+---
+
+This summary encapsulates my efforts across all relevant project domains. Each listed item is linked directly to the GitHub artifacts for full transparency and verifiability, below is a table that contains all of the issues and pr's that includes me.
+
+| Category | Links |
+|----------|-------|
+| **Issues Opened** | [#6](https://github.com/bounswe/bounswe2025group2/issues/6), [#18](https://github.com/bounswe/bounswe2025group2/issues/18), [#35](https://github.com/bounswe/bounswe2025group2/issues/35), [#42](https://github.com/bounswe/bounswe2025group2/issues/42), [#44](https://github.com/bounswe/bounswe2025group2/issues/44), [#46](https://github.com/bounswe/bounswe2025group2/issues/46), [#52](https://github.com/bounswe/bounswe2025group2/issues/52), [#55](https://github.com/bounswe/bounswe2025group2/issues/55), [#66](https://github.com/bounswe/bounswe2025group2/issues/66), [#67](https://github.com/bounswe/bounswe2025group2/issues/67), [#80](https://github.com/bounswe/bounswe2025group2/issues/80), [#99](https://github.com/bounswe/bounswe2025group2/issues/99), [#110](https://github.com/bounswe/bounswe2025group2/issues/110), [#147](https://github.com/bounswe/bounswe2025group2/issues/147), [#151](https://github.com/bounswe/bounswe2025group2/issues/151), [#165](https://github.com/bounswe/bounswe2025group2/issues/165), [#166](https://github.com/bounswe/bounswe2025group2/issues/166), [#193](https://github.com/bounswe/bounswe2025group2/issues/193), [#194](https://github.com/bounswe/bounswe2025group2/issues/194), [#195](https://github.com/bounswe/bounswe2025group2/issues/195), [#220](https://github.com/bounswe/bounswe2025group2/issues/220), [#228](https://github.com/bounswe/bounswe2025group2/issues/228), [#229](https://github.com/bounswe/bounswe2025group2/issues/229), [#239](https://github.com/bounswe/bounswe2025group2/issues/239), [#250](https://github.com/bounswe/bounswe2025group2/issues/250), [#262](https://github.com/bounswe/bounswe2025group2/issues/262), [#270](https://github.com/bounswe/bounswe2025group2/issues/270), [#271](https://github.com/bounswe/bounswe2025group2/issues/271), [#274](https://github.com/bounswe/bounswe2025group2/issues/274), [#275](https://github.com/bounswe/bounswe2025group2/issues/275), [#278](https://github.com/bounswe/bounswe2025group2/issues/278) |
+| **PRs Opened** | [#57](https://github.com/bounswe/bounswe2025group2/pull/57), [#112](https://github.com/bounswe/bounswe2025group2/pull/112), [#152](https://github.com/bounswe/bounswe2025group2/pull/152), [#153](https://github.com/bounswe/bounswe2025group2/pull/153), [#168](https://github.com/bounswe/bounswe2025group2/pull/168), [#170](https://github.com/bounswe/bounswe2025group2/pull/170), [#210](https://github.com/bounswe/bounswe2025group2/pull/210), [#216](https://github.com/bounswe/bounswe2025group2/pull/216), [#223](https://github.com/bounswe/bounswe2025group2/pull/223), [#237](https://github.com/bounswe/bounswe2025group2/pull/237), [#241](https://github.com/bounswe/bounswe2025group2/pull/241) |
+| **PRs Reviewed** | [#58](https://github.com/bounswe/bounswe2025group2/pull/58), [#149](https://github.com/bounswe/bounswe2025group2/pull/149), [#171](https://github.com/bounswe/bounswe2025group2/pull/171), [#212](https://github.com/bounswe/bounswe2025group2/pull/212), [#215](https://github.com/bounswe/bounswe2025group2/pull/215), [#240](https://github.com/bounswe/bounswe2025group2/pull/240), [#266](https://github.com/bounswe/bounswe2025group2/pull/266), [#276](https://github.com/bounswe/bounswe2025group2/pull/276), [#283](https://github.com/bounswe/bounswe2025group2/pull/283) |
+| **Issues Reviewed** | [#1](https://github.com/bounswe/bounswe2025group2/issues/1), [#8](https://github.com/bounswe/bounswe2025group2/issues/8), [#16](https://github.com/bounswe/bounswe2025group2/issues/16), [#22](https://github.com/bounswe/bounswe2025group2/issues/22), [#30](https://github.com/bounswe/bounswe2025group2/issues/30), [#38](https://github.com/bounswe/bounswe2025group2/issues/38), [#41](https://github.com/bounswe/bounswe2025group2/issues/41), [#54](https://github.com/bounswe/bounswe2025group2/issues/54), [#68](https://github.com/bounswe/bounswe2025group2/issues/68), [#98](https://github.com/bounswe/bounswe2025group2/issues/98), [#111](https://github.com/bounswe/bounswe2025group2/issues/111), [#131](https://github.com/bounswe/bounswe2025group2/issues/131), [#167](https://github.com/bounswe/bounswe2025group2/issues/167), [#190](https://github.com/bounswe/bounswe2025group2/issues/190), [#218](https://github.com/bounswe/bounswe2025group2/issues/218), [#229](https://github.com/bounswe/bounswe2025group2/issues/229), [#230](https://github.com/bounswe/bounswe2025group2/issues/230), [#264](https://github.com/bounswe/bounswe2025group2/issues/264) |
+
+
+
+</blockquote>
+</details>
+
 <details><summary>Doran Pamukçu</summary><blockquote>
 
 [My wiki page](https://github.com/bounswe/bounswe2025group2/wiki/Doran-%E2%80%90-Introduction)
