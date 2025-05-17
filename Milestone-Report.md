@@ -8,6 +8,18 @@
 
 ### Backend
 
+- [Alperen Akyol](https://github.com/bounswe/bounswe2025group2/wiki/Alperen-Akyol)
+- [Berkay Buğra Gök](https://github.com/bounswe/bounswe2025group2/wiki/Berkay-Bu%C4%9Fra-G%C3%B6k)
+- [Doran Pamukçu](https://github.com/bounswe/bounswe2025group2/wiki/Doran-%E2%80%90-Introduction)
+- [Yusuf Akdoğan](https://github.com/bounswe/bounswe2025group2/wiki/Yusuf-Akdo%C4%9Fan-Self-Introduction)
+
+The back-end of our application which can be found under the `backend` folder of our mono-repo and is written using Django and Django Rest Framework.
+The back-end team was responsible for implementing the API and the database. Our tech stack is:
+`Django version 5.2`, `Django Rest Framework version 3.16.0`, `PostgreSQL version 15` and finally as the server, we have configured a `Daphne` ASGI server which is capable of handling WebSockets and HTTP2 requests.
+Also, we had to help the front-end team with the integration of the API and the database. We had to clear up some issues with the front-end code which was causing the front-end server to not being able to connect to the back-end server as intended.
+Finally, the back-end team was responsible for containerizing the application using Docker and deploying it on a server.
+
+
 ### Fronted
 - [Ali Ayhan Günder](https://github.com/bounswe/bounswe2025group2/wiki/Ali-Ayhan-Gunder)
 - [Güney Yüksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
@@ -209,6 +221,36 @@ The biggest lesson I learned from this project was that we should always keep ou
 # Evaluation of Tools & Processes
 
 ## Backend
+
+**Django & Django REST Framework (DRF):**
+
+Django and DRF provided a solid and structured foundation for building our backend API. DRF's serialization and class-based views allowed us to develop modular and maintainable endpoints efficiently. Given our familiarity with Python, the learning curve was manageable, and Django’s built-in features (admin panel, authentication, ORM) accelerated development. The team maintained a clear roadmap and consistently delivered new API endpoints weekly, staying on track with the project timeline despite unexpected breaks in the academic calendar.
+
+**PostgreSQL & Local Development:**
+
+To meet the course requirement of using PostgreSQL or MySQL, we chose PostgreSQL and set up local databases using Docker. This setup enabled each team member to spin up an isolated, consistent development environment from the start. We also documented the setup and backend usage instructions clearly, which helped other teams integrate with our API smoothly.
+
+**WebSockets & ASGI Server:**
+
+When the application’s messaging feature necessitated real-time communication, we transitioned from Django’s default WSGI server to the Daphne ASGI server to support WebSockets. This adjustment introduced some complexity, but it allowed us to implement live messaging functionality effectively.
+
+**Documentation & Collaboration:**
+
+Throughout development, we prioritized clear and thorough documentation. This included not only usage instructions for our API but also guidance for resolving common issues related to CORS, CSRF, and Django settings like ALLOWED_HOSTS. As a result, we were able to assist in debugging when necessary.
+
+**Testing:**
+
+We implemented unit tests for our API endpoints, and also manually tested them using Postman. This approach allowed us to ensure the reliability of our endpoints and catch potential issues early in the development process. We have made sure that when our changes are pushed to the main branch, the back-end part is working as intended by double-checking the migrations etc. on a local database from scratch.
+
+**Docker & Deployment:**
+
+Dockerization made our backend deployment-ready by ensuring environment consistency. We finalized this process near the project deadline and successfully deployed the app on a Digital Ocean server. Although we considered a CI/CD pipeline, we opted out to keep things practical and focused for the scope of the course.
+
+**General Developer Experience:**
+
+The backend development process was streamlined thanks to a disciplined implementation plan and the capabilities of Django and Docker. The specifications of the project required learning and adaptation, but the team handled these transitions effectively. Providing a reliable, well-documented backend service helped facilitate smooth collaboration with the frontend team. However, we faced challenges with the frontend code that required significant time and effort to resolve because of the premature implementation of the initial front-end code.
+
+
 
 ## Frontend
 
