@@ -1,9 +1,5 @@
 # Executive Summary
 
-
-
-
-
 ### Backend
 
 - [Alperen Akyol](https://github.com/bounswe/bounswe2025group2/wiki/Alperen-Akyol)
@@ -28,7 +24,7 @@ The Web_Frontend part of the Genfit project is a modern web application built wi
 
 
 
-### Mobile (settings.py part needs expansion)
+### Mobile 
 - [Ekin Menken](https://github.com/bounswe/bounswe2025group2/wiki/Ekin-Menken)
 - [Güney Yüksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
 - [Talha Başıbüyük](https://github.com/bounswe/bounswe2025group2/wiki/Talha-Ba%C5%9F%C4%B1b%C3%BCy%C3%BCk)
