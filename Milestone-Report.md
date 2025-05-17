@@ -95,12 +95,16 @@
 
 </blockquote>
 </details>
+
 ---
 
 <details><summary> 1.1.5. Notifications Requirements </summary><blockquote>
 
 * 1.1.5.1. Users shall be able to enable or disable notifications through their settings. ❌ (Not Implemented)
 * 1.1.5.2. Users shall reach a notification tab in the web-based platform to track all notifications and mark them as read. ✅ (Implemented)
+
+</blockquote>
+</details>
 
 ---
 
@@ -110,6 +114,9 @@
 
 * 1.2.1.1. The system shall implement a **verification process** for coach applications. ✅ (Implemented)
 
+</blockquote>
+</details>
+
 ---
 
 <details><summary> 1.2.2. Goals & Rewards Requirements </summary><blockquote>
@@ -117,6 +124,9 @@
 * 1.2.2.1. The system shall offer rewards for Goal Milestones which are badges to display on profile cover photo. ❌ (Not Implemented)
 * 1.2.2.2. The system shall send notifications for the goals that have reached their deadlines. ✅ (Implemented)
 * 1.2.2.3. The system shall send notifications to encourage users to set a goal if they haven't done so in the last week. ❌ (Not Implemented)
+
+</blockquote>
+</details>
 
 ---
 
@@ -130,6 +140,9 @@
   * 1.2.3.3.2. Location
   * 1.2.3.3.3. Sport type
 * 1.2.3.4. The system shall allow users to bookmark challenges for later accession from bookmarks page. ❌ (Not Implemented)
+
+</blockquote>
+</details>
 
 ---
 
@@ -145,6 +158,9 @@
 * 1.2.4.8. The system shall update the leaderboard in real-time. ✅ (Implemented)
 * 1.2.4.9. The system shall display users their rankings along with their progress in leaderboard. 🟡 (Partially Implemented)
 
+</blockquote>
+</details>
+
 ---
 
 <details><summary> 1.2.5. Notifications Requirements </summary><blockquote>
@@ -158,6 +174,9 @@
 * 1.2.5.7. The system shall send pop-up notifications on mobile devices. ❌ (Not Implemented)
 * 1.2.5.8. The system shall send lead emails encouraging inactive users to return to the platform. ❌ (Not Implemented)
 
+</blockquote>
+</details>
+
 ---
 
 # 2. Non-Functional Requirements
@@ -170,6 +189,9 @@
 * 2.1.4. Logging into an account should take at most 3 seconds under normal network conditions. ✅ (Implemented)
 * 2.1.5. Upon completion of a challenge, the leaderboard should take at most 1 minute to be updated. ✅ (Implemented)
 
+</blockquote>
+</details>
+
 ---
 
 <details><summary> 2.2. Reliability </summary><blockquote>
@@ -180,6 +202,7 @@
 
 </blockquote>
 </details>
+
 ---
 
 <details><summary> 2.3. Compatibility </summary><blockquote>
@@ -188,8 +211,10 @@
 * 2.3.2. The Mobile App shall be compatible with Android 12 and above. ✅ (Implemented)
 * 2.3.3. The Mobile App should support portrait orientation. ✅ (Implemented)
 * 2.3.4. Both Web and Mobile apps should support resolutions 720p (1280x720) and above. ✅ (Implemented)
+
 </blockquote>
 </details>
+
 ---
 
 <details><summary> 2.4. User Friendliness and Usability </summary><blockquote>
@@ -197,8 +222,10 @@
 * 2.4.1. The platform should allow users to navigate to any primary feature within 3 clicks. ✅ (Implemented)
 * 2.4.2. The interactable UI elements should support scaling. ✅ (Implemented)
 * 2.4.3. Each page shall be loaded within 3 seconds under normal internet conditions. ✅ (Implemented)
+
 </blockquote>
 </details>
+
 ---
 
 <details><summary> 2.5. Privacy and Data Related </summary><blockquote>
@@ -209,8 +236,10 @@
 * 2.5.4. The platform shall require guardian consent for users under 13 years old. ❌ (Not Implemented)
 * 2.5.5. The platform should allow users to switch onto a "private" setting. ❌ (Not Implemented)
 * 2.5.6. The platform should comply with KVKK by allowing users to access, correct, and delete their personal data upon request. ❌ (Not Implemented)
+
 </blockquote>
 </details>
+
 ---
 
 
