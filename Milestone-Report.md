@@ -39,7 +39,7 @@
 </blockquote>
 </details>
 
----
+
 
 <details><summary> 1.1.2. Login and Registration </summary><blockquote>
 
@@ -54,7 +54,7 @@
 </blockquote>
 </details>
 
----
+
 
 <details><summary> 1.1.3. Forum Requirements </summary><blockquote>
 
@@ -76,7 +76,7 @@
 </blockquote>
 </details>
 
----
+
 
 <details><summary> 1.1.4. Goals & Rewards Requirements </summary><blockquote>
 
@@ -96,7 +96,7 @@
 </blockquote>
 </details>
 
----
+
 
 <details><summary> 1.1.5. Notifications Requirements </summary><blockquote>
 
@@ -117,7 +117,7 @@
 </blockquote>
 </details>
 
----
+
 
 <details><summary> 1.2.2. Goals & Rewards Requirements </summary><blockquote>
 
@@ -128,7 +128,7 @@
 </blockquote>
 </details>
 
----
+
 
 <details><summary> 1.2.3. Search and Interactive Directory </summary><blockquote>
 
@@ -144,7 +144,7 @@
 </blockquote>
 </details>
 
----
+
 
 <details><summary> 1.2.4. Challenges and Leaderboards </summary><blockquote>
 
@@ -161,7 +161,6 @@
 </blockquote>
 </details>
 
----
 
 <details><summary> 1.2.5. Notifications Requirements </summary><blockquote>
 
@@ -192,7 +191,7 @@
 </blockquote>
 </details>
 
----
+
 
 <details><summary> 2.2. Reliability </summary><blockquote>
 
@@ -203,7 +202,7 @@
 </blockquote>
 </details>
 
----
+
 
 <details><summary> 2.3. Compatibility </summary><blockquote>
 
@@ -215,7 +214,7 @@
 </blockquote>
 </details>
 
----
+
 
 <details><summary> 2.4. User Friendliness and Usability </summary><blockquote>
 
@@ -226,7 +225,7 @@
 </blockquote>
 </details>
 
----
+
 
 <details><summary> 2.5. Privacy and Data Related </summary><blockquote>
 
