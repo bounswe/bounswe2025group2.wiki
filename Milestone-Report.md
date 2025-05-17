@@ -338,7 +338,7 @@ Although my main role was backend, I actively worked on frontend-related bugs an
 
 #### Team-based & Organizational Contributions
 
-- **Project Coordination**: Moderated some meetings, took notes, actively contributed in all of the meetings, and ensured wiki documentation is consistent and updated. Example: [Meeting 16 Notes](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-16-Notes)
+- **Project Coordination**: Moderated two meetings, took notes, actively contributed in all of the meetings, and ensured wiki documentation is consistent and updated. Example: [Meeting 16 Notes](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-16-Notes)
 
 - **Requirements & Documentation**:  
   - Led forum requirement drafting and iteration: [#35](https://github.com/bounswe/bounswe2025group2/issues/35), [#44](https://github.com/bounswe/bounswe2025group2/issues/44)  
