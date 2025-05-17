@@ -96,7 +96,7 @@ Wrote a comprehensive **`SearchChallengesAPITest`** suite (file: `backend/genfit
 ### Meetings & Coordination  
 | Date | Role |
 |------|------|
-| All Meetings except 2, 5, 10 | Active participant |
+| All Meetings except 2, 5, 10 | Took notes for meeting 7, active participant for the rest|
 | Backend Meetings 1 - 4 | Took notes for meeting 1, active participants for the rest |
 
 ---
