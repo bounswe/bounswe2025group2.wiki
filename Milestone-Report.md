@@ -928,3 +928,8 @@ Once the initial setup hurdles were overcome, the development process became eff
 **Metro & Emulator:** Installing it was difficult due to the specific configurations needed. Even after installing there were some issues. Building the app took upto an hour on some occasions. But the devtools of Metro was really helpful for logging and debugging.
 
 **Working with server:** Our backend team did an excellent job on writing documentations on building the server and connecting to endpoints. But working with it was really hard on the computer's RAMs. When we're working on the mobile code we needed to keep a lot of windows open. 2 terminals for emulator, metro terminal, app running terminal, Docker, server running terminal, DBeaver, IDE, browser if needed. These are not including any extra tabs on browsers, background apps unrelated to our app, file explorers, or any other software for personal use.
+
+## Demo Videos
+We have uploaded the demo videos to our repository and they can be found in [here](https://github.com/bounswe/bounswe2025group2/tree/main/demo_videos)
+
+Also, we have the long version of our demo video [on Youtube](https://www.youtube.com/watch?v=rwjGDzh4OIM)
