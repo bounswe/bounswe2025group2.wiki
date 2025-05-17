@@ -322,7 +322,7 @@ Entire project is built with React Native. Currently the app has almost all of t
 
 #### Frontend & Cross-functional Work (Final Weeks)
 
-Although my main role was backend, I actively worked on frontend-related bugs and integrations during the final week to ensure smooth delivery:
+Although my main role was backend; during the final week, I actively worked on front-end integration on of my api and fixing bugs that is caused by poor front-end planning and implementation to ensure smooth delivery:
   
 - **External API Integration**: Integrated the [ZenQuotes API](https://zenquotes.io/) and implemented both backend and frontend functionalities.  
   - Feature Issue: [#220](https://github.com/bounswe/bounswe2025group2/issues/220)  
