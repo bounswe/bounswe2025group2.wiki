@@ -363,6 +363,24 @@ Performed extensive PR and issue reviews throughout the semester to ensure quali
 
 ---
 
+#### Challenges Faced
+
+- Coordinating backend and frontend integration, especially near deadlines, required quick adaptation and cross-functional debugging.
+- Managing time and responsibilities during the final weeks when multiple modules (e.g., forum, notifications, deployment) needed simultaneous attention.
+- Ensuring deployment readiness via containerization, including troubleshooting Docker and DigitalOcean configurations, was more complex than anticipated.
+- Maintaining consistency between evolving requirements and current implementation introduced additional overhead, especially during the final refactor stages.
+
+---
+
+#### Lessons Learned
+
+- Collaborating closely with both backend and frontend teams improved my understanding of the full-stack workflow and strengthened my debugging skills across layers.
+- Writing and reviewing unit tests helped me develop a more test-driven mindset, catching issues early and improving maintainability.
+- Real-world deployment and containerization efforts taught me the importance of clear documentation and automation in modern software development pipelines.
+- Peer reviews are not just quality checks—they’re great learning opportunities, especially when reviewing advanced implementations like AI-based features.
+
+---
+
 This summary encapsulates my efforts across all relevant project domains. Each listed item is linked directly to the GitHub artifacts for full transparency and verifiability, below is a table that contains all of the issues and pr's that includes me.
 
 | Category | Links |
