@@ -1,5 +1,43 @@
 # Executive Summary
 
+
+
+
+
+### Backend
+
+- [Alperen Akyol](https://github.com/bounswe/bounswe2025group2/wiki/Alperen-Akyol)
+- [Berkay Buğra Gök](https://github.com/bounswe/bounswe2025group2/wiki/Berkay-Bu%C4%9Fra-G%C3%B6k)
+- [Doran Pamukçu](https://github.com/bounswe/bounswe2025group2/wiki/Doran-%E2%80%90-Introduction)
+- [Yusuf Akdoğan](https://github.com/bounswe/bounswe2025group2/wiki/Yusuf-Akdo%C4%9Fan-Self-Introduction)
+
+The back-end of our application which can be found under the `backend` folder of our mono-repo and is written using Django and Django Rest Framework.
+The back-end team was responsible for implementing the API and the database. Our tech stack is:
+`Django version 5.2`, `Django Rest Framework version 3.16.0`, `PostgreSQL version 15` and finally as the server, we have configured a `Daphne` ASGI server which is capable of handling WebSockets and HTTP2 requests.
+Also, we had to help the front-end team with the integration of the API and the database. We had to clear up some issues with the front-end code which was causing the front-end server to not being able to connect to the back-end server as intended.
+Finally, the back-end team was responsible for containerizing the application using Docker and deploying it on a server.
+
+
+### Fronted
+- [Ali Ayhan Günder](https://github.com/bounswe/bounswe2025group2/wiki/Ali-Ayhan-Gunder)
+- [Güney Yüksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
+- [Ahmet Salih Türkel](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Salih-Turkel-%E2%80%90-Introduction)
+- [Ahmet Burak Çicek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
+
+The Web_Frontend part of the Genfit project is a modern web application built with React and TypeScript. It uses Vite for fast development and build processes, and Tailwind CSS for styling. The project structure includes separate directories for the client (frontend), server (backend/API), and shared code. It also supports containerized deployment via Docker.
+
+
+
+### Mobile (settings.py part needs expansion)
+- [Ekin Menken](https://github.com/bounswe/bounswe2025group2/wiki/Ekin-Menken)
+- [Güney Yüksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
+- [Talha Başıbüyük](https://github.com/bounswe/bounswe2025group2/wiki/Talha-Ba%C5%9F%C4%B1b%C3%BCy%C3%BCk)
+- [Volkan Bora Seki](https://github.com/bounswe/bounswe2025group2/wiki/Volkan-Bora-Seki)
+
+Entire project is built with React Native. Currently the app has almost all of the necessary funcitons of an MVP. But it lacks any function related to Challanges & Leaderboards. It has 2 non-domain-specific external APIs accessible; one returns random cat facts and other returns your location based on your IP. Contrary to the frontend, the mobile works with a local server. Before setting up the server, the settings.py inside backend folder needs to be altered.
+
+
+
 ## Current Status of Requirements
 
 * **Fully Implemented** → ✅ **(Implemented)**
@@ -239,40 +277,6 @@
 
 
 
-
-
-
-### Backend
-
-- [Alperen Akyol](https://github.com/bounswe/bounswe2025group2/wiki/Alperen-Akyol)
-- [Berkay Buğra Gök](https://github.com/bounswe/bounswe2025group2/wiki/Berkay-Bu%C4%9Fra-G%C3%B6k)
-- [Doran Pamukçu](https://github.com/bounswe/bounswe2025group2/wiki/Doran-%E2%80%90-Introduction)
-- [Yusuf Akdoğan](https://github.com/bounswe/bounswe2025group2/wiki/Yusuf-Akdo%C4%9Fan-Self-Introduction)
-
-The back-end of our application which can be found under the `backend` folder of our mono-repo and is written using Django and Django Rest Framework.
-The back-end team was responsible for implementing the API and the database. Our tech stack is:
-`Django version 5.2`, `Django Rest Framework version 3.16.0`, `PostgreSQL version 15` and finally as the server, we have configured a `Daphne` ASGI server which is capable of handling WebSockets and HTTP2 requests.
-Also, we had to help the front-end team with the integration of the API and the database. We had to clear up some issues with the front-end code which was causing the front-end server to not being able to connect to the back-end server as intended.
-Finally, the back-end team was responsible for containerizing the application using Docker and deploying it on a server.
-
-
-### Fronted
-- [Ali Ayhan Günder](https://github.com/bounswe/bounswe2025group2/wiki/Ali-Ayhan-Gunder)
-- [Güney Yüksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
-- [Ahmet Salih Türkel](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Salih-Turkel-%E2%80%90-Introduction)
-- [Ahmet Burak Çicek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
-
-The Web_Frontend part of the Genfit project is a modern web application built with React and TypeScript. It uses Vite for fast development and build processes, and Tailwind CSS for styling. The project structure includes separate directories for the client (frontend), server (backend/API), and shared code. It also supports containerized deployment via Docker.
-
-
-
-### Mobile (settings.py part needs expansion)
-- [Ekin Menken](https://github.com/bounswe/bounswe2025group2/wiki/Ekin-Menken)
-- [Güney Yüksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
-- [Talha Başıbüyük](https://github.com/bounswe/bounswe2025group2/wiki/Talha-Ba%C5%9F%C4%B1b%C3%BCy%C3%BCk)
-- [Volkan Bora Seki](https://github.com/bounswe/bounswe2025group2/wiki/Volkan-Bora-Seki)
-
-Entire project is built with React Native. Currently the app has almost all of the necessary funcitons of an MVP. But it lacks any function related to Challanges & Leaderboards. It has 2 non-domain-specific external APIs accessible; one returns random cat facts and other returns your location based on your IP. Contrary to the frontend, the mobile works with a local server. Before setting up the server, the settings.py inside backend folder needs to be altered.
 
 
 # Individual Contribution
