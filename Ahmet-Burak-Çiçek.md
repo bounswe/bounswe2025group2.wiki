@@ -57,6 +57,13 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 ## Weekly Effort
 
 <details>  
+  <summary>Week 1</summary>
+</details>  
+
+<details>  
+  <summary>Archive</summary>  
+
+<details>  
   <summary>Week 1</summary>  
 
 | Task  | Description |Duration  | Type of Work  | Issues |
@@ -414,5 +421,5 @@ export function FoodLogger() {
 }
 ```
 </details>
-
+</details>  
 
