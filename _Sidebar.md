@@ -1,5 +1,7 @@
 [LAB 1 EFFORTS](https://github.com/bounswe/bounswe2025group2/wiki/Lab1)
 
+<details>
+  <summary> CMPE 352 Legacy </summary>
 
 <details open>
   <summary>📝 Software Requirements and User Scenerios </summary>
@@ -134,4 +136,5 @@
   - [Mobil Team Meeting Note Template](https://github.com/bounswe/bounswe2025group2/wiki/Mobil-Team-Meeting-Notes)
 
 
+</details>
 </details>
