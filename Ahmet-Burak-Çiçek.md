@@ -61,7 +61,7 @@ Apart from academics, I have a deep interest in **history** and **chess**, and I
 </details>  
 
 <details>  
-  <summary>Archive</summary>  
+  <summary>Cmpe352 Archive</summary>  
 
 <details>  
   <summary>Week 1</summary>  
