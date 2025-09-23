@@ -29,6 +29,16 @@
  - Communicated with the TA about the wiki structure.
  - Participated in discussions regarding the project plan.
 
+</details>
+
+<details>  
+  <summary>Talha Başıbüyük</summary>  
+
+ - Introduced myself to the new team member.
+ - 
+ - Communicated with the TA about planning expectation.
+ - Participated in discussions regarding the project plan.
+
 </details>  
 
 ---
