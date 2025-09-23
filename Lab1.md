@@ -6,8 +6,8 @@
  - Presented Enhancements to projects to team.
  - Searched encryption for data in transit and at rest.
  - Communicated with TA about wiki structure.
- - 
- - 
+ - Reviewed Doran's [migration](https://github.com/bounswe/bounswe2025group2/pull/314) of the old code to the archive
+ - Took part in deciding on the action items.
 
 </details>  
 
