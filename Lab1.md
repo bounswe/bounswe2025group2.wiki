@@ -37,9 +37,10 @@
   <summary>Talha Başıbüyük</summary>  
 
  - Introduced myself to the new team member.
- - 
- - Communicated with the TA about planning expectation.
+ - Requested further clarification from TA about planning expectation.
  - Participated in discussions regarding the project plan.
+ - Created the milestones for the rough plan with Güney Yüksel.
+ - Created the GitHub Projects project (not finalized).
 
 </details>  
 
