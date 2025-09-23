@@ -57,10 +57,10 @@
 <details>  
  <summary> Ali Ayhan Günder</summary>  
 
- - Introduced myself to the new team members.
- - Updated my wiki page and moved the old information to the Archive.
- - Communicated with the TA about the wiki structure.
- - Participated in discussions regarding the project plan.
+ -Introduced myself to the new team members.
+ -Updated my wiki page and moved the old information to the archive.
+ -Communicated with the TA about Lab 1 assignments.
+ -Participated in discussions regarding the project plan and arranging the next meeting.
 
 </details>  
 
