@@ -1,4 +1,5 @@
 [LAB 1 EFFORTS](https://github.com/bounswe/bounswe2025group2/wiki/Lab1)
+[LAB 1 EFFORTS](https://github.com/bounswe/bounswe2025group2/wiki/Communication-Plan)
 
 <details>
   <summary> CMPE 352 Legacy </summary>
