@@ -42,6 +42,15 @@
  - Created the milestones for the rough plan with Güney Yüksel.
  - Created the GitHub Projects project (not finalized).
 
+</details> 
+
+<details>  
+  <summary>Güney Yüksel</summary>  
+
+ - Participated in discussions regarding the project plan.
+ - Created the milestones for the rough plan with Talha.
+ - Helped Talha with creating GitHub Projects project (not finalized yet).
+
 </details>  
 
 
