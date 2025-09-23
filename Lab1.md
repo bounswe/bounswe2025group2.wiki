@@ -72,5 +72,12 @@
  - Copied the current state of the project into archive with a pull request, as requested.
 
 </details> 
+
+<details>  
+  <summary>Yusuf Akdoğan</summary>  
+ - Wrote communcation plan.
+ - Communicated with TA about questions regarding todays lab session
+ - Participated in general discussions about team, project and introduction
+</details> 
 ---
 
