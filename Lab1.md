@@ -64,5 +64,13 @@
 
 </details>  
 
+<details>  
+  <summary>Doran Pamukçu</summary>  
+
+ - Introduced myself to the new team member.
+ - Participated in general discussion.
+ - Copied the current state of the project into archive with a pull request, as requested.
+
+</details> 
 ---
 
