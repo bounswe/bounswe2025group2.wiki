@@ -24,57 +24,24 @@ in app items.
 You can find our profiles and weekly efforts from our individual pages:
 
   - [Ahmet Burak Çiçek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
-  - [Ahmet Salih Turkel](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Salih-Turkel-%E2%80%90-Introduction)
   - [Alperen Akyol](https://github.com/bounswe/bounswe2025group2/wiki/Alperen-Akyol)
   - [Ali Ayhan Günder](https://github.com/bounswe/bounswe2025group2/wiki/Ali-Ayhan-Gunder)
   - [Berkay Buğra Gök](https://github.com/bounswe/bounswe2025group2/wiki/Berkay-Bu%C4%9Fra-G%C3%B6k)
   - [Doran Pamukçu](https://github.com/bounswe/bounswe2025group2/wiki/Doran-%E2%80%90-Introduction)
-  - [Ekin Menken](https://github.com/bounswe/bounswe2025group2/wiki/Ekin-Menken)
   - [Güney Yüksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
   - [Talha Başıbüyük](https://github.com/bounswe/bounswe2025group2/wiki/Talha-Ba%C5%9F%C4%B1b%C3%BCy%C3%BCk)
   - [Volkan Bora Seki](https://github.com/bounswe/bounswe2025group2/wiki/Volkan-Bora-Seki)
   - [Yusuf Akdoğan](https://github.com/bounswe/bounswe2025group2/wiki/Yusuf-Akdo%C4%9Fan-Self-Introduction)
 
-## Communication plan
-
-Until Week 9, our group meetings were held every Thursday night online via Google Meet. Starting from Week 9, we decided to move the weekly meetings to Saturday nights to give teams more time to implement weekly features and discuss the progress of that week.
-
-Team meetings are typically held immediately after the group meetings to ensure that every team member is assigned a task for the upcoming week. Additional meetings can be arranged as needed to address specific issues or requirements.
-
-For faster and more efficient communication, we use WhatsApp groups—one for the overall group and one for each of the three teams (four in total).
 
 ## Our Recent Meetings
 
 You can check our recent progress and goals from our last meetings. Here are the meeting notes:
 
-  - [Meeting 16](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-16-Notes)
-  - [Meeting 15](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-15-Notes)
-  - [Meeting 14](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-14:-06%E2%80%9005%E2%80%902025)
-  - [Meeting 13](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-13)
-  - [Meeting 12](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-12:-19‐04‐2025)
+  More to come :)
   
 
-  
-
-
-
-<details>
-  <summary>Previous meetings</summary>
-  
-  - [Meeting 11](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-11:-11%E2%80%9004%E2%80%902025)
-  - [Meeting 10](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-10:-27%E2%80%9003%E2%80%902025)
-  - [Meeting 9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-9:-20%E2%80%9003%E2%80%902025)
-  - [Meeting 8](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-8)
-  - [Meeting 7](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-7)
-  - [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-6)
-  - [Customer Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Meeting-1)
-  - [Meeting 5](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5)
-  - [Meeting 4](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4)
-  - [Meeting 3](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3)
-  - [Meeting 2](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2)
-  - [Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1)
-
-</details>
+ 
 
 
 
