@@ -1,6 +1,87 @@
-[Lab1](https://github.com/bounswe/bounswe2025group2/wiki/Lab1)
-
 [Communication plan](https://github.com/bounswe/bounswe2025group2/wiki/Communication-Plan)
+
+<details open>
+  <summary>🧪 Lab Contributions </summary>
+
+  - [Lab1](https://github.com/bounswe/bounswe2025group2/wiki/Lab1)
+
+</details>
+
+<details open>
+  <summary>📝 Software Requirements and User Scenerios </summary>
+
+  - [Software Requirements Specification](https://github.com/bounswe/bounswe2025group2/wiki/Requirements)
+
+</details>
+
+
+<details open>
+  <summary>🕸 Web </summary>
+
+  - **Team Meetings**
+
+</details>
+
+<details open>
+  <summary>📱 Mobile </summary>
+
+  - **Team Meetings**
+
+</details>
+
+<details open>
+  <summary>🕵️‍♂️ Back-end </summary>
+
+  - **Team Meetings**
+
+</details>
+
+
+<details open>
+  <summary> 🗒 Meeting Notes</summary>
+
+
+
+
+  - **Customer meetings**
+
+ 
+</details>
+
+<details>
+  <summary>🧑‍🤝‍🧑 Team Members</summary>
+
+  - [Ahmet Burak Çiçek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
+  - [Ahmet Salih Turkel](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Salih-Turkel-%E2%80%90-Introduction)
+  - [Alperen Akyol](https://github.com/bounswe/bounswe2025group2/wiki/Alperen-Akyol)
+  - [Ali Ayhan Gunder](https://github.com/bounswe/bounswe2025group2/wiki/Ali-Ayhan-Gunder)
+  - [Berkay Buğra Gök](https://github.com/bounswe/bounswe2025group2/wiki/Berkay-Bu%C4%9Fra-G%C3%B6k)
+  - [Doran Pamukçu](https://github.com/bounswe/bounswe2025group2/wiki/Doran-%E2%80%90-Introduction)
+  - [Volkan Bora Seki](https://github.com/bounswe/bounswe2025group2/wiki/Volkan-Bora-Seki)
+  - [Yusuf Akdoğan](https://github.com/bounswe/bounswe2025group2/wiki/Yusuf-Akdo%C4%9Fan-Self-Introduction)
+  - [Güney Yüksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
+  - [Talha Başıbüyük](https://github.com/bounswe/bounswe2025group2/wiki/Talha-Ba%C5%9F%C4%B1b%C3%BCy%C3%BCk)
+  - [Ekin Menken](https://github.com/bounswe/bounswe2025group2/wiki/Ekin-Menken)
+
+</details>
+
+
+<details>
+  <summary>📜 Templates</summary>
+
+  - [Meeting Note Template](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-Note-Template)
+  - [Weekly Effort Template](https://github.com/bounswe/bounswe2025group2/wiki/Weekly-Effort-Template)
+  - [Mobil Team Meeting Note Template](https://github.com/bounswe/bounswe2025group2/wiki/Mobil-Team-Meeting-Notes)
+
+
+</details>
+
+
+
+
+
+
+----
 
 <details>
   <summary> CMPE 352 Legacy </summary>
