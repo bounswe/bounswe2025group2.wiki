@@ -57,10 +57,11 @@
 <details>  
  <summary> Ali Ayhan Günder</summary>  
 
- - Introduced myself to the new team members.
- - Updated my wiki page and moved the old information to the archive.
- - Communicated with the TA about Lab 1 assignments.
- - Participated in discussions regarding the project plan and arranging the next meeting.
+ - Introduced myself to new team members.
+ - Updated my wiki page and archived outdated information.
+ - Discussed Lab 1 assignments with the Teaching Assistant.
+ - Contributed to project planning discussions and scheduled the next meeting.
+ - Led a discussion with the team on potential front-end improvements for web and mobile.
 
 </details>  
 
