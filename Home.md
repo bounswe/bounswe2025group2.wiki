@@ -32,7 +32,7 @@ You can find our profiles and weekly efforts from our individual pages:
   - [Talha Başıbüyük](https://github.com/bounswe/bounswe2025group2/wiki/Talha-Ba%C5%9F%C4%B1b%C3%BCy%C3%BCk)
   - [Volkan Bora Seki](https://github.com/bounswe/bounswe2025group2/wiki/Volkan-Bora-Seki)
   - [Yusuf Akdoğan](https://github.com/bounswe/bounswe2025group2/wiki/Yusuf-Akdo%C4%9Fan-Self-Introduction)
-
+  - [Abdullah Umut Hamzaoğulları](https://github.com/bounswe/bounswe2025group2/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1)
 
 ## Our Recent Meetings
 
