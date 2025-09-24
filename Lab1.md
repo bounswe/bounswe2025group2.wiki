@@ -64,5 +64,9 @@
  - Participated in general discussions about team, project and introduction
 
 ## Abdullah Umut Hamzaoğulları
-
+ - Introduced myself to all other members.
+ - Got to know what the project's topic is, as a new member.
+ - Learned the shortcomings of the current project.
+ - Led a discussion on how to proceed for the next milestone and how to obey the necessary accessibility conditions.
+ - Suggested standardization tools for frontend development to speed up and ease development.
 
