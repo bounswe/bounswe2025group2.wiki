@@ -1,4 +1,4 @@
-[LAB 1 EFFORTS](https://github.com/bounswe/bounswe2025group2/wiki/Lab1)
+[Lab1](https://github.com/bounswe/bounswe2025group2/wiki/Lab1)
 
 [Communication plan](https://github.com/bounswe/bounswe2025group2/wiki/Communication-Plan)
 
