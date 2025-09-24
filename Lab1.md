@@ -75,6 +75,15 @@
 </details> 
 
 <details>  
+  <summary>Volkan Bora Seki</summary>  
+
+ - I introduced myself to the newly joined team member.  
+ - I wanton additional clarification from the TA regarding the requirements.  
+ - I actively contributed to the discussions on the project plan.  
+
+</details>  
+
+<details>  
   <summary>Yusuf Akdoğan</summary>  
 
  - Wrote communcation plan.
