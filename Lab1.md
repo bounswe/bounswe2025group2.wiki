@@ -63,4 +63,6 @@
  - Communicated with TA about questions regarding todays lab session
  - Participated in general discussions about team, project and introduction
 
+## Abdullah Umut Hamzaoğulları
+
 
