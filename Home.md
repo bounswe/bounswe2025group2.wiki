@@ -38,7 +38,7 @@ You can find our profiles and weekly efforts from our individual pages:
 
 You can check our recent progress and goals from our last meetings. Here are the meeting notes:
 
-  More to come :)
+  - [Meeting 1: 23.09.2025](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1:-23.09.2025)
   
 
  
