@@ -40,7 +40,7 @@
 <details open>
   <summary> 🗒 Meeting Notes</summary>
 
-  - [Meeting 1](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1:-23.09.2025)
+  - [Meeting 1: 23.09.2025](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1:-23.09.2025)
 
  
 </details>
