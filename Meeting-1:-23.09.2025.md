@@ -36,6 +36,7 @@
 
 - Berkay will start a cleaned frontend project, move utils and fundamental code for the new.
 - Güney will re-structure the mobile part.
+- Ayhan will help Güney with mobile part.
 - Alperen will re-structure the wiki and fill the project plan related requirements.
 - Doran re-structured the code repository by archiving the old project
 - Talha and Güney started a GitHub project to link milestones.
