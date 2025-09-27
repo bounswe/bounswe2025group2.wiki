@@ -76,69 +76,83 @@
 
   <details>
     <summary>Ahmet Burak Çiçek</summary>
-    - [04-22-AhmetBurakCicek](https://github.com/bounswe/bounswe2025group2/wiki/04-22-AhmetBurakCicek)
-    <!-- Add more weekly reports here as they are created -->
+    <ul>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-22-AhmetBurakCicek">04-22-AhmetBurakCicek</a></li>
+    </ul>
   </details>
 
   <details>
     <summary>Ahmet Salih Turkel</summary>
-    - [04-22-AhmetSalihTurkel](https://github.com/bounswe/bounswe2025group2/wiki/04-22-AhmetSalihTurkel)
-    <!-- Add more weekly reports here as they are created -->
+    <ul>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-22-AhmetSalihTurkel">04-22-AhmetSalihTurkel</a></li>
+    </ul>
   </details>
 
   <details>
     <summary>Alperen Akyol</summary>
-    - [04-22-AlperenAkyol](https://github.com/bounswe/bounswe2025group2/wiki/04-22-AlperenAkyol)
-    <!-- Add more weekly reports here as they are created -->
+    <ul>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-22-AlperenAkyol">04-22-AlperenAkyol</a></li>
+    </ul>
   </details>
 
   <details>
     <summary>Ali Ayhan Gunder</summary>
-    - [04-22-AliAyhanGunder](https://github.com/bounswe/bounswe2025group2/wiki/04-22-AliAyhanGunder)
-    <!-- Add more weekly reports here as they are created -->
+    <ul>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-22-AliAyhanGunder">04-22-AliAyhanGunder</a></li>
+    </ul>
   </details>
 
   <details>
     <summary>Berkay Buğra Gök</summary>
-    - [04-22-BerkayBugraGok](https://github.com/bounswe/bounswe2025group2/wiki/04-22-BerkayBugraGok)
-    <!-- Add more weekly reports here as they are created -->
+    <ul>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-22-BerkayBugraGok">04-22-BerkayBugraGok</a></li>
+    </ul>
   </details>
 
   <details>
     <summary>Doran Pamukçu</summary>
-    - [04-22-DoranPamukcu](https://github.com/bounswe/bounswe2025group2/wiki/04-22-DoranPamukcu)
-    <!-- Add more weekly reports here as they are created -->
+    <ul>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-22-DoranPamukcu">04-22-DoranPamukcu</a></li>
+    </ul>
   </details>
 
   <details>
     <summary>Volkan Bora Seki</summary>
-    - [04-22-VolkanBoraSeki](https://github.com/bounswe/bounswe2025group2/wiki/04-22-VolkanBoraSeki)
-    <!-- Add more weekly reports here as they are created -->
+    <ul>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-22-VolkanBoraSeki">04-22-VolkanBoraSeki</a></li>
+    </ul>
   </details>
 
   <details>
     <summary>Yusuf Akdoğan</summary>
-    - [04-22-YusufAkdogan](https://github.com/bounswe/bounswe2025group2/wiki/04-22-YusufAkdogan)
-    <!-- Add more weekly reports here as they are created -->
+    <ul>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-22-YusufAkdogan">04-22-YusufAkdogan</a></li>
+    </ul>
   </details>
 
   <details>
     <summary>Güney Yüksel</summary>
-    - [04-22-GuneyYuksel](https://github.com/bounswe/bounswe2025group2/wiki/04-22-GuneyYuksel)
-    <!-- Add more weekly reports here as they are created -->
+    <ul>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-22-GuneyYuksel">04-22-GuneyYuksel</a></li>
+    </ul>
   </details>
 
   <details>
     <summary>Talha Başıbüyük</summary>
-    - [04-22-TalhaBasibuyuk](https://github.com/bounswe/bounswe2025group2/wiki/04-22-TalhaBasibuyuk)
-    <!-- Add more weekly reports here as they are created -->
+    <ul>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-22-TalhaBasibuyuk">04-22-TalhaBasibuyuk</a></li>
+    </ul>
   </details>
 
   <details>
-    <summary>Abdullat Umut Hamzaogulları</summary>
-    - [04-22-Abdullah](https://github.com/bounswe/bounswe2025group2/wiki/04-22-Abdullah)
-    <!-- Add more weekly reports here as they are created -->
+    <summary>Abdullah Umut Hamzaogulları</summary>
+    <ul>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-22-Abdullah">04-22-Abdullah</a></li>
+    </ul>
   </details>
+
+</details>
+
 
 </details>
 </details>
