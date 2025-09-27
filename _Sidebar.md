@@ -82,13 +82,6 @@
   </details>
 
   <details>
-    <summary>Ahmet Salih Turkel</summary>
-    <ul>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-22-AhmetSalihTurkel">04-22-AhmetSalihTurkel</a></li>
-    </ul>
-  </details>
-
-  <details>
     <summary>Alperen Akyol</summary>
     <ul>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-22-AlperenAkyol">04-22-AlperenAkyol</a></li>
