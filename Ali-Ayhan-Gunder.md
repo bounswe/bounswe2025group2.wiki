@@ -2,12 +2,12 @@
 
 ## 🎓 About Me  
 - Studying **Computer Engineering** at **Boğaziçi University** since 2021  
-- Passionate about **coding, open-source development, and problem-solving**  
+- Passionate about **coding, application development, and problem-solving**  
 
 ## 🛠 Skills  
-- **Programming Languages:** Python, C, C++, Java , SQL , Verilog 
-- **Software Development:** Git, Unix/Linux 
-- **Experience:** Cryptography, AI, and System Security  
+- **Programming Languages:** Python, C, C++, Java, SQL, JS, Verilog 
+- **Software Development:** Git, Unix/Linux
+- **Experience:** DBMS, OOP, DSA, AI, and System Security  
 
 ## 🎯 Hobbies  
 - **Fitness** – Staying active keeps my mind sharp  
@@ -15,10 +15,10 @@
 - **Tech Blogs** – Always learning something new  
 
 ## 🛠 Favorite Tools  
-- **VS Code**, **IntelliJ**, **PyCharm**, **GitHub** , **Mysql**
+- **VS Code**, **Cursor**, **IntelliJ**, **PyCharm**, **GitHub** , **MYSQL**
 
 ## 🎯 Goals  
-- **Short-term:** Mastering **Unix shell scripting** and **system security**  
+- **Short-term:** Mastering **Software Engineering** and **AI**  
 - **Long-term:** Building **scalable and secure AI-powered applications**  
 
 ## 📬 Connect With Me  
@@ -322,7 +322,7 @@ class ChallengeCreationTests(TestCase):
 
 
 <details>  
- <summary> Weekly Effort Table </summary>  
+ <summary> Weekly Effort Table - 352 </summary>  
 
 
 ## 📅 Weekly Effort Table
@@ -494,6 +494,27 @@ Ramadan Feast Holiday — no scheduled activities.
 
 </details>
 
+</details>
+
+<details>  
+
+ <summary> Weekly Effort Table - 451</summary>  
+
+
+## 📅 Weekly Effort Table
+
+<details>
+
+ <summary>Week 1</summary> 
+
+| Task | Description | Duration | Type of Work | Issues | 
+|-------|------------|-----------|--------------|--------| 
+| Group Information Revision | Revised the readme file information and banner with help of Guney | 2 hours | Development | #319 | 
+| Lab 1 report| Wrote the Lab 1 report during the lab hour | 0.5 hours | Task | - | 
+| Meeting | Attended the first group meeting of this semester | 1 hours | Task | #Meeting-1:-23.09.2025 | 
+| Meeting | Got acquainted with the newcomers to our team | 0.25 hours | Task | - | 
+
+</details>
 
 </details>
 
