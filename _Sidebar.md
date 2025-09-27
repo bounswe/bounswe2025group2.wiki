@@ -72,7 +72,7 @@
 </details>
 
 <details>
-  <summary>📅 Team Weekly Reports</strong></summary>
+  <summary>📅 Team Weekly Reports</summary>
 
   <details>
     <summary>Ahmet Burak Çiçek</summary>
@@ -284,4 +284,3 @@
 
 </details>
 
-</details>
