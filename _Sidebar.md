@@ -136,7 +136,7 @@
 
   <details>
     <summary>Abdullat Umut Hamzaogulları</summary>
-    - [04-22-EkinMenken](https://github.com/bounswe/bounswe2025group2/wiki/04-22-Abdullah)
+    - [04-22-Abdullah](https://github.com/bounswe/bounswe2025group2/wiki/04-22-Abdullah)
     <!-- Add more weekly reports here as they are created -->
   </details>
 
