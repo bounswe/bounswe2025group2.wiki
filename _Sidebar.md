@@ -121,7 +121,7 @@
   <details>
     <summary>Yusuf Akdoğan</summary>
     <ul>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-22-YusufAkdogan">04-22-YusufAkdogan</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09-22-YusufAkdogan">09-22-YusufAkdogan</a></li>
     </ul>
   </details>
 
