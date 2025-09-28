@@ -7,6 +7,25 @@
 
 </details>
 
+<details>
+  <summary>📅 Weekly Efforts </summary>
+
+<details>
+  <summary>09/22 - 09/29</summary>
+
+  - [09-22-AlperenAkyol](https://github.com/bounswe/bounswe2025group2/wiki/Lab1)
+
+</details>
+
+<details>
+  <summary>09/29 - 10/06</summary>
+
+  - [09-29-AlperenAkyol](https://github.com/bounswe/bounswe2025group2/wiki/Lab1)
+
+</details>
+
+</details>
+
 <details open>
   <summary>📝 Software Requirements and User Scenerios </summary>
 
