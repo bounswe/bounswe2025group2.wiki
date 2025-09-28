@@ -18,10 +18,9 @@
 - [ ] Ahmet Burak Çiçek  
 - [ ] Berkay Buğra Gök  
 - [ ] Ali Ayhan Günder  
-- [ ] Ekin Menken  
 - [ ] Doran Pamukçu  
 - [ ] Volkan Bora Seki  
-- [ ] Ahmet Salih Türkel  
+- [ ] Abdullah Umut Hamzaoğulları
 - [ ] Güney Yüksel  
 
 ## Discussion Points
