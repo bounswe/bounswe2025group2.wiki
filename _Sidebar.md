@@ -86,7 +86,7 @@
   <details>
     <summary>Alperen Akyol</summary>
     <ul>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-22-AlperenAkyol">04-22-AlperenAkyol</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09%E2%80%9022%E2%80%90AlperenAkyol">09-22-AlperenAkyol</a></li>
     </ul>
   </details>
 
