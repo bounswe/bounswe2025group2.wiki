@@ -12,16 +12,10 @@
 --> [Link to discussed agenda](-PROVIDE THE LINK HERE-)
 
 ## Attendees
-- [ ] Yusuf Akdoğan  
-- [ ] Alperen Akyol  
+- [ ] Abdullah Umut Hamzaoğulları 
 - [ ] Muhammet Talha Başibüyük  
-- [ ] Ahmet Burak Çiçek  
-- [ ] Berkay Buğra Gök  
-- [ ] Ali Ayhan Günder  
-- [ ] Ekin Menken  
-- [ ] Doran Pamukçu  
+- [ ] Ali Ayhan Günder   
 - [ ] Volkan Bora Seki  
-- [ ] Ahmet Salih Türkel  
 - [ ] Güney Yüksel  
 
 ## Discussion Points
