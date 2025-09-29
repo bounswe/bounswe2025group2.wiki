@@ -10,6 +10,7 @@
 
 ### Issues
 *   Created issue [#321](https://github.com/bounswe/bounswe2025group2/issues/321): To re-shape the old and low-quality frontend of the app.
+*   Reviewed issue [#317](https://github.com/bounswe/bounswe2025group2/issues/317)
 ### Pull Requests (PRs)
 *   Opened PR [#322](https://github.com/bounswe/bounswe2025group2/pull/322): "refactor web frontend." and worked on it for 4+ hours
 
