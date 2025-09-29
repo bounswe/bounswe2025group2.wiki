@@ -93,7 +93,7 @@
   <details>
     <summary>Ali Ayhan Gunder</summary>
     <ul>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-22-AliAyhanGunder">04-22-AliAyhanGunder</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09-22-AliAyhanGunder">09-22-AliAyhanGunder</a></li>
     </ul>
   </details>
 
