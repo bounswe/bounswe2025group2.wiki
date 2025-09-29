@@ -14,4 +14,4 @@
 *   [#331](https://github.com/bounswe/bounswe2025group2/issues/331): Creating this very table
 
 ### Other Contributions
-*   Attended the lab 1. My [lab 1 contributions](https://github.com/bounswe/bounswe2025group2/wiki/Lab1#güney-yüksel)
+*   Attended the lab 1. My [lab 1 contributions](https://github.com/bounswe/bounswe2025group2/wiki/Lab1#volkan-bora-seki)
