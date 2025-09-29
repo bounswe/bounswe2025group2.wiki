@@ -1,0 +1,30 @@
+# Weekly Report: [Week 1]
+
+- **Name:** [Your Name]
+- **Date of Report:** September 29, 2025
+- **Reporting Period:** September 22, 2025 - September 28, 2025
+
+---
+
+## 1. Work Completed This Week
+
+### Development
+
+- Completed [#319](#): Group Information Revision *(2 hours)*
+  - Revised the readme file information and banner with help of Guney
+
+### Tasks
+
+- Lab 1 report *(0.5 hours)*
+  - Wrote the Lab 1 report during the lab hour
+
+- Meeting [#Meeting-1-23.09.2025](#) *(1 hour)*
+  - Attended the first group meeting of this semester
+
+- Meeting *(0.25 hours)*
+  - Got acquainted with the newcomers to our team
+
+### Other Contributions
+
+- Participated in team collaboration and planning activities
+- Contributed to onboarding new team members
