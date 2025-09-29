@@ -128,7 +128,7 @@
   <details>
     <summary>Güney Yüksel</summary>
     <ul>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-22-GuneyYuksel">04-22-GuneyYuksel</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09‐22‐GuneyYuksel">09-22-GuneyYuksel</a></li>
     </ul>
   </details>
 
