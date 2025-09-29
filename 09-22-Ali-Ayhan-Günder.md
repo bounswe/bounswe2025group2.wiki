@@ -18,7 +18,7 @@
 - Lab 1 report *(0.5 hours)*
   - Wrote the Lab 1 report during the lab hour
 
-- Completed [#323](#): Revise the meeting note and team meeting note template.
+- Completed [#323](#): Revise the meeting note and team meeting note template. *(1 hour)*
 
 - Meeting [#Meeting-1-23.09.2025](#) *(1 hour)*
   - Attended the first group meeting of this semester
