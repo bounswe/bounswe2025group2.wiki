@@ -41,6 +41,6 @@ Skills
     Led a discussion on how to proceed for the next milestone and how to obey the necessary accessibility conditions.
     Suggested standardization tools for frontend development to speed up and ease development.
   <summary>Week 1</summary>
-    Created a personal page[https://github.com/bounswe/bounswe2025group2/issues/320]
+    Created a personal page [#320](https://github.com/bounswe/bounswe2025group2/issues/320)
 </details>
 
