@@ -51,7 +51,7 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
  - Introduced myself to the new team member.
  - Participated in general discussion.
- - Copied the current state of the project into archive with a pull request, as requested.
+ - Copied the current state of the project into archive with a pull request, as requested.[#314](https://github.com/bounswe/bounswe2025group2/pull/314)
 
 ## Volkan Bora Seki
 
