@@ -1,7 +1,7 @@
 # Weekly Report: [Week 1]
 
-- **Name:** [Your Name]
-- **Date of Report:** September 29, 2025
+- **Name:** Ali Ayhan Günder
+- **Date of Report:** September 28, 2025
 - **Reporting Period:** September 22, 2025 - September 28, 2025
 
 ---
