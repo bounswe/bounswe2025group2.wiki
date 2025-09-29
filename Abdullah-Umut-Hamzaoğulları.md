@@ -32,15 +32,20 @@ Skills
  - [LinkedIn](https://www.linkedin.com/in/abdullah-umut-hamzao%C4%9Fullar%C4%B1-17893b221/)
 
 ## Weekly Effort
-
 <details open>
-  <summary>Lab 1</summary>
-    Introduced myself to all other members.
-    Got to know what the project's topic is, as a new member.
-    Learned the shortcomings of the current project.
-    Led a discussion on how to proceed for the next milestone and how to obey the necessary accessibility conditions.
-    Suggested standardization tools for frontend development to speed up and ease development.
-  <summary>Week 1</summary>
-    Created a personal page [#320](https://github.com/bounswe/bounswe2025group2/issues/320)
+<summary>Lab 1</summary>
+
+- Introduced myself to all other members.
+- Got to know what the project's topic is, as a new member.
+- Learned the shortcomings of the current project.
+- Led a discussion on how to proceed for the next milestone and how to obey the necessary accessibility conditions.
+- Suggested standardization tools for frontend development to speed up and ease development.
+
 </details>
 
+<details>
+<summary>Week 1</summary>
+
+- Created a personal page [#320](https://github.com/bounswe/bounswe2025group2/issues/320)
+
+</details>
