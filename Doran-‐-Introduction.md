@@ -197,7 +197,7 @@ This test suite ensures the robustness of the challenge search functionality, co
     
 </details>
 
-## Weekly Efforts
+## Cmpe 352 Weekly Efforts
 
 <!-- =======================  WEEK 1  ======================= -->
 <details>
