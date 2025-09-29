@@ -79,7 +79,7 @@
   <details>
     <summary>Ahmet Burak Çiçek</summary>
     <ul>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09%E2%80%9022%E2%80%90AhmetBurakCicek">04-22-AhmetBurakCicek</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09%E2%80%9022%E2%80%90AhmetBurakCicek">09-22-AhmetBurakCicek</a></li>
     </ul>
   </details>
 
