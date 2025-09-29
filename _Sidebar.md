@@ -142,7 +142,7 @@
   <details>
     <summary>Abdullah Umut Hamzaogulları</summary>
     <ul>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-22-Abdullah">04-22-AbdullahUmutHamzaogullari</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-22-AbdullahUmutHamzaogullari">04-22-AbdullahUmutHamzaogullari</a></li>
     </ul>
   </details>
 
