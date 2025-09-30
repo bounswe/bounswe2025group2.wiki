@@ -41,13 +41,6 @@ I am Abdullah Umut Hamzaoğulları, a third-year computer engineering & physics 
 - Suggested standardization tools for frontend development to speed up and ease development.
 
 </details>
-<summary>Lab 1</summary>
-
-- Inspected the necessary W3 standardization pages, and showed them to my teammates.
-- Engaged in design choices and priorities for the first milestone.
-
-</details>
-
 
 <details>
 <summary>Week 1</summary>
@@ -55,3 +48,12 @@ I am Abdullah Umut Hamzaoğulları, a third-year computer engineering & physics 
 - Created a personal page [#320](https://github.com/bounswe/bounswe2025group2/issues/320)
 
 </details>
+
+<details>
+<summary>Lab 2</summary>
+
+- Inspected the necessary W3 standardization pages, and showed them to my teammates.
+- Engaged in design choices and priorities for the first milestone.
+
+</details>
+
