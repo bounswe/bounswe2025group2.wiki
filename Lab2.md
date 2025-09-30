@@ -31,7 +31,8 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 
 ## Doran Pamukçu
-
+- Conversed about which enhancements are applicable/already-applied/not-relevant to our application
+- During the conversation, made research about W3C standards
 
 
 ## Volkan Bora Seki
