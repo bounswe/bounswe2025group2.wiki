@@ -44,6 +44,7 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 
 ## Yusuf Akdoğan
+- Moderated discussions on updating our requirements with enhancements.
 
 ## Abdullah Umut Hamzaoğulları
 - Inspected the necessary W3 standardization pages, and showed them to my teammates.
