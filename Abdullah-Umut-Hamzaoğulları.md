@@ -1,7 +1,6 @@
 # About Me
 
 I am Abdullah Umut Hamzaoğulları, a third-year computer engineering & physics double major student at Boğaziçi University in Istanbul, Turkey. I'm interested in AI, mathematics, and all the natural sciences, including neuroscience, biology, and mainly theoretical physics. Seeking to do interdisciplinary research, using AI for scientific discovery and developing theoretical frameworks for natural sciences.
-Skills
 
 ## Programming Skills
 
@@ -42,6 +41,13 @@ Skills
 - Suggested standardization tools for frontend development to speed up and ease development.
 
 </details>
+<summary>Lab 1</summary>
+
+- Inspected the necessary W3 standardization pages, and showed them to my teammates.
+- Engaged in design choices and priorities for the first milestone.
+
+</details>
+
 
 <details>
 <summary>Week 1</summary>
