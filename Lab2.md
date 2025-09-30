@@ -35,7 +35,8 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 
 ## Volkan Bora Seki
-
+- Engaged in collaborative conversations to improve and update system requirements.
+- Assisted new mobile team members in configuring their development environments.
 
 
 
