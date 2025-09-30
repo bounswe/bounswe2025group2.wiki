@@ -4,7 +4,10 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 ## Alperen Akyol
 
- 
+- Demonstrated the frontend login registration and main page to the team that is implemented by Berkay.
+- Discussed the W3C enhancements with the team and decided on what will we add to our project.
+- Took meeting notes for this lab session.
+- Communicated with TA with our concerns regarding the labs and milestones.
 
 ## Ahmet Burak Çiçek
 - Actively participated in discussions on updating our requirements with enhancements.
