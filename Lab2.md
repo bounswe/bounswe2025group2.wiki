@@ -1,4 +1,4 @@
-# Lab 1 report
+# Lab 2 report
 
 Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1:-23.09.2025)
 
