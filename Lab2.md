@@ -17,7 +17,8 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
  
 
 ## Talha Başıbüyük
-
+- Actively participated in discussions about updating our requirements with enhancements.
+- Set up part of the developing environment with the help of Güney.
 
 
 ## Güney Yüksel
