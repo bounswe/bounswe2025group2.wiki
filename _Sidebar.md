@@ -4,6 +4,8 @@
   <summary>🧪 Lab Contributions </summary>
 
   - [Lab1](https://github.com/bounswe/bounswe2025group2/wiki/Lab1)
+  - [Lab2](https://github.com/bounswe/bounswe2025group2/wiki/Lab2)
+
 
 </details>
 
