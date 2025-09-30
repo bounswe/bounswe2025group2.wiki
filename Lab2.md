@@ -19,7 +19,8 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 
 ## Güney Yüksel
-
+- Actively participated in discussions about updating our requirements with enhancements.
+- Helped other members of the mobile team with their setup for developing environment.
 
 
 ## Ali Ayhan Günder
