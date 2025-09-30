@@ -30,6 +30,7 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 - Actively engaged in team discussions to identify and integrate enhancements into the current set of requirements
 - Successfully launched the backend service for mobile homepage testing; however, I am currently troubleshooting an issue preventing the Metro Bundler from connecting to the emulator. Next step: Investigate configuration settings/pathing.
 - Communicated with the TA regarding our milestone program.
+- Talk about W3C standards with team.
 
 
 ## Doran Pamukçu
