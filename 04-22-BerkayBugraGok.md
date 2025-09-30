@@ -1,4 +1,4 @@
-# Weekly Report: [09-22-AhmetBurakÇiçek]
+# Weekly Report: [09-22-BerkayBuğraGök]
 
 *   **Name:** Berkay Buğra Gök
 *   **Date of Report:** September 29, 2025
