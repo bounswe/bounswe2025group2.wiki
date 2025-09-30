@@ -7,7 +7,9 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
  
 
 ## Ahmet Burak Çiçek
-
+- Actively participated in discussions on updating our requirements with enhancements.
+- Conducted research on W3C standards.
+- Communicated with the TA regarding our milestone program. 
 
 
 ## Berkay Buğra Gök
