@@ -13,7 +13,9 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 
 ## Berkay Buğra Gök
-
+- Actively participated in discussions on updating our requirements with enhancements.
+- Gave briefings about the current tech stack and implemented functionalities such as encryption, data protection, security.
+- Informed other teammates about the milestone 1 topics; deployment, dockerization, CI/CD
  
 
 ## Talha Başıbüyük
