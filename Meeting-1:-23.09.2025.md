@@ -37,10 +37,10 @@
 - Berkay will start a cleaned frontend project, move utils and fundamental code for the new.
 - Güney will re-structure the mobile part.
 - Ayhan will help Güney with mobile part.
-- Alperen will re-structure the wiki and fill the project plan related requirements.
+- [#317](https://github.com/bounswe/bounswe2025group2/issues/317) Alperen will re-structure the wiki and fill the project plan related requirements.
 - Doran re-structured the code repository by archiving the old project
 - Talha and Güney started a GitHub project to link milestones.
-- Alperen will delete stale branches.
+- [#334](https://github.com/bounswe/bounswe2025group2/issues/334) Alperen will delete stale branches.
 - Implement new pages for mobile and front once the setup is ready
     - login
     - home
