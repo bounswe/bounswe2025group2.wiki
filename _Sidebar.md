@@ -29,7 +29,7 @@
 <details open>
   <summary>📱 Mobile </summary>
 
-  - **Team Meetings**
+  - [Meeting-1](https://github.com/bounswe/bounswe2025group2/wiki/Mobile-Team-Meeting%E2%80%901-:-10-01-2025)
 
 </details>
 
