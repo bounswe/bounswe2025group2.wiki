@@ -22,7 +22,8 @@
 <details open>
   <summary>🕸 Web </summary>
 
-  - **Team Meetings**
+  - [Meeting-1](https://github.com/bounswe/bounswe2025group2/wiki/Web-Meeting-1)
+
 
 </details>
 
