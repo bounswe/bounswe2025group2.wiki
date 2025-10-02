@@ -1,11 +1,29 @@
-
 # Title Page
 
 **Software Requirements Specification for**
  
  - **Project Name:** _GenFit_
- - **Version:** 2.0.0
- - **Date:** 14/05/25
+ - **Version:** 3.0.0
+ - **Date:** 02/10/25
+
+**Prepared by (Version 3.0.0):** [bounswe2025group2](https://github.com/bounswe/bounswe2025group2)
+  - [Ahmet Burak Çiçek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
+  - [Alperen Akyol](https://github.com/bounswe/bounswe2025group2/wiki/Alperen-Akyol)
+  - [Ali Ayhan Gunder](https://github.com/bounswe/bounswe2025group2/wiki/Ali-Ayhan-Gunder)
+  - [Berkay Buğra Gök](https://github.com/bounswe/bounswe2025group2/wiki/Berkay-Bu%C4%9Fra-G%C3%B6k)
+  - [Doran Pamukçu](https://github.com/bounswe/bounswe2025group2/wiki/Doran-%E2%80%90-Introduction)
+  - [Volkan Bora Seki](https://github.com/bounswe/bounswe2025group2/wiki/Volkan-Bora-Seki)
+  - [Yusuf Akdoğan](https://github.com/bounswe/bounswe2025group2/wiki/Yusuf-Akdo%C4%9Fan-Self-Introduction)
+  - [Güney Yüksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
+  - [Talha Başıbüyük](https://github.com/bounswe/bounswe2025group2/wiki/Talha-Ba%C5%9F%C4%B1b%C3%BCy%C3%BCk)
+  - [Abdullah Umut Hamzaoğulları](https://github.com/bounswe/bounswe2025group2/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1)
+
+**Prepared for:** CmpE 451 - Fall 2025
+
+### Previous Version Contributors
+
+<details>
+<summary>Version 2.0.0 Contributors (CmpE 352)</summary>
 
 **Prepared by:** [bounswe2025group2](https://github.com/bounswe/bounswe2025group2)
  - [Ahmet Burak Çiçek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
@@ -22,6 +40,24 @@
 
 **Prepared for:** CmpE 352 - Spring 2025
 
+</details>
+
+<details>
+<summary>Version 1.0.0 Contributors</summary>
+
+**Prepared by:** [bounswe2025group2](https://github.com/bounswe/bounswe2025group2)
+  - [Ahmet Burak Çiçek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
+  - [Alperen Akyol](https://github.com/bounswe/bounswe2025group2/wiki/Alperen-Akyol)
+  - [Ali Ayhan Gunder](https://github.com/bounswe/bounswe2025group2/wiki/Ali-Ayhan-Gunder)
+  - [Berkay Buğra Gök](https://github.com/bounswe/bounswe2025group2/wiki/Berkay-Bu%C4%9Fra-G%C3%B6k)
+  - [Doran Pamukçu](https://github.com/bounswe/bounswe2025group2/wiki/Doran-%E2%80%90-Introduction)
+  - [Volkan Bora Seki](https://github.com/bounswe/bounswe2025group2/wiki/Volkan-Bora-Seki)
+  - [Yusuf Akdoğan](https://github.com/bounswe/bounswe2025group2/wiki/Yusuf-Akdo%C4%9Fan-Self-Introduction)
+  - [Güney Yüksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
+  - [Talha Başıbüyük](https://github.com/bounswe/bounswe2025group2/wiki/Talha-Ba%C5%9F%C4%B1b%C3%BCy%C3%BCk)
+  - [Abdullah Umut Hamzaoğulları](https://github.com/bounswe/bounswe2025group2/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1)
+
+</details>
 
 # Table of Contents
 
@@ -36,6 +72,7 @@
 
 | Name | Date | Reason for Change | Version | 
 |------|------|-------------------|---------|
+| **Enhancements for Cmpe 451**  | 02/10/2025 | Updating requirements based on new enhancements for Cmpe 451 course | 3.0.0 |
 | **requirements overhaul after imp**  | 14/05/2025 | changes made on the project during the implementation | 2.0.0 |
 | versioning fix  | 27/04/2025 | flawed versioning | 1.3.5 |
 | revisit login requirements  | 24/04/2025 | Instructor feedback | 1.3.4 |
@@ -169,6 +206,7 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 - 1.1.3.12. Users shall be able to identify verified coaches through a special badge displayed on their profiles, posts, replies, and next to usernames to establish trust.
 - 1.1.3.13. Coaches shall be able to upload a proof of their coach status in the sign up process to gain their special badge.
 - 1.1.3.14. Users shall be able to visit profiles of people tagged in posts
+
 </blockquote>
 </details>
 
@@ -192,6 +230,15 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 
 - 1.1.5.1. Users shall be able to enable or disable notifications through their settings.
 - 1.1.5.2. Users shall reach a notification tab in the web-based platform to track all notifications and mark them as read.
+</blockquote>
+</details>
+
+
+<details><summary>1.1.6. Support and Contact</summary><blockquote>
+
+- 1.1.6.1. Users shall be able to access a support email address for assistance with moderation or platform-related issues.
+- 1.1.6.2. Users shall be able to appeal moderation decisions including content removal, warnings, or account restrictions for any platform content (forum posts, challenges, goals, profiles) through a formal appeal process.
+
 </blockquote>
 </details>
 
@@ -243,7 +290,7 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 - 1.2.5.1. The system shall notify users when someone likes or comments on their posts.
 - 1.2.5.2. The system shall notify users when they are tagged in a forum thread or comment.
 - 1.2.5.3. The system shall notify users when someone replies to their posts or comments.
-- 1.2.5.4. The system shall send updates on users’ challenge and goal deadlines.
+- 1.2.5.4. The system shall send updates on users' challenge and goal deadlines.
 - 1.2.5.5. The system shall notify users when they earn a badge or reward.
 - 1.2.5.6. The system shall notify mentees when a mentor sets a new goal for them.
 - 1.2.5.7. The system shall send pop-up notifications on mobile devices.
@@ -251,8 +298,9 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 </blockquote>
 </details>
 
+# 2. Non-functional Requirements (System Features)
 
-# 2. Non-functional Requirements
+
 <details><summary>2.1. Performance</summary><blockquote>
 
 - 2.1.1. The system should support up to 1000 concurrent users.
@@ -277,35 +325,64 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 - 2.3.2. The Mobile App shall be compatible with Android 12 and above
 - 2.3.3. The Mobile App Should Support Portrait orientation
 - 2.3.4. Both Web and Mobile apps should support resolutions 720p (1280x720) and above.
+- 2.3.5. The system shall support UTF-8 encoding for all text fields to allow consistent storage and display of multiple languages and special characters.
 </blockquote>
 </details>
 
-<details><summary>2.4. User Friendliness and Usability</summary><blockquote>
+<details><summary>2.4. User Friendliness and Accessibility</summary><blockquote>
 
 - 2.4.1. The platform should allow users to navigate to any primary feature within 3 clicks.
 - 2.4.2. The interactable UI elements should support scaling.
 - 2.4.3. Each page shall be loaded within 3 seconds under normal internet conditions.
+- 2.4.4. The system shall implement navigation patterns in compliance with W3C WCAG 2.1 AA guidelines.
+- 2.4.5. The system shall support full keyboard navigation
+- 2.4.6. The system shall provide text alternatives (alt text) for all profile pictures and user-uploaded images.
+
+
 </blockquote>
 </details>
 
-<details><summary>2.5. Privacy and Data Related</summary><blockquote>
+<details><summary>2.5. Data and Activity Standards</summary><blockquote>
 
-- 2.5.1. All sensitive data should be stored securely with encryption.
-- 2.5.2. All data transmissions should be secured with Secure Communication Protocols.
-- 2.5.3. The system should delete accounts with users' requests within 14 days.
-- 2.5.4. The platform shall require guardian consent for users under 13 years old.
-- 2.5.5. The platform should allow users to switch onto a "private" setting.
-- 2.5.6. The platform should comply with KVKK by allowing users to access, correct, and delete their personal data upon request.
-- 2.5.7. No personal data should be shared with any third parties without explicit consent.
+- 2.5.1. The system shall represent user activities (posts, challenges, goals, achievements) in Activity Stream 2.0 compliant format for data portability and API consistency.
+- 2.5.2. The system shall provide automatic timezone detection based on user location.
+- 2.5.3. The system shall allow users to manually select and change their timezone settings.
+- 2.5.4. The system shall display all timestamps according to the user's selected timezone.
+
 </blockquote>
 </details>
 
-<details><summary>2.6. Debugging (for maintainers)</summary><blockquote>
+<details><summary>2.6. Privacy and Data Related</summary><blockquote>
 
-- 2.6.1. The system should generate error logs.
-- 2.6.2. Maintainers should have access to an admin panel.
-- 2.6.3. The app should automate crash reports without requiring user intervention.
-- 2.6.4. Minimum of 90% of the platform shall be targeted to be covered by unit tests.
+- 2.6.1. All sensitive data should be stored securely with encryption.
+- 2.6.2. All data transmissions should be secured with Secure Communication Protocols.
+- 2.6.3. The system should delete accounts with users' requests within 14 days.
+- 2.6.4. The platform shall require guardian consent for users under 13 years old.
+- 2.6.5. The platform should allow users to switch onto a "private" setting.
+- 2.6.6. The platform should comply with KVKK by allowing users to access, correct, and delete their personal data upon request.
+- 2.6.7. No personal data should be shared with any third parties without explicit consent.
+- 2.6.8. The system shall use HTTPS encryption for all data transmissions to ensure secure communication between client and server.
+
+</blockquote>
+</details>
+
+<details><summary>2.7. Legal Disclosures</summary><blockquote>
+
+- 2.7.1. The platform shall provide clear and accessible Terms of Service that outline user rights, responsibilities, and platform usage guidelines.
+- 2.7.2. The platform shall provide a comprehensive Privacy Policy detailing data collection, usage, storage, and sharing practices.
+- 2.7.3. The platform shall implement cookie consent mechanisms to comply with applicable privacy regulations.
+
+
+
+</blockquote>
+</details>
+
+<details><summary>2.8. Debugging (for maintainers)</summary><blockquote>
+
+- 2.8.1. The system should generate error logs.
+- 2.8.2. Maintainers should have access to an admin panel.
+- 2.8.3. The app should automate crash reports without requiring user intervention.
+- 2.8.4. Minimum of 90% of the platform shall be targeted to be covered by unit tests.
 
 </blockquote>
 </details>
@@ -342,6 +419,23 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 * **Notification Tab:** A dedicated section within the web-based platform where users can view all their notifications, including interactions, challenge updates, goal progress, and system alerts.
 * **Pop-up Notification:** A real-time alert that appears on a user’s mobile device to inform them about important activities such as likes, comments, challenge invitations, or mentor feedback.
 * **Lead Email:** A reminder email sent to inactive users, encouraging them to return to the platform and re-engage with its features.
+* **W3C WCAG 2.1 AA Guidelines:** Standards by the [W3C Web Accessibility Initiative](https://www.w3.org/WAI/standards-guidelines/wcag/) to ensure web content is accessible to people with disabilities.  
+**AA level** requires:  
+     - Text alternatives for non-text content  
+     - Sufficient color contrast  
+     - Scalable text  
+     - Consistent navigation  
+     - Accessibility with assistive technologies  
+* **Full Keyboard Navigation:** All interactive elements (buttons, links, forms, menus) must be operable using only a keyboard (`Tab`, `Shift+Tab`, `Enter`, `Space`, arrow keys). Supports users who cannot use a mouse or rely on assistive tech.
+* **UTF-8 Encoding:** A character encoding standard that represents every character in the Unicode character set using one to four bytes. It allows consistent storage, display, and transfer of text in multiple languages and special symbols across different platforms and systems.
+* **Activity Stream 2.0:** A W3C standard for representing social activities in a consistent JSON format, enabling data portability and API interoperability across different platforms and services.
+* **Automatic Timezone Detection:** A system feature that determines a user's timezone based on their geographic location or device settings without requiring manual input.
+* **Manual Timezone Selection:** A user interface feature that allows users to explicitly choose their preferred timezone from a list of available options, overriding automatic detection.
+* **Text Alternatives (Alt Text):** Descriptive text that conveys the meaning and context of images to users who cannot see them, essential for screen readers and accessibility compliance.
+* **Assistive Technologies:** Software and hardware tools that help people with disabilities interact with digital content, including screen readers, voice control software, and specialized keyboards.
+* **Appeal Process:** A formal mechanism allowing users to request review and reconsideration of moderation decisions, including content removal, account restrictions, or other penalties.
+* **HTTPS (HyperText Transfer Protocol Secure):** An encrypted version of HTTP that secures data transmission between web browsers and servers using SSL/TLS encryption.
+
 </details>
 
 ## Appendix B: Guide to Parse Google Doc to Wiki Page
