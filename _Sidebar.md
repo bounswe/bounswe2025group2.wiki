@@ -137,7 +137,7 @@
   <details>
     <summary>Talha Başıbüyük</summary>
     <ul>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-22-TalhaBasibuyuk">04-22-TalhaBasibuyuk</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09-22-TalhaBasibuyuk">09-22-TalhaBasibuyuk</a></li>
     </ul>
   </details>
 
