@@ -18,5 +18,3 @@
 *   Introduced myself to new team members. 
 *   Taken part in decision-making process about refactor in web frontend. 
 *   Moved the old information in my wiki-page to archive. 
-
-Since I accidentally deleted my first page, this page is built from scratch with one week delay. 
