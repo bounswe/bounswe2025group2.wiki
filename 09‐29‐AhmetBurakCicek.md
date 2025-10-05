@@ -1,7 +1,7 @@
 # Weekly Report: [09-29-AhmetBurakÇiçek]
 
 *   **Name:** Ahmet Burak Çiçek
-*   **Date of Report:** September 29, 2025
+*   **Date of Report:** October 6, 2025
 *   **Reporting Period:** September 29, 2025 - October 5, 2025 
 
 ---
