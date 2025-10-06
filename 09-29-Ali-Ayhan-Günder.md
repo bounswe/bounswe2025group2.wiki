@@ -1,4 +1,4 @@
-# Weekly Report: 10-05-AliAyhanGünder
+# Weekly Report: 10-05 (Week -2)
 
 *   **Name:** Ali Ayhan Günder
 *   **Date of Report:** October 5, 2025
