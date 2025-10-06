@@ -1,0 +1,18 @@
+# Weekly Report: [10-06-GuneyYuksel]
+
+*   **Name:** Güney Yüksel
+*   **Date of Report:** October 06, 2025
+*   **Reporting Period:** October 06, 2025 - October 12, 2025 
+
+---
+
+## 1. Work Completed This Week
+
+### Issues
+*   [#350](https://github.com/bounswe/bounswe2025group2/issues/350): Bugfix for mobile Registration page.
+
+### Pull Requests (PRs)
+*   [PR #327](https://github.com/bounswe/bounswe2025group2/pull/327): Made bugfix.
+
+### Other Contributions
+*   Attended the lab 3. My [lab 3 contributions](https://github.com/bounswe/bounswe2025group2/wiki/Lab3#güney-yüksel)
