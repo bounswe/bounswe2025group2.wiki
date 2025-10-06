@@ -35,11 +35,11 @@ The team reviewed individual progress and collaboratively resolved development e
 
 | Team Member | Assigned Task | Deadline |
 |------------|---------------|----------|
-| Güney Yüksel | UI/UX improvements | Monday, October 7, 2025 |
-| Abdullah Umut Hamzaoğulları | Implement profile page | Monday, October 7, 2025 |
-| Ali Ayhan Günder | Implement home page | Monday, October 7, 2025 |
-| Volkan Bora Seki | Implement goal page | Monday, October 7, 2025 |
-| Muhammet Talha Başibüyük | Implement challenge page | Monday, October 7, 2025 |
+| Güney Yüksel | Refactor Mobile Overall | Monday, October 6, 2025 |
+| Abdullah Umut Hamzaoğulları | Implement profile page | Monday, October 6, 2025 |
+| Ali Ayhan Günder | Implement home page | Monday, October 6, 2025 |
+| Volkan Bora Seki | Implement goal page | Monday, October 6, 2025 |
+| Muhammet Talha Başibüyük | Implement challenge page | Monday, October 6, 2025 |
 
 ## Next Steps
 - All team members to complete assigned implementations before Monday
