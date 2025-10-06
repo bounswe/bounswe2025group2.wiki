@@ -9,12 +9,12 @@
 ---
 
 ### Work Completed This Week
-* Participated in discussions regarding the project plan.
-* Created the milestones for the rough plan with Güney.
-* Created the GitHub Projects project (not finalized).
+* Reinstalled the development environment.
+* Participated in the mobile team meeting.
+* Started creating the Challenge Page for Mobile (stalled, the registration logic doesn't work right now).
 
 
 ### Issues
-* None
+* [#347](https://github.com/bounswe/bounswe2025group2/issues/347)
 
 
