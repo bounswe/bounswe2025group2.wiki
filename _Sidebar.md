@@ -146,6 +146,9 @@
     <ul>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09‐29‐GuneyYuksel">09-29-GuneyYuksel</a></li>
     </ul>
+    <ul>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10‐06‐GuneyYuksel">10-06-GuneyYuksel</a></li>
+    </ul>
   </details>
 
   <details>
