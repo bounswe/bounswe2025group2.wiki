@@ -1,8 +1,8 @@
 # Weekly Report: [09-22-AlperenAkyol]
 
 *   **Name:** Alperen Akyol
-*   **Date of Report:** October 29, 2025
-*   **Reporting Period:** October 22, 2025 - October 28, 2025 
+*   **Date of Report:** September 29, 2025
+*   **Reporting Period:** September 22, 2025 - September 28, 2025 
 
 ---
 
