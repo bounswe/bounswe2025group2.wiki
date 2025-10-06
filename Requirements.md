@@ -356,7 +356,7 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 <details><summary>2.6. Privacy and Data Related</summary><blockquote>
 
 - 2.6.1. All sensitive data should be stored securely with encryption.
-- 2.6.2. All data transmissions between the frontend, backend, and external services shall be secured using HTTPS (TLS 1.2 or higher). The system shall reject any insecure HTTP requests and redirect them to HTTPS.
+- 2.6.2. All data transmissions between the frontend, backend, and external services shall be secured using HTTPS (TLS 1.2 or higher).
 - 2.6.3. The system should delete accounts with users' requests within 14 days.
 - 2.6.4. The platform shall require guardian consent for users under 13 years old.
 - 2.6.5. The platform should allow users to switch onto a "private" setting.
