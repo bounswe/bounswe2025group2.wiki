@@ -10,11 +10,11 @@
 
 ### Issues
 *   [#350](https://github.com/bounswe/bounswe2025group2/issues/350): Bugfix for mobile Registration page.
-*   [#335](https://github.com/bounswe/bounswe2025group2/issues/335): Review work.
+*   [#335](https://github.com/bounswe/bounswe2025group2/issues/335), [#328](https://github.com/bounswe/bounswe2025group2/issues/335): Review work.
 
 ### Pull Requests (PRs)
 *   [PR #327](https://github.com/bounswe/bounswe2025group2/pull/327): Made bugfix.
-*   [PR #338](https://github.com/bounswe/bounswe2025group2/pull/338): Review work.
+*   [PR #338](https://github.com/bounswe/bounswe2025group2/pull/338), [PR #346](https://github.com/bounswe/bounswe2025group2/pull/346): Review work.
 
 ### Other Contributions
 *   Attended the lab 3. My [lab 3 contributions](https://github.com/bounswe/bounswe2025group2/wiki/Lab3#güney-yüksel)
