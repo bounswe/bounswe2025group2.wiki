@@ -46,16 +46,17 @@
 <summary>Version 1.0.0 Contributors</summary>
 
 **Prepared by:** [bounswe2025group2](https://github.com/bounswe/bounswe2025group2)
-  - [Ahmet Burak Çiçek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
-  - [Alperen Akyol](https://github.com/bounswe/bounswe2025group2/wiki/Alperen-Akyol)
-  - [Ali Ayhan Gunder](https://github.com/bounswe/bounswe2025group2/wiki/Ali-Ayhan-Gunder)
-  - [Berkay Buğra Gök](https://github.com/bounswe/bounswe2025group2/wiki/Berkay-Bu%C4%9Fra-G%C3%B6k)
-  - [Doran Pamukçu](https://github.com/bounswe/bounswe2025group2/wiki/Doran-%E2%80%90-Introduction)
-  - [Volkan Bora Seki](https://github.com/bounswe/bounswe2025group2/wiki/Volkan-Bora-Seki)
-  - [Yusuf Akdoğan](https://github.com/bounswe/bounswe2025group2/wiki/Yusuf-Akdo%C4%9Fan-Self-Introduction)
-  - [Güney Yüksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
-  - [Talha Başıbüyük](https://github.com/bounswe/bounswe2025group2/wiki/Talha-Ba%C5%9F%C4%B1b%C3%BCy%C3%BCk)
-  - [Abdullah Umut Hamzaoğulları](https://github.com/bounswe/bounswe2025group2/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1)
+ - [Ahmet Burak Çiçek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
+ - [Ahmet Salih Turkel](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Salih-Turkel-%E2%80%90-Introduction)
+ - [Alperen Akyol](https://github.com/bounswe/bounswe2025group2/wiki/Alperen-Akyol)
+ - [Ayhan Coder](https://github.com/bounswe/bounswe2025group2/wiki/Ali-Ayhan-Gunder)
+ - [Berkay Buğra Gök](https://github.com/bounswe/bounswe2025group2/wiki/Berkay-Bu%C4%9Fra-G%C3%B6k)
+ - [Doran Pamukçu](https://github.com/bounswe/bounswe2025group2/wiki/Doran-%E2%80%90-Introduction)
+ - [Volkan Bora Seki](https://github.com/bounswe/bounswe2025group2/wiki/Volkan-Bora-Seki)
+ - [Yusuf Akdoğan](https://github.com/bounswe/bounswe2025group2/wiki/Yusuf-Akdo%C4%9Fan-Self-Introduction)
+ - [Güney Yüksel](https://github.com/bounswe/bounswe2025group2/wiki/G%C3%BCney-Y%C3%BCksel)
+ - [Talha Başıbüyük](https://github.com/bounswe/bounswe2025group2/wiki/Talha-Ba%C5%9F%C4%B1b%C3%BCy%C3%BCk)
+ - [Ekin Menken](https://github.com/bounswe/bounswe2025group2/wiki/Ekin-Menken)
 
 </details>
 
@@ -355,13 +356,14 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 <details><summary>2.6. Privacy and Data Related</summary><blockquote>
 
 - 2.6.1. All sensitive data should be stored securely with encryption.
-- 2.6.2. All data transmissions should be secured with Secure Communication Protocols.
+- 2.6.2. All data transmissions between the frontend, backend, and external services shall be secured using HTTPS (TLS 1.2 or higher). The system shall reject any insecure HTTP requests and redirect them to HTTPS.
 - 2.6.3. The system should delete accounts with users' requests within 14 days.
 - 2.6.4. The platform shall require guardian consent for users under 13 years old.
 - 2.6.5. The platform should allow users to switch onto a "private" setting.
 - 2.6.6. The platform should comply with KVKK by allowing users to access, correct, and delete their personal data upon request.
 - 2.6.7. No personal data should be shared with any third parties without explicit consent.
 - 2.6.8. The system shall use HTTPS encryption for all data transmissions to ensure secure communication between client and server.
+- 2.6.9 The system shall block unauthorized cross-domain requests to protect user data. Django’s built-in CORS and CSRF protection mechanisms shall be configured to allow requests only from trusted origins.
 
 </blockquote>
 </details>
