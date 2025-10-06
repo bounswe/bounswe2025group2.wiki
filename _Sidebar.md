@@ -119,6 +119,9 @@
     <ul>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09%E2%80%9022%E2%80%90DoranPamukcu">09-22-DoranPamukcu</a></li>
     </ul>
+    <ul>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09%E2%80%9029%E2%80%90DoranPamukcu">09-29-DoranPamukcu</a></li>
+    </ul>
   </details>
 
   <details>
