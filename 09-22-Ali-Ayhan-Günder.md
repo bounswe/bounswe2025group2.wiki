@@ -10,7 +10,7 @@
 
 ### Development
 
-- Completed [#319](#): Group Information Revision *(2 hours)*
+- Completed [#319](https://github.com/bounswe/bounswe2025group2/issues/319): Group Information Revision *(2 hours)*
   - Revised the readme file information and banner with help of Guney
 
 ### Tasks
@@ -18,9 +18,9 @@
 - Lab 1 report *(0.5 hours)*
   - Wrote the Lab 1 report during the lab hour
 
-- Completed [#323](#): Revise the meeting note and team meeting note template. *(1 hour)*
+- Completed [#323](https://github.com/bounswe/bounswe2025group2/issues/323): Revise the meeting note and team meeting note template. *(1 hour)*
 
-- Meeting [#Meeting-1-23.09.2025](#) *(1 hour)*
+- Meeting [#Meeting-1-23.09.2025](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1:-23.09.2025) *(1 hour)*
   - Attended the first group meeting of this semester
 
 - Meeting *(0.25 hours)*
