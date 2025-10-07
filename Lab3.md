@@ -18,6 +18,11 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 ## Berkay Buğra Gök
 
+- Discussed the project plan items and created necessary issues [#354](https://github.com/bounswe/bounswe2025group2/issues/354)
+- Suggested revisions for requirements [#367](https://github.com/bounswe/bounswe2025group2/issues/367)
+- Explained the new deployment pipeline [#356](https://github.com/bounswe/bounswe2025group2/issues/356)
+- Discussed the "Branch protection topic with TA, to ensure CI/CD is in place"
+
 
 ---------
  
