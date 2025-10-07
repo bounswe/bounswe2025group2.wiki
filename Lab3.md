@@ -60,5 +60,12 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 ---------
 
 ## Abdullah Umut Hamzaoğulları
-
+ - For the project roadmap's mobile part, I have added the part as a proper issue that I have been assigned to, which is to create a profile page. [#357](https://github.com/bounswe/bounswe2025group2/issues/357)
+ - Moderated the project requirement review, since I have co-written the newest version. [#360](https://github.com/bounswe/bounswe2025group2/issues/360)
+ - Contributed to the discussions about how to go forward for the first two milestones. [#354](https://github.com/bounswe/bounswe2025group2/issues/354)
+ - Reviewed assigned issues relating to PR and builds. [#353](https://github.com/bounswe/bounswe2025group2/issues/353)
+ - Reviewed the lab 3 report. [#373](https://github.com/bounswe/bounswe2025group2/issues/373)
+ - I am assigned to write the Terms of Use to comply with the requirements. [#374](https://github.com/bounswe/bounswe2025group2/issues/374)
+ - I am assigned to write the Privacy Policy to comply with the requirements. {#375](https://github.com/bounswe/bounswe2025group2/issues/375)
+ - It is also my responsibility to think about how to get cookie consent from users while visiting our site. [#376](https://github.com/bounswe/bounswe2025group2/issues/376)
 ---------
