@@ -66,7 +66,8 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 
 ## Volkan Bora Seki
-
+ - Actively participated on discussions
+ - Reviewed the requirements [#386](https://github.com/bounswe/bounswe2025group2/issues/386)[#387](https://github.com/bounswe/bounswe2025group2/issues/387)[#388](https://github.com/bounswe/bounswe2025group2/issues/388)
 ---------
 
 
