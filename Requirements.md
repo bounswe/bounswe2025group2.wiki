@@ -165,53 +165,53 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 
 - 1.1.1.1. Users shall be able to create an account by providing a unique username, a valid email address, and a password.
 - 1.1.1.2. Users can either register as a normal user or a coach upon registration.
-- 1.1.1.3. Users shall be able to send a mentor-mentee relatitionship request to another user to be their mentors or mentees via their profile.
+- 1.1.1.3. Users shall be able to send a mentor-mentee relationship request to another user to be their mentors or mentees via their profile.
 - 1.1.1.4. Once approved, mentors shall gain additional permissions such as:
      - 1.1.1.4.1. Setting fitness goals for mentees.
      - 1.1.1.4.2. Tracking mentee progress.
      - 1.1.1.4.3. Providing structured feedback and training tips.
 - 1.1.1.5. Once approved, coaches shall gain additional permissions such as:
-     - 1.1.1.5.1. Gaining a **verified badge** displayed on their profile.
-     - 1.1.1.5.2. Creating customized challanges.
-- 1.1.1.6. Each user shall have a profile that includes their username, profile picture, location, birth date, short bio, and age.
+     - 1.1.1.5.1. Gaining a **verified badge** displayed on their profile (badge must include an accessible text label for screen readers).
+     - 1.1.1.5.2. Creating customized challenges.
+- 1.1.1.6. Each user shall have a profile that includes their username, profile picture (with alternative text), location, birth date, short bio, and age.
 - 1.1.1.7. Users shall be able to edit their profile details, including their name, surname, bio, birth date, location, and profile picture.
 - 1.1.1.8. Users shall be able to set their preferred sports categories and fitness interests.
-- 1.1.1.9. The profile shall display earned badges, fitness goals, and progress updates.
-- 1.1.1.10. Users shall be able to adjust their profile visibility settings (public, private, or visible only to friends/mentors).
-</blockquote>
-</details>
+- 1.1.1.9. The profile shall display earned badges, fitness goals, and progress updates in an accessible format compatible with assistive technologies.
+- 1.1.1.10. Users shall be able to adjust their profile visibility settings (public, private, or visible only to friends/mentors), and the visibility options shall be clearly described in accessible form elements.
+
+</blockquote></details>
 
 <details><summary>1.1.2. Login and Registration</summary><blockquote>
 
-- 1.1.2.1. Users shall be able to sign up, log in and log out.
+- 1.1.2.1. Users shall be able to sign up, log in, and log out through accessible form interfaces.
 - 1.1.2.2. Users shall provide an appropriate and unique username along with a unique email address among all users, and a password to sign up. Passwords shall not need to be unique.
-- 1.1.2.3. Usernames shall meet the security criteria. Usernames must start with a lowercase letter, they shall consist only of alphanumeric characters, and contain at least one digit and one letter. Additionally, they shall be able to include characters only from the English alphabet.
-- 1.1.2.4. Email address provided by the user during registration shall be confirmed via a confirmation email.
-- 1.1.2.5. User passwords shall be strong, meeting the security criteria. Passwords must be at least 8 characters long, they can only include alphanumeric characters, and contain at least one letter and one digit.
+- 1.1.2.3. Usernames shall meet the security criteria. Usernames must start with a lowercase letter, they shall consist only of alphanumeric characters, and contain at least one digit and one letter. Additionally, they shall be able to include characters only from the English alphabet (in accordance with BCP 47 language tagging standards).
+- 1.1.2.4. Email address provided by the user during registration shall be confirmed via a confirmation email. The confirmation process shall meet privacy and security best practices (e.g., use of HTTPS and secure tokens).
+- 1.1.2.5. User passwords shall be strong, meeting the security criteria. Passwords must be at least 8 characters long, they can only include alphanumeric characters, and contain at least one letter and one digit. Password fields shall be masked and meet accessibility requirements (e.g., labeled form elements).
 - 1.1.2.6. Users shall be able to change their password via a confirmation email, sent to the email address provided during registration. This can also be used when users forget their password.
-- 1.1.2.7. The system shall provide a persistent login feature that allows users to remain logged in across sessions without re-entering their credentials, if they have previously opted in.
-</blockquote>
-</details>
+- 1.1.2.7. The system shall provide a persistent login feature that allows users to remain logged in across sessions without re-entering their credentials, if they have previously opted in. The system shall comply with privacy standards by clearly informing users when this feature is active.
+
+</blockquote></details>
 
 <details><summary>1.1.3. Forum Requirements</summary><blockquote>
 
 - 1.1.3.1. Users shall be able to create new forum threads under specific forum categories.
-- 1.1.3.2. Users shall be able to view forum threads.
+- 1.1.3.2. Users shall be able to view forum threads in a responsive and accessible layout compatible with WCAG 2.1 Level AA.
 - 1.1.3.3. Users shall be able to bookmark forum threads to access them later by using a bookmarks page.
 - 1.1.3.4. Users shall be able to reply to existing forum threads.
-- 1.1.3.5. Users shall be able to upvote or downvote threads and comments.
-- 1.1.3.6. Users shall be able to report inappropriate content.
-- 1.1.3.7. Users shall be able to follow specific threads to get notifications on replies.
-- 1.1.3.8. Users shall be able to use search and filtering options to find relevant threads.
-- 1.1.3.9. Users shall be able to edit or delete their own posts.
-- 1.1.3.10. Users shall be able to earn reputation badges based on the number of upvotes they receive (e.g., Beginner, Contributor, Expert).
+- 1.1.3.5. Users shall be able to upvote or downvote threads and comments using accessible buttons with clear labels for assistive technologies.
+- 1.1.3.6. Users shall be able to report inappropriate content through an accessible interface, ensuring the action is confirmed before submission.
+- 1.1.3.7. Users shall be able to follow specific threads to get notifications on replies, with the option to opt out (following privacy and user-consent standards).
+- 1.1.3.8. Users shall be able to use search and filtering options to find relevant threads. Search forms and filters shall have appropriate labels and keyboard accessibility.
+- 1.1.3.9. Users shall be able to edit or delete their own posts. Deletion actions shall require confirmation to prevent accidental data loss.
+- 1.1.3.10. Users shall be able to earn reputation badges based on the number of upvotes they receive (e.g., Beginner, Contributor, Expert). Each badge shall include alternative text for accessibility.
 - 1.1.3.11. Users shall be able to view the reputation badges of other members.
-- 1.1.3.12. Users shall be able to identify verified coaches through a special badge displayed on their profiles, posts, replies, and next to usernames to establish trust.
-- 1.1.3.13. Coaches shall be able to upload a proof of their coach status in the sign up process to gain their special badge.
-- 1.1.3.14. Users shall be able to visit profiles of people tagged in posts
+- 1.1.3.12. Users shall be able to identify verified coaches through a special badge displayed on their profiles, posts, replies, and next to usernames to establish trust. The badge shall have descriptive alt text for assistive technologies.
+- 1.1.3.13. Coaches shall be able to upload a proof of their coach status in the sign-up process to gain their special badge. Uploaded documents shall be handled securely and comply with privacy best practices.
+- 1.1.3.14. Users shall be able to visit profiles of people tagged in posts, with accessible links that follow W3C hyperlink standards.
 
-</blockquote>
-</details>
+</blockquote></details>
+
 
 <details><summary>1.1.4. Goals & Rewards Requirements</summary><blockquote>
 
