@@ -132,7 +132,7 @@
   <details>
     <summary>Volkan Bora Seki</summary>
     <ul>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-29-VolkanBoraSeki">04-22-VolkanBoraSeki</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/04-29-VolkanBoraSeki">09-22-VolkanBoraSeki</a></li>
     </ul>
   </details>
 
