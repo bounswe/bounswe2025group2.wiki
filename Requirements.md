@@ -73,7 +73,7 @@
 
 | Name | Date | Reason for Change | Version | 
 |------|------|-------------------|---------|
-| Improve formatting and clarity of requirements | 07/10/2025 | Added bold numbering, clarified wording, ensured consistent style, and improved markup readability for 1.2.4 and 1.2.5 sections | 3.0.2 |
+| Improve formatting and clarity of requirements | 07/10/2025 | Clarified wording, ensured consistent style, and improved markup readability for 1.2.4 and 1.2.5 sections | 3.0.2 |
 | add cross domain requrement | 02/10/2025 | unauthorized cross-domain requests will be covered using django's built-in mechanisms | 3.0.1 |
 | **Enhancements for Cmpe 451**  | 02/10/2025 | Updating requirements based on new enhancements for Cmpe 451 course | 3.0.0 |
 | **requirements overhaul after imp**  | 14/05/2025 | changes made on the project during the implementation | 2.0.0 |
@@ -278,15 +278,15 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 <summary>1.2.4. Challenges and Leaderboards</summary>
 <blockquote>
 
-- **1.2.4.1** The system shall allow users to join virtual fitness challenges via web or mobile applications.  
-- **1.2.4.2** The system shall allow coaches to create virtual fitness challenges, specifying challenge details such as title, description, duration, and ranking criteria.  
-- **1.2.4.3** The system shall automatically track challenge progress based on manual user input or connected device data.  
-- **1.2.4.4** The system shall display challenge deadlines and notify users accordingly via in-app, push, or email notifications.  
-- **1.2.4.5** The system shall allow users to view their challenge history, including performance and completion records.  
-- **1.2.4.6** The system shall maintain a leaderboard ranking participants based on challenge performance criteria.  
-- **1.2.4.7** The system shall support different ranking criteria configurable by challenge creators.  
-- **1.2.4.8** The system shall update the leaderboard in real-time.  
-- **1.2.4.9** The system shall display each user's ranking and progress within the leaderboard.  
+- 1.2.4.1 The system shall allow users to join virtual fitness challenges via web or mobile applications.  
+- 1.2.4.2 The system shall allow coaches to create virtual fitness challenges, specifying challenge details such as title, description, duration, and ranking criteria.  
+- 1.2.4.3 The system shall automatically track challenge progress based on manual user input or connected device data.  
+- 1.2.4.4 The system shall display challenge deadlines and notify users accordingly via in-app, push, or email notifications.  
+- 1.2.4.5 The system shall allow users to view their challenge history, including performance and completion records.  
+- 1.2.4.6 The system shall maintain a leaderboard ranking participants based on challenge performance criteria.  
+- 1.2.4.7 The system shall support different ranking criteria configurable by challenge creators.  
+- 1.2.4.8 The system shall update the leaderboard in real-time.  
+- 1.2.4.9 The system shall display each user's ranking and progress within the leaderboard.  
 
 </blockquote>
 </details>
@@ -295,14 +295,14 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 <summary>1.2.5. Notifications Requirements</summary>
 <blockquote>
 
-- **1.2.5.1** The system shall notify users when someone likes or comments on their posts via in-app, push, or email notifications.  
-- **1.2.5.2** The system shall notify users when they are tagged in a forum thread or comment.  
-- **1.2.5.3** The system shall notify users when someone replies to their posts or comments.  
-- **1.2.5.4** The system shall send updates on users' challenge and goal deadlines.  
-- **1.2.5.5** The system shall notify users when they earn a badge or reward.  
-- **1.2.5.6** The system shall notify mentees when a mentor sets a new goal for them.  
-- **1.2.5.7** The system shall send pop-up notifications on mobile devices, configurable in user settings.  
-- **1.2.5.8** The system shall send lead emails encouraging inactive users to return to the platform.  
+- 1.2.5.1 The system shall notify users when someone likes or comments on their posts via in-app, push, or email notifications.  
+- 1.2.5.2 The system shall notify users when they are tagged in a forum thread or comment.  
+- 1.2.5.3 The system shall notify users when someone replies to their posts or comments.  
+- 1.2.5.4 The system shall send updates on users' challenge and goal deadlines.  
+- 1.2.5.5 The system shall notify users when they earn a badge or reward.  
+- 1.2.5.6 The system shall notify mentees when a mentor sets a new goal for them.  
+- 1.2.5.7 The system shall send pop-up notifications on mobile devices, configurable in user settings.  
+- 1.2.5.8 The system shall send lead emails encouraging inactive users to return to the platform.  
 
 </blockquote>
 </details>
