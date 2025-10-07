@@ -73,6 +73,7 @@
 
 | Name | Date | Reason for Change | Version | 
 |------|------|-------------------|---------|
+| add cross domain requrement | 02/10/2025 | unauthorized cross-domain requests will be covered using django's built-in mechanisms | 3.0.1 |
 | **Enhancements for Cmpe 451**  | 02/10/2025 | Updating requirements based on new enhancements for Cmpe 451 course | 3.0.0 |
 | **requirements overhaul after imp**  | 14/05/2025 | changes made on the project during the implementation | 2.0.0 |
 | versioning fix  | 27/04/2025 | flawed versioning | 1.3.5 |
