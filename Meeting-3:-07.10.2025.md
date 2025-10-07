@@ -60,3 +60,4 @@
 - Yusuf will schedule the custormary meeting on 10 October.
 - Yusuf and Abdullah will refine the requirements based on the discussion points.
 - Both teams will divide the work on their meetings.
+- Ayhan and Guney will implement different mentor UI for Mobile.
