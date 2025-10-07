@@ -35,7 +35,9 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
  
 
 ## Talha Başıbüyük
+- Communicated with TA regarding revision of requirements.
 - Suggested revisions for requirements [#366](https://github.com/bounswe/bounswe2025group2/issues/366)
+- Merged [PR#327](https://github.com/bounswe/bounswe2025group2/pull/327)
 
 ---------
 
