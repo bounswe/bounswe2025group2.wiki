@@ -34,9 +34,11 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 
 ## Ali Ayhan Günder
+- Added project description and README to the CMPE 451 GitHub project.
+- Discussed W3C requirements and identified relevant accessibility standards with the team.
+- Analyzed assigned requirement sections (1.1.4–1.1.6) for W3C compatibility and documented which are compliant or need minor adjustments.
+- Prepared simplified compliance notes to ensure alignment with WCAG 2.2 AA and HTML5 standards.
 
-
----------
 
 
 ## Doran Pamukçu
