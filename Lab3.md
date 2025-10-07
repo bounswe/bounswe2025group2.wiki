@@ -8,6 +8,7 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
  - Communicated with TA regarding our already done revision of requirements.
  - Moderated the review of the requirements. [#360](https://github.com/bounswe/bounswe2025group2/issues/360).
+ - Added 4 issues to the roadmap. [#354](https://github.com/bounswe/bounswe2025group2/issues/354#issuecomment-3376975227).
 
 ----------
 
