@@ -7,3 +7,4 @@
 ---
 
 *   Attended the lab 2. My [lab 2 contributions](https://github.com/bounswe/bounswe2025group2/wiki/Lab2#güney-yüksel)
+*   Moderated the [Mobile Team Meeting #1](https://github.com/bounswe/bounswe2025group2/wiki/Mobile-Team-Meeting‐1-:-10-01-2025). In that meeting, I helped my teammates boot up their working environment.
