@@ -50,6 +50,10 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 
 ## Yusuf Akdoğan
+ - Note-taker [#373](https://github.com/bounswe/bounswe2025group2/issues/373)
+ - Communicated with TA about requirements, project plan and customary meeting
+ - Moderator of the review of the requirements [#360](https://github.com/bounswe/bounswe2025group2/issues/360).
+
 
 ---------
 
