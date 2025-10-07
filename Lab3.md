@@ -2,7 +2,12 @@
 
 Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2:-30.09.2025)
 
+#### **[DISCLAIMER:]** Since our group discussed the requirements revision in lab 2 and assigned people to revise and finalize the actual requirements in this [issue](https://github.com/bounswe/bounswe2025group2/issues/336), this week we will review the finalized issues.
+
 ## Alperen Akyol
+
+ - Communicated with TA regarding our already done revision of requirements.
+ - Moderated the review of the requirements. [#360](https://github.com/bounswe/bounswe2025group2/issues/360).
 
 ----------
 
