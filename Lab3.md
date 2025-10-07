@@ -39,7 +39,8 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 
 ## Güney Yüksel
-
+- Reviewed SRS. [#385](https://github.com/bounswe/bounswe2025group2/issues/385)
+- Added Issues for roadmap of our Mobile. 
 
 ---------
 
