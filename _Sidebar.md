@@ -49,6 +49,7 @@
 
   - [Meeting 1: 23.09.2025](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-1:-23.09.2025)
   - [Meeting 2: 30.09.2025](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-2:-30.09.2025)
+  - [Meeting 3: 07.10.2025](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-3:-07.10.2025)
  
 </details>
 
