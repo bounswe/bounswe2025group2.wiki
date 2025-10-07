@@ -17,6 +17,7 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 - Communicated with TA about requirements, project plan and customary meeting
 - Modified the requirements for Challenge and Notifications [#370](https://github.com/bounswe/bounswe2025group2/issues/370)  
 - Assigned to enhance the notifications page for web [#358](https://github.com/bounswe/bounswe2025group2/issues/358)
+- Assigned to review the implementation of chatting page for web [#362](https://github.com/bounswe/bounswe2025group2/issues/362) 
 
 --------
 
