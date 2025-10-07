@@ -185,7 +185,7 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 
 - 1.1.2.1. Users shall be able to sign up, log in, and log out through accessible form interfaces.
 - 1.1.2.2. Users shall provide an appropriate and unique username along with a unique email address among all users, and a password to sign up. Passwords shall not need to be unique.
-- 1.1.2.3. Usernames shall meet the security criteria. Usernames must start with a lowercase letter, they shall consist only of alphanumeric characters, and contain at least one digit and one letter. Additionally, they shall be able to include characters only from the English alphabet (in accordance with BCP 47 language tagging standards).
+- 1.1.2.3. Usernames shall meet the security criteria. Usernames must start with a lowercase letter, they shall consist only of alphanumeric characters, and contain at least one digit and one letter. Additionally, they shall be able to include characters only from the English alphabet.
 - 1.1.2.4. Email address provided by the user during registration shall be confirmed via a confirmation email. The confirmation process shall meet privacy and security best practices (e.g., use of HTTPS and secure tokens).
 - 1.1.2.5. User passwords shall be strong, meeting the security criteria. Passwords must be at least 8 characters long, they can only include alphanumeric characters, and contain at least one letter and one digit. Password fields shall be masked and meet accessibility requirements (e.g., labeled form elements).
 - 1.1.2.6. Users shall be able to change their password via a confirmation email, sent to the email address provided during registration. This can also be used when users forget their password.
