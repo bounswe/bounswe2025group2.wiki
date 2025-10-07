@@ -66,6 +66,6 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
  - Reviewed assigned issues relating to PR and builds. [#353](https://github.com/bounswe/bounswe2025group2/issues/353)
  - Reviewed the lab 3 report. [#373](https://github.com/bounswe/bounswe2025group2/issues/373)
  - I am assigned to write the Terms of Use to comply with the requirements. [#374](https://github.com/bounswe/bounswe2025group2/issues/374)
- - I am assigned to write the Privacy Policy to comply with the requirements. {#375](https://github.com/bounswe/bounswe2025group2/issues/375)
+ - I am assigned to write the Privacy Policy to comply with the requirements. [#375](https://github.com/bounswe/bounswe2025group2/issues/375)
  - It is also my responsibility to think about how to get cookie consent from users while visiting our site. [#376](https://github.com/bounswe/bounswe2025group2/issues/376)
 ---------
