@@ -109,9 +109,9 @@
     <summary>Ali Ayhan Gunder</summary>
     <ul>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09-22-Ali-Ayhan-G%C3%BCnder">09-22-AliAyhanGunder</a></li>
-    </ul>
-    <ul>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09-29-Ali-Ayhan-G%C3%BCnder">09-29-AliAyhanGunder</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9006%E2%80%90Ali-Ayhan-Gunder">10-06-AliAyhanGunder</a></li>
+
     </ul>
   </details>
 
