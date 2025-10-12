@@ -1,4 +1,4 @@
-# Weekly Report: 10–06 — Ali Ayhan Gunder
+# Weekly Report:
 
 * **Name:** Ali Ayhan Gunder
 * **Date of Report:** October 12, 2025
