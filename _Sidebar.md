@@ -143,8 +143,10 @@
      <ul>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/29-09-Volkan-Bora-Seki</a></li>
     </ul>
+     <ul>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/Weekly-effort-06.10-%E2%80%90-13.10</a></li>
+    </ul>
   </details>
-
   <details>
     <summary>Yusuf Akdoğan</summary>
     <ul>
