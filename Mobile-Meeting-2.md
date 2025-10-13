@@ -15,7 +15,7 @@
 ## Attendees
 - [x] Muhammet Talha Başibüyük  
 - [x] Ali Ayhan Günder  
-- [x] Volkan Bora Seki  
+- [x] Volkan Bora Seki  (Notetaker)
 - [x] Abdullah Umut Hamzaoğulları  
 - [x] Güney Yüksel  
 
