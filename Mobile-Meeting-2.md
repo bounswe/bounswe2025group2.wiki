@@ -1,7 +1,7 @@
 # Meeting Notes
 
 **Date:** 2025-10-10  
-**Time:** 09:00 - 10:30  
+**Time:** 21:00 - 22:30  
 
 ## Agenda
 
