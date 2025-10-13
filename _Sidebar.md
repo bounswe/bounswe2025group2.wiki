@@ -234,7 +234,7 @@
   - **Team Meetings**
     - [Mobil Team Meeting 1: 2025-03-31](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-notes-2025%E2%80%9003%E2%80%9031)
     - [Mobil Team Meeting 2: 2025-04-18](https://github.com/bounswe/bounswe2025group2/wiki/Mobil-Team-Meeting-%232)
-    - [Mobil Team Meeting 3: 2025-04-18](https://github.com/bounswe/bounswe2025group2/wiki/Mobile-Meeting-2)
+    - [Mobil Team Meeting 3: 2025-10-12](https://github.com/bounswe/bounswe2025group2/wiki/Mobile-Meeting-2)
 
 
 </details>
