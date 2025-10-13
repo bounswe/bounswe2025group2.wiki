@@ -11,7 +11,7 @@
 ### Issues
 *   [#350](https://github.com/bounswe/bounswe2025group2/issues/350): Bugfix for mobile Registration page.
 *   [#354](https://github.com/bounswe/bounswe2025group2/issues/354): Creating a roadmap for mobile.
-*   [#335](https://github.com/bounswe/bounswe2025group2/issues/335), [#328](https://github.com/bounswe/bounswe2025group2/issues/335), [#321](https://github.com/bounswe/bounswe2025group2/issues/321), [#359](https://github.com/bounswe/bounswe2025group2/issues/359), [#360](https://github.com/bounswe/bounswe2025group2/issues/360): Review work.
+*   [#335](https://github.com/bounswe/bounswe2025group2/issues/335), [#328](https://github.com/bounswe/bounswe2025group2/issues/335), [#321](https://github.com/bounswe/bounswe2025group2/issues/321), [#359](https://github.com/bounswe/bounswe2025group2/issues/359), [#360](https://github.com/bounswe/bounswe2025group2/issues/360), [#385](https://github.com/bounswe/bounswe2025group2/issues/385): Review work.
 
 ### Pull Requests (PRs)
 *   [PR #327](https://github.com/bounswe/bounswe2025group2/pull/327): Made bugfix.
