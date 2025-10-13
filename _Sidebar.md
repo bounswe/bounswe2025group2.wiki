@@ -180,9 +180,8 @@
     <summary>Abdullah Umut Hamzaogulları</summary>
     <ul>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09-22-AbdullahUmutHamzaogullari">09-22-AbdullahUmutHamzaogullari</a></li>
-    </ul>
-    <ul>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09-29-AbdullahUmutHamzaogullari">09-29-AbdullahUmutHamzaogullari</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10-06-AbdullahUmutHamzaogullari">10-06-AbdullahUmutHamzaogullari</a></li>
     </ul>
   </details>
 
