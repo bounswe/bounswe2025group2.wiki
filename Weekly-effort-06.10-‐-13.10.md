@@ -21,4 +21,5 @@
 ### Other Contributions
 * Participated in **Mobile Team Meeting 2**, contributed to planning post/comment sorting, future issue protocol, and milestone roadmap.  
 * Provided feedback to team members struggling with local environment setup.  
+* Participated on lab3 [link](https://github.com/bounswe/bounswe2025group2/wiki/Lab3#volkan-bora-seki)
 * Contributed to roadmap discussions and task assignments for the upcoming milestone.
