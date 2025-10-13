@@ -12,8 +12,6 @@
 - Chat Page and Forum Page reviews  
 - Progress updates and support for environment setup  
 
-→ [Link to discussed agenda](-PROVIDE THE LINK HERE-)
-
 ## Attendees
 - [x] Muhammet Talha Başibüyük  
 - [x] Ali Ayhan Günder  
