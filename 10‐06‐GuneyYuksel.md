@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Work Completed This Week
+## Work Completed This Week
 
 ### Issues
 *   [#350](https://github.com/bounswe/bounswe2025group2/issues/350): Bugfix for mobile Registration page.
@@ -18,3 +18,4 @@
 
 ### Other Contributions
 *   Attended the lab 3. My [lab 3 contributions](https://github.com/bounswe/bounswe2025group2/wiki/Lab3#güney-yüksel)
+*   Moderated the [Mobile Team Meeting #2](https://github.com/bounswe/bounswe2025group2/wiki/Mobile-Meeting-2). In that meeting, I helped my teammates boot up their working environment.
