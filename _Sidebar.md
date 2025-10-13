@@ -34,6 +34,7 @@
   <summary>📱 Mobile </summary>
 
   - [Meeting-1](https://github.com/bounswe/bounswe2025group2/wiki/Mobile-Team-Meeting%E2%80%901-:-10-01-2025)
+  - [Meeting-2](https://github.com/bounswe/bounswe2025group2/wiki/Mobile-Meeting-2)
 
 </details>
 
