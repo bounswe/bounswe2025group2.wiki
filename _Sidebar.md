@@ -194,6 +194,14 @@
 </details>
 </details>
 
+<details>
+  <summary>Milestone Demo Docs</summary>
+  <ul>
+    <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/Initial-Milestone-Demo-Preparation">Initial milestone demo preparation</a>
+</li>
+  </ul>
+</details>
+
 
 ----
 
