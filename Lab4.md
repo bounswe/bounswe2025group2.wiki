@@ -46,10 +46,10 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 
 ## Ali Ayhan Günder
-- Added project description and README to the CMPE 451 GitHub project. [#355](https://github.com/bounswe/bounswe2025group2/issues/355)
-- Discussed W3C requirements and identified relevant accessibility standards with the team.
-- Analyzed assigned requirement sections (1.1.4–1.1.6) for W3C compatibility and documented which are compliant or need minor adjustments.[#364](https://github.com/bounswe/bounswe2025group2/issues/364)
-- Prepared simplified compliance notes to ensure alignment with WCAG 2.2 AA and HTML5 standards.[#359](https://github.com/bounswe/bounswe2025group2/issues/359)
+- Research strategies to enhance the inclusivity of the mobile application for users with disabilities. [#402](https://github.com/bounswe/bounswe2025group2/issues/402)  
+- Discuss the topics covered during the lecture and summarize key takeaways.  
+- Assist teammates in defining the **demo structure** and **user scenarios** for both web and mobile applications.  
+- Explain the **project goal**: improving inclusivity for users with disabilities. [#402](https://github.com/bounswe/bounswe2025group2/issues/402)  
 
 
 
