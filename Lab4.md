@@ -25,10 +25,6 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 ## Berkay Buğra Gök
 
-- Discussed the project plan items and created necessary issues [#354](https://github.com/bounswe/bounswe2025group2/issues/354)
-- Suggested revisions for requirements [#367](https://github.com/bounswe/bounswe2025group2/issues/367)
-- Explained the new deployment pipeline [#356](https://github.com/bounswe/bounswe2025group2/issues/356)
-- Discussed the "Branch protection topic with TA, to ensure CI/CD is in place"
 
 
 ---------
@@ -43,10 +39,6 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 
 ## Güney Yüksel
-- Reviewed SRS. [#385](https://github.com/bounswe/bounswe2025group2/issues/385)
-- Added Issues for roadmap of our Mobile. [#361](https://github.com/bounswe/bounswe2025group2/issues/361), [#363](https://github.com/bounswe/bounswe2025group2/issues/363), [#365](https://github.com/bounswe/bounswe2025group2/issues/365),
-[#368](https://github.com/bounswe/bounswe2025group2/issues/368), [#377](https://github.com/bounswe/bounswe2025group2/issues/377),
-[#381](https://github.com/bounswe/bounswe2025group2/issues/381), [#382](https://github.com/bounswe/bounswe2025group2/issues/382) 
 - Actively participated in our discussions.
 
 ---------
