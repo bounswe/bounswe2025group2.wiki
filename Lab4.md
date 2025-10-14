@@ -70,11 +70,10 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 ---------
 
-
 ## Yusuf Akdoğan
- - Note-taker [#373](https://github.com/bounswe/bounswe2025group2/issues/373)
- - Communicated with TA about requirements, project plan and customary meeting
- - Moderator of the review of the requirements [#360](https://github.com/bounswe/bounswe2025group2/issues/360).
+ - Communicated with TA about document uploading procedure for milestone 1 demo structure
+ - Actively participated in discussion about relevant lab tasks and inculusivility
+ - Created [This PR](https://github.com/bounswe/bounswe2025group2/pull/403) for web forum front end implementation
 
 
 ---------
