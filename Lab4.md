@@ -68,6 +68,7 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 - Determined the Demo scenarios [#410](https://github.com/bounswe/bounswe2025group2/issues/410)
 - Discussed the inclusive ideas [#408](https://github.com/bounswe/bounswe2025group2/issues/408)
 - Told the topics covered in lecture [#401](https://github.com/bounswe/bounswe2025group2/issues/401)
+- I took the role of Mobile part's presenter on the demo within next week.
 
 ---------
 
