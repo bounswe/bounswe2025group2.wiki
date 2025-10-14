@@ -150,6 +150,36 @@ GenFit is a comprehensive fitness platform designed to connect youth with local 
 
 Introduction (Abdullah Umut)
 
+### Presentation – Introduction (Talking Points)
+
+* **1. Problem Definition**
+
+  * Many young people struggle to maintain consistent fitness habits.
+  * Lack of motivation, guidance, and social engagement makes it difficult to stay active.
+  * Our project addresses this issue by creating a **youth-focused fitness platform** that connects users with **coaches**, supports **goal setting**, and fosters **healthy competition** through **leaderboards** and community features.
+
+* **2. Overview of Features** *(brief mention only)*
+
+  * User–coach interaction and personalized workout plans
+  * Goal tracking and progress visualization
+  * Leaderboards and challenges for motivation
+  * Community engagement tools (comments, reactions, etc.)
+  * Cross-platform availability (mobile and web)
+
+* **3. Inclusivity, Participatory Design, and Accessibility**
+
+  * Designed through **feedback sessions** with potential users and coaches to ensure participatory development.
+  * Inclusive design to accommodate disabilities and users with special needs such as neurodivergence.
+  * Accessibility considerations: **clear visuals**, **readable typography**, **color contrast compliance**, and **screen-reader compatibility** across platforms.
+  * Easy to navigate all throughout the app and the website: We can navigate everywhere in at most three clicks.
+
+* **4. Standards, Safety, and Privacy**
+
+  * Followed **W3C standards** for web accessibility and interoperability.
+  * Implemented **user safety measures**: content moderation, secure interactions, and verification for coaches.
+  * Ensured **user privacy** by applying **data minimization**, **secure authentication**, and **encrypted communication** protocols.
+
+
 —
 
 Web Demo (Doran)
