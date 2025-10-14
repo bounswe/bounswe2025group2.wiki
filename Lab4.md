@@ -27,7 +27,9 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 ## Berkay Buğra Gök
 
-
+- Couldn't attend to the lab this time, but kept in touch online and followed the opened issues and taken decisions.
+- Been asked if we should focus on the chat page to demonstrate on milestone demo [#362](https://github.com/bounswe/bounswe2025group2/issues/362)
+- Taken role as front demo helper. [link](https://github.com/bounswe/bounswe2025group2/issues/405#issuecomment-3401801869)
 
 ---------
  
