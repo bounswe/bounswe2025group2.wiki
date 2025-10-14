@@ -37,7 +37,9 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 
 ## Güney Yüksel
-- Actively participated in our discussions.
+- Suggested possible scenarios for the demo.
+- Discussed important feedback points on inclusivity for the demo.
+- [#412](https://github.com/bounswe/bounswe2025group2/issues/412): Improved mobile roadmap.
 
 ---------
 
