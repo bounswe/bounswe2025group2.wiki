@@ -8,6 +8,7 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 ## Alperen Akyol
 
  - Define Demo Structure and User Scenarios. [#405](https://github.com/bounswe/bounswe2025group2/issues/405).
+ - Taken role as front demo helper. [link](https://github.com/bounswe/bounswe2025group2/issues/405#issuecomment-3401801869)
 
 ----------
 
