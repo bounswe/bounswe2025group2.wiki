@@ -35,7 +35,7 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 ## Talha Başıbüyük
 - Communicated with TA regarding inclusivity.
 - Taken meeting notes [#411](https://github.com/bounswe/bounswe2025group2/issues/411).
-- 
+- Participated in discussions.
 
 ---------
 
