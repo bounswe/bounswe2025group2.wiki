@@ -59,10 +59,9 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 
 ## Doran Pamukçu
-- Communicated with TA about our lab report format and adding issues.
-- Refined our SRS requirements on my part.[#375](https://github.com/bounswe/bounswe2025group2/issues/375)
-- Created a backend related issue for our project planning.[#389](https://github.com/bounswe/bounswe2025group2/issues/389)
-- Worked on my latest PR. [#351](https://github.com/bounswe/bounswe2025group2/pull/351)
+- Participated in discussions about inclusivity and demo preparation
+- Created the initial version of the demo document that contains our presentation structure [#417](https://github.com/bounswe/bounswe2025group2/issues/417)
+- Took the role of Web part's presenter 
 
 ---------
 
