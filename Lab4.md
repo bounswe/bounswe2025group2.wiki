@@ -19,6 +19,8 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 - Participated in discussions.
 - Reviewed the deployed application to make sure that it serving requests as expected. Related [issue](https://github.com/bounswe/bounswe2025group2/issues/404)
 - Detected an error in the application homepage, created an [issue](https://github.com/bounswe/bounswe2025group2/issues/407) to fix it.  
+- Assigned to review the [PR](https://github.com/bounswe/bounswe2025group2/pull/403) on the forum.
+- Assigned as observer in the next week's demo.
 
 --------
 
