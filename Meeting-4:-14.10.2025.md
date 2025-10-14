@@ -1,20 +1,20 @@
 # Meeting Notes
 
-**Date:** 2025-10-14  
+**Date:** 2025-10-14 
 **Time:** 15.00–17.00
 
 ## Agenda
-- Review of updated requirements  
-- Project roadmap refinement  
+- Review of our tech status
+- Disambiguate inclusivity demands 
 - Progress updates on frontend and mobile  
-- CI/CD and deployment overview  
+- Milestone demo scenario, assigning roles
 
 --------------------------------------------
 
 ## Attendees
-- [x] Yusuf Akdoğan  
+- [x] Yusuf Akdoğan
 - [x] Alperen Akyol  
-- [x] Muhammet Talha Başibüyük  **(Note taker)**  
+- [x] Muhammet Talha Başibüyük  **(Note taker)**    
 - [x] Ahmet Burak Çiçek  
 - [ ] Berkay Buğra Gök  
 - [x] Ali Ayhan Günder  
@@ -23,22 +23,28 @@
 - [x] Güney Yüksel  
 - [x] Abdullah Umut Hamzaoğulları  
 
-## Disclaimer
-We were initially supposed to **update our requirements** and **derive a detailed project roadmap**. However, since **Yusuf and Abdullah** had already updated the requirements during the previous week ([Issue #336](https://github.com/bounswe/bounswe2025group2/issues/336)), this meeting focused mainly on **reviewing the requirements** and **refining the roadmap** instead.
+--------------------------------------------
 
 ## Discussion Points
 
-- The team reviewed all requirements in detail during the meeting ([Issue #360](https://github.com/bounswe/bounswe2025group2/issues/360)).  
-- The project roadmap was updated and clarified as much as possible to align with the upcoming milestones.  
-- **Berkay** presented an overview of the **CI/CD pipeline** and explained the **current state of project deployment**.  
-- Each subteam shared progress updates and made some necessary discussions about page design or api calls.
-- Our database is not populating challenges. Berkay decided to look into it.
-- The team agreed to **finalize the basic application features** (forum, profile, home page, login and registration, deployment, notifications, goals, challenges, and leaderboard) as much as possible **before the customary meeting** scheduled for **October 10**.  
-- After the customary meeting, development will proceed based on the feedback received, targeting the **first milestone on October 21**.  
-- Issues related to milestone deliverables will be created and assigned during **next week’s meeting**.
+- The team discussed **inclusivity** and possible **feature ideas** to support **paraplegic users**, such as specialized challenges and adaptive AI systems.  
+- The **TA** joined the discussion and provided feedback on the **feasibility and ethical aspects**, leading to several refined suggestions including **specialized mentors with relevant qualifications**.  
+- **Abdullah** emphasized the importance of **quality moderation** to maintain a safe and supportive environment, given the platform’s focus on **youth fitness and sports**.  
+- The **web frontend** has already been deployed, while the **mobile frontend** is expected to be ready before the **first milestone**.  
+- **Doran** created a shared **Google Docs** document where the team collaboratively drafted and refined **demo scenarios**. This will continue being worked on and will be turned into a wiki page.
+- The team discussed **scenario content** and agreed on how to structure demonstrations to **highlight key features** and **gather targeted feedback** from the instructor.  
+- Roles for the **demo presentation** were assigned:  
+  - **Genfit Introduction:** Abdullah, Umut  
+  - **Web Demo Presenter:** Doran  
+  - **Web Demo Helpers:** Alperen, Berkay  
+  - **Mobile Demo Presenter:** Volkan  
+  - **Mobile Demo Helpers:** Güney, Talha  
+  - **Notetakers for Feedback:** Yusuf, Ayhan  
+  - **Observer:** Ahmet  
+- The team **drafted and rehearsed** the demo scripts in preparation for the presentation.
 
 ## Action Items
-- Complete the basic application components before **October 10**.  
-- Prepare for the **customary meeting** and collect feedback for the next milestone.  
-- Define milestone deliverable issues during **next week’s meeting**.  
-- Population of database for challenges (**Berkay**).  
+
+- Continue development of **unfinished web and mobile pages/features**.  
+- Finalize **demo scenario rehearsals** before the upcoming milestone presentation.  
+- Collect **feedback during the demo** and document it for follow-up improvements.  
