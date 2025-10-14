@@ -85,9 +85,8 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 ---------
 
 ## Abdullah Umut Hamzaoğulları
-- Proposed and created two issues to improve inclusivity in our project:
-- Coaches Will Indicate Specialities for Users with Special Needs [(#406)](https://github.com/bounswe/bounswe2025group2/issues/406)
-- AI Coach Feature: Inclusive Customization for Users with Special Needs [(#409)](https://github.com/bounswe/bounswe2025group2/issues/409)
+- Proposed a feature to improve inclusivity in our project: Coaches Will Indicate Specialities for Users with Special Needs [(#406)](https://github.com/bounswe/bounswe2025group2/issues/406)
+- Proposed another feature to improve inclusivity in our project called AI Coach Feature: Inclusive Customization for Users with Special Needs [(#409)](https://github.com/bounswe/bounswe2025group2/issues/409)
 - Assigned to present the "Introduction" part of the presentation for our milestone 1:
 - Created and documented my own script: Add "Introduction" talking points to the demo presentation script [(#416)](https://github.com/bounswe/bounswe2025group2/issues/416)
 - Contributed actively to team discussions on how to move forward and improve our project. [(#415)](https://github.com/bounswe/bounswe2025group2/issues/415)
