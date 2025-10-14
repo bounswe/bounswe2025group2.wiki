@@ -10,6 +10,7 @@
 ### Issues
 * Created issue [#407](https://github.com/bounswe/bounswe2025group2/issues/407): Fix Profile Button in Homepage Dropdown
 * Created issue [#404](https://github.com/bounswe/bounswe2025group2/issues/404): Confirm the tech status
+* Created issue [#418](https://github.com/bounswe/bounswe2025group2/issues/418): Implementation of redirection from notifications to relevant thread or comment 
 * Reviewed issue [#343](https://github.com/bounswe/bounswe2025group2/issues/343): Forum Page Implementation - Front end   
 
 ### Pull Requests (PRs)
@@ -17,4 +18,4 @@
 
 ### Other Contributions
 *   Participated in the weekly lab session. 
-*   Participated in discussion about requirements specification.   
+*   Participated in discussion about the next week's demo.   
