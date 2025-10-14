@@ -63,7 +63,8 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 ## Doran Pamukçu
 - Participated in discussions about inclusivity and demo preparation
 - Created the initial version of the demo document that contains our presentation structure [#417](https://github.com/bounswe/bounswe2025group2/issues/417)
-- Took the role of Web part's presenter 
+- Took the role of Web part's presenter for the demo next week
+- Reviewed the issues of my teammates [#415](https://github.com/bounswe/bounswe2025group2/issues/415), [#410](https://github.com/bounswe/bounswe2025group2/issues/410), [#408](https://github.com/bounswe/bounswe2025group2/issues/408), [#401](https://github.com/bounswe/bounswe2025group2/issues/401)
 
 ---------
 
