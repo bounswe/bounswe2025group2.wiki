@@ -94,6 +94,7 @@
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09%E2%80%9022%E2%80%90AhmetBurakCicek">09-22-AhmetBurakCicek</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09%E2%80%9029%E2%80%90AhmetBurakCicek">09-29-AhmetBurakCicek</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/06%E2%80%9010%E2%80%90AhmetBurakCicek">10-06-AhmetBurakCicek</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9013%E2%80%90AhmetBurakCicek">13-06-AhmetBurakÇiçek</a></li>
     </ul>
   </details>
 
