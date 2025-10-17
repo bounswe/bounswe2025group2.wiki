@@ -14,6 +14,7 @@
 * Reviewed issue [#343](https://github.com/bounswe/bounswe2025group2/issues/343): Forum Page Implementation - Front end   
 
 ### Pull Requests (PRs)
+* Created PR [#425](https://github.com/bounswe/bounswe2025group2/pull/425): Fix Profile Button in Homepage Dropdown
 * Reviewed PR [#403](https://github.com/bounswe/bounswe2025group2/pull/403): Restructure front forum
 
 ### Other Contributions
