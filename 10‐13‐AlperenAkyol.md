@@ -16,6 +16,7 @@
 
 ### Pull Requests (PRs)
 *   Created PR [#403](https://github.com/bounswe/bounswe2025group2/pull/403): "Restructure front forum".
+*   Created PR [#427](https://github.com/bounswe/bounswe2025group2/pull/427): "[Restructure front forum](feat: add chat functionality back)".
 
 ### Meetings
 *   Attended lab 4 [meeting](https://github.com/bounswe/bounswe2025group2/wiki/Lab4).
