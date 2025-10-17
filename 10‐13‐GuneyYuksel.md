@@ -9,8 +9,10 @@
 ## Work Completed This Week
 
 ### Issues
+* [#414](https://github.com/bounswe/bounswe2025group2/issues/414): Updating mobile's backend connections.
 
 ### Pull Requests (PRs)
+* [PR #423](https://github.com/bounswe/bounswe2025group2/pull/423): Updating mobile's backend connections.
 
 ### Other Contributions
 *   Attended the lab 4. My [lab 4 contributions](https://github.com/bounswe/bounswe2025group2/wiki/Lab4#güney-yüksel)
