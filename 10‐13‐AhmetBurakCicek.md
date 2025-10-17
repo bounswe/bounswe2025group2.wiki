@@ -15,6 +15,7 @@
 
 ### Pull Requests (PRs)
 * Created PR [#425](https://github.com/bounswe/bounswe2025group2/pull/425): Fix Profile Button in Homepage Dropdown
+* Created PR [#426](https://github.com/bounswe/bounswe2025group2/pull/426): Routing from notification to forum
 * Reviewed PR [#403](https://github.com/bounswe/bounswe2025group2/pull/403): Restructure front forum
 
 ### Other Contributions
