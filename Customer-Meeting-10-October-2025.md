@@ -6,7 +6,7 @@
 - [x] Yusuf Akdoğan (Note Taker, Communicator)  
 - [x] Alperen Akyol  
 - [x] Muhammet Talha Başibüyük  
-- [x] Ahmet Burak Çiçek  
+- [ ] Ahmet Burak Çiçek  
 - [x] Berkay Buğra Gök  
 - [x] Ali Ayhan Günder  
 - [x] Doran Pamukçu  
