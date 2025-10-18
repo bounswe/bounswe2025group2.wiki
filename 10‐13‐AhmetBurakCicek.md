@@ -12,6 +12,7 @@
 * Created issue [#404](https://github.com/bounswe/bounswe2025group2/issues/404): Confirm the tech status
 * Created issue [#418](https://github.com/bounswe/bounswe2025group2/issues/418): Implementation of redirection from notifications to relevant thread or comment 
 * Reviewed issue [#343](https://github.com/bounswe/bounswe2025group2/issues/343): Forum Page Implementation - Front end   
+* Reviewed issue  [#362](https://github.com/bounswe/bounswe2025group2/issues/362): Implement the Chatting Page
 
 ### Pull Requests (PRs)
 * Created PR [#425](https://github.com/bounswe/bounswe2025group2/pull/425): Fix Profile Button in Homepage Dropdown
