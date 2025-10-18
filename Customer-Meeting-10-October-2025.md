@@ -3,19 +3,19 @@
 ## Attendees
 
 **From Team:**  
-- [ ] Yusuf Akdoğan (Note Taker, Communicator)  
-- [ ] Alperen Akyol  
-- [ ] Muhammet Talha Başibüyük  
-- [ ] Ahmet Burak Çiçek  
-- [ ] Berkay Buğra Gök  
-- [ ] Ali Ayhan Günder  
-- [ ] Doran Pamukçu  
-- [ ] Volkan Bora Seki  
-- [ ] Güney Yüksel  
-- [ ] Abdullah Umut Hamzaoğulları  
+- [x] Yusuf Akdoğan (Note Taker, Communicator)  
+- [x] Alperen Akyol  
+- [x] Muhammet Talha Başibüyük  
+- [x] Ahmet Burak Çiçek  
+- [x] Berkay Buğra Gök  
+- [x] Ali Ayhan Günder  
+- [x] Doran Pamukçu  
+- [x] Volkan Bora Seki  
+- [x] Güney Yüksel  
+- [x] Abdullah Umut Hamzaoğulları  
 
 **From Customer Side:**  
-- [ ] Kutay Eroğlu (Customer Representative, Teaching Assistant)  
+- [x] Kutay Eroğlu (Customer Representative, Teaching Assistant)  
 
 ---
 
