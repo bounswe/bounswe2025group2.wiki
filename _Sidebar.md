@@ -161,10 +161,10 @@
 
   <details>
     <summary>Güney Yüksel</summary>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09-22‐GuneyYuksel">09-22-GuneyYuksel</a></li>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09-29‐GuneyYuksel">09-29-GuneyYuksel</a></li>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10-06‐GuneyYuksel">10-06-GuneyYuksel</a></li>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10-13‐GuneyYuksel">10-13-GuneyYuksel</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09‐22‐GuneyYuksel">09‐22‐GuneyYuksel</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09‐29‐GuneyYuksel">09‐29‐GuneyYuksel</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10‐06‐GuneyYuksel">10‐06‐GuneyYuksel</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10‐13‐GuneyYuksel">10‐13‐GuneyYuksel</a></li>
   </details>
 
   <details>
