@@ -1,7 +1,7 @@
 # Weekly Report: [09-29-YusufAkdoğan]
 
 *   **Name:** Yusuf Akdoğan
-*   **Date of Report:** September 29, 2025
+*   **Date of Report:** October 6, 2025
 *   **Reporting Period:** September 29, 2025 - October 06, 2025 
 
 ---
