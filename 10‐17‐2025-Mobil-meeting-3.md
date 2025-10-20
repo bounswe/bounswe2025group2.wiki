@@ -12,7 +12,6 @@
 - Demonstration of nearly finished Goal and Notification pages  
 - Brainstorming demo scenario ideas for next week’s milestone  
 
---> [Link to discussed agenda](-PROVIDE THE LINK HERE-)
 
 ## Attendees
 - [x] Abdullah Umut Hamzaoğulları  
