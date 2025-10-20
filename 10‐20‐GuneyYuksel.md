@@ -11,7 +11,7 @@
 ### Issues
 
 ### Pull Requests (PRs)
-[PR #429](https://github.com/bounswe/bounswe2025group2/pull/429): Reviewed
+[PR #429](https://github.com/bounswe/bounswe2025group2/pull/429), [PR #433](https://github.com/bounswe/bounswe2025group2/pull/433): Reviewed
 
 ### Other Contributions
 *   Attended the demo.
