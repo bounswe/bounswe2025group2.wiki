@@ -2,7 +2,7 @@
 
 * **Name:** Volkan Bora Seki  
 * **Date of Report:** October 20, 2025  
-* **Reporting Period:** October 13, 2025 - October 19, 2025  
+* **Reporting Period:** October 13, 2025 - October 20, 2025  
 
 ---
 
