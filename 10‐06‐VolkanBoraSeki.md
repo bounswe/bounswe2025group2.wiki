@@ -1,4 +1,4 @@
-# Weekly Report: 10-13-Volkan Bora Seki
+# Weekly Report: 10-06-Volkan Bora Seki
 
 * **Name:** Volkan Bora Seki  
 * **Date of Report:** October 13, 2025  
