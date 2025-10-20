@@ -14,4 +14,4 @@
 
 ### Issues
 *   Created issue [#336](https://github.com/bounswe/bounswe2025group2/issues/336): Requirements update after meeting 2
-*   Assigned issue [#343](https://github.com/bounswe/bounswe2025group2/issues/342): Forum page implementation - front nd
+*   Assigned issue [#343](https://github.com/bounswe/bounswe2025group2/issues/343): Forum page implementation - front nd
