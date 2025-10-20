@@ -73,6 +73,7 @@
 
 | Name | Date | Reason for Change | Version | 
 |------|------|-------------------|---------|
+| A small change after lab 3 | 20/10/2025 | 2.1.2 and 2.1.3 are merged | 3.0.3 |
 | Improve formatting and clarity of requirements | 07/10/2025 | Clarified wording, ensured consistent style, and improved markup readability for 1.2.4 and 1.2.5 sections | 3.0.2 |
 | add cross domain requrement | 02/10/2025 | unauthorized cross-domain requests will be covered using django's built-in mechanisms | 3.0.1 |
 | **Enhancements for Cmpe 451**  | 02/10/2025 | Updating requirements based on new enhancements for Cmpe 451 course | 3.0.0 |
@@ -313,10 +314,9 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 <details><summary>2.1. Performance</summary><blockquote>
 
 - 2.1.1. The system should support up to 1000 concurrent users.
-- 2.1.2. The main page should load within 1 second under normal network conditions
-- 2.1.3. The main page of application & web page should load within 1 second under normal network conditions
-- 2.1.4. logging in to an account should take at most 3 seconds under normal network conditions
-- 2.1.5. upon completion of a challenge, the leaderboard should take at most 1 minute to be updated
+- 2.1.2. The main page of application & web page should load within 1 second under normal network conditions
+- 2.1.3. logging in to an account should take at most 3 seconds under normal network conditions
+- 2.1.4. upon completion of a challenge, the leaderboard should take at most 1 minute to be updated
 </blockquote>
 </details>
 
