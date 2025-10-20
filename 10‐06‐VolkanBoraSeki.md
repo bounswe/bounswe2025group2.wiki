@@ -17,7 +17,7 @@
 * Implemented **Goal Page** component with functionality for creating and tracking user goals – [#330](https://github.com/bounswe/bounswe2025group2/issues/330) *(currently awaiting review)*  
 
 ### Pull Requests (PRs)
-
+https://github.com/bounswe/bounswe2025group2/pull/398
 ### Other Contributions
 * Participated in **Mobile Team Meeting 2**, contributed to planning post/comment sorting, future issue protocol, and milestone roadmap.  
 * Provided feedback to team members struggling with local environment setup.  
