@@ -6,5 +6,5 @@
 
 ---
 
-*   Attended the lab 2. My [lab 2 contributions](https://github.com/bounswe/bounswe2025group2/wiki/Lab2#güney-yüksel)
+*   Attended the lab 2. My [lab 2 contributions](https://github.com/bounswe/bounswe2025group2/wiki/Lab2#volkan-bora-seki)
 *   Attended the mobile team meeting 
