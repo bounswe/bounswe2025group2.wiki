@@ -9,9 +9,11 @@
 ## Work Completed This Week
 
 ### Issues
+* [#434](https://github.com/bounswe/bounswe2025group2/issues/434): new default profile pic on home page
 
 ### Pull Requests (PRs)
-[PR #429](https://github.com/bounswe/bounswe2025group2/pull/429), [PR #433](https://github.com/bounswe/bounswe2025group2/pull/433): Reviewed
+* [PR #435](https://github.com/bounswe/bounswe2025group2/pull/435): new default profile pic on home page
+* [PR #429](https://github.com/bounswe/bounswe2025group2/pull/429), [PR #433](https://github.com/bounswe/bounswe2025group2/pull/433): Reviewed
 
 ### Other Contributions
 *   Attended the demo.
