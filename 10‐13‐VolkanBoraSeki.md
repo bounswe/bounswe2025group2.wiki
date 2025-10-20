@@ -23,11 +23,11 @@
   - Introduced two fully functional React Native pages: *Goals* and *Notifications*.  
   - Implemented full CRUD integration with the Django backend, including CSRF-safe API requests.  
   - Adjusted all frontend API connections following Güney’s major refactor for improved structure and maintainability.  
-  - Validated both pages across light/dark themes and ensured compatibility with new backend routes.  
+  - Ensured compatibility with new backend routes.  
 
 ---
 
 ### Other Contributions
-* Attended the project lecture and communicated the lecturer’s updates to the team.  
+* Attended the lecture and communicated the lecturer’s updates to the team.  
 * Actively participated in inclusive idea discussions to enhance team collaboration.  
 * Took detailed notes during **Mobile Team Meeting 3** and updated the shared documentation.  
