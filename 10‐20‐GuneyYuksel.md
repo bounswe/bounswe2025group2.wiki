@@ -1,4 +1,4 @@
-# Weekly Report: [10-13-GuneyYuksel]
+# Weekly Report: [10-20-GuneyYuksel]
 
 *   **Name:** Güney Yüksel
 *   **Date of Report:** October 20, 2025
@@ -10,9 +10,11 @@
 
 ### Issues
 * [#434](https://github.com/bounswe/bounswe2025group2/issues/434): new default profile pic on home page
+* [#363](https://github.com/bounswe/bounswe2025group2/issues/363): chat implementation on mobile
 
 ### Pull Requests (PRs)
 * [PR #435](https://github.com/bounswe/bounswe2025group2/pull/435): new default profile pic on home page
+* [PR #436](https://github.com/bounswe/bounswe2025group2/pull/436): chat implementation on mobile
 * [PR #429](https://github.com/bounswe/bounswe2025group2/pull/429), [PR #433](https://github.com/bounswe/bounswe2025group2/pull/433): Reviewed
 
 ### Other Contributions
