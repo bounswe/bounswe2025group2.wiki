@@ -14,6 +14,7 @@
 * Reviewed issue [#410](https://github.com/bounswe/bounswe2025group2/issues/410).  
 * Joined discussions for issue [#408](https://github.com/bounswe/bounswe2025group2/issues/408).  
 * Provided insights and clarifications for issue [#401](https://github.com/bounswe/bounswe2025group2/issues/401).  
+* Attended mobile team meeting 3 and took the meeting notes [link](https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9017%E2%80%902025-Mobil-meeting-3)
 
 ---
 
