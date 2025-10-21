@@ -16,7 +16,8 @@
 ### Pull Requests (PRs)
 * [PR #435](https://github.com/bounswe/bounswe2025group2/pull/435): new default profile pic on home page
 * [PR #436](https://github.com/bounswe/bounswe2025group2/pull/436): chat implementation on mobile
-* [PR #429](https://github.com/bounswe/bounswe2025group2/pull/429), [PR #433](https://github.com/bounswe/bounswe2025group2/pull/433), [PR #391](github.com/bounswe/bounswe2025group2/pull/391): Reviewed
+* [PR #391](https://github.com/bounswe/bounswe2025group2/pull/391), [PR #444](https://github.com/bounswe/bounswe2025group2/pull/444): Did bugfix
+* [PR #429](https://github.com/bounswe/bounswe2025group2/pull/429), [PR #433](https://github.com/bounswe/bounswe2025group2/pull/433), [PR #391](https://github.com/bounswe/bounswe2025group2/pull/391): Reviewed
 
 ### Other Contributions
 *   Attended the demo.
