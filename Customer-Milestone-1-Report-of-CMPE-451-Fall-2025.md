@@ -5,14 +5,14 @@ Each deliverable must be linked **within your repository or wiki** (external lin
 
 | Deliverable | Description | Link |
 |--------------|--------------|------|
-| **Revised Software Requirements Specification (SRS)** | Updated and refined requirements document based on feedback | [Link to SRS](...) |
-| **Revised Software Design (UML Diagrams)** | Updated design artifacts including class, sequence, and component diagrams | [Link to Design Page](...) |
-| **Team Development Policies** | Communication plan, Git branching/committing policies, and workflow conventions | [Link to Policies](...) |
-| **Project Plan** | Updated timeline, responsibilities, and upcoming milestones | [Link to Project Plan](...) |
-| **Weekly Reports and Meeting Notes** | Weekly progress summaries and meeting documentation | [Link to Weekly Reports](...) |
+| **Revised Software Requirements Specification (SRS)** | Updated and refined requirements document based on feedback | [Link to SRS](https://github.com/bounswe/bounswe2025group2/wiki/Requirements) |
+| **Revised Software Design (UML Diagrams)** | Updated design artifacts including class, sequence, and component diagrams | [TO BE DONE](...) |
+| **Team Development Policies** | Communication plan, Git branching/committing policies, and workflow conventions | [Link to Policies](https://github.com/bounswe/bounswe2025group2/wiki/Communication-Plan) |
+| **Project Plan** | Updated timeline, responsibilities, and upcoming milestones | [Link to Project Plan](https://github.com/orgs/bounswe/projects/130) |
+| **Weekly Reports and Meeting Notes** | Weekly progress summaries and meeting documentation | [TO BE DONE](...) |
 | **Milestone Review** | Reflection on progress, deliverables, and process | [See Below](#milestone-review) |
 | **Individual Contributions** | Team member contributions and references | [See Below](#individual-contributions) |
-| **Pre-release Software (v0.x.0-beta)** | Containerized and deployed version of the software with demo-ready features | [GitHub Release Link](...) |
+| **Pre-release Software (v0.x.0-beta)** | Containerized and deployed version of the software with demo-ready features | [TO BE DONE](...) |
 
 ---
 
