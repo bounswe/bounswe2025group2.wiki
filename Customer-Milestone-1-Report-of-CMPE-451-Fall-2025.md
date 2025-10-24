@@ -494,6 +494,7 @@ No major merge conflicts were encountered during development or review processes
 
   * [#325 - Create Milestones & Project](https://github.com/bounswe/bounswe2025group2/issues/325)
   * [#354 - Elobarate project plan](https://github.com/bounswe/bounswe2025group2/issues/354)
+  * [#459 - Update Milestone Review Section](https://github.com/bounswe/bounswe2025group2/issues/459)
   * Review Work: [#335](https://github.com/bounswe/bounswe2025group2/issues/335), [#328](https://github.com/bounswe/bounswe2025group2/issues/328), [#321](https://github.com/bounswe/bounswe2025group2/issues/321), [#359](https://github.com/bounswe/bounswe2025group2/issues/359), [#360](https://github.com/bounswe/bounswe2025group2/issues/360), [#385](https://github.com/bounswe/bounswe2025group2/issues/385), [#393](https://github.com/bounswe/bounswe2025group2/issues/393), [#384](https://github.com/bounswe/bounswe2025group2/issues/384), [#424](https://github.com/bounswe/bounswe2025group2/issues/424), [#347](https://github.com/bounswe/bounswe2025group2/issues/347), [#447](https://github.com/bounswe/bounswe2025group2/issues/447)
 
 * **Pull Requests Created/Reviewed:**
