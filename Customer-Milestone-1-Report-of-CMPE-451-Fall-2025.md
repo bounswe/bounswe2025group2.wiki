@@ -467,5 +467,65 @@ No major merge conflicts were encountered during development or review processes
 
 ---
 
+
+### Güney Yüksel
+
+* **Responsibilities:**
+  I was responsible for managing the **mobile front-end development**. I was the reviewer on most of the mobile development issues. I moderated all the mobile meetings. I attended every demo session, team meeting, customer meeting. I planned future issues which was our roadmap on mobile. I developed certain pages in out app. I helped my friends with setting up their work environment. In my friends' branches, I made some bugfix work.
+
+* **Main Contributions:**
+
+  * Refactored mobile code.
+  * Added Login & Registration Pages.
+  * Added Chat Pages.
+  * Helped with bugfixing wherever needed in mobile.
+  * I used the emulator in our Demo.
+
+* **Code-related Significant Issues:**
+
+  * [#326 - Refactor Mobile - Initial Cleanup](https://github.com/bounswe/bounswe2025group2/issues/326)
+  * [#350 - Bugfix - Registration Mobile](https://github.com/bounswe/bounswe2025group2/issues/350)
+  * [#414 - Mobile Implementation | Online Backend Integration](https://github.com/bounswe/bounswe2025group2/issues/414)
+  * [#434 - Mobile Bugfix | Default Profile Picutres are false](https://github.com/bounswe/bounswe2025group2/issues/434)
+  * [#363 - Mobile Implementation | Chat](https://github.com/bounswe/bounswe2025group2/issues/363)
+  * [#448 - Build Mobile APK](https://github.com/bounswe/bounswe2025group2/issues/448)
+
+* **Non-code-related Significant Issues:**
+
+  * [#325 - Create Milestones & Project](https://github.com/bounswe/bounswe2025group2/issues/325)
+  * [#354 - Elobarate project plan](https://github.com/bounswe/bounswe2025group2/issues/354)
+  * Review Work: [#335](https://github.com/bounswe/bounswe2025group2/issues/335), [#328](https://github.com/bounswe/bounswe2025group2/issues/328), [#321](https://github.com/bounswe/bounswe2025group2/issues/321), [#359](https://github.com/bounswe/bounswe2025group2/issues/359), [#360](https://github.com/bounswe/bounswe2025group2/issues/360), [#385](https://github.com/bounswe/bounswe2025group2/issues/385), [#393](https://github.com/bounswe/bounswe2025group2/issues/393), [#384](https://github.com/bounswe/bounswe2025group2/issues/384), [#424](https://github.com/bounswe/bounswe2025group2/issues/424), [#347](https://github.com/bounswe/bounswe2025group2/issues/347), [#447](https://github.com/bounswe/bounswe2025group2/issues/447)
+
+* **Pull Requests Created/Reviewed:**
+
+  * **Created:**
+
+    *[#327 - Mobile Cleanup](https://github.com/bounswe/bounswe2025group2/pull/327)
+    *[#423 - Online Backend Integration for Mobile](https://github.com/bounswe/bounswe2025group2/pull/423)
+    *[#434 - Mobile Bugfix | Default Profile Picutres are false](https://github.com/bounswe/bounswe2025group2/issues/434)
+    *[#363 - Mobile Implementation | Chat](https://github.com/bounswe/bounswe2025group2/issues/363)
+    *[#448 - Build Mobile APK](github.com/bounswe/bounswe2025group2/issues/448)
+    *[#391 - Challenge Page for Mobile](https://github.com/bounswe/bounswe2025group2/pull/391)
+    *[#444 - Moved notification icon to top bar](https://github.com/bounswe/bounswe2025group2/pull/444)
+
+  * **Reviewed:**
+
+    * [#338 - Update README.md](https://github.com/bounswe/bounswe2025group2/pull/338)
+    * [#346 - Refactor Mobile Home Screen](https://github.com/bounswe/bounswe2025group2/pull/346)
+    * [#419 - Mobile Settings and Avatar Fixes](https://github.com/bounswe/bounswe2025group2/pull/419)
+    * [#392 - Settings UI polish with logout, theme toggle, and navigation actions](https://github.com/bounswe/bounswe2025group2/pull/392)
+    * [#391 - Challenge Page for Mobile](https://github.com/bounswe/bounswe2025group2/pull/391)
+    * [#429 - Added Profile page to the mobile app](https://github.com/bounswe/bounswe2025group2/pull/429)
+    * [#433 - Mobile Forum Page and Sidebar Implementation](https://github.com/bounswe/bounswe2025group2/pull/433)
+
+  * No problematic merge conflicts occurred during PR integration. We generally pull the main to our branch, handle any potential conflict before it becomes a real one.
+
+* **Additional Information:**
+
+  * I mostly focused on planning ahead for mobile and review our work on it. 
+  * I actively participated in our meetings.
+
+---
+
 ### [Next Member’s Name]
 _(Repeat same format for each member)_
