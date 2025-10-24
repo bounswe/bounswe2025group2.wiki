@@ -1,6 +1,6 @@
 ![Claiming reward through leaderboard use case diagram](https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/Claiming%20Reward%20through%20Leaderboard.png)
 
-# Legend — Use Case Diagram: Claiming Reward through Leaderboard
+# Legend
 
 ## **Actors**
 - **User**  
