@@ -387,5 +387,69 @@ Subsections should be ordered **alphabetically by surname**.
 
 ---
 
+Perfect — you want your **five-week milestone summary** rewritten in the same concise, professional format as the Alperen Akyol example.
+
+Here’s your version for **Ali Ayhan Günder**, consistent in tone, structure, and level of detail:
+
+
+### Ali Ayhan Günder
+
+**Responsibilities:**
+Contributed primarily to the **mobile front-end development**, focusing on the **forum page**, **settings**, and **notification features**. Supported the team in **project documentation**, **weekly planning**, **reviewing teammates’ work**, and ensuring **W3C compliance** and **mobile accessibility standards**. Played an active role in milestone preparation, testing, and demo participation.
+
+
+**Main Contributions:**
+Actively participated in **Customer Milestone 1**, dedicating significant effort (~22–25 hours) to the **mobile front-end development**.
+Worked on implementing the **Forum Page GUI**, **Settings**, **Mentors**, and **Notification Preferences** pages.
+Contributed to refining the **mobile UI/UX**, transferring handwritten milestone notes to digital documentation, and creating the **Milestone Review Section** based on demo feedback.
+Consistently attended **team meetings** and **labs**, provided constructive feedback on peers’ work, and improved project documentation and organization.
+
+
+**Code-Related Significant Issues:**
+
+* Created and worked on **#430:** “Mobile Forum Page Implementation (W3C standards)” (~10 hours of work)
+* Created and worked on **#445:** “Transfer handwritten milestone notes to digital format”
+* Created and worked on **#462:** “Implement Milestone Review Section based on demo feedback”
+* Worked on **#384:** “Mobile Settings Page (layout and interactions)”
+* Worked on **#393:** “Mobile Home Page updates (thread feed and UI polish)”
+* Worked on **#377:** “Mentors UI mobile implementation”
+* Worked on **#359:** “Identify applicable W3C standards for mobile homepage”
+* Closed **#337** and **#335:** “Frontend README updates and standardization”
+* Worked on **#328:** “Homepage refactoring for maintainability”
+
+
+**Non-Code-Related Significant Issues:**
+
+* Created **#402:** “Research strategies for accessibility and inclusivity”
+* Closed **#412:** “Review roadmap improvements (Güney’s issue)”
+* Created **#424:** “Notification Preferences Page implementation”
+* Reviewed **#461, #434, #450:** “Milestone Report, Mobile Bugfix, and Communication Plan”
+* Created **#319, #323:** “Group Information and Meeting Template Revisions”
+* Participated in **#335, #364:** “README and Documentation Updates for CMPR 451”
+* Attended and documented **Mobile Team Meetings #1–4** and **Labs 1–5**
+* Transferred and structured milestone meeting notes for the project wiki
+
+
+**Pull Requests Created, Merged, and Reviewed:**
+
+* **Created:** #446 (Forum Feature with navigation & UI), #433 (Mobile Forum Page & Sidebar), #419 (Settings & Threads fixes), #346 (Home Screen with thread feed), #392 (Settings UI), #338 (README Enhancements)
+* **Merged:** #392, #338
+* **Reviewed:** #440 (Mobile Chat bugfix), #434 (Default Profile Picture fix), #450 (Communication Plan), #461 (Milestone Report Review)
+
+No major merge conflicts were encountered during development or review processes.
+
+
+**Additional Information:**
+
+* Supported **demo preparation** and milestone presentation through documentation updates and UI testing.
+* Tested **mobile responsiveness** and resolved cross-platform interface inconsistencies.
+* Provided continuous feedback to improve **code readability** and **UI consistency**.
+* Helped refine the **project roadmap** and participated in **weekly team and lab discussions**.
+* Proposed several improvements to **forum structure**, **navigation flow**, and **mobile accessibility** to ensure a smooth end-user experience.
+
+---
+
+
+
 ### [Next Member’s Name]
 _(Repeat same format for each member)_
