@@ -1,57 +1,58 @@
 
 # **Diagram:**
-<img width="1000" alt="Screenshot 2025-03-13 at 13 47 46" src="https://github.com/user-attachments/assets/5e2ec1d9-aece-4e9c-9e4e-806ef42dc4e8" />
+<img width="1000" alt="Screenshot 2025-10-24 at 13 47 46" src="https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/Use%20Case%20Diagram%20%E2%80%94%20Interactive%20Directory.png" />
 
-# **Legend:**
-## **User Actions:**  
+# Legend — Use Case Diagram: Interactive Directory
 
-### **Upgrading Personal Information**  
-The user can update their profile details, including name, contact information, and other relevant details.  
-*Includes:* Applying Mentorship Status with Documents.  
+## **Actors**
+- **User**  
+  Regular platform user who searches, filters, bookmarks and accesses challenges and directory results.
 
-### **Applying Mentorship Status with Documents**  
-Users who wish to become mentors can submit necessary documents for verification.  
+- **Coach**  
+  A user role that can also create and bookmark challenges and use the directory features.
 
-### **Search Directory**  
-Users can explore the directory to find other users, mentors, or relevant information.  
-*Extends:* Advanced Search.  
+- **System**  
+  The application backend that prepares and returns search results, applies filters, and renders bookmarked items.
 
-### **Advanced Search**  
-Users can refine their search using various filters for more precise results.  
-*Includes:* Apply Filters.  
+## **User Actions**
 
-### **Apply Filters**  
-Users can narrow down search results based on predefined criteria such as category, location, or expertise.  
+### **Search Content**
+The user enters a query to find mentors, challenges, or forum discussions.  
+*Includes:* Advanced Search.
 
-### **Contact with Another User**  
-Users can send messages or requests to connect with other users through the directory.  
+### **Advanced Search**
+Refining search results with multiple filters (age group, location, sport type, etc.).  
+*Extends:* Apply Filters.
 
-### **Sharing Exercise Posts**  
-Users can create and share posts related to their fitness activities, workouts, and progress.  
+### **Apply Filters**
+Narrow results by criteria such as age group, location, and sport type.
+
+### **Filter Search Results**
+Apply the selected filters to the search to get refined results.
+
+### **View Search Results**
+Display the list of matching mentors, challenges, or threads returned by the System.
+
+### **Bookmark Challenges**
+Save a challenge to the user's bookmarks for later access.
+
+### **Access Bookmarks Page**
+Open the bookmarked challenges page to view and manage saved items.
+
+### **Contact / Connect**
+Send connection requests or messages to a listed mentor or coach from the directory.
+
+## **Administrator / System Actions**
+
+### **System -> View Search Results**
+The system compiles, sorts and returns search results to the frontend.
+
+### **Moderation (implicit)**
+Admins may review reported directory entries or manage searchable listings (not shown as a separate use case).
 
 ---
 
-## **Administrator Actions**  
+**Notes:**  
+- “Search Content” and “Advanced Search” are the primary entry points; filtering and bookmarking are common follow-on actions.  
+- Directory must enforce privacy and eligibility filters (age/location) before presenting results.
 
-### **Reviews the Mentorship Applications**  
-Administrators review mentorship applications submitted by users.  
-*Includes:* Accept the Application, Reject the Application.  
-
-### **Accept the Application**  
-If a mentorship application meets the required criteria, the administrator approves it.  
-
-### **Reject the Application**  
-If a mentorship application does not meet the required criteria, the administrator denies it.  
-
-### **Managing Posts**  
-Administrators oversee all posts shared by users.  
-*Includes:* Editing Posts, Deleting Posts.  
-
-### **Editing Posts**  
-Administrators can modify or correct posts if necessary.  
-
-### **Deleting Posts**  
-Administrators can remove posts that violate platform guidelines.  
-
-### **Manages Categories**  
-Administrators organize and maintain different categories within the directory for easier navigation and classification.  
