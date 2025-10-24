@@ -519,7 +519,7 @@ No major merge conflicts were encountered during development or review processes
     * [#429 - Added Profile page to the mobile app](https://github.com/bounswe/bounswe2025group2/pull/429)
     * [#433 - Mobile Forum Page and Sidebar Implementation](https://github.com/bounswe/bounswe2025group2/pull/433)
 
-  * No problematic merge conflicts occurred during PR integration. We generally pull the main to our branch, handle any potential conflict before it becomes a real one.
+  * No problematic merge conflicts occurred in PR integration. We generally pull the main to our branch, handle any potential conflict before it became a real one.
 
 * **Additional Information:**
 
