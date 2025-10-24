@@ -1,5 +1,6 @@
 [Communication plan](https://github.com/bounswe/bounswe2025group2/wiki/Communication-Plan)  
 [Git Development Policies](https://github.com/bounswe/bounswe2025group2/wiki/Git-Development-Policies)
+
 [Customer-Milestone-1-Report](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
 
 <details open>
