@@ -9,6 +9,9 @@
 - Decide on the next action items to achieve a complete project
 - Discuss how to approach problems and how to distribute tasks
 
+## Notes
+- [notes](https://github.com/bounswe/bounswe2025group2/issues/318)
+
 ## Attendees
 - [x] Yusuf Akdoğan  
 - [x] Alperen Akyol
