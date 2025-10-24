@@ -108,6 +108,7 @@
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09%E2%80%9029%E2%80%90AlperenAkyol">09-29-AlperenAkyol</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9006%E2%80%90AlperenAkyol">10-06-AlperenAkyol</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9013%E2%80%90AlperenAkyol">10-13-AlperenAkyol</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9020%E2%80%90AlperenAkyol">10-20-AlperenAkyol</a></li>
     </ul>
 
   </details>
