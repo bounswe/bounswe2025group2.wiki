@@ -365,6 +365,44 @@ Subsections should be ordered **alphabetically by surname**.
 
 ---
 
+### Talha Başıbüyük
+
+- **Responsibilities:** 
+  I was responsible for the mobile front-end, focusing on implementing the Challenge page. I also contributed to planning and project setup, requirements review, issue and PR reviews, lab note-taking, and I attended all scheduled meetings. I helped some of my teammates with technical difficulties they had, even after midnight.
+
+- **Main contributions:** 
+  - Planned milestones with Güney and initialized the GitHub Projects board for tracking the fresh client work.
+  - Implemented the Mobile Challenge page: started during 2025-09-29 week, completed before the milestone after initial registration logic issues.
+  - Reinstalled and verified the local development environment and participated in mobile team meetings.
+  - Reviewed requirements, issues, and PRs, and captured notes during lab.
+
+https://github.com/bounswe/bounswe2025group2/issues/347
+
+- **Code-related significant issues:** 
+  - Created and worked on issue: [#347](https://github.com/bounswe/bounswe2025group2/issues/347): "Mobile Challenge Page" (**challenge mobile, ~24 hours**)
+- **Non-code-related significant issues:**
+  - Worked on issue [#360](https://github.com/bounswe/bounswe2025group2/issues/360): "Lab 3 Requirements Review"
+  - Created and worked on issue [#366](https://github.com/bounswe/bounswe2025group2/issues/366): "Performance, Reliability, and Compatibility Requirements Review"
+  - Created and worked on issue [#411](https://github.com/bounswe/bounswe2025group2/issues/411): "Meeting 4 Notes"
+- **Reviewed issues:**
+  * [#399](https://github.com/bounswe/bounswe2025group2/issues/399): "Readme Update"
+  * [#395](https://github.com/bounswe/bounswe2025group2/issues/395): "Customer Meeting Notes"
+  * [#382](https://github.com/bounswe/bounswe2025group2/issues/382): "Mobile Notifications Page"
+  * [#414](https://github.com/bounswe/bounswe2025group2/issues/414): "Online Backend Integration"
+  * [#330](https://github.com/bounswe/bounswe2025group2/issues/330): "Mobile Goal Page"
+
+- **Pull requests that you have created, merged, and reviewed:**
+  - Created: [#391](https://github.com/bounswe/bounswe2025group2/pull/391) (**challenge mobile, ~24 hours**)
+  - Merged: [#431](https://github.com/bounswe/bounswe2025group2/pull/431), [#423](https://github.com/bounswe/bounswe2025group2/pull/423), [#400](https://github.com/bounswe/bounswe2025group2/pull/400), [#441](https://github.com/bounswe/bounswe2025group2/pull/441)
+  - Reviewed: [#431](https://github.com/bounswe/bounswe2025group2/pull/431), [#423](https://github.com/bounswe/bounswe2025group2/pull/423), [#400](https://github.com/bounswe/bounswe2025group2/pull/400), [#398](https://github.com/bounswe/bounswe2025group2/pull/398), [#441](https://github.com/bounswe/bounswe2025group2/pull/441)
+  - No conflicts were encountered during PR actions.
+
+- **Additional information:** 
+  - Actively participated during lab sessions.
+
+---
+
+
 ### Ahmet Burak Çiçek
 
 - **Responsibilities:**  
