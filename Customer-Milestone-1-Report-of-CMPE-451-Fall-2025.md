@@ -532,6 +532,46 @@ No major merge conflicts were encountered during development or review processes
 
 ---
 
+### Doran Pamukçu
+
+#### Responsibilities
+I contributed primarily to the **front-end development** of the web application. My main responsibilities included implementing new interface components, reviewing code contributions from teammates, and ensuring overall code quality and maintainability. Additionally, I supported documentation efforts and played an active role in team communication and planning, taking notes during meetings and contributing to roadmap discussions.
+
+#### Main Contributions
+At the beginning of the semester, I helped **archive the previous project codebase** and took part in the **refactoring of the front-end and mobile environments**, which significantly improved our development workflow.  
+Later, I implemented the **Challenge Page**, reviewed multiple issues and pull requests, and participated actively in defining **Lab 3 requirements** and preparing the **milestone demo**.  
+I also helped establish new standards for frontend contributions and acted as the **web speaker for the milestone demo**, preparing the talking points and scenario.  
+Toward the milestone period, I took responsibility for tasks related to the **customer milestone report** and **review updates**.
+
+#### Code-related Significant Issues
+- [#340](https://github.com/bounswe/bounswe2025group2/issues/340): *Challenge page implementation for front-end* — designed and implemented the new Challenge Page.  
+- [#375](https://github.com/bounswe/bounswe2025group2/issues/375): *Lab3 Requirements Review* — initiated and participated in reviewing and clarifying project requirements.  
+- [#417](https://github.com/bounswe/bounswe2025group2/issues/417): *Initial version of milestone demo preparation document* — prepared the foundation for the demo presentation flow.  
+- [#447](https://github.com/bounswe/bounswe2025group2/issues/447): *Creating the template for customer milestone 1 report* — assigned to me; prepared the initial template structure for milestone reporting.  
+- [#459](https://github.com/bounswe/bounswe2025group2/issues/459): *Update Milestone Review Section* — assigned to me; updated and refined the milestone review part in the documentation.
+
+#### Non-code-related Significant Issues
+- [#339](https://github.com/bounswe/bounswe2025group2/issues/339): Reviewed the initial implementation of new frontend pages.  
+- [#415](https://github.com/bounswe/bounswe2025group2/issues/415): Reviewed meeting notes for Lab 4 contributions.  
+- [#410](https://github.com/bounswe/bounswe2025group2/issues/410): Participated in defining demo scenarios.  
+- [#408](https://github.com/bounswe/bounswe2025group2/issues/408): Contributed to discussions on inclusive design ideas.  
+- [#407](https://github.com/bounswe/bounswe2025group2/issues/407): Reviewed fixes for homepage dropdown issues.  
+- [#401](https://github.com/bounswe/bounswe2025group2/issues/401): Participated in lecture topic discussions.  
+- [#453](https://github.com/bounswe/bounswe2025group2/issues/453): *Add new issues according to the customer feedback* — reviewed and contributed to feedback-based issue creation.
+
+#### Pull Requests
+- **Created:**
+  - [#314](https://github.com/bounswe/bounswe2025group2/pull/314): *Copying the project into archive for Lab 1.*  
+  - [#351](https://github.com/bounswe/bounswe2025group2/pull/351): *Front-end Challenge Page implementation* — a major contribution that introduced new components and logic.  
+- **Merged:**
+  - [#351](https://github.com/bounswe/bounswe2025group2/pull/351): Successfully merged after iterative improvements and reviews.  
+- **Reviewed:**
+  - [#425](https://github.com/bounswe/bounswe2025group2/pull/425): *Fix profile button functionality.*
+
+#### Additional Information
+Throughout the semester, I consistently contributed to improving team coordination and communication. I took meeting notes, helped draft documentation, and supported decisions regarding coding standards and development priorities.  
+My proactive involvement in demo preparation, milestone documentation, and presentation strengthened our team’s delivery and coherence across web development tasks.
+
 
 ### Güney Yüksel
 
