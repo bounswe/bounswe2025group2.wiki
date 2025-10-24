@@ -11,24 +11,21 @@ sequenceDiagram
     participant Goal as Goal
     participant DB as Database
 
-    User ->> Goal: setGoal(goal_type, goal_limit)
-    Goal ->> DB: saveGoal(goal_type, goal_limit)
-
+    User ->> Goal: setGoal(type, amount, unit, title, description)
+    Goal ->> DB: saveGoal(type, amount, unit, title, description)
 
     rect rgb(40, 40, 40)
 
-    alt Valid type and limit provided
+    alt All fields valid
         DB -->> Goal: success: goal saved
         Goal -->> User: return success
 
-    else Invalid input or error
-        DB -->> Goal: error: save error
+    else Invalid or missing field
+        DB -->> Goal: error: validation failed
         Goal -->> User: return error
-
     end
 
     end
-
 
 ```
 ----
@@ -40,32 +37,45 @@ sequenceDiagram
     actor User as Registered User
     participant Goal as Goal
     participant DB as Database
+    participant Notif as Notification Service
 
-    User ->> Goal: updateGoal(action, quantity, id)
+    User ->> Goal: updateGoal(id, {type|amount|unit|title|description|progress})
 
     rect rgb(40, 40, 40)
 
-    alt Adding Valid Progress
-        Goal ->> DB: progressGoal(quantity, id)
+    alt Editing existing goal fields
+        Goal ->> DB: updateGoal(id, updatedFields)
         DB -->> Goal: success: goal updated
+        Goal ->> Notif: sendNotification(userId, "Goal updated")
+        Notif -->> Goal: notification sent
         Goal -->> User: return success
 
-    else Successfully Restarting Goal
-        Goal ->> DB: restartGoal(id)
-        DB -->> Goal: success: goal restarted
+    else Adding progress
+        Goal ->> DB: progressGoal(id, quantity)
+        DB -->> Goal: success: progress updated
+        Goal ->> Notif: sendNotification(userId, "Progress added")
+        Notif -->> Goal: notification sent
         Goal -->> User: return success
 
-    else Successfully Deleting Goal
+    else Completing goal
+        Goal ->> DB: completeGoal(id)
+        DB -->> Goal: success: goal completed
+        Goal ->> Notif: sendNotification(userId, "Goal completed")
+        Notif -->> Goal: notification sent
+        Goal -->> User: return success
+
+    else Deleting goal
         Goal ->> DB: deleteGoal(id)
         DB -->> Goal: success: goal deleted
         Goal -->> User: return success
 
-    else Else
-        DB -->> Goal: error: update error
+    else Error
+        DB -->> Goal: error: update failed
         Goal -->> User: return error
     end
 
     end
+
 
 ```
 
@@ -75,29 +85,29 @@ sequenceDiagram
 ## Mentor Setting a Goal for His/Her Mentee
 ```mermaid
 sequenceDiagram
-    actor User as Registered User
+    actor Mentor as Registered Mentor
     participant Goal as Goal
     participant DB as Database
 
-    User ->> Goal: seeMenteeGoals(user_id)
-    Goal ->> DB: getMenteeGoals(user_id)
-    DB -->> Goal: Goals of the users which are mentored by the user
-    Goal -->> User: Goals of the users which are mentored by the user
+    Mentor ->> Goal: seeMenteeGoals(mentor_id)
+    Goal ->> DB: getMenteeGoals(mentor_id)
+    DB -->> Goal: list of mentee goals
+    Goal -->> Mentor: mentee goals list
 
-    User ->> Goal: setMenteeGoal(mentee_id, goal_type, goal_limit)
-    Goal ->> DB: saveGoal(mentee_id, goal_type, goal_limit)
-
+    Mentor ->> Goal: setMenteeGoal(mentee_id, type, amount, unit, title, description)
+    Goal ->> DB: saveGoal(mentee_id, type, amount, unit, title, description)
 
     rect rgb(40, 40, 40)
-    
-    alt Valid type and limit provided
+
+    alt Valid input provided
         DB -->> Goal: success: goal saved
-        Goal -->> User: return success
-    else Invalid type or limit
-        DB -->> Goal: error: save error
-        Goal -->> User: return error
-    end
+        Goal -->> Mentor: return success
+
+    else Invalid input
+        DB -->> Goal: error: validation failed
+        Goal -->> Mentor: return error
     end
 
+    end
 
 ```
