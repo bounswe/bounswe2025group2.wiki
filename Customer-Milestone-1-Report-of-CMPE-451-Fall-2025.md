@@ -77,7 +77,7 @@ The next development milestone focuses on expanding the app’s personalization,
 | Deliverable | Status | Notes |
 |--------------|---------|-------|
 | [Revised SRS](https://github.com/bounswe/bounswe2025group2/wiki/Requirements) | ✅ Completed | Updated with new requirements |
-| Revised UML Design | ✅ In Progress | Sequence diagrams pending |
+| Revised UML Design | ✅ Completed | Sequence diagrams pending |
 | [Communication Plan](https://github.com/bounswe/bounswe2025group2/wiki/Communication-Plan) | ✅ Completed | Updated with new term plans |
 | [Git Development Policies](https://github.com/bounswe/bounswe2025group2/wiki/Git-Development-Policies) | ✅ Completed | Written & apllied in practice |
 | Project Plan | ✅ Completed | New issues related to feedback added |
