@@ -239,14 +239,14 @@ This section is missing in mobile, below table is for web.
 
 | Requirement code | Status |
 |------------------|--------|
-| 1.2.5.1. | - |
-| 1.2.5.2. | - |
-| 1.2.5.3. | - |
-| 1.2.5.4. | - |
-| 1.2.5.5. | - |
-| 1.2.5.6. | - |
-| 1.2.5.7. | - |
-| 1.2.5.8. | - |
+| 1.2.5.1. | ✅ Completed |
+| 1.2.5.2. | ⚠️ Missing feature |
+| 1.2.5.3. | ✅ Completed |
+| 1.2.5.4. | ✅ Partially implemented |
+| 1.2.5.5. | ⚠️ Missing feature, badges not implemented |
+| 1.2.5.6. | ⚠️ Missing feature, mentor feature not implemented |
+| 1.2.5.7. | ⚠️ Missing feature |
+| 1.2.5.8. | ⚠️ Missing feature, sending e-mails is not an option without 3rd party providers |
 
 </blockquote></details>
 
