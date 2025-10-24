@@ -458,7 +458,7 @@ Subsections should be ordered **alphabetically by surname**.
 
 ---
 
-## Berkay Buğra Gök
+### Berkay Buğra Gök
 
 - **Responsibilities:**  
   I mainly worked on the **front-end** and **deployment procedures** of our app. My tasks included maintaining development consistency, providing the necessary infrastructure, and supporting teammates during implementation.
