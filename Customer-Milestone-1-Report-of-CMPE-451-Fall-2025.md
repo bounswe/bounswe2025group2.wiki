@@ -12,7 +12,7 @@ Each deliverable must be linked **within your repository or wiki** (external lin
 | **Weekly Reports and Meeting Notes** | Weekly progress summaries and meeting documentation | See the sidebar --> |
 | **Milestone Review** | Reflection on progress, deliverables, and process | [See Below](#milestone-review) |
 | **Individual Contributions** | Team member contributions and references | [See Below](#individual-contributions) |
-| **Pre-release Software (v0.x.0-beta)** | Containerized and deployed version of the software with demo-ready features | [TO BE DONE](...) |
+| **Pre-release Software (v0.x.0-beta)** | Containerized and deployed version of the software with demo-ready features | [Link to the release](https://github.com/bounswe/bounswe2025group2/releases/tag/customer-milestone-1_cmpe451-fall2025) |
 
 ---
 
