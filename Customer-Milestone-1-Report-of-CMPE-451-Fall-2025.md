@@ -64,6 +64,49 @@ _List requirements that are implemented and shown in the demo._
 Each member must complete their own subsection.  
 Subsections should be ordered **alphabetically by surname**.
 
+---
+
+### Alperen Akyol
+
+- **Responsibilities:** 
+  Contributed to front-end development, project organization, demo preparation, and ensuring compliance with accessibility, GDPR, and other standards. Supported team in planning, reviewing, and communicating project progress with TAs and customers.
+
+- **Main contributions:** 
+  Actively participated in Customer Milestone 1 by organizing wiki and lab notes, implementing front-end features such as forum and notifications pages, preparing and supporting the demo, and proposing enhancements for project originality and usability.
+
+- **Code-related significant issues:** 
+  - Worked on and merged PR [#314](https://github.com/bounswe/bounswe2025group2/pull/314): "Copying the project into archive for lab1"
+  - Reviewed PR [#322](https://github.com/bounswe/bounswe2025group2/pull/322): "feat: refactor web frontend"
+  - Worked on and merged PR [#348](https://github.com/bounswe/bounswe2025group2/pull/348): "Notifications page implementation for web"
+  - Created PR [#403](https://github.com/bounswe/bounswe2025group2/pull/403): "Restructure front forum"
+  - Reviewed and merged PR [#427](https://github.com/bounswe/bounswe2025group2/pull/427): "[Restructure front forum](feat: add chat functionality back)"
+  - Reviewed and merged PR [#441](https://github.com/bounswe/bounswe2025group2/pull/441): "fix: address profile pic for chats and inclusive forums"
+
+- **Non-code-related significant issues:** 
+  - Created and worked on issue [#317](https://github.com/bounswe/bounswe2025group2/issues/317): "Organize Wiki"
+  - Created and worked on issue [#333](https://github.com/bounswe/bounswe2025group2/issues/333): "Add Lab2 Meet Notes"
+  - Created and worked on issue [#334](https://github.com/bounswe/bounswe2025group2/issues/334): "Remove unused branches from cmpe 352"
+  - Created and worked on issue [#343](https://github.com/bounswe/bounswe2025group2/issues/343): "Forum Page Implementation - Front end"
+  - Created and worked on issue [#360](https://github.com/bounswe/bounswe2025group2/issues/360): "Lab 3 Requirements Review"
+  - Created issues [#371](https://github.com/bounswe/bounswe2025group2/issues/371), [#372](https://github.com/bounswe/bounswe2025group2/issues/372), [#380](https://github.com/bounswe/bounswe2025group2/issues/380), [#383](https://github.com/bounswe/bounswe2025group2/issues/383) to ensure HTTPS, RTBF, GDPR, and accessibility standards
+  - Created and worked on issues [#450](https://github.com/bounswe/bounswe2025group2/issues/450), [#451](https://github.com/bounswe/bounswe2025group2/issues/451), [#453](https://github.com/bounswe/bounswe2025group2/issues/453) for communication plan, Git policies, and adding new issues per feedback
+  - Created future issues [#454](https://github.com/bounswe/bounswe2025group2/issues/454), [#455](https://github.com/bounswe/bounswe2025group2/issues/455), [#456](https://github.com/bounswe/bounswe2025group2/issues/456), [#457](https://github.com/bounswe/bounswe2025group2/issues/457) for recommender bot, mentor functionality, thread editing/deletion, and goal page improvements
+
+- **Pull requests that you have created, merged, and reviewed:**
+  - Created: [#403](https://github.com/bounswe/bounswe2025group2/pull/403)
+  - Merged: [#314](https://github.com/bounswe/bounswe2025group2/pull/314), [#348](https://github.com/bounswe/bounswe2025group2/pull/348), [#427](https://github.com/bounswe/bounswe2025group2/pull/427), [#441](https://github.com/bounswe/bounswe2025group2/pull/441)
+  - Reviewed: [#314](https://github.com/bounswe/bounswe2025group2/pull/314), [#322](https://github.com/bounswe/bounswe2025group2/pull/322), [#348](https://github.com/bounswe/bounswe2025group2/pull/348), [#427](https://github.com/bounswe/bounswe2025group2/pull/427), [#441](https://github.com/bounswe/bounswe2025group2/pull/441)
+  - No conflicts were encountered during PR actions.
+
+- **Additional information:** 
+  - Supported lab and customer meetings for demos.
+  - Tested front-end functionality and prepared mock data for demos.
+  - Proposed mechanisms to make the project more original and standout.
+  - Communicated with TA regarding requirement revisions.
+
+
+---
+
 ### Ahmet Burak Çiçek
 
 - **Responsibilities:**  
