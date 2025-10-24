@@ -116,6 +116,20 @@ _Analyze how effective your tools and workflows have been._
     - Free-form branch names reduced discoverability
     - Manual verification in reviews increased reviewer load without automated checks
 - Deployment: (Docker, CI/CD)
+  - What we used:
+    - Docker for containerizing the application to ensure consistent environments across development and production.
+    - GitHub Actions for automating CI/CD workflows — building, testing, and deploying on merges to the main branch.
+    - Docker Hub & DigitalOcean for storing container images and hosting the live deployment environment.
+  - Effectiveness:
+    - Automated deployment greatly reduced manual steps and human error.
+    - Continuous integration checks improved code quality before merging.
+    - Containerization made the system reproducible and easy to scale or migrate.
+  - Pain points:
+    - Initial setup of GitHub Actions and environment variables was time-consuming.
+    - Docker image build times can occasionally slow down the CI/CD pipeline.
+  - Adjustments:
+    - Implemented caching in Docker builds to speed up pipelines.
+    - Fine-tuned workflow triggers to avoid unnecessary rebuilds.
 
 ### Requirements Addressed in This Milestone
 - Our main focus was implementing the functional requirements first. So non-functional ones were not a factor in this milestone.
