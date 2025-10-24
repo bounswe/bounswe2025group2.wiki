@@ -110,11 +110,10 @@ Subsections should be ordered **alphabetically by surname**.
 ### Ahmet Burak Çiçek
 
 - **Responsibilities:**  
-  Frontend development for the web application, focusing on Notifications, Profile, and Forum pages. Responsible for creating and reviewing issues and PRs, resolving merge conflicts, and contributing to UI/UX improvements. Also participated in requirement reviews, technical coordination, and demo preparation.
-
+  I was responsible for frontend development of the web application, with a primary focus on the Notifications, Profile, and Forum pages. My duties included creating and reviewing GitHub issues and pull requests, resolving merge conflicts, and improving the user interface and overall user experience. In addition to technical work, I also took part in requirement reviews, coordinated with teammates on technical matters, and helped prepare for the upcoming project demo.
 
 - **Main Contributions:**  
-  Implemented and enhanced multiple frontend features, including the Notifications and Profile pages. Fixed UI issues, added routing from notifications to forum threads, and contributed to frontend refactor efforts. Reviewed major frontend PRs, created and managed several issues, and participated actively in technical planning and coordination meetings.
+  Throughout this milestone, I implemented and enhanced several important frontend features of the web application. I worked on the Notifications and Profile pages, fixing user interface issues and adding routing functionalities that connect notifications to relevant forum threads. I also contributed to the ongoing frontend refactor process, reviewed major pull requests from teammates, created and managed multiple GitHub issues, and actively participated in technical planning and coordination meetings to support smooth project progression.
 
 - **Code-related Significant Issues:**  
 
