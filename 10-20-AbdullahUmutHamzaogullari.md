@@ -45,11 +45,8 @@
 * Responsible for designing/implementing cookie consent: [#376](https://github.com/bounswe/bounswe2025group2/issues/376).
 
 ### Lab & Accessibility / Feature Proposals
-* Proposed inclusivity features during lab:
-  - "Coaches Will Indicate Specialities for Users with Special Needs" [#406]
-  - "AI Coach Feature: Inclusive Customization for Users with Special Needs" [#409]
 * Prepared and delivered the "Introduction" section of the Milestone #1 customer presentation; contributed to the Milestone #1 report.
-* Participated in team meeting before the presentation and Mobile Team Meeting 3.
+* Participated in team meeting before the presentation and [Mobile Team Meeting 3])(https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9017%E2%80%902025-Mobil-meeting-3)
 * Attended Lab 3 session and contributed to project improvement discussions.
 
 ---
