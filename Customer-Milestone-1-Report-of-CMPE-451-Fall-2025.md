@@ -717,5 +717,69 @@ My proactive involvement in demo preparation, milestone documentation, and prese
 
 ---
 
+## Berkay Buğra Gök
+
+- **Responsibilities:**  
+  I mainly worked on the **front-end** and **deployment procedures** of our app. My tasks included maintaining development consistency, providing the necessary infrastructure, and supporting teammates during implementation.
+
+- **Main contributions:**  
+  I was responsible for the **deployment** of our web app and for initializing a **clean front-end project** with shared components and layouts.  
+  I also:
+  - Created **Dockerized environments** for efficient development.  
+  - Set up **CI/CD workflows** using GitHub Actions.  
+  - Implemented **login/registration**, **main**, **goals**, and **chat** pages of the application.  
+
+
+### Code-related significant issues
+
+#### Issues implemented or resolved
+- [#339](https://github.com/bounswe/bounswe2025group2/issues/339): Implemented *home* and *goal* pages.  
+- [#362](https://github.com/bounswe/bounswe2025group2/issues/362): Implemented *chat* page.  
+- [#321](https://github.com/bounswe/bounswe2025group2/issues/321): Implemented *login/registration* pages and *shared components*.  
+- [#345](https://github.com/bounswe/bounswe2025group2/issues/345): Added **server configuration** and **deployment automation**.  
+- [#353](https://github.com/bounswe/bounswe2025group2/issues/353): Added **build checks** to deny failing builds.  
+
+#### Pull requests implemented or resolved
+- [#322](https://github.com/bounswe/bounswe2025group2/pull/322): *feat: refactor web frontend* (large-scale frontend cleanup).  
+- [#422](https://github.com/bounswe/bounswe2025group2/pull/422): *fix: various small issues*.  
+- [#441](https://github.com/bounswe/bounswe2025group2/pull/441): *fix: address profile pic for chats and inclusive forums*.  
+- [#420](https://github.com/bounswe/bounswe2025group2/pull/420): *bug fixes*.  
+- [#421](https://github.com/bounswe/bounswe2025group2/pull/421): *bug fixes*.  
+
+#### PRs reviewed
+- [#351](https://github.com/bounswe/bounswe2025group2/pull/351): *Front end challenge page*.  
+- [#349](https://github.com/bounswe/bounswe2025group2/pull/349): *Profile page implementation for web*.  
+- [#426](https://github.com/bounswe/bounswe2025group2/pull/426): *Routing from notification to forum*.  
+
+
+### Non-code-related significant issues
+
+- [#437](https://github.com/bounswe/bounswe2025group2/issues/437): Additions for **forum inclusivity**.  
+- [#452](https://github.com/bounswe/bounswe2025group2/issues/452): Explanation of **development environment**.  
+- [#356](https://github.com/bounswe/bounswe2025group2/issues/356): Explanation of **development pipeline**.  
+- [#354](https://github.com/bounswe/bounswe2025group2/issues/354): Clarification of **project plan**.  
+- [#367](https://github.com/bounswe/bounswe2025group2/issues/367): Revised **requirements** for accessibility.  
+
+
+### Pull requests that you have created, merged, and reviewed
+
+- **Created/Merged:** [#322](https://github.com/bounswe/bounswe2025group2/pull/322), [#422](https://github.com/bounswe/bounswe2025group2/pull/422), [#441](https://github.com/bounswe/bounswe2025group2/pull/441), [#420](https://github.com/bounswe/bounswe2025group2/pull/420), [#421](https://github.com/bounswe/bounswe2025group2/pull/421)  
+- **Reviewed:** [#351](https://github.com/bounswe/bounswe2025group2/pull/351), [#349](https://github.com/bounswe/bounswe2025group2/pull/349), [#426](https://github.com/bounswe/bounswe2025group2/pull/426)  
+
+**Conflicts:**  
+No major merge conflicts occurred; minor file path and component naming inconsistencies were resolved by rebasing and aligning imports across branches.
+
+
+### Additional information
+
+- Tested front-end functionality and prepared **mock data** for demos.  
+- Supported **lab and customer meetings** for demos.  
+- Participated in **brainstorming sessions** to improve project direction.  
+- Acted as **on-call support**, assisting with urgent integration and deployment issues.  
+- Helped other teams integrate **frontend services** with backend APIs.  
+
+
+---
+
 ### [Next Member’s Name]
 _(Repeat same format for each member)_
