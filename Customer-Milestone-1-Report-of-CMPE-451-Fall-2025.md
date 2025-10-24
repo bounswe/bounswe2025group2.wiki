@@ -64,32 +64,64 @@ _List requirements that are implemented and shown in the demo._
 Each member must complete their own subsection.  
 Subsections should be ordered **alphabetically by surname**.
 
-### [Surname], [Name]
+### Ahmet Burak Çiçek
 
 - **Responsibilities:**  
-  _Describe your general responsibilities (e.g., frontend, backend, database, testing, etc.)_
+  Frontend development for the web application, focusing on Notifications, Profile, and Forum pages. Responsible for creating and reviewing issues and PRs, resolving merge conflicts, and contributing to UI/UX improvements. Also participated in requirement reviews, technical coordination, and demo preparation.
+
 
 - **Main Contributions:**  
-  _Summarize key contributions for this milestone._
+  Implemented and enhanced multiple frontend features, including the Notifications and Profile pages. Fixed UI issues, added routing from notifications to forum threads, and contributed to frontend refactor efforts. Reviewed major frontend PRs, created and managed several issues, and participated actively in technical planning and coordination meetings.
 
 - **Code-related Significant Issues:**  
-  - [#IssueNumber: Description](Link to Issue/PR)  
-  - [#IssueNumber: Description](Link to Issue/PR)
+
+  **Issues Created:**  
+  - [#324: Create a new Weekly Effort Template](https://github.com/bounswe/bounswe2025group2/issues/324)  
+  - [#341: Notifications Page Implementation](https://github.com/bounswe/bounswe2025group2/issues/341)  
+  - [#342: Profile Page Implementation](https://github.com/bounswe/bounswe2025group2/issues/342)  
+  - [#358: Enhance the notification page for web](https://github.com/bounswe/bounswe2025group2/issues/358)  
+  - [#370: Review – Requirements sections "Challenges and Leaderboards" and "Notifications Requirements"](https://github.com/bounswe/bounswe2025group2/issues/370)  
+  - [#378: Conduct Research on W3C](https://github.com/bounswe/bounswe2025group2/issues/378)  
+  - [#390: Add Start and End dates to all previous issues](https://github.com/bounswe/bounswe2025group2/issues/390)  
+  - [#407: Fix Profile Button in Homepage Dropdown](https://github.com/bounswe/bounswe2025group2/issues/407)  
+  - [#418: Implementation of redirection from notifications to relevant thread or comment](https://github.com/bounswe/bounswe2025group2/issues/418)  
+
+  **Issues Reviewed:**  
+  - [#343: Forum Page Implementation – Front end](https://github.com/bounswe/bounswe2025group2/issues/343)  
+  - [#362: Implement the Chatting Page](https://github.com/bounswe/bounswe2025group2/issues/362)  
 
 - **Non-code-related Significant Issues:**  
-  - [#IssueNumber: Description](Link)  
-  - Documentation, coordination, design, etc.
+  - [#404: Confirm the tech status](https://github.com/bounswe/bounswe2025group2/issues/404) – Coordination and validation of project technologies.  
+  - [#370: Review – Requirements sections "Challenges and Leaderboards" and "Notifications Requirements"](https://github.com/bounswe/bounswe2025group2/issues/370) – Documentation and requirements clarification.  
+  - [#378: Conduct Research on W3C](https://github.com/bounswe/bounswe2025group2/issues/378) – Research and documentation task.
+
 
 - **Pull Requests Created/Merged/Reviewed:**  
-  - Created: [#PRNumber – Title](Link)  
-  - Reviewed: [#PRNumber – Title](Link)  
-  - Merged: [#PRNumber – Title](Link)
 
-- **Conflict Resolution (if any):**  
-  _Describe merge conflicts and how they were resolved._
+  **PRs Created:**  
+  - [#348 – Notifications page implementation for web](https://github.com/bounswe/bounswe2025group2/pull/348)  
+  - [#349 – Profile page implementation for web](https://github.com/bounswe/bounswe2025group2/pull/349)  
+  - [#394 – Notifications page update and small fixes](https://github.com/bounswe/bounswe2025group2/pull/394)  
+  - [#425 – Fix Profile Button in Homepage Dropdown](https://github.com/bounswe/bounswe2025group2/pull/425)  
+  - [#426 – Routing from notification to forum](https://github.com/bounswe/bounswe2025group2/pull/426)  
+
+  **PRs Reviewed:**  
+  - [#322 – Refactor web frontend](https://github.com/bounswe/bounswe2025group2/pull/322)  
+  - [#403 – Restructure front forum](https://github.com/bounswe/bounswe2025group2/pull/403)  
+
+  **PRs Merged / Closed:**  
+  - [#348 – Notifications page implementation for web](https://github.com/bounswe/bounswe2025group2/pull/348) – Resolved merge conflicts and fixed errors before merging.  
+  - [#349 – Profile page implementation for web](https://github.com/bounswe/bounswe2025group2/pull/349) – Resolved merge conflicts and fixed errors before merging.  
+
+- **Conflict Resolution:**  
+  Merge conflicts in PRs [#348](https://github.com/bounswe/bounswe2025group2/pull/348) and [#349](https://github.com/bounswe/bounswe2025group2/pull/349) were resolved by addressing frontend integration issues and fixing component errors before merging. No further conflicts occurred afterward.
+
 
 - **Additional Information:**  
-  _Mention any other tasks or responsibilities not covered above (e.g., preparing demo slides, Docker setup, etc.)_
+  - Participated in weekly lab sessions and demo planning meetings.  
+  - Took part in frontend refactor and design decision discussions.  
+  - Verified technical progress and helped coordinate next milestone tasks.
+
 
 ---
 
