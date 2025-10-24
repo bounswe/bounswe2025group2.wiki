@@ -108,6 +108,7 @@ _Analyze how effective your tools and workflows have been._
 - Main _1.2.2. Goals & Rewards_ requirements are implemented. We lack badge functionality.
 - _1.2.3. Search and Interactive Directory_ requirements are not implemented.
 - Main _1.2.4. Challenges and Leaderboards_ requirements are implemented. We lack badge functionality. Lacking small features will be added in the MVP.
+- Push notifications are lacking in mobile.
 
 <details><summary>1.2.3. Account and Profile Requirements Status</summary><blockquote>
 
@@ -210,6 +211,21 @@ This section is missing in mobile, below table is for web.
 | 1.2.4.7. | ⚠️ Missing feature |
 | 1.2.4.8. | ✅ Completed |
 | 1.2.4.9. | ✅ Completed |
+
+</blockquote></details>
+
+<details><summary>1.2.5. Notifications Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.2.5.1. | - |
+| 1.2.5.2. | - |
+| 1.2.5.3. | - |
+| 1.2.5.4. | - |
+| 1.2.5.5. | - |
+| 1.2.5.6. | - |
+| 1.2.5.7. | - |
+| 1.2.5.8. | - |
 
 </blockquote></details>
 
