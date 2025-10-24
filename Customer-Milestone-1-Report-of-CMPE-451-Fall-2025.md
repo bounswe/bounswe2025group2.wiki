@@ -291,6 +291,36 @@ Each member must complete their own subsection.
 Subsections should be ordered **alphabetically by surname**.
 
 ---
+### Yusuf Akdoğan
+
+- **Responsibilities:**  
+  Contributed to front-end development, focusing on the **forum page implementation**, note-taking in team and customer meetings, project documentation, and requirements refinement. Supported the team in planning, reviewing, and communicating project progress with TAs and customers.
+
+- **Main contributions:**  
+  Actively participated in **forum page front-end implementation**, collaborating with Alperen and completing the assigned tasks. Took notes in multiple team and customer meetings and uploaded them to the wiki. Contributed to updating and refining project requirements, prepared communication plans for the team, and supported discussions on project scope and roadmap.
+
+- **Code-related significant issues / PRs:**  
+  - Created PR [#403](https://github.com/bounswe/bounswe2025group2/pull/403): "Restructure front forum" (~15–20 hours of work)  
+  - Reviewed and merged PR [#422](https://github.com/bounswe/bounswe2025group2/pull/422): Berkay's bug fixes  
+  - Reviewed issues and PRs related to CI/CD, requirements update, and roadmap updates: [#345](https://github.com/bounswe/bounswe2025group2/issues/345), [#366](https://github.com/bounswe/bounswe2025group2/issues/366), [#367](https://github.com/bounswe/bounswe2025group2/issues/367), [#385](https://github.com/bounswe/bounswe2025group2/issues/385)
+
+- **Non-code-related significant issues:**  
+  - Created and worked on issues [#315](https://github.com/bounswe/bounswe2025group2/issues/315): Communication Plan, [#336](https://github.com/bounswe/bounswe2025group2/issues/336): Requirements update, [#343](https://github.com/bounswe/bounswe2025group2/issues/343): Forum page implementation - front end  
+  - Took notes and uploaded to wiki for meetings: [#373](https://github.com/bounswe/bounswe2025group2/issues/373), [#395](https://github.com/bounswe/bounswe2025group2/issues/395), [#411](https://github.com/bounswe/bounswe2025group2/issues/411)  
+  - Moderated issue [#360](https://github.com/bounswe/bounswe2025group2/issues/360): Requirements updates for lab  
+  - Reviewed description updates for project roadmap: [#355](https://github.com/bounswe/bounswe2025group2/issues/355)
+
+- **Pull requests that you have created, merged, and reviewed:**  
+  - Created: [#403](https://github.com/bounswe/bounswe2025group2/pull/403) (**forum front-end, ~15–20 hours**)  
+  - Merged: [#422](https://github.com/bounswe/bounswe2025group2/pull/422)  
+  - Reviewed: [#345](https://github.com/bounswe/bounswe2025group2/issues/345), [#366](https://github.com/bounswe/bounswe2025group2/issues/366), [#367](https://github.com/bounswe/bounswe2025group2/issues/367), [#385](https://github.com/bounswe/bounswe2025group2/issues/385), [#422](https://github.com/bounswe/bounswe2025group2/pull/422)  
+
+- **Additional information:**  
+  - Participated in all team meetings and participated customer meetings as note taker.  
+  - Was tasked with being communicator.
+  - Updated project requirements after meetings and collaborated in front-end discussions.  
+  - Prepared wiki pages, communication plan, and project documentation.  
+  - Supported team in reviewing other members' work and ensuring project progress was tracked efficiently.
 
 ### Alperen Akyol
 
