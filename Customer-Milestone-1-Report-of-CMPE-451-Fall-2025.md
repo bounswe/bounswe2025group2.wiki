@@ -151,10 +151,6 @@ Subsections should be ordered **alphabetically by surname**.
   - [#322 – Refactor web frontend](https://github.com/bounswe/bounswe2025group2/pull/322)  
   - [#403 – Restructure front forum](https://github.com/bounswe/bounswe2025group2/pull/403)  
 
-  **PRs Merged / Closed:**  
-  - [#348 – Notifications page implementation for web](https://github.com/bounswe/bounswe2025group2/pull/348) – Resolved merge conflicts and fixed errors before merging.  
-  - [#349 – Profile page implementation for web](https://github.com/bounswe/bounswe2025group2/pull/349) – Resolved merge conflicts and fixed errors before merging.  
-
 - **Conflict Resolution:**  
   Merge conflicts in PRs [#348](https://github.com/bounswe/bounswe2025group2/pull/348) and [#349](https://github.com/bounswe/bounswe2025group2/pull/349) were resolved by addressing frontend integration issues and fixing component errors before merging. No further conflicts occurred afterward.
 
