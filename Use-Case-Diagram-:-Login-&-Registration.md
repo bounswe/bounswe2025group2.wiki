@@ -2,29 +2,30 @@
 
 ![](https://github.com/bounswe/bounswe2025group2/blob/main/wiki_resources/use_case_images/use_case-login_registation.png)
 
-## Legend
+## **Legend**
 
-#### **User**
-A user may be a mentor or student.
+### **User**
+Represents an individual interacting with the system.  
+A user can be either a **mentor** or a **student**.
 
-#### **Goal Management**
-The system functionalities related to goal management. 
+### **Goal Management**
+Includes all functionalities related to **creating**, **updating**, and **tracking** user goals.
 
-#### **Login**
-The user can log in to the system.
+### **Login**
+Allows users to securely **access** the system using their credentials.
 
-#### **View profile**
-The user can view the profile of other users.
+### **View Profile**
+Enables users to **view detailed profiles** of other users within the system.
 
-#### **Reset Password**
-The user can reset his/her password.
+### **Reset Password**
+Provides users the ability to **reset their password** if forgotten or compromised.
 
-#### **Register**
-The user can sign up for the system. 
+### **Register**
+Allows new users to **sign up** and create an account in the system.
 
-#### **Send Confirmation Email**
-A confirmation email is sent when a user wants to reset his/her password, or sign up for the system. 
+### **Send Confirmation Email**
+The system automatically sends a **confirmation email** when a user **registers** or **requests a password reset**.
 
-#### **Redirect to Error Page**
-When an error occurs during logging in, signing up or creating password, the user will be redirected to a special error page.
-
+### **Redirect to Error Page**
+If an error occurs during **login**, **registration**, or **password creation**,  
+the system redirects the user to a **dedicated error page** that explains the issue and offers guidance.
