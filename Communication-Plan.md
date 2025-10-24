@@ -4,6 +4,7 @@
 
 ### Sub-group Meetings
 - Each sub-group (Web, Front-end, Back-end) holds weekly meetings.
+  - Currently back-end group is moved to implement front-end for restructure, so no back-end meetings at the moment.
 - Purpose: Discuss sub-group tasks, progress, and blockers.
 - Platform: Google Meet.
 
@@ -19,6 +20,8 @@
   - Primary platform for general communication.
   - Used for urgent matters that require immediate attention.
   - Decisions may be taken via WhatsApp polls if suitable.
+  - Each subgroup has its on Whatsapp group.
+  - Created Whatsapp Community for easier management of the subgroups.
 
 - **Google Meet**
   - Used for scheduled meetings (both sub-group and general meetings).
