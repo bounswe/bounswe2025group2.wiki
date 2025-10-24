@@ -87,7 +87,26 @@ The next development milestone focuses on expanding the app’s personalization,
 | Pre Release version | ✅ Completed | [GenFit Web](http://164.90.166.81:3000/auth) & [APK](https://github.com/bounswe/bounswe2025group2/tree/main/mobile_frontend/android/apk)|
 
 ### Evaluation of Deliverables and Impact on Project Plan
-_Reflect on how deliverables affected progress, scheduling, or workload._
+
+The deliverables of this milestone have significantly advanced the project’s overall maturity, improving both functionality and documentation quality. The completion of the **Revised SRS** and **Project Plan** provided a solid and traceable foundation for ongoing implementation, while the **UML updates** and **development policies** improved cross-team consistency.
+
+At the beginning of the semester, a major **refactoring of both the frontend and mobile applications** was conducted. Although this took additional time, it was a crucial investment that resulted in a cleaner architecture, improved maintainability, and a smoother development environment. This refactoring allowed for more efficient debugging, faster feature integration, and better synchronization between teams in later stages.
+
+Deliverables were generally submitted on schedule, though some—particularly **UML sequence diagrams**—required additional revisions due to evolving architecture and new features like the mentor-mentee system and AI integrations. This delayed some design documentation updates, but did not critically affect implementation thanks to effective communication between backend and frontend teams.
+
+The **Customer Meeting** was a major driver in reorganizing priorities:
+- It highlighted missing features (e.g., mentor-mentee flow, field specific content, and AI-generated content), which are now explicitly scheduled for the next milestone.  
+- The **customer feedback integration** stage led to restructuring the challenge and leaderboard mechanisms to focus more on fitness relevance rather than social engagement.  
+- As a result, the project plan was updated in GitHub Projects, introducing new issues and deadlines targeting personalization, interactivity, and improved domain focus.
+
+The **Pre-release software** deployment provided critical feedback for UI/UX refinement and technical stability. Having a demo-ready web and mobile version early in the cycle helped identify dependencies between teams (e.g., shared APIs and notification behaviors), which will guide optimization in the next sprint.
+
+Overall, the deliverables allowed the team to:
+- Validate the technical feasibility of major modules (login, forum, chat, notifications).  
+- Identify remaining gaps (mentor system, pop-up notifications on mobile, email verification, badge system).  
+- Adjust workload distribution—especially between web and mobile—to ensure balanced progress.  
+
+In terms of project impact, the milestone confirmed that the system architecture scales well for additional AI-based and mentorship features. The clear definition of pending items also allows the team to shift focus from structural development to refinement, user experience, and performance improvements in the next phase.
 
 ### Evaluation of Tools and Processes
 
