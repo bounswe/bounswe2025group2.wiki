@@ -76,10 +76,15 @@ The next development milestone focuses on expanding the app’s personalization,
 ### List and Status of Project Deliverables
 | Deliverable | Status | Notes |
 |--------------|---------|-------|
-| Revised SRS | ✅ Completed | Updated with new requirements |
-| UML Design | ⚠️ In Progress | Sequence diagrams pending |
-| Project Plan | ⚠️ In Progres| New issues related to feedback will be added |
-| ... | ... | ... |
+| [Revised SRS](https://github.com/bounswe/bounswe2025group2/wiki/Requirements) | ✅ Completed | Updated with new requirements |
+| Revised UML Design | ⚠️ In Progress | Sequence diagrams pending |
+| [Communication Plan](https://github.com/bounswe/bounswe2025group2/wiki/Communication-Plan) | ✅ Completed | Updated with new term plans |
+| [Git Development Policies](https://github.com/bounswe/bounswe2025group2/wiki/Git-Development-Policies) | ✅ Completed | Written & apllied in practice |
+| Project Plan | ✅ Completed | New issues related to feedback added |
+| Weekly Reports & Meeting Notes | ✅ Completed | They're uploaded every week |
+| Milestone Review | ✅ Completed | Available in this report |
+| Individual Contributions | ✅ Completed | Available in this report |
+| Pre Release version | ✅ Completed | [GenFit Web](http://164.90.166.81:3000/auth) & [APK](https://github.com/bounswe/bounswe2025group2/tree/main/mobile_frontend/android/apk)|
 
 ### Evaluation of Deliverables and Impact on Project Plan
 _Reflect on how deliverables affected progress, scheduling, or workload._
