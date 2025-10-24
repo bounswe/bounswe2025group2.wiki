@@ -99,6 +99,7 @@ _Analyze how effective your tools and workflows have been._
 ### Requirements Addressed in This Milestone
 - Our main focus was implementing the functional requirements first. So non-functional ones were not a factor in this milestone.
 - Main _1.1.1. Account and Profile_ requirements are implemented. We still lack mentor functionality and badge functionality.
+- Main _1.1.2. Login and Registration_ requirements are implemented. We still lack email confirmation functionality.
 
 <details><summary>1.1.1. Account and Profile Requirements Status</summary><blockquote>
 
@@ -117,6 +118,19 @@ _Analyze how effective your tools and workflows have been._
 | 1.1.1.8. | ⚠️ Missing Feature |
 | 1.1.1.9. | ⚠️ Badge functionality not implemented |
 | 1.1.1.10. | ⚠️ Missing Feature |
+
+</blockquote></details>
+
+<details><summary>1.1.2. Login and Registration Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.1.2.1. | ✅ Completed |
+| 1.1.2.2. | ✅ Completed |
+| 1.1.2.3. | ✅ Completed |
+| 1.1.2.4. | ⚠️ Email confirmation functionality not implemented |
+| 1.1.2.5. | ✅ Completed |
+| 1.1.2.6. | ⚠️ Email confirmation functionality not implemented |
 
 </blockquote></details>
 
