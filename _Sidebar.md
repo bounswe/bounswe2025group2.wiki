@@ -120,6 +120,8 @@
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09-29-Ali-Ayhan-G%C3%BCnder">09-29-AliAyhanGunder</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9006%E2%80%90Ali-Ayhan-Gunder">10-06-AliAyhanGunder</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9013%E2%80%90Ali-Ayhan-Gunder">10-13-AliAyhanGunder</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9020%E2%80%90Ali-Ayhan-Gunder">10-20-AliAyhanGunder</a></li>
+
     </ul>
   </details>
 
