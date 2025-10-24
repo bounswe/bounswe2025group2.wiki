@@ -2,7 +2,7 @@
 
 *   **Name:** Doran Pamukçu
 *   **Date of Report:** October 13, 2025
-*   **Reporting Period:** September 06, 2025 - October 12, 2025 
+*   **Reporting Period:** October 06, 2025 - October 12, 2025 
 
 ---
 
