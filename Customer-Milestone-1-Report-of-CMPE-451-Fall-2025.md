@@ -240,5 +240,57 @@ Subsections should be ordered **alphabetically by surname**.
 
 ---
 
+
+### Abdullah Umut Hamzaoğulları
+
+* **Responsibilities:**
+  I was responsible for the **mobile front-end development**, primarily focusing on implementing and integrating the **Profile page** into the mobile application. In addition to development, I contributed to **requirements review and documentation**, **accessibility and inclusivity improvements**, and **feature proposals** aligned with W3 standards. I also took part in milestone presentations, led requirement review discussions, and contributed to shaping project policies related to **Terms of Use**, **Privacy Policy**, and **Cookie Consent**.
+
+* **Main Contributions:**
+
+  * **Implemented the new Profile page** for the mobile app ([#357](https://github.com/bounswe/bounswe2025group2/issues/357), [PR #429](https://github.com/bounswe/bounswe2025group2/pull/429)): users can view and edit their profiles (name, surname, bio, location, birth_date), upload or delete profile pictures, and view goals.
+  * Integrated **Material 3 (Material You)** UI design via `react-native-paper`, ensuring accessibility and consistency.
+  * Contributed to **requirement reviews**.
+  * Proposed new **inclusive features** such as *“Coaches Indicating Specialties for Users with Special Needs”* ([#406](https://github.com/bounswe/bounswe2025group2/issues/406)) and *“AI Coach: Inclusive Customization for Users with Special Needs”* ([#409](https://github.com/bounswe/bounswe2025group2/issues/409)).
+  * Presented the **Introduction section** of the Milestone #1 presentation and contributed to the preparation of the overall **demo script** ([#416](https://github.com/bounswe/bounswe2025group2/issues/416)).
+
+* **Code-related Significant Issues:**
+
+  * [#357 – Implement Mobile Profile Page](https://github.com/bounswe/bounswe2025group2/issues/357) ✅
+  * [#353 – Review Assigned Issues Related to PR and Builds](https://github.com/bounswe/bounswe2025group2/issues/353)
+  * [#354 – Contribute to Planning and Strategy Discussions](https://github.com/bounswe/bounswe2025group2/issues/354)
+  * [#360 – Moderate Project Requirement Review](https://github.com/bounswe/bounswe2025group2/issues/360)
+  * [#373 – Review Lab 3 Report](https://github.com/bounswe/bounswe2025group2/issues/373)
+  * [#374 – Write Terms of Use](https://github.com/bounswe/bounswe2025group2/issues/374)
+  * [#375 – Write Privacy Policy](https://github.com/bounswe/bounswe2025group2/issues/375)
+  * [#376 – Design Cookie Consent Mechanism](https://github.com/bounswe/bounswe2025group2/issues/376)
+
+* **Non-code-related Significant Issues:**
+
+  * [#406 – Coaches Indicate Specialties for Users with Special Needs](https://github.com/bounswe/bounswe2025group2/issues/406)
+  * [#409 – AI Coach: Inclusive Customization for Users with Special Needs](https://github.com/bounswe/bounswe2025group2/issues/409)
+  * [#415 – Team Discussion on Improvement Directions](https://github.com/bounswe/bounswe2025group2/issues/415)
+  * [#416 – Add Introduction Talking Points to Demo Script](https://github.com/bounswe/bounswe2025group2/issues/416)
+
+* **Pull Requests Created/Merged/Reviewed:**
+
+  * **Created:**
+
+    * [#429 – Implement Mobile Profile Page](https://github.com/bounswe/bounswe2025group2/pull/429) (major PR, ~25 hours of work)
+  * **Reviewed:**
+
+    * Multiple mobile-related PRs reviewed informally during team syncs.
+  * No merge conflicts occurred during PR integration.
+
+* **Additional Information:**
+
+  * Participated in all milestone preparation and customer feedback sessions.
+  * Contributed to accessibility and W3 standardization research for mobile.
+  * Ensured compliance with **GDPR**, **RTBF**, and **accessibility** standards in documentation and implementation discussions.
+  * Played a key role in aligning mobile UX with inclusivity and accessibility goals.
+  * Continued working on improvements to the Profile page UX and user data flow consistency.
+
+---
+
 ### [Next Member’s Name]
 _(Repeat same format for each member)_
