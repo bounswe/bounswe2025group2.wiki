@@ -376,8 +376,6 @@ Subsections should be ordered **alphabetically by surname**.
   - Reinstalled and verified the local development environment and participated in mobile team meetings.
   - Reviewed requirements, issues, and PRs, and captured notes during lab.
 
-https://github.com/bounswe/bounswe2025group2/issues/347
-
 - **Code-related significant issues:** 
   - Created and worked on issue: [#347](https://github.com/bounswe/bounswe2025group2/issues/347): "Mobile Challenge Page" (**challenge mobile, ~24 hours**)
 - **Non-code-related significant issues:**
