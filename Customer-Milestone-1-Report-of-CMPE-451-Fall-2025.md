@@ -91,9 +91,30 @@ _Reflect on how deliverables affected progress, scheduling, or workload._
 
 ### Evaluation of Tools and Processes
 _Analyze how effective your tools and workflows have been._
-- Project management: (GitHub Projects, Trello, etc.)
-- Communication: (Discord, Slack, Notion)
-- Development: (branching, review process)
+- Project management & Communication:
+  - What we used:
+    - GitHub Projects for planning roadmap and tracking milestone goals.
+    - Weekly Google Meet meetings for status updates and planning, plus separate web and mobile team meetings.
+    - WhatsApp for fast, day-to-day coordination.
+    - Meeting notes in the wiki for Google Meet meeetings.
+  - Effectiveness:
+    - GitHub Projects gave clear visibility on the fresh web and mobile implementation tasks. Ownership and due dates were explicit enough to hit the Initial milestone.
+    - Short Meet calls kept blockers visible and decisions quick. WhatsApp filled gaps between meetings and worked well for urgency.
+    - Meeting notes helped us keep the decisions taken during meetings in a persistent place.
+  - Pain points:
+    - 2 hours spent during lab time can actually be spent as 15-30 minutes online meeting + 1.5 hours of individual/sub-team work.
+- Development:
+  - What we used:
+    - Feature branches from main with mandatory PRs; merge commits; branches deleted after merge.
+    - Free-form branch names; PRs linked to issues; no issue numbers in branch names.
+    - Assigned reviewers; no direct pushes to main.
+  - Effectiveness:
+    - Main stayed stable while web and mobile restarted.
+    - Issue and PR templates improved clarity and acceptance criteria tracking.
+    - Post-merge branch cleanup kept the repo tidy.
+  - Pain points:
+    - Free-form branch names reduced discoverability
+    - Manual verification in reviews increased reviewer load without automated checks
 - Deployment: (Docker, CI/CD)
 
 ### Requirements Addressed in This Milestone
