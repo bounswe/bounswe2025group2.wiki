@@ -322,6 +322,8 @@ Subsections should be ordered **alphabetically by surname**.
   - Prepared wiki pages, communication plan, and project documentation.  
   - Supported team in reviewing other members' work and ensuring project progress was tracked efficiently.
 
+---
+
 ### Alperen Akyol
 
 - **Responsibilities:** 
