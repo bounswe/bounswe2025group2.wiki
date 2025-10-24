@@ -611,6 +611,7 @@ Toward the milestone period, I took responsibility for tasks related to the **cu
 #### Additional Information
 Throughout the semester, I consistently contributed to improving team coordination and communication. I took meeting notes, helped draft documentation, and supported decisions regarding coding standards and development priorities.  
 My proactive involvement in demo preparation, milestone documentation, and presentation strengthened our team’s delivery and coherence across web development tasks.
+
 ---
 ### Volkan Bora Seki
 
