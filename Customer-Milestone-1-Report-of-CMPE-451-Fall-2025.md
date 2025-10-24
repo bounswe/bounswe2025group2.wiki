@@ -575,7 +575,51 @@ Toward the milestone period, I took responsibility for tasks related to the **cu
 #### Additional Information
 Throughout the semester, I consistently contributed to improving team coordination and communication. I took meeting notes, helped draft documentation, and supported decisions regarding coding standards and development priorities.  
 My proactive involvement in demo preparation, milestone documentation, and presentation strengthened our team’s delivery and coherence across web development tasks.
+---
+### Volkan Bora Seki
 
+- **Responsibilities:**  
+  Worked as the **Mobile Developer** of the team, primarily responsible for the **Goals and Notifications features** on the mobile application.  
+  Led the **presentation of the mobile side** during customer meetings, representing the progress, challenges, and technical details of the mobile development process.  
+  Contributed to diagram preparation, bug fixing, and API synchronization tasks between the mobile front-end and back-end services.
+
+- **Main contributions:**  
+  Implemented the **Goals** and **Notifications** modules on the mobile app, ensuring full integration with the backend endpoints.  
+  Moved the notification icon to the top bar for improved user accessibility and layout consistency.  
+  Updated and reviewed **sequence** and **use case diagrams** for the Goal mechanism and Login flow.  
+  Collaborated in planning demo scenarios, resolving notification conflicts, and preparing milestone deliverables.  
+  Took active part in **customer meetings**, explaining the mobile app’s features and workflow.
+
+- **Code-related significant issues / PRs:**  
+  - [#431](https://github.com/bounswe/bounswe2025group2/pull/431): *Goals notifications added* (merged ✅, ~15 tasks completed)  
+  - [#444](https://github.com/bounswe/bounswe2025group2/pull/444): *Moved notification icon to top bar* (merged ✅, ~9 tasks completed)  
+  - [#398](https://github.com/bounswe/bounswe2025group2/pull/398): *Added goals.tsx file* (cancelled ❌, changes requested)  
+  - Related issues:  
+    - [#460](https://github.com/bounswe/bounswe2025group2/issues/460): *Goal Sequence diagram update*  
+    - [#459](https://github.com/bounswe/bounswe2025group2/issues/459): *Goal feature’s Use Case Diagram Update*  
+    - [#443](https://github.com/bounswe/bounswe2025group2/issues/443): *Notification conflict handle*  
+    - [#440](https://github.com/bounswe/bounswe2025group2/issues/440): *Adjust APIs of goals and notifications before publishing branch*
+
+- **Non-code-related significant issues:**  
+  - [#446](https://github.com/bounswe/bounswe2025group2/issues/446): *Sequence diagram review*  
+  - [#408](https://github.com/bounswe/bounswe2025group2/issues/408): *Discuss the inclusive ideas*  
+  - [#402](https://github.com/bounswe/bounswe2025group2/issues/402): *Discuss the topics covered in lecture*  
+  - [#397](https://github.com/bounswe/bounswe2025group2/issues/397): *Providing Weekly Efforts*  
+  - [#396](https://github.com/bounswe/bounswe2025group2/issues/396): *Mobile meeting notes*  
+  - [#410](https://github.com/bounswe/bounswe2025group2/issues/410): *Determine the Demo Scenarios*
+
+- **Pull requests that you have created, merged, and reviewed:**  
+  - **Created:** [#431](https://github.com/bounswe/bounswe2025group2/pull/431), [#444](https://github.com/bounswe/bounswe2025group2/pull/444), [#398](https://github.com/bounswe/bounswe2025group2/pull/398)  
+  - **Merged:** [#444](https://github.com/bounswe/bounswe2025group2/pull/444), [#431](https://github.com/bounswe/bounswe2025group2/pull/431)  
+  - **Reviewed:** [#446](https://github.com/bounswe/bounswe2025group2/issues/446), [#459](https://github.com/bounswe/bounswe2025group2/issues/459), [#460](https://github.com/bounswe/bounswe2025group2/issues/460), [#443](https://github.com/bounswe/bounswe2025group2/issues/443)
+
+- **Additional information:**  
+  - Acted as the **mobile side presenter** in customer meetings, demonstrating mobile progress and collecting feedback.  
+  - Coordinated **urgent bug fixes** and **retroactive diagram updates** for goal and notification features.  
+  - Ensured seamless connection between **mobile UI** and backend APIs before milestone submissions.  
+  - Supported the team through documentation, meeting notes, and preparation of the demo presentation.
+
+---
 
 ### Güney Yüksel
 
