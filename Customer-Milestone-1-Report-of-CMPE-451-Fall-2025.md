@@ -320,6 +320,7 @@ Subsections should be ordered **alphabetically by surname**.
   - [#390: Add Start and End dates to all previous issues](https://github.com/bounswe/bounswe2025group2/issues/390)  
   - [#407: Fix Profile Button in Homepage Dropdown](https://github.com/bounswe/bounswe2025group2/issues/407)  
   - [#418: Implementation of redirection from notifications to relevant thread or comment](https://github.com/bounswe/bounswe2025group2/issues/418)  
+  - [#463: Update UML diagrams](https://github.com/bounswe/bounswe2025group2/issues/463)   
 
   **Issues Reviewed:**  
   - [#343: Forum Page Implementation – Front end](https://github.com/bounswe/bounswe2025group2/issues/343)  
