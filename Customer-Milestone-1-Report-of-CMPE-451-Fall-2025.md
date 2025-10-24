@@ -103,7 +103,7 @@ The **Pre-release software** deployment provided critical feedback for UI/UX ref
 
 Overall, the deliverables allowed the team to:
 - Validate the technical feasibility of major modules (login, forum, chat, notifications).  
-- Identify remaining gaps (mentor system, pop-up notifications on mobile, email verification, badge system).  
+- Identify remaining gaps (mentor system, pop-up notifications on mobile, email verification, badge system, AI-supported recommendation systems).  
 - Adjust workload distribution—especially between web and mobile—to ensure balanced progress.  
 
 In terms of project impact, the milestone confirmed that the system architecture scales well for additional AI-based and mentorship features. The clear definition of pending items also allows the team to shift focus from structural development to refinement, user experience, and performance improvements in the next phase.
