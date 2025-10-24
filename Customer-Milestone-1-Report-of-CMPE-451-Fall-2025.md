@@ -403,34 +403,34 @@ Consistently attended **team meetings** and **labs**, provided constructive feed
 
 **Code-Related Significant Issues:**
 
-* Created and worked on **#430:** “Mobile Forum Page Implementation (W3C standards)” (~10 hours of work)
-* Created and worked on **#445:** “Transfer handwritten milestone notes to digital format”
-* Created and worked on **#462:** “Implement Milestone Review Section based on demo feedback”
-* Worked on **#384:** “Mobile Settings Page (layout and interactions)”
-* Worked on **#393:** “Mobile Home Page updates (thread feed and UI polish)”
-* Worked on **#377:** “Mentors UI mobile implementation”
-* Worked on **#359:** “Identify applicable W3C standards for mobile homepage”
-* Closed **#337** and **#335:** “Frontend README updates and standardization”
-* Worked on **#328:** “Homepage refactoring for maintainability”
+* Created and worked on **[#430](https://github.com/bounswe/bounswe2025group2/issues/430):** “Mobile Forum Page Implementation (W3C standards)” (~10 hours of work)
+* Created and worked on **[#445](https://github.com/bounswe/bounswe2025group2/issues/445):** “Transfer handwritten milestone notes to digital format”
+* Created and worked on **[#462](https://github.com/bounswe/bounswe2025group2/issues/462):** “Implement Milestone Review Section based on demo feedback”
+* Worked on **[#384](https://github.com/bounswe/bounswe2025group2/issues/384):** “Mobile Settings Page (layout and interactions)”
+* Worked on **[#393](https://github.com/bounswe/bounswe2025group2/issues/393):** “Mobile Home Page updates (thread feed and UI polish)”
+* Worked on **[#377](https://github.com/bounswe/bounswe2025group2/issues/377):** “Mentors UI mobile implementation”
+* Worked on **[#359](https://github.com/bounswe/bounswe2025group2/issues/359):** “Identify applicable W3C standards for mobile homepage”
+* Closed **[#337](https://github.com/bounswe/bounswe2025group2/issues/337)** and **[#335](https://github.com/bounswe/bounswe2025group2/issues/335):** “Frontend README updates and standardization”
+* Worked on **[#328](https://github.com/bounswe/bounswe2025group2/issues/328):** “Homepage refactoring for maintainability”
 
 
 **Non-Code-Related Significant Issues:**
 
-* Created **#402:** “Research strategies for accessibility and inclusivity”
-* Closed **#412:** “Review roadmap improvements (Güney’s issue)”
-* Created **#424:** “Notification Preferences Page implementation”
-* Reviewed **#461, #434, #450:** “Milestone Report, Mobile Bugfix, and Communication Plan”
-* Created **#319, #323:** “Group Information and Meeting Template Revisions”
-* Participated in **#335, #364:** “README and Documentation Updates for CMPR 451”
+* Created **[#402](https://github.com/bounswe/bounswe2025group2/issues/402):** “Research strategies for accessibility and inclusivity”
+* Closed **[#412](https://github.com/bounswe/bounswe2025group2/issues/412):** “Review roadmap improvements (Güney’s issue)”
+* Created **[#424](https://github.com/bounswe/bounswe2025group2/issues/424):** “Notification Preferences Page implementation”
+* Reviewed **[#461](https://github.com/bounswe/bounswe2025group2/issues/461), [#434](https://github.com/bounswe/bounswe2025group2/issues/434), [#450](https://github.com/bounswe/bounswe2025group2/issues/450):** “Milestone Report, Mobile Bugfix, and Communication Plan”
+* Created **[#319](https://github.com/bounswe/bounswe2025group2/issues/319), [#323](https://github.com/bounswe/bounswe2025group2/issues/323):** “Group Information and Meeting Template Revisions”
+* Participated in **[#335](https://github.com/bounswe/bounswe2025group2/issues/335), [#364](https://github.com/bounswe/bounswe2025group2/issues/364):** “README and Documentation Updates for CMPR 451”
 * Attended and documented **Mobile Team Meetings #1–4** and **Labs 1–5**
 * Transferred and structured milestone meeting notes for the project wiki
 
 
 **Pull Requests Created, Merged, and Reviewed:**
 
-* **Created:** #446 (Forum Feature with navigation & UI), #433 (Mobile Forum Page & Sidebar), #419 (Settings & Threads fixes), #346 (Home Screen with thread feed), #392 (Settings UI), #338 (README Enhancements)
-* **Merged:** #392, #338
-* **Reviewed:** #440 (Mobile Chat bugfix), #434 (Default Profile Picture fix), #450 (Communication Plan), #461 (Milestone Report Review)
+* **Created:** [#446](https://github.com/bounswe/bounswe2025group2/issues/446) (Forum Feature with navigation & UI), [#433](https://github.com/bounswe/bounswe2025group2/issues/433) (Mobile Forum Page & Sidebar), [#419](https://github.com/bounswe/bounswe2025group2/issues/419) (Settings & Threads fixes), #346 (Home Screen with thread feed), [#392](https://github.com/bounswe/bounswe2025group2/issues/392) (Settings UI), #338 (README Enhancements)
+* **Merged:** [#392](https://github.com/bounswe/bounswe2025group2/issues/392), [#338](https://github.com/bounswe/bounswe2025group2/issues/338)
+* **Reviewed:** [#440](https://github.com/bounswe/bounswe2025group2/issues/440) (Mobile Chat bugfix), #434 (Default Profile Picture fix), #450 (Communication Plan), [#461](https://github.com/bounswe/bounswe2025group2/issues/461) (Milestone Report Review)
 
 No major merge conflicts were encountered during development or review processes.
 
