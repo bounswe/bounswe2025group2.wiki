@@ -97,13 +97,28 @@ _Analyze how effective your tools and workflows have been._
 - Deployment: (Docker, CI/CD)
 
 ### Requirements Addressed in This Milestone
-_List requirements that are implemented and shown in the demo._
+- Our main focus was implementing the functional requirements first. So non-functional ones were not a factor in this milestone.
+- Main _1.1.1. Account and Profile_ requirements are implemented. We still lack mentor functionality and badge functionality.
 
-| Requirement ID | Description | Status | Notes |
-|----------------|-------------|---------|-------|
-| FR-1 | User registration and login | ✅ Completed | Functional end-to-end |
-| FR-2 | Mentor application feature | ⚠️ Partial | Backend complete |
-| ... | ... | ... |
+<details><summary>1.1.1. Account and Profile Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.1.1.1. | ✅ Completed |
+| 1.1.1.2. | ✅ Completed |
+| 1.1.1.3. | ⚠️ Mentor functionality not implemented |
+| 1.1.1.4.1. | ⚠️ Mentor functionality not implemented |
+| 1.1.1.4.2. | ⚠️ Mentor functionality not implemented |
+| 1.1.1.4.3. | ⚠️ Mentor functionality not implemented |
+| 1.1.1.5.1. | ⚠️ Badge functionality not implemented |
+| 1.1.1.5.2. | ✅ Completed |
+| 1.1.1.6. | ✅ Half-Completed, profile pictures doesn't have an alternative text. |
+| 1.1.1.7. | ✅ Completed |
+| 1.1.1.8. | ⚠️ Missing Feature |
+| 1.1.1.9. | ⚠️ Badge functionality not implemented |
+| 1.1.1.10. | ⚠️ Missing Feature |
+
+</blockquote></details>
 
 ---
 
