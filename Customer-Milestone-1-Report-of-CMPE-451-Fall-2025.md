@@ -100,8 +100,14 @@ _Analyze how effective your tools and workflows have been._
 - Our main focus was implementing the functional requirements first. So non-functional ones were not a factor in this milestone.
 - Main _1.1.1. Account and Profile_ requirements are implemented. We still lack mentor functionality and badge functionality.
 - Main _1.1.2. Login and Registration_ requirements are implemented. We still lack email confirmation functionality.
+- Our mobile lacks forum part of the app.
+- Main _1.1.4. Goals & Rewards_ requirements are implemented. We lack mentor functionality and goal restarting.
+- Notifications are visible and functional but managing preferences feature is still lacking.
+- _1.1.6. Support and Contact_ requirements are not implemented.
+- _1.2.1. Account and Profile_ section lacks true verification. Currently system accepts any file as verification.
+- Main _1.2.3. Search and Interactive Directory_ requirements are implemented. We lack badge functionality.
 
-<details><summary>1.1.1. Account and Profile Requirements Status</summary><blockquote>
+<details><summary>1.2.3. Account and Profile Requirements Status</summary><blockquote>
 
 | Requirement code | Status |
 |------------------|--------|
@@ -131,6 +137,61 @@ _Analyze how effective your tools and workflows have been._
 | 1.1.2.4. | ⚠️ Email confirmation functionality not implemented |
 | 1.1.2.5. | ✅ Completed |
 | 1.1.2.6. | ⚠️ Email confirmation functionality not implemented |
+
+</blockquote></details>
+
+<details><summary>1.1.3. Forum Requirements Status</summary><blockquote>
+
+This section is missing in mobile, below table is for web.
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.1.3.1. | - |
+| 1.1.3.2. | - |
+| 1.1.3.3. | - |
+| 1.1.3.4. | - |
+| 1.1.3.5. | - |
+| 1.1.3.6. | - |
+| 1.1.3.7. | - |
+| 1.1.3.8. | - |
+| 1.1.3.9. | - |
+| 1.1.3.10. | - |
+| 1.1.3.11. | - |
+| 1.1.3.12. | - |
+| 1.1.3.13. | - |
+| 1.1.3.14. | - |
+
+</blockquote></details>
+
+<details><summary>1.1.4. Goals & Rewards Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.1.4.1. | ✅ Completed |
+| 1.1.4.2. | ✅ Completed, for all sub-requirements |
+| 1.1.4.3. | ✅ Completed |
+| 1.1.4.4. | ✅ Half-Completed, restarting isn't available |
+| 1.1.4.5. | ✅ Completed |
+| 1.1.4.6. | ⚠️ Mentor functionality not implemented |
+
+</blockquote></details>
+
+<details><summary>1.1.5. Notifications Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.1.4.1. | ⚠️ Missing feature |
+| 1.1.4.2. | ✅ Completed, for all sub-requirements |
+
+</blockquote></details>
+
+<details><summary>1.2.2. Goals & Rewards Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.2.2.1. | ⚠️ Badge functionality not implemented |
+| 1.2.2.2. | ✅ Completed |
+| 1.2.2.3. | ✅ Completed |
 
 </blockquote></details>
 
