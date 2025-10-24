@@ -764,7 +764,7 @@ My proactive involvement in demo preparation, milestone documentation, and prese
 
 ### Pull requests that you have created, merged, and reviewed
 
-- **Created/Merged:** [#322](https://github.com/bounswe/bounswe2025group2/pull/322), [#422](https://github.com/bounswe/bounswe2025group2/pull/422), [#441](https://github.com/bounswe/bounswe2025group2/pull/441), [#420](https://github.com/bounswe/bounswe2025group2/pull/420), [#421](https://github.com/bounswe/bounswe2025group2/pull/421)  
+- **Created/Merged:** [#322](https://github.com/bounswe/bounswe2025group2/pull/322), [#422](https://github.com/bounswe/bounswe2025group2/pull/422), [#441](https://github.com/bounswe/bounswe2025group2/pull/441), [#420](https://github.com/bounswe/bounswe2025group2/pull/420), [#421](https://github.com/bounswe/bounswe2025group2/pull/421), [#339](https://github.com/bounswe/bounswe2025group2/pull/339), [#362](https://github.com/bounswe/bounswe2025group2/pull/362), [#353](https://github.com/bounswe/bounswe2025group2/pull/353), [#345](https://github.com/bounswe/bounswe2025group2/pull/345)  
 - **Reviewed:** [#351](https://github.com/bounswe/bounswe2025group2/pull/351), [#349](https://github.com/bounswe/bounswe2025group2/pull/349), [#426](https://github.com/bounswe/bounswe2025group2/pull/426)  
 
 **Conflicts:**  
@@ -782,5 +782,3 @@ No major merge conflicts occurred; minor file path and component naming inconsis
 
 ---
 
-### [Next Member’s Name]
-_(Repeat same format for each member)_
