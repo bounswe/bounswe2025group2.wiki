@@ -90,7 +90,7 @@ The next development milestone focuses on expanding the app’s personalization,
 _Reflect on how deliverables affected progress, scheduling, or workload._
 
 ### Evaluation of Tools and Processes
-_Analyze how effective your tools and workflows have been._
+
 - Project management & Communication:
   - What we used:
     - GitHub Projects for planning roadmap and tracking milestone goals.
