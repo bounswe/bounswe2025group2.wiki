@@ -7,7 +7,7 @@ Each deliverable must be linked **within your repository or wiki** (external lin
 |--------------|--------------|------|
 | **Revised Software Requirements Specification (SRS)** | Updated and refined requirements document based on feedback | [Link to SRS](https://github.com/bounswe/bounswe2025group2/wiki/Requirements) |
 | **Revised Software Design (UML Diagrams)** | Updated design artifacts including class, sequence, and component diagrams | [TO BE DONE](...) |
-| **Team Development Policies** | Communication plan, Git branching/committing policies, and workflow conventions | [Link to Policies](https://github.com/bounswe/bounswe2025group2/wiki/Communication-Plan) |
+| **Team Development Policies** | Communication plan, Git branching/committing policies, and workflow conventions | [Link to Comm Plan](https://github.com/bounswe/bounswe2025group2/wiki/Communication-Plan) [Link to Policies](https://github.com/bounswe/bounswe2025group2/wiki/Git-Development-Policies)|
 | **Project Plan** | Updated timeline, responsibilities, and upcoming milestones | [Link to Project Plan](https://github.com/orgs/bounswe/projects/130) |
 | **Weekly Reports and Meeting Notes** | Weekly progress summaries and meeting documentation | [TO BE DONE](...) |
 | **Milestone Review** | Reflection on progress, deliverables, and process | [See Below](#milestone-review) |
