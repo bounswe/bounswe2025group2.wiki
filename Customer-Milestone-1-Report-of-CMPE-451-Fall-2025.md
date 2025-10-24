@@ -387,10 +387,6 @@ Subsections should be ordered **alphabetically by surname**.
 
 ---
 
-Perfect — you want your **five-week milestone summary** rewritten in the same concise, professional format as the Alperen Akyol example.
-
-Here’s your version for **Ali Ayhan Günder**, consistent in tone, structure, and level of detail:
-
 
 ### Ali Ayhan Günder
 
@@ -448,8 +444,6 @@ No major merge conflicts were encountered during development or review processes
 * Proposed several improvements to **forum structure**, **navigation flow**, and **mobile accessibility** to ensure a smooth end-user experience.
 
 ---
-
-
 
 ### [Next Member’s Name]
 _(Repeat same format for each member)_
