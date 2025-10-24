@@ -2,7 +2,7 @@
 # **Diagram:**
 <img width="1000" alt="Screenshot 2025-10-24 at 13 47 46" src="https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/Use%20Case%20Diagram%20%E2%80%94%20Interactive%20Directory.png" />
 
-# Legend — Use Case Diagram: Interactive Directory
+# Legend 
 
 ## **Actors**
 - **User**  
