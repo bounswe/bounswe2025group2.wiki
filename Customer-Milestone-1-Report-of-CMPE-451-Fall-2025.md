@@ -485,7 +485,7 @@ Consistently attended **team meetings** and **labs**, provided constructive feed
 
 * **Created:** [#446](https://github.com/bounswe/bounswe2025group2/issues/446) (Forum Feature with navigation & UI), [#433](https://github.com/bounswe/bounswe2025group2/issues/433) (Mobile Forum Page & Sidebar), [#419](https://github.com/bounswe/bounswe2025group2/issues/419) (Settings & Threads fixes), #346 (Home Screen with thread feed), [#392](https://github.com/bounswe/bounswe2025group2/issues/392) (Settings UI), #338 (README Enhancements)
 * **Merged:** [#392](https://github.com/bounswe/bounswe2025group2/issues/392), [#338](https://github.com/bounswe/bounswe2025group2/issues/338)
-* **Reviewed:** [#440](https://github.com/bounswe/bounswe2025group2/issues/440) (Mobile Chat bugfix), #434 (Default Profile Picture fix), #450 (Communication Plan), [#461](https://github.com/bounswe/bounswe2025group2/issues/461) (Milestone Report Review)
+* **Reviewed:** [#440](https://github.com/bounswe/bounswe2025group2/issues/440) (Mobile Chat bugfix), [#434](https://github.com/bounswe/bounswe2025group2/issues/434) (Default Profile Picture fix), [#450](https://github.com/bounswe/bounswe2025group2/issues/450) (Communication Plan), [#461](https://github.com/bounswe/bounswe2025group2/issues/461) (Milestone Report Review)
 
 No major merge conflicts were encountered during development or review processes.
 
