@@ -545,58 +545,62 @@ classDiagram
 
 ## 1. User Model Changes
 - Changed from `User` to `UserWithType` to better reflect Django implementation
-- Simplified user type handling with a single field instead of inheritance
-- Added verification and status fields
-- Integrated Django's built-in user management features
+- Simplified user type handling with a single `user_type` field instead of inheritance (`NORMAL | COACH | MENTOR`)
+- Added verification and status fields (`is_verified_coach`, `is_active`, `is_staff`, `is_superuser`)
+- Integrated Django's built-in user management features (password hashing, timestamps, account flags)
+- Added privacy & timezone fields to support profile visibility and Activity Stream / timestamp requirements
 
 ## 2. Profile Enhancement
-- More focused profile attributes
-- Better defined relationship with user (one-to-one)
-- Removed redundant fields that are handled by other models
-- Added proper timestamp tracking
-- Enhanced profile picture handling
+- More focused profile attributes (`name`, `surname`, `bio`, `location`, `birth_date`, `profile_picture` + `profile_picture_alt_text`)
+- Better defined relationship with user (one-to-one `Profile`)
+- Removed redundant fields that are handled by other models (challenges, goals, notifications)
+- Added proper timestamp tracking (`created_at`, `updated_at`)
+- Enhanced profile picture handling (upload, alt text, delete) and explicit privacy controls
 
 ## 3. Challenge System
-- Added `ChallengeParticipant` as an intermediary model
-- More specific location handling with latitude/longitude
-- Age restriction implementation
-- Better progress tracking
-- Enhanced participant management
+- Added `ChallengeParticipant` as an intermediary model for per-user challenge state (`progress_value`, `joined_at`, `last_update`)
+- More specific location handling with `location`, `latitude`, `longitude` for search/filtering
+- Age restriction implementation (`min_age`, `max_age`) and eligibility checks (`isEligible`)
+- Better progress tracking (manual input + optional device sync)
+- Enhanced participant management (add/remove, per-user progress, rank calculation)
 
 ## 4. Forum System
-- More structured approach with clear hierarchy
-- Added view counts and activity tracking
-- Implemented proper content moderation features
-- Enhanced thread management
-- Added support for pinned and locked threads
+- More structured approach with clear hierarchy (`Forum` → `Thread` → `Comment` → `Subcomment`)
+- Added view counts, like/comment counters and `last_activity` for sorting and feeds
+- Implemented proper content moderation features (report flows, moderation actions, appeals)
+- Enhanced thread management (pin, lock, edit, moderation metadata)
+- Added support for pinned and locked threads and ARIA/alt-text accessibility considerations
 
 ## 5. Notification System
-- Simplified notification types
-- Added email integration
-- Better object relation handling
-- Enhanced notification tracking
-- Improved notification categorization
+- Simplified notification types (enumerated `notification_type`) and standardized payload (`related_object_type` / `related_object_id`)
+- Added `NotificationSettings` per user so channels (in-app / push / email) and topics can be toggled
+- Added email integration via a `Mailer`/queue abstraction that respects opt-ins and KVKK consent rules
+- Better object relation handling to link notifications to forum posts, challenges, goals, leaderboard events
+- Enhanced notification tracking (`is_read`, `is_email_sent`, timestamps) and inbox-like behavior
 
 ## 6. New Features
+
 ### AI Tutor System
-- Added complete chat functionality
-- Message history tracking
-- Response management
-- Activity monitoring
+- Added chat models (`AiTutorChat`, `UserAiMessage`, `AiTutorResponse`) to support opt-in AI tutor
+- Complete chat functionality with message history tracking and basic activity monitoring
+- Response management (status, timestamps, response types)
 
 ### Enhanced Voting System
-- Upvote/downvote functionality
-- Vote tracking
-- Vote toggle capability
+- Upvote / downvote functionality via explicit `Vote` model
+- Vote tracking for reputation calculations
+- Vote toggle capability (idempotent toggle semantics)
 
 ### Improved Forum Structure
-- Hierarchical comment system
-- Activity tracking
-- Content moderation tools
+- Hierarchical comment/subcomment system with tagging and mentions
+- Activity tracking for threads and comments to support feeds and leaderboards
+- Built-in content moderation tools (reports, appeals, moderator actions)
 
-## 7. Removed Features
-- Simplified badge system
-- Removed redundant mail system
-- Streamlined mentor/mentee relationship
-- Removed unnecessary inheritance complexity
-        
+### Activity Stream & Accessibility
+- `ActivityStreamItem` to represent Activity Stream 2.0–compliant items for portability and feeds
+- Accessibility metadata surfaced in models (alt text, ARIA-ready labels, keyboard navigability flags)
+
+## 7. Removed / Simplified Features
+- Simplified badge system: retained badges but streamlined implementation (icon + alt text + placement)
+- Removed redundant mail system; replaced by `Mailer`/queue integrated with NotificationSettings
+- Streamlined mentor/mentee relationship: replaced inheritance with explicit `MentorMenteeRelation` relation objects (request/accept/active/end)
+- Removed unnecessary inheritance complexity across domain models in favor of composition and relation tables (maps cleanly to Django ORM and REST resources)
