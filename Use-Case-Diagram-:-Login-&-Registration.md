@@ -6,7 +6,7 @@
 
 ### **User**
 Represents an individual interacting with the system.  
-A user can be either a **mentor** or a **student**.
+A user can be either a **mentor** or a **user**.
 
 ### **Goal Management**
 Includes all functionalities related to **creating**, **updating**, and **tracking** user goals.
