@@ -12,7 +12,7 @@
 * [#434](https://github.com/bounswe/bounswe2025group2/issues/434): new default profile pic on home page
 * [#363](https://github.com/bounswe/bounswe2025group2/issues/363): chat implementation on mobile
 * [#448](https://github.com/bounswe/bounswe2025group2/issues/448): APK build
-* [#424](https://github.com/bounswe/bounswe2025group2/issues/424), [#347](https://github.com/bounswe/bounswe2025group2/issues/347): Reviewed
+* [#424](https://github.com/bounswe/bounswe2025group2/issues/424), [#347](https://github.com/bounswe/bounswe2025group2/issues/347), [#447](https://github.com/bounswe/bounswe2025group2/issues/447): Reviewed
 
 ### Pull Requests (PRs)
 * [PR #435](https://github.com/bounswe/bounswe2025group2/pull/435): new default profile pic on home page
