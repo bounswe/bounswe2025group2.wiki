@@ -500,13 +500,13 @@ No major merge conflicts were encountered during development or review processes
 
   * **Created:**
 
-    *[#327 - Mobile Cleanup](https://github.com/bounswe/bounswe2025group2/pull/327)
-    *[#423 - Online Backend Integration for Mobile](https://github.com/bounswe/bounswe2025group2/pull/423)
-    *[#434 - Mobile Bugfix | Default Profile Picutres are false](https://github.com/bounswe/bounswe2025group2/issues/434)
-    *[#363 - Mobile Implementation | Chat](https://github.com/bounswe/bounswe2025group2/issues/363)
-    *[#448 - Build Mobile APK](github.com/bounswe/bounswe2025group2/issues/448)
-    *[#391 - Challenge Page for Mobile](https://github.com/bounswe/bounswe2025group2/pull/391)
-    *[#444 - Moved notification icon to top bar](https://github.com/bounswe/bounswe2025group2/pull/444)
+    * [#327 - Mobile Cleanup](https://github.com/bounswe/bounswe2025group2/pull/327)
+    * [#423 - Online Backend Integration for Mobile](https://github.com/bounswe/bounswe2025group2/pull/423)
+    * [#434 - Mobile Bugfix | Default Profile Picutres are false](https://github.com/bounswe/bounswe2025group2/issues/434)
+    * [#363 - Mobile Implementation | Chat](https://github.com/bounswe/bounswe2025group2/issues/363)
+    * [#448 - Build Mobile APK](github.com/bounswe/bounswe2025group2/issues/448)
+    * [#391 - Challenge Page for Mobile](https://github.com/bounswe/bounswe2025group2/pull/391)
+    * [#444 - Moved notification icon to top bar](https://github.com/bounswe/bounswe2025group2/pull/444)
 
   * **Reviewed:**
 
