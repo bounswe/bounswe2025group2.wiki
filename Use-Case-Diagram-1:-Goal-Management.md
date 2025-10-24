@@ -2,39 +2,52 @@
 
 ## Diagram
 
-![User Diagram for the Goal Management](https://github.com/bounswe/bounswe2025group2/blob/main/wiki_resources/use_case_images/user-goal-use-case-diagram.png)
+![User Diagram for the Goal Management](https://github.com/user-attachments/assets/8c0b4052-dc47-458a-9a70-7e420171d740)
 
 ## Legend
 
-#### **View own Goals**
-The user can see a list of their personal fitness goals along with relevant details such as progress and deadlines.
+#### **View Own Goals**
+The user can view a list of their active and completed fitness goals, including progress and deadlines.
 
 #### **Set Goal**
-The user can define a new goal by specifying its type and measurable limits (e.g., duration, distance).
-
-#### **Set Goal Limit**
-While setting a goal, the user can define constraints like time limits, distance, or repetitions.
+The user can create a new goal by specifying its type, amount, unit, title, and description.
 
 #### **Select Goal Type**
-The user must select a goal type from predefined categories such as running, cycling, swimming, or general workouts.
+The user selects a goal category from predefined options such as running, cycling, swimming, or general fitness.
+
+#### **Set Goal Amount**
+While setting a goal, the user defines the measurable target (e.g., 5 km, 30 reps, 2 hours).
+
+#### **Set Goal Title**
+The user assigns a short title to identify the goal (e.g., “Morning Run” or “Weekly Workout”).
+
+#### **Set Goal Unit**
+The user chooses the appropriate measurement unit for the goal (e.g., km, minutes, calories).
+
+#### **Add Goal Description**
+The user can provide additional details or notes about the goal to clarify its purpose or context.
 
 #### **Update Goal**
-The user can modify an existing goal, including updating goal progress, restarting and deleting goals.
+The user can modify an existing goal, including changing its parameters or progress status.
 
 #### **Delete Goal**
-The user can remove an existing goal from their profile if they no longer wish to track it.
+The user can permanently remove a goal from their list if they no longer want to track it.
 
-#### **Restart Goal**
-The user can reset an abandoned goal to start tracking progress from the beginning.
-
-#### **Update Goal Progress**
-The user can manually update their progress towards a goal.
+#### **Complete Goal**
+The system marks a goal as completed once the defined target is achieved, triggering a system notification.
 
 #### **View Goal Details**
-The user can view a detailed breakdown of a specific goal including past progress, and completion status.
+The user can see detailed information about a specific goal, including history, progress, and completion data.
 
 #### **View Mentee Goals**
-A mentor can access the goals of their mentees to track their progress and provide guidance.
+A mentor can view their mentees’ goals to track progress, provide insights, and give feedback.
+
+#### **Assign Goal to Mentee**
+A mentor can assign a new goal to a selected mentee, helping structure their fitness plan.
 
 #### **Select Mentee**
-A mentor can choose a specific mentee from their list of trainees to monitor and manage their fitness goals.
+A mentor selects a specific mentee from their list to view or manage that mentee’s goals.
+
+#### **Receive Notification**
+The system sends a notification to the user when a goal is updated or completed.
+
