@@ -23,6 +23,7 @@
   - [Add thread deletion and editing](https://github.com/bounswe/bounswe2025group2/issues/456)
   - [Mentor functionality](https://github.com/bounswe/bounswe2025group2/issues/455)
   - [Add recommender bot to the main page](https://github.com/bounswe/bounswe2025group2/issues/454)
+  - [Reporting Mechanism](https://github.com/bounswe/bounswe2025group2/issues/464)
 
 ### Pull Requests (PRs)
 No Prs this week, i have focused on milestone 1 demo and actions on feedback of milestone 1
