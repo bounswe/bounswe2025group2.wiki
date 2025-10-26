@@ -6,8 +6,8 @@
 
 ---
 
-## 1. Work Completed This Week
-* Participated in milestone demo as note taker together with Ayhan. After the milestone demo we compared our notes. I was responsible from updating milestone report and he was responsible from transfering notes to digital.
+## Work Completed This Week
+* Participated in milestone demo as note taker together with Ayhan. After the milestone demo we compared our notes. I was responsible from updating milestone report.
 * Wrote the following parts of [milestone 1 report](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025): [relevant issue](https://github.com/bounswe/bounswe2025group2/issues/461)
    * Summary of Project Status
    * Planned Changes
