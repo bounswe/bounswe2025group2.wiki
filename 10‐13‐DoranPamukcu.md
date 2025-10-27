@@ -10,7 +10,7 @@
 
 
 ### Issues
-*   Created issue [#417](https://github.com/bounswe/bounswe2025group2/issues/375): Created the initial version of our initial milestone demo preparation document
+*   Created issue [#417](https://github.com/bounswe/bounswe2025group2/issues/417): Created the initial version of our initial milestone demo preparation document
 *   Reviewed issues:
  * [Write Lab4 Contributions to Meeting Notes](https://github.com/bounswe/bounswe2025group2/issues/415)
  * [Determine the Demo scenarios](https://github.com/bounswe/bounswe2025group2/issues/410)
