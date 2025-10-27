@@ -138,15 +138,10 @@
     <summary>Doran Pamukçu</summary>
     <ul>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09%E2%80%9022%E2%80%90DoranPamukcu">09-22-DoranPamukcu</a></li>
-    </ul>
-    <ul>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09%E2%80%9029%E2%80%90DoranPamukcu">09-29-DoranPamukcu</a></li>
-    </ul>
-    <ul>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9006%E2%80%90DoranPamukcu">10-06-DoranPamukcu</a></li>
-    </ul>
-    <ul>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9013%E2%80%90DoranPamukcu">10-13-DoranPamukcu</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9020%E2%80%90DoranPamukcu">10-20-DoranPamukcu</a></li>
     </ul>
   </details>
 
