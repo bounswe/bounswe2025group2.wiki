@@ -12,7 +12,6 @@
 ### Issues
 *   Created issue [#354](https://github.com/bounswe/bounswe2025group2/issues/354): "Elobarate project plan".
 *   Created issue [#362](https://github.com/bounswe/bounswe2025group2/issues/362): "Implement chatting page".
-*   Worked on issue [#345](https://github.com/bounswe/bounswe2025group2/issues/345): "Setup a basic CI/CD".
 *   Worked on issue [#367](https://github.com/bounswe/bounswe2025group2/issues/367): "Revise User Friendliness and Accessibility and Data and Activity Standards".
 *   Worked on issue [#356](https://github.com/bounswe/bounswe2025group2/issues/356): "Explain the new Development Pipeline".
 *   Worked on issue [#354](https://github.com/bounswe/bounswe2025group2/issues/354): "Elaborate project plan".
