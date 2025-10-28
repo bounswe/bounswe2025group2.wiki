@@ -11,6 +11,7 @@
 * Created issue [#463](https://github.com/bounswe/bounswe2025group2/issues/463): Update UML diagrams
 * Created issue [#467](https://github.com/bounswe/bounswe2025group2/issues/467): Update the milestone report  
 * Reviewed issue [#442](https://github.com/bounswe/bounswe2025group2/issues/442): Updating web scenario and writing my talking points for demo 
+* Reviewed issue [#417](Updating web scenario and writing my talking points for demo): Created the initial version of our initial milestone demo preparation document
 * Assigned future issue [#464](https://github.com/bounswe/bounswe2025group2/issues/464): Reporting Mechanism  
 
 ### Other Contributions
