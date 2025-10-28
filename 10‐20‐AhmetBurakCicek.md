@@ -18,4 +18,5 @@
 * Participated in the demo session
 * Participated in the team meeting about milestone report.
 * Tested functionality of the web page for the demo session
+* Reviewed final open issues and closed the initial milestone.
    
