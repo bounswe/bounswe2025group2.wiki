@@ -131,6 +131,7 @@
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09-29-BerkayBugraGok">09-29-BerkayBugraGok</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10-06-BerkayBugraGok">10-06-BerkayBugraGok</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10-13-BerkayBugraGok">10-13-BerkayBugraGok</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10-20-BerkayBugraGok">10-20-BerkayBugraGok</a></li>
     </ul>
   </details>
 
