@@ -8,8 +8,10 @@
 ## 1. Work Completed This Week
 
 ### Issues
-* Created issue [#463](https://github.com/bounswe/bounswe2025group2/issues/463): Updated UML diagrams
-* Created issue [#467](https://github.com/bounswe/bounswe2025group2/issues/467): Updated the milestone report  
+* Created issue [#463](https://github.com/bounswe/bounswe2025group2/issues/463): Update UML diagrams
+* Created issue [#467](https://github.com/bounswe/bounswe2025group2/issues/467): Update the milestone report  
+* Reviewed issue [#442](https://github.com/bounswe/bounswe2025group2/issues/442): Updating web scenario and writing my talking points for demo 
+* Assigned future issue [#464](https://github.com/bounswe/bounswe2025group2/issues/464): Reporting Mechanism  
 
 ### Other Contributions
 * Participated in the demo session
