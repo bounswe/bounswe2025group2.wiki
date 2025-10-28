@@ -1,0 +1,17 @@
+# Weekly Report: [10-13-AhmetBurakÇiçek]
+
+*   **Name:** Ahmet Burak Çiçek
+*   **Date of Report:** October 27, 2025
+*   **Reporting Period:** October 20, 2025 - October 26, 2025 
+---
+
+## 1. Work Completed This Week
+
+### Issues
+* Created issue [#463](https://github.com/bounswe/bounswe2025group2/issues/463): Updated UML diagrams
+* Created issue [#467](https://github.com/bounswe/bounswe2025group2/issues/467): Updated the milestone report  
+
+### Other Contributions
+* Participated in the demo session
+* Participated in the team meeting about milestone report.
+   
