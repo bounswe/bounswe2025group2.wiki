@@ -1,4 +1,4 @@
-# Weekly Report: [10-13-AhmetBurakÇiçek]
+# Weekly Report: [20-10-AhmetBurakÇiçek]
 
 *   **Name:** Ahmet Burak Çiçek
 *   **Date of Report:** October 27, 2025
