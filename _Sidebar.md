@@ -155,7 +155,7 @@
             <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09%E2%80%9029%E2%80%90Volkan_Bora_Seki" target="_blank">09-29 Weekly Report</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9006%E2%80%90VolkanBoraSeki" target="_blank">10-06 Weekly Report</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9013%E2%80%90VolkanBoraSeki" target="_blank">10-13 Weekly Report</a></li>
-
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9020-Weekly-Effort-VolkanBoraSeki" target="_blank">10-20 Weekly Report</a></li>
   </ul>
 </details>
 
