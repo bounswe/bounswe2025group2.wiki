@@ -12,5 +12,5 @@
 * Opened issue [#469](https://github.com/bounswe/bounswe2025group2/issues/469): Turning off notifications
 
 ### Other Contributions
-* Participated in the team meeting about the next milestone
+* Participated in the discussions about the next milestone
    
