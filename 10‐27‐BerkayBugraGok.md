@@ -1,4 +1,4 @@
-# Weekly Report: [10-20-BerkayBugraGok]
+# Weekly Report: [10-27-BerkayBugraGok]
 
 *   **Name:** Berkay Buğra Gök
 *   **Date of Report:** November 03, 2025
