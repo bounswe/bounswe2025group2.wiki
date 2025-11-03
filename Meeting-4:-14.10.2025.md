@@ -1,51 +1,55 @@
 # Meeting Notes
 
-**Date:** 2025-10-14 
-
-**Time:** 15.00–17.00
+**Date:** 2025-11-01  
+**Time:** 22.00–22.45
 
 ## Agenda
-- Review of our tech status
-- Disambiguate inclusivity demands 
-- Progress updates on frontend and mobile  
-- Milestone demo scenario, assigning roles
+- Review of feature priorities before milestone  
+- Discussion on AI-driven enhancements  
+- Assignment of pre-milestone and optional tasks  
 
---------------------------------------------
+---
 
 ## Attendees
-- [x] Yusuf Akdoğan
+- [x] Yusuf Akdoğan  
 - [x] Alperen Akyol  
-- [x] Muhammet Talha Başibüyük  **(Note taker)**    
-- [x] Ahmet Burak Çiçek  
-- [ ] Berkay Buğra Gök  
+- [x] Muhammet Talha Başibüyük
+- [ ] Ahmet Burak Çiçek  
+- [x] Berkay Buğra Gök  **(Note taker)**  
 - [x] Ali Ayhan Günder  
 - [x] Doran Pamukçu  
 - [x] Volkan Bora Seki  
 - [x] Güney Yüksel  
-- [x] Abdullah Umut Hamzaoğulları  
+- [ ] Abdullah Umut Hamzaoğulları  
 
---------------------------------------------
+---
 
 ## Discussion Points
 
-- The team discussed **inclusivity** and possible **feature ideas** to support **paraplegic users**, such as specialized challenges and adaptive AI systems.  
-- The **TA** joined the discussion and provided feedback on the **feasibility and ethical aspects**, leading to several refined suggestions including **specialized mentors with relevant qualifications**.  
-- **Abdullah** emphasized the importance of **quality moderation** to maintain a safe and supportive environment, given the platform’s focus on **youth fitness and sports**.  
-- The **web frontend** has already been deployed, while the **mobile frontend** is expected to be ready before the **first milestone**.  
-- **Doran** created a shared **Google Docs** document where the team collaboratively drafted and refined **demo scenarios**. This will continue being worked on and will be turned into a wiki page.
-- The team discussed **scenario content** and agreed on how to structure demonstrations to **highlight key features** and **gather targeted feedback** from the instructor.  
-- Roles for the **demo presentation** were assigned:  
-  - **Genfit Introduction:** Abdullah, Umut  
-  - **Web Demo Presenter:** Doran  
-  - **Web Demo Helpers:** Alperen, Berkay  
-  - **Mobile Demo Presenter:** Volkan  
-  - **Mobile Demo Helpers:** Güney, Talha  
-  - **Notetakers for Feedback:** Yusuf, Ayhan  
-  - **Observer:** Ahmet  
-- The team **drafted and rehearsed** the demo scripts in preparation for the presentation.
+- The team discussed **enhancing user engagement** by adding **AI-generated goal suggestions** and a **new homepage section** to promote activity. These tasks were assigned to **Berkay**.  
+- Before the next **milestone**, the group agreed on several critical items to be completed:  
+  - Visiting other users’ profiles  
+  - Search bar functionality  
+  - Mentor-mentee relationship  
+  - Linking challenges within forums and chats  
+  - Report system for user-generated content  
+- **Optional features** such as **auto-repeating goals**, **achievement badges** (for challenge rank, forum popularity, daily streaks), and compliance with **W3C cookie and personal data policies** were marked as secondary priorities.  
+- The discussion emphasized ensuring the **core interaction flow** and **moderation systems** are finalized before focusing on gamification or aesthetic improvements.  
+- Team members agreed to **finalize milestone-ready components** first, then integrate optional modules in later iterations.  
+
+---
 
 ## Action Items
 
-- Continue development of **unfinished web and mobile pages/features**.  
-- Finalize **demo scenario rehearsals** before the upcoming milestone presentation.  
-- Collect **feedback during the demo** and document it for follow-up improvements.  
+- **Berkay:** Implement AI-generated goal suggestions and homepage section update.  
+- **Frontend team:** Complete profile visiting and search bar implementation.  
+- **Backend team:** Develop mentor relationship, challenge linking, and reporting system.  
+- **All members:** Test core interactions and prepare for milestone presentation.  
+- **Optional:** Begin groundwork for auto-repeat and badge system after milestone submission.  
+
+
+
+
+
+
+
