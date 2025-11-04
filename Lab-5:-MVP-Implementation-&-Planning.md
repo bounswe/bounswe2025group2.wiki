@@ -42,19 +42,21 @@ We believe all these functionalities are crucial for the app. All these take par
 
 ### **Execution Practice**
 
-Our team follows an **Agile development workflow** to maintain flexibility and continuous improvement throughout the project. At the beginning of each iteration, we plan our upcoming actions and assign responsibilities based on priority and workload. Implementation begins immediately after planning, and any bugs or technical issues encountered during development are addressed promptly through collaborative problem-solving.
+Our team follows an **Agile development workflow** to maintain flexibility and ensure continuous improvement throughout the project. At the beginning of each iteration, we plan our upcoming actions and assign responsibilities according to priority and workload. Implementation begins immediately after the planning phase, and any bugs or technical issues encountered during development are resolved promptly through collaborative problem-solving.
 
-Code integration is managed using **GitHub’s version control and collaboration tools**, including branches, pull requests, and issue tracking. Each new feature or update is developed in a dedicated branch and reviewed through GitHub before merging into the main branch. Integration checks are performed to ensure code stability and prevent conflicts. If integration issues arise, the team investigates and resolves them systematically before proceeding.
+Code integration is managed using **GitHub’s version control and collaboration tools**, including branches, pull requests, and issue tracking, while strictly following our [GitHub workflow policies](https://github.com/bounswe/bounswe2025group2/wiki/Git-Development-Policies). Each new feature or update is developed in a dedicated branch and reviewed through GitHub before merging into the main branch. Integration checks are performed to ensure code stability and to prevent conflicts. If integration issues arise, the team investigates and resolves them systematically before proceeding further.
 
-For communication and coordination, we primarily use **WhatsApp** for quick discussions and **GitHub comments** for technical feedback. Team meetings are organized as needed to synchronize progress, review milestones, and make collective decisions. Each task is documented as a GitHub issue, clearly described, and assigned to specific members. Upon completion, the issue is reviewed by another teammate to ensure quality and maintain accountability within the workflow. We documented our communication plan detailed in this [page](https://github.com/bounswe/bounswe2025group2/wiki/Communication-Plan).
+For communication and coordination, we primarily use **WhatsApp** for quick discussions and **GitHub comments** for technical feedback. Team meetings are scheduled as needed to synchronize progress, review milestones, and make collective decisions. Each task is documented as a GitHub issue, clearly described, and assigned to specific members. Upon completion, the issue is reviewed by another teammate to ensure quality and maintain accountability within the workflow. Our detailed communication plan is documented on this 
+[page](https://github.com/bounswe/bounswe2025group2/wiki/Communication-Plan).
 
 ---
 
 ### **Progress Tracking**
 
-Project progress is closely monitored using several complementary methods. We maintain **weekly effort reports** to document individual and team contributions, enabling better visibility into overall productivity. The **GitHub Projects** section serves as our main project management tool, where we organize tasks, set milestones, and visualize progress using Kanban-style boards and progress charts.
+Project progress is closely monitored using several complementary methods. We maintain **weekly effort reports** to record both individual and team contributions, providing better visibility into overall productivity. The **GitHub Projects** section serves as our primary project management tool, where we organize tasks, define milestones, and visualize progress through Kanban-style boards and progress charts.
 
-Regular **progress reviews** are conducted after each development phase to evaluate completed tasks, identify blockers, and plan adjustments. Key milestones are tracked in GitHub to ensure alignment with project objectives and deadlines. This structured tracking process allows us to maintain steady progress, meet deliverables on time, and continuously improve our development practices.
+Regular **progress reviews** are conducted after each development phase to evaluate completed tasks, identify obstacles, and plan necessary adjustments. Key milestones are tracked in GitHub to ensure alignment with project objectives and deadlines. This structured tracking process allows us to maintain consistent progress, meet deliverables on time, and continuously refine our development practices.
+
 
 
 ---
