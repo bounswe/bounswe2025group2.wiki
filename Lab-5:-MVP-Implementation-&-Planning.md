@@ -106,6 +106,7 @@ We will also start to add frontend tests using Jest. We aim to increase our fron
 
 * These tests aim to catch the external API statuses for releases and they make sure core functionality is in place.
 * We use django.test package for backend tests, Jest for the frontend tests
+* Since our goal mechanism has changed several times during our development, our backend unit tests for goals lagged and may not cover as much as they should be doing.
 
 ---
 
