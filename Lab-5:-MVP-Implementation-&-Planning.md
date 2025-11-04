@@ -80,15 +80,32 @@ We adjusted our process to achieve a better balance between social interaction a
 
 ### **Test Coverage**
 
-* State how many tests you currently have and what percentage of your codebase is covered.
-  Example:
+- We have nearly 50 unit tests in our backend app. We written these tests in the previous semester and kept them since there has not been a major change in our backend structure. These are the Django Unit test files we wrote for the core functionality and external APIs using `django.test`. We estimate that they cover 80% of our core backend functionality.
 
-  * “We have 25 unit tests covering 70% of our core functionality.”
+```
+- challenges_page_test.py
+- localtime_test.py
+- test_fitness_gif.py
+- test_profile.py
+- test_auth.py
+- test_ip_location.py
+- test_runner.py
+- test_cat.py
+- test_not_for_comments.py
+- test_search_challenges.py
+- goals_page_test.py
+- test_challenge_creatation.py
+- test_parse_food.py
+```
+
+As for the topic for this term, we aim to increase our coverage by making sure the core functionality in the backend is fully covered.
+
+We will also start to add frontend tests using Jest. We aim to increase our frontend test coverage to %40 for core functionality for the MVP Milestone. Also, we will be adding these test setups to be automatically ran in our Build check and deployment pipelines.
 
 ### **Test Quality**
 
-* Explain the purpose of your tests — are they catching meaningful issues or edge cases?
-* Mention any tools used (e.g., Jest, PyTest, JUnit).
+* These tests aim to catch the external API statuses for releases and they make sure core functionality is in place.
+* We use django.test package for backend tests, Jest for the frontend tests
 
 ---
 
