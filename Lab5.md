@@ -50,16 +50,17 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 ---------
 
 
+
 ## **Ali Ayhan Günder**
 
 * I actively participated in discussions and contributed to the work during Lab 5.
 * I reviewed Doran’s section of the Lab 5 MVP Implementation and Planning Report.
-* I worked on issue [#480](https://github.com/bounswe/bounswe2025group2/issues/480).
-* I worked on issue [#494](https://github.com/bounswe/bounswe2025group2/issues/494).
-* I worked on issue [#498](https://github.com/bounswe/bounswe2025group2/issues/498).
+* Created the Lab5 and Lab 5 MVP implementation and planning page [#480](https://github.com/bounswe/bounswe2025group2/issues/480).
+* Writed the part 2 in Lab 5 MVP implenmentation and planning report
+[#494](https://github.com/bounswe/bounswe2025group2/issues/494).
+* I created issue [#498](https://github.com/bounswe/bounswe2025group2/issues/498).
 
 ---
-
 
 ## Doran Pamukçu
 
