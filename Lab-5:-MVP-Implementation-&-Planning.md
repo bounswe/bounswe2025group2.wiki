@@ -36,16 +36,24 @@
 
   * “We use GitHub Projects to manage issues; each issue is tagged and assigned to a team member.”
 
+
+
 ### **Execution Practice**
 
-* Describe your team workflow (e.g., Agile, Kanban, or Scrum).
-* Explain how you manage code integration, communication, and peer review.
-* Mention tools like Git, Slack, Discord, etc.
+Our team follows an **Agile development workflow** to maintain flexibility and continuous improvement throughout the project. At the beginning of each iteration, we plan our upcoming actions and assign responsibilities based on priority and workload. Implementation begins immediately after planning, and any bugs or technical issues encountered during development are addressed promptly through collaborative problem-solving.
+
+Code integration is managed using **GitHub’s version control and collaboration tools**, including branches, pull requests, and issue tracking. Each new feature or update is developed in a dedicated branch and reviewed through GitHub before merging into the main branch. Integration checks are performed to ensure code stability and prevent conflicts. If integration issues arise, the team investigates and resolves them systematically before proceeding.
+
+For communication and coordination, we primarily use **WhatsApp** for quick discussions and **GitHub comments** for technical feedback. Team meetings are organized as needed to synchronize progress, review milestones, and make collective decisions. Each task is documented as a GitHub issue, clearly described, and assigned to specific members. Upon completion, the issue is reviewed by another teammate to ensure quality and maintain accountability within the workflow.
+
+---
 
 ### **Progress Tracking**
 
-* Explain how you track progress toward milestones.
-* Mention the use of progress charts, sprint reviews, or milestone checklists.
+Project progress is closely monitored using several complementary methods. We maintain **weekly effort reports** to document individual and team contributions, enabling better visibility into overall productivity. The **GitHub Projects** section serves as our main project management tool, where we organize tasks, set milestones, and visualize progress using Kanban-style boards and progress charts.
+
+Regular **progress reviews** are conducted after each development phase to evaluate completed tasks, identify blockers, and plan adjustments. Key milestones are tracked in GitHub to ensure alignment with project objectives and deadlines. This structured tracking process allows us to maintain steady progress, meet deliverables on time, and continuously improve our development practices.
+
 
 ---
 
