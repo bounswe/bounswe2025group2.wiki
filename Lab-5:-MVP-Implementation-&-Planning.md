@@ -112,29 +112,119 @@ We will also start to add frontend tests using Jest. We aim to increase our fron
 
 ---
 
-## **5. Acceptance Test Plan**
+## 5. Acceptance Test Plan
 
-### **User/Business Acceptance Criteria**
+### Overview
+This plan validates that the MVP meets key user and stakeholder expectations by testing the **core user journeys** that define our fitness-focused application. Each scenario ensures that implemented features not only function correctly but also align with user intent and domain-specific fitness interactions.
 
-* Define what “success” looks like for your MVP.
-  Example:
+---
 
-  * “Users can successfully register, log in, and access their dashboards without errors.”
+#### **Scenario 1: AI Goal Suggestion**
+**Description:**  
+Users can generate fitness goals using AI and receive personalized advice on how to achieve them.  
+**Steps:**  
+1. Log in to the app.  
+2. Navigate to the “Goals” section.  
+3. Request AI goal suggestions.  
+4. Create a goal and look at the AI-generated advice description.  
+**Expected Outcome:**  
+AI generates a meaningful goal based on user preferences. The user can view and store the goal and receives practical, context-aware suggestions for achieving it.
 
-### **Validation Methods**
+---
 
-* How will you verify that the MVP meets business goals or user needs?
-  Example:
+#### **Scenario 2: Mentor–Mentee Request Flow**
+**Description:**  
+Users can send, receive, and respond to mentor or mentee requests from other users’ profiles.  
+**Steps:**  
+1. Log in to the system.  
+2. Search for another user and visit their profile.  
+3. Click “Send Mentor Request” or “Send Mentee Request.”  
+4. Log in as the recipient user.  
+5. Receive a notification and choose to accept or reject the request.  
+**Expected Outcome:**  
+If accepted, a mentor–mentee relationship is established and displayed in both users’ dashboards. If rejected, the request is removed, and the sender is notified accordingly.
 
-  * “We will collect feedback from 5 test users after initial deployment.”
+---
 
-### **Scenarios/Use Cases**
+#### **Scenario 3: Goal Tracking by Mentor**
+**Description:**  
+Mentors can view and track their mentees’ goals and progress updates.  
+**Steps:**  
+1. Log in as a mentor.  
+2. Navigate to the mentee list.  
+3. Select a mentee to view their goals and progress charts.  
+4. Observe any updates made by the mentee.  
+**Expected Outcome:**  
+The mentor can see accurate, up-to-date progress data for each mentee, including goal status, completion percentage, and last update date.
 
-* List key scenarios your MVP must handle to be considered acceptable.
-  Example:
+---
 
-  * “User creates an account → system stores credentials securely.”
-  * “Data visualizations load within 2 seconds.”
+#### **Scenario 4: Sending a Challenge via Chat**
+**Description:**  
+Users can send a challenge directly through the chat interface to another user.  
+**Steps:**  
+1. Open a chat conversation with another user.  
+2. Select the “Send Challenge” option.  
+3. Choose an existing challenge or create a new one.  
+4. Send it within the chat.  
+**Expected Outcome:**  
+The challenge link appears within the chat. The recipient can open it to view details and choose to join or ignore the challenge.
+
+---
+
+#### **Scenario 5: Viewing a User’s Profile Across the App**
+**Description:**  
+Users can navigate to other users’ profiles from various parts of the app, such as forum posts, challenges, chat messages, leaderboards, or comments.  
+**Steps:**  
+1. View a forum post, challenge, leaderboard entry, or chat message created by another user.  
+2. Click on the creator’s username or avatar.  
+**Expected Outcome:**  
+The system redirects to that user’s public profile page, displaying relevant user data and available actions (send request, view goals, report, etc.).
+
+---
+
+#### **Scenario 6: Reporting System**
+**Description:**  
+Users can report inappropriate content or behavior across threads, comments, and user profiles.  
+**Steps:**  
+1. View a forum thread, comment, or a user’s profile.  
+2. Click the “Report” option.  
+3. Select a reason (e.g., spam, harassment, inappropriate content).  
+4. Submit the report.  
+**Expected Outcome:**  
+A confirmation message appears indicating successful submission. The report is stored for moderator review, and the reported content/user is flagged accordingly.
+
+---
+
+#### **Scenario 7: Mentor–Mentee Notifications**
+**Description:**  
+Notifications are generated and delivered for all mentor–mentee actions (request, acceptance, rejection, goal update).  
+**Steps:**  
+1. Send a mentor request from one user to another.  
+2. Log in as the recipient and check the notifications tab.  
+3. Accept the request.  
+4. As the sender, check for confirmation.  
+**Expected Outcome:**  
+Notifications appear at each step:  
+- Recipient receives “Mentor request from [username].”  
+- Upon acceptance, sender receives “Your mentor request to [username] has been accepted.”  
+- Similar notifications appear for goal updates or new assignments between connected pairs.
+
+---
+
+### Success Criteria
+
+The MVP will be considered **acceptable** if the following criteria are met:
+
+- ✅ Users can **generate goals using AI** and receive helpful, personalized advice.  
+- ✅ Mentor–mentee **requests, acceptances, and rejections** function smoothly, reflected in dashboards.  
+- ✅ Mentors can **view and track mentee progress** accurately and in real time.  
+- ✅ Users can **send challenges via chat**, and links correctly open related challenge views.  
+- ✅ Users can **view profiles** seamlessly from anywhere in the app (forum, leaderboard, chat, comments, challenges).  
+- ✅ Users can **report** inappropriate content or behavior across the app.  
+- ✅ Notifications are **contextual and actionable**, appearing promptly for mentor–mentee interactions and goal updates.  
+- ✅ No critical errors occur during any main user flow.
+
 
 ---
 
