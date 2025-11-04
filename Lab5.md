@@ -27,8 +27,6 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 
 ## Güney Yüksel
-- [#478](https://github.com/bounswe/bounswe2025group2/issues/478): Wrote the first part of our report.
-- Created 7 issues for future planning. [#479](https://github.com/bounswe/bounswe2025group2/issues/479), [#481](https://github.com/bounswe/bounswe2025group2/issues/481), [#482](https://github.com/bounswe/bounswe2025group2/issues/482), [#483](https://github.com/bounswe/bounswe2025group2/issues/483), [#484](https://github.com/bounswe/bounswe2025group2/issues/484), [#485](https://github.com/bounswe/bounswe2025group2/issues/485), [#487](https://github.com/bounswe/bounswe2025group2/issues/487)
 
 ---------
 
@@ -54,4 +52,12 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 ---------
 
 ## Abdullah Umut Hamzaoğulları
+- Created and drafted mobile profile-related issues to scope Milestone 2 work and coordinate implementation:
+  - Make profiles clickable on Home Page (Posts/comments) [490](https://github.com/bounswe/bounswe2025group2/issues/490)
+  - Make profiles clickable on Forum Page (threads) [492](https://github.com/bounswe/bounswe2025group2/issues/492)
+  - Make profiles clickable on Chat Page [493](https://github.com/bounswe/bounswe2025group2/issues/493)
+  - Make profiles clickable on Challenge Page [495](https://github.com/bounswe/bounswe2025group2/issues/495)
+- I have been assigned: Add Coach/User tags to profile pages on mobile [497](https://github.com/bounswe/bounswe2025group2/issues/497)
+
+
 ---------
