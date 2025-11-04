@@ -73,7 +73,7 @@ The MVP will focus on implementing and stabilizing the core features of the plat
 | Badges | *To be decided later* |
 | Forum Delete / Update | Doran |
 | Challenge Difficulty Specification | Doran |
-| Main page AI suggestion | Güney | 
+| Mobile main page AI suggestion | Güney | 
 
 ---
 
