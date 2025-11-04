@@ -2,22 +2,24 @@
 ## **1. Goals/Objectives for MVP**
 
 ### **MVP Goals**
+- [#430](https://github.com/bounswe/bounswe2025group2/issues/430) Add forum functionality for mobile.
+- [Web: #457](https://github.com/bounswe/bounswe2025group2/issues/457), [Mobile: #479](https://github.com/bounswe/bounswe2025group2/issues/479) Add AI generated goals.
+- [Web: #454](https://github.com/bounswe/bounswe2025group2/issues/454), [Mobile: #481](https://github.com/bounswe/bounswe2025group2/issues/481) Edit home page to encourage more activity via adding a recommender bot.
+- [#482](https://github.com/bounswe/bounswe2025group2/issues/482) Ability to visit other people’s profiles on the web part of the app.
+- [Web: #483](https://github.com/bounswe/bounswe2025group2/issues/483), [Mobile: #484](https://github.com/bounswe/bounswe2025group2/issues/484) Functional search bar.
+- [Web: #455](https://github.com/bounswe/bounswe2025group2/issues/455), [Mobile: #377](https://github.com/bounswe/bounswe2025group2/issues/377) & [#368](https://github.com/bounswe/bounswe2025group2/issues/368) Mentor relationship with fitting UI.
+- [#413](https://github.com/bounswe/bounswe2025group2/issues/413) AI chat for mobile.
+- [Web: #485](https://github.com/bounswe/bounswe2025group2/issues/485), [Mobile: #487](https://github.com/bounswe/bounswe2025group2/issues/487) Updating the chat interface to work with goal/challange links via proper navigations.
+- [Web: #464](https://github.com/bounswe/bounswe2025group2/issues/464), [Mobile #489](https://github.com/bounswe/bounswe2025group2/issues/489) Report system
 
-* List 2–3 main goals your MVP aims to achieve.
-  Example:
+We believe all these functionalities are crucial for the app. All these take part in encouraging sportive activity, providing helpful experience, and building a community. The app wouldn’t be fully viable without them. But there are some small & non-crucial functionalities we plan to implement.If we have the time for it, we’re going to implement these ones
 
-  * Implement core user login and authentication system.
-  * Enable basic data visualization for collected inputs.
+- Auto-repeat functionality for set goals.
+- Badges for challenge rank, forum popularity, daily streak, etc.
+- W3C cookie policy and personal data use.
 
-### **Objectives**
 
-* Explain what your objectives are in measurable terms (e.g., “achieve X% functionality of final product” or “collect initial user feedback”).
 
-### **Justification**
-
-* Why are these objectives important at this stage?
-* How do they align with your overall project vision?
-* Briefly justify your focus (technical feasibility, time constraints, user value, etc.).
 
 ---
 
