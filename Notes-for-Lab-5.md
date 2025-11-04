@@ -1,7 +1,7 @@
 # Meeting Notes
 
 **Date:** November 4, 2025  
-**Time:** 15:00 PM – 16:45 PM  
+**Time:** 15:00 PM – 16:30 PM  
 **Note Taker:** Ahmet Burak Çiçek  
 
 ---
