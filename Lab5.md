@@ -31,7 +31,7 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 ## Talha Başıbüyük
 - I have participated actively in our discussion.
 - I reviewed Volkan's part of the report: [#488](https://github.com/bounswe/bounswe2025group2/issues/488)
-- I created my issue regarding the implementation of reporting mechanism and contact page for our mobile frontend: , [#501](https://github.com/bounswe/bounswe2025group2/issues/501)
+- I created my issue regarding the implementation of reporting mechanism and contact page for our mobile frontend: [#489](https://github.com/bounswe/bounswe2025group2/issues/489), [#501](https://github.com/bounswe/bounswe2025group2/issues/501)
 ---------
 
 
