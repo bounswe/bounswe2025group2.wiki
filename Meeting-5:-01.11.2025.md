@@ -41,7 +41,7 @@
 
 ## Action Items
 
-- **Berkay:** Implement AI-generated goal suggestions and homepage section update.  
+- **Berkay:** Implement homepage section update to push users stay active, maybe even using AI generated suggestions.
 - **Frontend team:** Complete profile visiting and search bar implementation.  
 - **Backend team:** Develop mentor relationship, challenge linking, and reporting system.  
 - **All members:** Test core interactions and prepare for milestone presentation.  
