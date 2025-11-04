@@ -11,7 +11,7 @@
   - [Lab3](https://github.com/bounswe/bounswe2025group2/wiki/Lab3)
   - [Lab4](https://github.com/bounswe/bounswe2025group2/wiki/Lab4)
   - [Lab5](https://github.com/bounswe/bounswe2025group2/wiki/Lab5)
-
+  - [Lab-5:-MVP-Implementation-&-Planning](https://github.com/bounswe/bounswe2025group2/wiki/Lab-5:-MVP-Implementation-&-Planning)
 
 </details>
 
