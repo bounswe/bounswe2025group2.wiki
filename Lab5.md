@@ -1,6 +1,6 @@
 # Lab 5 report
 
-Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-5:-04.11.2025)
+Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/wiki/Notes-for-Lab-5)
 
 
 
