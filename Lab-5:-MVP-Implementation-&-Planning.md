@@ -46,7 +46,7 @@ Our team follows an **Agile development workflow** to maintain flexibility and c
 
 Code integration is managed using **GitHub’s version control and collaboration tools**, including branches, pull requests, and issue tracking. Each new feature or update is developed in a dedicated branch and reviewed through GitHub before merging into the main branch. Integration checks are performed to ensure code stability and prevent conflicts. If integration issues arise, the team investigates and resolves them systematically before proceeding.
 
-For communication and coordination, we primarily use **WhatsApp** for quick discussions and **GitHub comments** for technical feedback. Team meetings are organized as needed to synchronize progress, review milestones, and make collective decisions. Each task is documented as a GitHub issue, clearly described, and assigned to specific members. Upon completion, the issue is reviewed by another teammate to ensure quality and maintain accountability within the workflow.
+For communication and coordination, we primarily use **WhatsApp** for quick discussions and **GitHub comments** for technical feedback. Team meetings are organized as needed to synchronize progress, review milestones, and make collective decisions. Each task is documented as a GitHub issue, clearly described, and assigned to specific members. Upon completion, the issue is reviewed by another teammate to ensure quality and maintain accountability within the workflow. We documented our communication plan detailed in this [page](https://github.com/bounswe/bounswe2025group2/wiki/Communication-Plan).
 
 ---
 
