@@ -64,6 +64,14 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 ## Doran Pamukçu
 
+* I shared out the workload for the following milestone.
+* I filled out the following issues based on my workload and I will be working on them:
+* [Adding difficulty to challenges](https://github.com/bounswe/bounswe2025group2/issues/491)
+* [Search Bar | Web Implementation](https://github.com/bounswe/bounswe2025group2/issues/483)
+* [Visiting Other People's profiles functionality | Web Implementation](https://github.com/bounswe/bounswe2025group2/issues/482)
+* [Add thread deletion and editing](https://github.com/bounswe/bounswe2025group2/issues/456)
+* I have prepared the first half of the 2.Implementation Plan part of our lab report. [Write the part 2 in Lab 5 MVP implenmentation and planning report](https://github.com/bounswe/bounswe2025group2/issues/494)
+
 ---------
 
 
