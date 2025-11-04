@@ -10,7 +10,7 @@
 - [Web: #455](https://github.com/bounswe/bounswe2025group2/issues/455), [Mobile: #377](https://github.com/bounswe/bounswe2025group2/issues/377) & [#368](https://github.com/bounswe/bounswe2025group2/issues/368) Mentor relationship with fitting UI.
 - [#413](https://github.com/bounswe/bounswe2025group2/issues/413) AI chat for mobile.
 - [Web: #485](https://github.com/bounswe/bounswe2025group2/issues/485), [Mobile: #487](https://github.com/bounswe/bounswe2025group2/issues/487) Updating the chat interface to work with goal/challange links via proper navigations.
-- [Web: #464](https://github.com/bounswe/bounswe2025group2/issues/464), [Mobile #489](https://github.com/bounswe/bounswe2025group2/issues/489) Report system
+- [Web: #464](https://github.com/bounswe/bounswe2025group2/issues/464), [Mobile #489](https://github.com/bounswe/bounswe2025group2/issues/489), [Mobile #501](https://github.com/bounswe/bounswe2025group2/issues/501) Report system
 
 We believe all these functionalities are crucial for the app. All these take part in encouraging sportive activity, providing helpful experience, and building a community. The app wouldn’t be fully viable without them. But there are some small & non-crucial functionalities we plan to implement.If we have the time for it, we’re going to implement these ones
 
