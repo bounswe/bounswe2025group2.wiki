@@ -7,6 +7,9 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 ## Alperen Akyol
 
+ - Filled the issue [Add recommendor box to the goal page](https://github.com/bounswe/bounswe2025group2/issues/457) since i have been assgined with this work.
+ - Created the issue [Update Chat with Goal/Challange Links | Web Implementation](https://github.com/bounswe/bounswe2025group2/issues/485) since i have been assgined with this work.
+ - Preparedd the report for current status of the unit tests. [#499](https://github.com/bounswe/bounswe2025group2/issues/499)
 
 ----------
 
