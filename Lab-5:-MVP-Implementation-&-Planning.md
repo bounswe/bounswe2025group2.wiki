@@ -63,18 +63,16 @@ Regular **progress reviews** are conducted after each development phase to evalu
 
 ### **Previous Milestone Reflection**
 
-* Summarize one or two key lessons from your previous milestone.
+We understood that the way we present the app shapes how people perceive its purpose. When our demo began with static screens and social-style interactions, it felt like a general community app rather than a focused fitness companion. By shifting to interactive, user-centered stories and ensuring clear communication among teams, we learned how consistency and context can turn a simple demo into a meaningful narrative.
 
 ### **Mitigation Strategies**
 
-* Explain how you’re addressing problems from earlier stages.
-  Example:
+We are addressing the shortcomings from the previous milestone by reinforcing the app’s fitness identity and improving feature integration. The mentor–mentee system and AI-generated goals directly respond to feedback that the app felt too social, providing structured and personalized fitness guidance to make our application more domain-specific. Navigation and engagement issues are being mitigated through clearer user flows, like challenge sharing on chat, ensuring that users can easily find and interact with relevant content. Finally, the introduction of a report system and an on-demand AI chat enhances reliability and support, creating a more purposeful, guided, and professional user experience overall.
 
-  * “We added automated testing after discovering bugs during manual testing.”
 
 ### **Process Improvements**
 
-* Describe any changes made to your workflow or communication practices to avoid previous issues.
+We adjusted our process to achieve a better balance between social interaction and fitness-oriented functionality. While the previous milestone revealed that the social aspect had become dominant, we have refined our planning to second milestone to give more structured attention to domain-specific goals such as mentor–mentee relationships, AI-generated goal descriptions, and the report system — without neglecting community-driven features. Our workflow has also become more iterative, incorporating first milestone reviews and early integration testing to ensure stability and smoother implementation of both social and fitness modules. In terms of presentation, we transitioned to scenario-based demos that demonstrate realistic user journeys and highlight how both aspects of the app work together. These process changes ensure a balanced, cohesive, and well-communicated development approach moving forward.
 
 ---
 
