@@ -14,6 +14,10 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 ----------
 
 ## Ahmet Burak Çiçek
+- Assigned to implement web front end as well as backend parts of reporting mechanism: [#464](https://github.com/bounswe/bounswe2025group2/issues/464)
+- Assigned to take meeting notes during the lab session: [#486](https://github.com/bounswe/bounswe2025group2/issues/486)
+- Assigned to implement Contact page for web: [#476](https://github.com/bounswe/bounswe2025group2/issues/476)
+- Assigned to review the unit test coverage: [#499](https://github.com/bounswe/bounswe2025group2/issues/499) 
 
 --------
 
