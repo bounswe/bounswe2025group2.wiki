@@ -61,6 +61,6 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
   - Make profiles clickable on Chat Page [493](https://github.com/bounswe/bounswe2025group2/issues/493)
   - Make profiles clickable on Challenge Page [495](https://github.com/bounswe/bounswe2025group2/issues/495)
 - I have been assigned: Add Coach/User tags to profile pages on mobile [497](https://github.com/bounswe/bounswe2025group2/issues/497)
-
+- Contributed to the general discussion related to Milestone 2.
 
 ---------
