@@ -75,7 +75,9 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 ---------
 
 ## Yusuf Akdoğan
-
+- Actively participated in discussion
+- Assumed mentor-mentee feature in both backend and frontend [related issue](https://github.com/bounswe/bounswe2025group2/issues/455)
+- Wrote Acceptance Test Plan part of [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group2/wiki/Lab-5:-MVP-Implementation-&-Planning)
 
 ---------
 
