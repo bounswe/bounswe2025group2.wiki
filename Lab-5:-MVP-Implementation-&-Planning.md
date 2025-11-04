@@ -27,17 +27,14 @@ We believe all these functionalities are crucial for the app. All these take par
 
 ### **Critical Points**
 
-* Identify and explain the most critical features or components of your MVP.
-* Describe how you determined they were critical (e.g., dependencies, user feedback, risk analysis).
+* Based on customer feedback we got from the demo, we have decided to add more field specific features that encourage users to use our app such as home page recommender box, goal suggestions. Other than that we have inclusivity features like reporting. Finally, we have past features that are waiting to be implemented like mentor feature.
+* These are decided to be critical because we got specific feedback for them in the demo presentation.
 
 ### **Issue Tracking**
 
-* Describe how your team tracks issues (e.g., GitHub Issues, Trello, Jira).
-* Mention how tasks are assigned and updated.
-  Example:
-
-  * “We use GitHub Projects to manage issues; each issue is tagged and assigned to a team member.”
-
+* Our issues for the following milestone can be found under part 1 of this report.
+* We use github issues and always assign reviewers to our issues which forces tracking.
+* We will use unit tests that we will write to check the correctness of the work done under issues.
 
 
 ### **Execution Practice**
