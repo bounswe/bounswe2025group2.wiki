@@ -74,6 +74,7 @@ The MVP will focus on implementing and stabilizing the core features of the plat
 | Forum Delete / Update | Doran |
 | Challenge Difficulty Specification | Doran |
 | Mobile main page AI suggestion | Güney | 
+| Contact page for mobile | Talha | 
 
 ---
 
