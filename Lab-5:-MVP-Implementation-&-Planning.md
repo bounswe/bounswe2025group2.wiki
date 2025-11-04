@@ -1,7 +1,3 @@
-### **Lab 5: MVP Implementation & Planning**
-
-
-
 
 ## **1. Goals/Objectives for MVP**
 
