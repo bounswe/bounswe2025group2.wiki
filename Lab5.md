@@ -1,5 +1,4 @@
-# Lab 5 report
-
+Lab 5: MVP Implementation & Planning
 Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-4:-14.10.2025)
 
 
