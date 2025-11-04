@@ -10,6 +10,7 @@
   - [Lab2](https://github.com/bounswe/bounswe2025group2/wiki/Lab2)
   - [Lab3](https://github.com/bounswe/bounswe2025group2/wiki/Lab3)
   - [Lab4](https://github.com/bounswe/bounswe2025group2/wiki/Lab4)
+  - [Lab5](https://github.com/bounswe/bounswe2025group2/wiki/Lab5)
 
 
 </details>
