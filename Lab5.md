@@ -27,8 +27,9 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 ## Berkay Buğra Gök
  - Prepared the report for current status of the unit tests. [#499](https://github.com/bounswe/bounswe2025group2/issues/499)
  - Finalized the dates for MVP tasks, these can be found here:
-      - [#454](https://github.com/bounswe/bounswe2025group2/issues/454)
-      - [#371](https://github.com/bounswe/bounswe2025group2/issues/371)
+      - [Adding a new section to the homepage #454](https://github.com/bounswe/bounswe2025group2/issues/454)
+      - [Adding https to the website #371](https://github.com/bounswe/bounswe2025group2/issues/371)
+
 
 
 
