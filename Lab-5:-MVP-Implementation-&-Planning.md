@@ -133,11 +133,7 @@ We will also start to add frontend tests using Jest. We aim to increase our fron
   * “User creates an account → system stores credentials securely.”
   * “Data visualizations load within 2 seconds.”
 
----
 
-## **Instructor Feedback Integration**
-
-* Summarize how you have incorporated instructor comments or demo feedback into your plan or implementation.
 
 
 
