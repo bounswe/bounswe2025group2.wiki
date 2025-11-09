@@ -13,6 +13,7 @@
 *   Created issue [#499](https://github.com/bounswe/bounswe2025group2/issues/499): "Report on the current status of unit test coverage".
 *   Created issue [#485](https://github.com/bounswe/bounswe2025group2/issues/485): "Update Chat with Goal/Challange Links | Web Implementation".
 *   Worked on issue [#499](https://github.com/bounswe/bounswe2025group2/issues/499): "Report on the current status of unit test coverage".
+*   Worked on issue [#457](https://github.com/bounswe/bounswe2025group2/issues/457): "Add recommendor box to the goal page".
 *   Reviewed issue [#476](https://github.com/bounswe/bounswe2025group2/issues/476): "Initial implementation of Contact page for web".
 *   Reviewed issue [#478](https://github.com/bounswe/bounswe2025group2/issues/478): "Prepare the goal section of the Lab5 MVP Report".
 
