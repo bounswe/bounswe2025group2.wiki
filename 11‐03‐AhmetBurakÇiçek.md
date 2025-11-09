@@ -19,7 +19,7 @@
 * Opened PR [#474](https://github.com/bounswe/bounswe2025group2/pull/474): Add preferred sports section to profile page 
 * Opened PR [#477](https://github.com/bounswe/bounswe2025group2/pull/477): Initial implementation of Contact Page for Web Application
 * Opened PR [#504](https://github.com/bounswe/bounswe2025group2/pull/504): Add new report functionality to chat and profile pages
-* Reviewed PR [#507](https://github.com/bounswe/bounswe2025group2/pull/507): feat: implement new dashboard and daily ai suggestion 
+* Reviewed and merged PR [#507](https://github.com/bounswe/bounswe2025group2/pull/507): feat: implement new dashboard and daily ai suggestion 
 
 ### Other Contributions
 * Participated in the weekly lab session and discussions about the roadmap.
