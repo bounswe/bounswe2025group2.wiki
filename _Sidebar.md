@@ -155,7 +155,10 @@
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9013%E2%80%90DoranPamukcu">10-13-DoranPamukcu</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9020%E2%80%90DoranPamukcu">10-20-DoranPamukcu</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9027%E2%80%90DoranPamukcu">10-27-DoranPamukcu</a></li>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9003%E2%80%90DoranPamukcu">10-20-DoranPamukcu</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9003%E2%80%90DoranPamukcu">11-03-DoranPamukcu</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9010%E2%80%90DoranPamukcu">11-10-DoranPamukcu</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9017%E2%80%90DoranPamukcu">11-17-DoranPamukcu</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9024%E2%80%90DoranPamukcu">11-24-DoranPamukcu</a></li>
     </ul>
   </details>
 
