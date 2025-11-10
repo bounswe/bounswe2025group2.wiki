@@ -14,7 +14,7 @@
 *   Worked on issue [#483](https://github.com/bounswe/bounswe2025group2/issues/483): Search Bar | Web Implementation
 
 ### Pull Requests (PRs)
-*   Worked on PR [#512](https://github.com/bounswe/bounswe2025group2/pull/512)
+*   Worked on PR [#512](https://github.com/bounswe/bounswe2025group2/pull/512): Addind difficulty to challenges
 
 ### Other Contributions
 *   I attended our usual lab meeting, we shared the workload for the upcoming milestone. 
