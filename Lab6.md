@@ -23,10 +23,10 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 
 ## Berkay Buğra Gök
- - Prepared the report for current status of the unit tests. [#499](https://github.com/bounswe/bounswe2025group2/issues/499)
- - Finalized the dates for MVP tasks, these can be found here:
-      - [Adding a new section to the homepage #454](https://github.com/bounswe/bounswe2025group2/issues/454)
-      - [Adding https to the website #371](https://github.com/bounswe/bounswe2025group2/issues/371)
+ - Worked on integrating front-end tests and configuring them to run automatically for our build pipeline [#513](https://github.com/bounswe/bounswe2025group2/issues/513)
+ - Reviewed this backend unit test cleanup and enhancement PR [#525](https://github.com/bounswe/bounswe2025group2/pull/525)
+ - Resolved an issue caused by conflicting migration files with these commits [Commit 1](https://github.com/bounswe/bounswe2025group2/commit/abcb1af1b2105b9b9a79058f3056ca5ec8234780), [Commit 2](https://github.com/bounswe/bounswe2025group2/commit/693032b1675bc632eeb82d9672eb86a925a28475)
+
 
 
 
