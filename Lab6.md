@@ -16,10 +16,9 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 ## Ahmet Burak Çiçek
 - Actively participated in discussions about the roadmap for the MVP milestone.
-- Assigned to implement web front end as well as backend parts of reporting mechanism: [#464](https://github.com/bounswe/bounswe2025group2/issues/464)
-- Assigned to take meeting notes during the lab session: [#486](https://github.com/bounswe/bounswe2025group2/issues/486)
-- Assigned to implement Contact page for web: [#476](https://github.com/bounswe/bounswe2025group2/issues/476)
-- Assigned to review the unit test coverage: [#499](https://github.com/bounswe/bounswe2025group2/issues/499) 
+- Assigned to write unit tests for web profile and notifications pages: [#515](https://github.com/bounswe/bounswe2025group2/issues/515), [#516](https://github.com/bounswe/bounswe2025group2/issues/516)
+- Updated .info-actions styles for better layout and spacing: [#522](https://github.com/bounswe/bounswe2025group2/issues/522), [#PR521](https://github.com/bounswe/bounswe2025group2/pull/521)
+- Created branch and made the initial commit for the backend implementation of reporting mechanism: [relevant commit](https://github.com/bounswe/bounswe2025group2/commit/b41505a678bb356689f7009661910e9fe75dab5e)  
 
 --------
 
