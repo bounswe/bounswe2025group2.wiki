@@ -76,9 +76,9 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 ## Volkan Bora Seki
 
-- I have participated the discussions actively [#496](https://github.com/bounswe/bounswe2025group2/issues/496)
-- I prepared Lessons Learned & Mitigation part on report [#488](https://github.com/bounswe/bounswe2025group2/issues/488) 
-- I opened my future issues for next milestone [#502](https://github.com/bounswe/bounswe2025group2/issues/502) [#487](https://github.com/bounswe/bounswe2025group2/issues/487)  
+- I have participated the discussions 
+- I reviewed briefly PR [#527](https://github.com/bounswe/bounswe2025group2/pull/527)
+- I started to implement AI suggestions on mobile and committed on my first branch [Branch](https://github.com/bounswe/bounswe2025group2/tree/add-goal-ai-suggestion-box) 
 
 ---------
 
