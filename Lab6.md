@@ -9,7 +9,7 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
  - Filled the issue [Add recommendor box to the goal page](https://github.com/bounswe/bounswe2025group2/issues/457) since i have been assgined with this work.
  - Created the issue [Update Chat with Goal/Challange Links | Web Implementation](https://github.com/bounswe/bounswe2025group2/issues/485) since i have been assgined with this work.
- - Preparedd the report for current status of the unit tests. [#499](https://github.com/bounswe/bounswe2025group2/issues/499)
+ - Prepared the report for current status of the unit tests. [#499](https://github.com/bounswe/bounswe2025group2/issues/499)
  - Reviewed Güney's newly created empty issues for the milestone. [#478](https://github.com/bounswe/bounswe2025group2/issues/478)
 
 ----------
@@ -96,4 +96,5 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
   - Make profiles clickable on Home Page (Posts/comments) [490](https://github.com/bounswe/bounswe2025group2/issues/490)
 - Opened up a Pull Request for that feature:
   - Made the thread authors' profile pictures and commenters' names clickable [#527](https://github.com/bounswe/bounswe2025group2/pull/527)
+- Contributed to the discussion related to the bug fixing.
 ---------
