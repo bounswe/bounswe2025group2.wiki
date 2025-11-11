@@ -11,9 +11,10 @@
 * Opened issue [#511](https://github.com/bounswe/bounswe2025group2/issues/511): Implement back end part of the reporting mechanism
 * Opened issue [#515](https://github.com/bounswe/bounswe2025group2/issues/515): Write unit tests for web profile page
 * Opened issue [#516](https://github.com/bounswe/bounswe2025group2/issues/516): Write unit tests for notifications page
+* Opened issue [#522](https://github.com/bounswe/bounswe2025group2/issues/522): Update .info-actions styles for better layout and spacing
 
 ### PRs
-No PR so far
+* Opened PR [#521](https://github.com/bounswe/bounswe2025group2/pull/521): Modify .info-actions for improved alignment and padding
 
 ### Other Contributions
 * Researched unit testing tools.
