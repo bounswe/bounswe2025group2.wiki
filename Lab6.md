@@ -68,7 +68,7 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 [Search Bar | Web Implementation](https://github.com/bounswe/bounswe2025group2/issues/483)  
 [Add thread deletion and editing](https://github.com/bounswe/bounswe2025group2/issues/456)
 * I have opened the following PRs related to the above 2 issues in order:  
-[Feature/web user search functionality](https://github.com/bounswe/bounswe2025group2/pull/519)
+[Feature/web user search functionality](https://github.com/bounswe/bounswe2025group2/pull/519)  
 [Feature/forum thread edit delete](https://github.com/bounswe/bounswe2025group2/pull/524)
 
 ---------
