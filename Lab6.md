@@ -52,16 +52,17 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 
 
-## **Ali Ayhan Günder**
+## Ali Ayhan Günder
 
-* I actively participated in discussions and contributed to the work during Lab 5.
-* I reviewed Doran’s section of the Lab 5 MVP Implementation and Planning Report.
-* Created the Lab5 and Lab 5 MVP implementation and planning page [#480](https://github.com/bounswe/bounswe2025group2/issues/480).
-* Writed the part 2 in Lab 5 MVP implenmentation and planning report
-[#494](https://github.com/bounswe/bounswe2025group2/issues/494).
-* I created issue [#498](https://github.com/bounswe/bounswe2025group2/issues/498).
+* Actively participated in team discussions about the MVP scope and contributed to development tasks during Lab 6.
+* Experimented with the Jest testing environment and wrote unit tests using Jest.
+* Conducted research on unit testing tools, priorities, and standards to determine the most suitable testing approach for the project. [#514](https://github.com/bounswe/bounswe2025group2/issues/514)](https://github.com/bounswe/bounswe2025group2/issues/514)
+* Developed comprehensive unit tests for the mobile Forum Page to ensure component reliability and performance. [#517](https://github.com/bounswe/bounswe2025group2/issues/517)
+* Created and submitted a pull request implementing the Forum Page unit tests for review and integration. [#520](https://github.com/bounswe/bounswe2025group2/pull/520)
 
----
+-------------
+
+
 
 ## Doran Pamukçu
 
