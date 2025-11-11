@@ -37,7 +37,7 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
  
 
 ## Talha Başıbüyük
-- I helped Volkan with reinstalling his environment.
+- I helped Volkan with reinstalling his environment. [#518](https://github.com/bounswe/bounswe2025group2/issues/518)
 - I participated in investigating and unexpected issue of login/registration error on mobile.
 - I accidentally poured a full bottle of water on my mac so I was busy with that the rest of the time :( .
 
