@@ -56,7 +56,7 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 * Actively participated in team discussions about the MVP scope and contributed to development tasks during Lab 6.
 * Experimented with the Jest testing environment and wrote unit tests using Jest.
-* Conducted research on unit testing tools, priorities, and standards to determine the most suitable testing approach for the project. [#514](https://github.com/bounswe/bounswe2025group2/issues/514)](https://github.com/bounswe/bounswe2025group2/issues/514)
+* Conducted research on unit testing tools, priorities, and standards to determine the most suitable testing approach for the project. [#514](https://github.com/bounswe/bounswe2025group2/issues/514)
 * Developed comprehensive unit tests for the mobile Forum Page to ensure component reliability and performance. [#517](https://github.com/bounswe/bounswe2025group2/issues/517)
 * Created and submitted a pull request implementing the Forum Page unit tests for review and integration. [#520](https://github.com/bounswe/bounswe2025group2/pull/520)
 
