@@ -89,6 +89,7 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 - Restudy on backend structure
 - Updated [mentor-mentee issue](https://github.com/bounswe/bounswe2025group2/issues/455)
 - Created a branch for backend part of mentor-mentee relationship and did some initial commits. However the feature is incomplete and is not properly tested: [Relevant Branch](https://github.com/bounswe/bounswe2025group2/tree/mentor-implementation-back)
+- Created initial unit tests for mentor-mentee relationship for backend [relevant commit](https://github.com/bounswe/bounswe2025group2/commit/db0eafd55288e176501fc2ec83291c40322cefbf)
 
 ---------
 
