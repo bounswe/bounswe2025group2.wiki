@@ -7,10 +7,9 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 ## Alperen Akyol
 
- - Filled the issue [Add recommendor box to the goal page](https://github.com/bounswe/bounswe2025group2/issues/457) since i have been assgined with this work.
- - Created the issue [Update Chat with Goal/Challange Links | Web Implementation](https://github.com/bounswe/bounswe2025group2/issues/485) since i have been assgined with this work.
- - Prepared the report for current status of the unit tests. [#499](https://github.com/bounswe/bounswe2025group2/issues/499)
- - Reviewed Güney's newly created empty issues for the milestone. [#478](https://github.com/bounswe/bounswe2025group2/issues/478)
+ - Worked on issue [Setup Web Frontend Unit test environment](https://github.com/bounswe/bounswe2025group2/issues/513) with Berkay.
+ - Compared our testing options on front-end: Selenium or jest or vitest: decided on vitest since it is lightweight.
+ - Cleaned up flawed backend tests and integrated the existing tests to CI pipeline[pr#523](https://github.com/bounswe/bounswe2025group2/pull/523).
 
 ----------
 
