@@ -11,6 +11,7 @@
 
 ### Issues
 *   Created issue [#533](https://github.com/bounswe/bounswe2025group2/issues/533): "Unit tests for ai goal recommendor".
+*   Created issue [#535](https://github.com/bounswe/bounswe2025group2/issues/535): "Improve Goal Creation Dialog UI & Add AI Opt-Out Option".
 *   Worked on issue [#513](https://github.com/bounswe/bounswe2025group2/issues/513): "Setup Web Frontend Unit test environment and cleanup of backend tests".
 *   Worked on issue [#457](https://github.com/bounswe/bounswe2025group2/issues/457): "Add recommendor box to the goal page".
 *   Worked on issue [#533](https://github.com/bounswe/bounswe2025group2/issues/533): "Unit tests for ai goal recommendor".
