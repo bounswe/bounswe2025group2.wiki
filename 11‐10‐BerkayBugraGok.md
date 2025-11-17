@@ -12,6 +12,8 @@ I have initialized the testing infrastructure for web frontend, configured the C
 
 ### Issues
 *   Worked on [#513](https://github.com/bounswe/bounswe2025group2/issues/513), in order to set a standard for frontend testing and integration of Vitest (our chosen testing framework)
+*   Reviewed [#533](https://github.com/bounswe/bounswe2025group2/issues/533)
+*   Reviewed [#505](https://github.com/bounswe/bounswe2025group2/issues/505)
 
 
 ### Pull Requests (PRs)
