@@ -2,7 +2,7 @@
 
 *   **Name:** Berkay Buğra Gök
 *   **Date of Report:** November 03, 2025
-*   **Reporting Period:** October 20, 2025 - October 27, 2025 
+*   **Reporting Period:** October 27, 2025 - November 3, 2025 
 
 ---
 
