@@ -1,7 +1,11 @@
 ## Meeting Notes
+
 Date: November 18, 2025
+
 Time: 15:00 PM – 17:00 PM
+
 Note Taker: Abdullah Umut Hamzaoğulları
+
 ### Agenda
 - [ ] Develop a strategy for test/demo data
 - [ ] Create/improve compelling demo cases with realistic, well-populated content
