@@ -27,7 +27,9 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
  
 
 ## Talha Başıbüyük
-
+- Actively participated in scenario discussions.
+- Reviewed issue and re-reviewed pull request.
+- Created issue.
 
 ---------
 
