@@ -78,9 +78,27 @@ This story follows Selcuk, a freshman facing financial constraints, as he levera
 11. **Tracking Success:** Selcuk starts his new goal and successfully **updates his progress every day**, showing consistent improvement.
 
 ## Status of software requirements compliance
+
 ### Web
 
-### Backend
+| Feature Name | Status | Additional Notes |
+|--------------|--------|------------------|
+| Login | ✅ Done | - |
+| Registration | ✅ Done | - |
+| Profile | ✅ Done | - |
+| Forum | ✅ Done | - |
+| Goals | ✅ Done | - |
+| Notifications | ✅ Done | - |
+| Home Page | ✅ Done | - |
+| Chats | ✅ Done | - |
+| AI Chatbot | ✅ Done | - |
+| Search | ✅ Done | - |
+| Challenges | ✅ Done | - |
+| Mentors | ⛔ Missing | Will be implemented. |
+| Reporting System | ✅ Done | - |
+| Contact Page | ✅ Done | - |
+
+We expect all these features to be completed in a way that complies with the software part of the deliverables in the next 6 days. The compliance part has a workload of 1 day.
 
 ### Mobile
 
@@ -101,4 +119,4 @@ This story follows Selcuk, a freshman facing financial constraints, as he levera
 | Reporting System | ⛔ Missing | Will be implemented. |
 | Contact Page | ⛔ Missing | Will be implemented. |
 
-We expect all these features to be completed in the next 6 days.
+We expect all these features to be completed in a way that complies with the software part of the deliverables in the next 6 days. The compliance part has a workload of 3 day.
