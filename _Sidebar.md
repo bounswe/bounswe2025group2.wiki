@@ -16,6 +16,7 @@
   - [Lab-5:-MVP-Implementation-&-Planning](https://github.com/bounswe/bounswe2025group2/wiki/Lab-5:-MVP-Implementation-&-Planning)
   - [Lab6](https://github.com/bounswe/bounswe2025group2/wiki/Lab6)
   - [Lab7](https://github.com/bounswe/bounswe2025group2/wiki/Lab7)
+  - [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group2/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 </details>
 
 
