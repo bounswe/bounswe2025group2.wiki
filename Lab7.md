@@ -75,7 +75,10 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 ---------
 
 ## Yusuf Akdoğan
-
+ - Communicated with the TA about clarifications of lab tasks
+ - Contributed to demoand story.[report](https://github.com/bounswe/bounswe2025group2/wiki/Lab-7:-Milestone-2-Demo-Preparation)
+ - Assumed the role of note taker in MVP.
+ - Worked on backend side of the mentor [relevant commit](https://github.com/bounswe/bounswe2025group2/commit/65123f7ae218ca5b73360552f38bad505b57728d)
 
 ---------
 
