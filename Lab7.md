@@ -23,6 +23,7 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 * Worked on defining and clarifying the mock data strategy for the lab report: []()
 * Helped Yusuf with environment setup for backend development.
 * Explained migration strategy which keeps causing problems. These occur because everyone can apply migrations and since we don't have control on backend migrations ownership.
+* Reviewed the meeting 7 notes [#543](https://github.com/bounswe/bounswe2025group2/issues/543)
 
 
 
