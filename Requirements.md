@@ -3,8 +3,8 @@
 **Software Requirements Specification for**
  
  - **Project Name:** _GenFit_
- - **Version:** 3.0.0
- - **Date:** 02/10/25
+ - **Version:** 3.0.4
+ - **Date:** 18/11/25
 
 **Prepared by (Version 3.0.0):** [bounswe2025group2](https://github.com/bounswe/bounswe2025group2)
   - [Ahmet Burak Çiçek](https://github.com/bounswe/bounswe2025group2/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
