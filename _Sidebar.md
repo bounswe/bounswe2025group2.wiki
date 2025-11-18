@@ -225,6 +225,7 @@
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10-20-AbdullahUmutHamzaogullari">10-20-AbdullahUmutHamzaogullari</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10-27-AbdullahUmutHamzaogullari">10-27-AbdullahUmutHamzaogullari</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11-03-AbdullahUmutHamzaogullari">11-03-AbdullahUmutHamzaogullari</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11-10-AbdullahUmutHamzaogullari">11-10-AbdullahUmutHamzaogullari</a></li>
     </ul>
   </details>
 
