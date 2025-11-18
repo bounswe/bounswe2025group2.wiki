@@ -13,7 +13,7 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 ## Ahmet Burak Çiçek
 * Participated in discussions about scenarios and milestone demo. 
 * Revised SRS and evaluated completed and pending requirements : [#538](https://github.com/bounswe/bounswe2025group2/issues/538) 
-
+* Resolved a conflict in one of the PRs and rendered it ready for merging with main [#531](https://github.com/bounswe/bounswe2025group2/pull/531) 
 
 --------
 
