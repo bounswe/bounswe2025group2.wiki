@@ -41,7 +41,7 @@ All components will be generated using **Django shell scripts**. By keeping the 
 
 This scripting strategy ensures that the demo remains stable, reproducible, and aligned with the final milestone scenario.
 
-## 🚀 Genfit Fitness App Demo Plan
+## Genfit Fitness App Demo Plan
 
 This demo showcases the Genfit app's core features—Goal Setting, Community Interaction, and Mentorship—through the journey of a new user.
 
@@ -56,7 +56,7 @@ These are the critical features that will be demonstrated:
 | **Mentorship**     | The user finds a suitable human mentor to guide their fitness journey.               | **Chatting with Mentors** to find a match & **Submitting a Mentor Request** |
 | **Progress Tracking** | The user records their efforts and observes their progress.                       | **Updating Goal Progress**                        |
 
-### 📝 Presentation Flow (Selcuk's Journey)
+### Presentation Flow (Selcuk's Journey)
 
 This story follows Selcuk, a freshman facing financial constraints, as he leverages the Genfit app to achieve his fitness goals without a paid coach.
 
@@ -79,23 +79,6 @@ This story follows Selcuk, a freshman facing financial constraints, as he levera
 
 ## Status of software requirements compliance
 ### Web
-
-| Feature Name | Status | Additional Notes |
-|--------------|--------|------------------|
-| Login | ✅ Done | - |
-| Registration | ✅ Done | - |
-| Profile | ✅ Done | - |
-| Forum | ✅ Done | - |
-| Goals | ✅ Done | - |
-| Notifications | ✅ Done | - |
-| Home Page | ✅ Done | - |
-| Chats | ✅ Done | - |
-| AI Chatbot | ✅ Done | - |
-| Search | ✅ Done | - |
-| Challenges | ✅ Done | - |
-| Mentors | ⛔ Missing | Will be implemented. |
-| Reporting System | ✅ Done | - |
-| Contact Page | ✅ Done | - |
 
 ### Backend
 
