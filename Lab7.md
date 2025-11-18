@@ -81,6 +81,8 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 ## Abdullah Umut Hamzaoğulları
 
-
+- Wrote the meeting notes for Lab 7. [#543](https://github.com/bounswe/bounswe2025group2/issues/543)
+- Reviewed the issue for the static page plan for MVP. [#545](https://github.com/bounswe/bounswe2025group2/issues/545)
+- Reviewed the discussion plan created for the Demo of MVP milestone. [#547](https://github.com/bounswe/bounswe2025group2/issues/547)
 
 ---------
