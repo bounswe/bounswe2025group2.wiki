@@ -73,6 +73,7 @@
 
 | Name | Date | Reason for Change | Version | 
 |------|------|-------------------|---------|
+| Removed badge functionality | 18/11/2025 | With the limited time we have, remaining feautures were more crucial to app than badge functionality. | 3.0.4 |
 | A small change after lab 3 | 20/10/2025 | 2.1.2 and 2.1.3 are merged | 3.0.3 |
 | Improve formatting and clarity of requirements | 07/10/2025 | Clarified wording, ensured consistent style, and improved markup readability for 1.2.4 and 1.2.5 sections | 3.0.2 |
 | add cross domain requrement | 02/10/2025 | unauthorized cross-domain requests will be covered using django's built-in mechanisms | 3.0.1 |
@@ -172,13 +173,11 @@ The project will utilize a robust tech stack to ensure seamless performance and 
      - 1.1.1.4.2. Tracking mentee progress.
      - 1.1.1.4.3. Providing structured feedback and training tips.
 - 1.1.1.5. Once approved, coaches shall gain additional permissions such as:
-     - 1.1.1.5.1. Gaining a **verified badge** displayed on their profile (badge must include an accessible text label for screen readers).
-     - 1.1.1.5.2. Creating customized challenges.
+     - 1.1.1.5.1. Creating customized challenges.
 - 1.1.1.6. Each user shall have a profile that includes their username, profile picture (with alternative text), location, birth date, short bio, and age.
 - 1.1.1.7. Users shall be able to edit their profile details, including their name, surname, bio, birth date, location, and profile picture.
 - 1.1.1.8. Users shall be able to set their preferred sports categories and fitness interests.
-- 1.1.1.9. The profile shall display earned badges, fitness goals, and progress updates in an accessible format compatible with assistive technologies.
-- 1.1.1.10. Users shall be able to adjust their profile visibility settings (public, private, or visible only to friends/mentors), and the visibility options shall be clearly described in accessible form elements.
+- 1.1.1.9. Users shall be able to adjust their profile visibility settings (public, private, or visible only to friends/mentors), and the visibility options shall be clearly described in accessible form elements.
 
 </blockquote></details>
 
@@ -204,11 +203,7 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 - 1.1.3.7. Users shall be able to follow specific threads to get notifications on replies, with the option to opt out.
 - 1.1.3.8. Users shall be able to use search and filtering options to find relevant threads. Search forms and filters shall have appropriate labels and keyboard accessibility.
 - 1.1.3.9. Users shall be able to edit or delete their own posts. Deletion actions shall require confirmation to prevent accidental data loss.
-- 1.1.3.10. Users shall be able to earn reputation badges based on the number of upvotes they receive (e.g., Beginner, Contributor, Expert). Each badge shall include alternative text for accessibility.
-- 1.1.3.11. Users shall be able to view the reputation badges of other members.
-- 1.1.3.12. Users shall be able to identify verified coaches through a special badge displayed on their profiles, posts, replies, and next to usernames to establish trust. The badge shall have descriptive alt text for assistive technologies.
-- 1.1.3.13. Coaches shall be able to upload a proof of their coach status in the sign-up process to gain their special badge. Uploaded documents shall be handled securely and comply with privacy best practices.
-- 1.1.3.14. Users shall be able to visit profiles of people tagged in posts, with accessible links that follow W3C hyperlink standards.
+- 1.1.3.10. Users shall be able to visit profiles of people tagged in posts, with accessible links that follow W3C hyperlink standards.
 
 </blockquote></details>
 
@@ -256,9 +251,8 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 
 <details><summary>1.2.2. Goals & Rewards Requirements</summary><blockquote>
 
-- 1.2.2.1. The system shall offer rewards for the Goal Milestones which are badges to display on profile cover photo.
-- 1.2.2.2. The system shall send notifications for the goals that have reached their deadlines.
-- 1.2.2.3. The system shall send notifications to encourage users to set a goal if they haven't done so in the last week.
+- 1.2.2.1. The system shall send notifications for the goals that have reached their deadlines.
+- 1.2.2.2. The system shall send notifications to encourage users to set a goal if they haven't done so in the last week.
 </blockquote>
 </details>
 
@@ -299,10 +293,9 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 - 1.2.5.2 The system shall notify users when they are tagged in a forum thread or comment.  
 - 1.2.5.3 The system shall notify users when someone replies to their posts or comments.  
 - 1.2.5.4 The system shall send updates on users' challenge and goal deadlines.  
-- 1.2.5.5 The system shall notify users when they earn a badge or reward.  
-- 1.2.5.6 The system shall notify mentees when a mentor sets a new goal for them.  
-- 1.2.5.7 The system shall send pop-up notifications on mobile devices, configurable in user settings.  
-- 1.2.5.8 The system shall send lead emails encouraging inactive users to return to the platform.  
+- 1.2.5.5 The system shall notify mentees when a mentor sets a new goal for them.  
+- 1.2.5.6 The system shall send pop-up notifications on mobile devices, configurable in user settings.  
+- 1.2.5.7 The system shall send lead emails encouraging inactive users to return to the platform.  
 
 </blockquote>
 </details>
@@ -408,11 +401,10 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 * **Mentor:** A type of user that can set and view goals to their mentees in their mentor-mentee relations.
 * **Mentee:** A type of user that can get goals from their mentors in their mentor-mentee relations.
 * **Goal:** An objective set by the user or their mentor to reach some level of effort.
-* **Profile:** A piece of data that belongs to a user and contains relevant information such as their username, profile picture, bio, birth date, age, fitness goals, and badges.
+* **Profile:** A piece of data that belongs to a user and contains relevant information such as their username, profile picture, bio, birth date, age, and fitness goals.
 * **Challenge:** A virtual fitness activity that created by coaches so that users can participate in to achieve specific fitness goals, such as step count, workout duration, or calories burned.
 * **Leaderboard**: A ranking system that displays participants’ performance in ongoing or completed challenges based on predefined criteria.
 * **(Goal) Progress:** Development on the goal, reaching a more advanced condition on it.
-* **Badge:** A small icon to display in profile which can be earned by completing goals or challenges.
 * **Primary Feature:** Pages about goals, challenges, forums, and profiles.
 * **Normal Internet Conditions:** Any internet connection over 10 Mbps speed.
 * **Interactable UI Elements:** Any clickable element and any texts
@@ -424,8 +416,6 @@ The project will utilize a robust tech stack to ensure seamless performance and 
 * **Downvote:** A point given by users to forum threads to indicate that the thread is not useful.
 * **Report:** A user action to report inappropriate posts for inspection.
 * **Tag:** A label used to categorize forum posts for better classification.
-* **Reputation Badge:** An indicator displayed next to usernames that represents the number of upvotes they have received.
-* **Verified Badges:** A special badge that indicates a user is a verified coach.
 * **Inappropriate Content**: Any forum post or comment that contains offensive, harmful, or rule-violating image or text, such as spam, harassment, hate speech, misinformation, or explicit content.
 * **Notification Tab:** A dedicated section within the web-based platform where users can view all their notifications, including interactions, challenge updates, goal progress, and system alerts.
 * **Pop-up Notification:** A real-time alert that appears on a user’s mobile device to inform them about important activities such as likes, comments, challenge invitations, or mentor feedback.
