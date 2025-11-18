@@ -13,6 +13,7 @@
 
 ### Pull Requests (PRs)
 * [PR #536](https://github.com/bounswe/bounswe2025group2/pull/536): AI Chatbots on Mobile
+* [PR #510](https://github.com/bounswe/bounswe2025group2/pull/510): Review Work
 
 ### Other Contributions
 *   Attended the Lab7.
