@@ -31,6 +31,8 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 
 ## Güney Yüksel
+- Actively participated in scenario discussions.
+- [#539](https://github.com/bounswe/bounswe2025group2/issues/539): Updated SRS document.
 
 ---------
 
