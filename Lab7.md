@@ -30,6 +30,7 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 - Participated in scenario discussions.
 - Reviewed issue [#539](https://github.com/bounswe/bounswe2025group2/issues/539) and re-reviewed pull request [#512](https://github.com/bounswe/bounswe2025group2/pull/512).
 - Created issue [#547](https://github.com/bounswe/bounswe2025group2/issues/542).
+- Reviewed the mobile status part of the report [#544](https://github.com/bounswe/bounswe2025group2/issues/544).
 
 ---------
 
