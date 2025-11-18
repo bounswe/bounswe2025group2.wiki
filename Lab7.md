@@ -66,6 +66,9 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 ## Doran Pamukçu
 
+- Contributed to the discussions related to demo scenario
+- Worked on the pr [#512](https://github.com/bounswe/bounswe2025group2/pull/512)
+- Filled in the requirement compliance part for web of our report [#546](https://github.com/bounswe/bounswe2025group2/issues/546)
 
 ---------
 
