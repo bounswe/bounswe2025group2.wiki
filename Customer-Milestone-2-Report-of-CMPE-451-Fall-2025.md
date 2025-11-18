@@ -59,5 +59,6 @@ This story follows Selcuk, a freshman facing financial constraints, as he levera
 | Challanges | ⚠️ In progress | Requires small bugfix. |
 | Mentors | ⛔ Missing | Will be implemented. |
 | Reporting System | ⛔ Missing | Will be implemented. |
+| Contact Page | ⛔ Missing | Will be implemented. |
 
 We expect all these features to be completed in the next 6 days.
