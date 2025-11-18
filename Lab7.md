@@ -73,7 +73,9 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 ## Volkan Bora Seki
 
 -The domain-specific information page discussion issue has been completed.[545](https://github.com/bounswe/bounswe2025group2/issues/545)
+
 -The Selçuk & Coach İhsan collaborative scenario issue has been completed.[547](https://github.com/bounswe/bounswe2025group2/issues/547)
+
 -The mobile domain-specific exercises page implementation issue has been started but is not yet finished. [548](https://github.com/bounswe/bounswe2025group2/issues/548)
 
 ---------
