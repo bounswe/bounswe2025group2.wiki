@@ -38,7 +38,10 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 ## Ali Ayhan Günder
 
-
+- Rewieved pull request [#536](https://github.com/bounswe/bounswe2025group2/pull/536) about ai chatbot implementation in mobile.
+- Contributed discussion about milestone 2 customer meeting and help teammates for preparing lab report and milestone report.
+- Decide the deliverables that we will show in MVP milestone.
+- Plan our scenerio that will perform in MVP milestone.
 
 -------------
 
