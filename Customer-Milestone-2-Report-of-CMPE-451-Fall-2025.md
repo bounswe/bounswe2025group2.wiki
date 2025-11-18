@@ -36,3 +36,27 @@ This story follows Selcuk, a freshman facing financial constraints, as he levera
 9. **The Match:** He finds and connects with **Fatih**, submits a **Mentor Request**, and their professional relationship begins.
 10. **Guided Goals:** Fatih sets Selcuk a more **achievable, personalized goal**.
 11. **Tracking Success:** Selcuk starts his new goal and successfully **updates his progress every day**, showing consistent improvement.
+
+## Status of software requirements compliance
+### Web
+
+### Backend
+
+### Mobile
+
+| Feature Name | Status | Additional Notes |
+|--------------|--------|------------------|
+| Login | ✅ Done | - |
+| Registration | ✅ Done | - |
+| Profile | ⚠️ In progress | Some navigaitons to this page will be added. Also some additional UI elements related to Mentor relationship will be added profiles. |
+| Forum | ⚠️ In progress | New post creation will be added. |
+| Goals | ⚠️ In progress | Mentors will be able to add goals to their mentees. |
+| Notifications | ✅ Done | - |
+| Home Page | ⚠️ In progress | A recommender bot and proper navigations will be added. |
+| Chats | ✅ Done | - |
+| AI Chatbot | ✅ Done | - |
+| Search | ⛔ Missing | Will be implemented. |
+| Challanges | ⚠️ In progress | Requires small bugfix. |
+| Mentors | ⛔ Missing | Will be implemented. |
+
+We expect all these features to be completed in the next 6 days.
