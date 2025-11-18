@@ -80,6 +80,23 @@ This story follows Selcuk, a freshman facing financial constraints, as he levera
 ## Status of software requirements compliance
 ### Web
 
+| Feature Name | Status | Additional Notes |
+|--------------|--------|------------------|
+| Login | ✅ Done | - |
+| Registration | ✅ Done | - |
+| Profile | ✅ Done | - |
+| Forum | ✅ Done | - |
+| Goals | ✅ Done | - |
+| Notifications | ✅ Done | - |
+| Home Page | ✅ Done | - |
+| Chats | ✅ Done | - |
+| AI Chatbot | ✅ Done | - |
+| Search | ✅ Done | - |
+| Challenges | ✅ Done | - |
+| Mentors | ⛔ Missing | Will be implemented. |
+| Reporting System | ✅ Done | - |
+| Contact Page | ✅ Done | - |
+
 ### Backend
 
 ### Mobile
