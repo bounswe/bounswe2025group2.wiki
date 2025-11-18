@@ -1,5 +1,45 @@
-# Demo Data Strategy
-...
+## Demo Data Strategy
+
+For the milestone demo, our approach is to rely on **manually curated yet script-driven mock data**. Since most sections of the app already support configurable input, we can refine and adjust the demo dataset after finalizing the scenario flow, ensuring that every screen displays meaningful and coherent information.
+
+#### Key Data Requirements
+
+- **User Accounts**
+  - Multiple sample users with realistic profile fields.
+  - One dedicated *user* account and one *mentor* account for the demo narrative.
+  - Basic interaction between these accounts (messages, follow relationships, goal updates, etc.).
+
+- **Community Forums**
+  - Forums containing threads, comments, votes, and activity logs.
+  - Existing population scripts cover the basics, but we should enhance them to:
+    - Generate more contextually relevant comment content.
+    - Produce natural interaction patterns (e.g., varied authors, timestamps, upvotes).
+
+- **Community Challenges**
+  - Several example challenges, each with:
+    - Participants
+    - Progress updates
+    - Completion or dropout cases for realism
+
+- **User Goals**
+  - Fitness goals assigned to the demo user.
+  - Progress entries illustrating ongoing engagement.
+
+- **Activity Glossary**
+  - A structured list of fitness exercises/activities.
+  - Predefined items included in the base dataset.
+  - Optional extension mechanism for coaches to add new activities.
+  - All items searchable to demonstrate the glossary feature.
+
+#### Data Generation Approach
+
+All components will be generated using **Django shell scripts**. By keeping the scripts modular and parameterized, we can:
+
+- Precisely control dataset size (e.g., number of users, threads, challenge participants).
+- Quickly regenerate the full demo environment when models or flows change.
+- Add or override sample data without affecting unrelated sections.
+
+This scripting strategy ensures that the demo remains stable, reproducible, and aligned with the final milestone scenario.
 
 ## 🚀 Genfit Fitness App Demo Plan
 
