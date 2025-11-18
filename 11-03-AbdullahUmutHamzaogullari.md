@@ -2,7 +2,7 @@ Weekly Report: [11-03-AbdullahUmutHamzaogullari]
 
 * **Name:** Abdullah Umut Hamzaogullari  
 * **Date of Report:** 2025-11-03  
-* **Reporting Period:** October 27, 2025 – November 3, 2025
+* **Reporting Period:** November 3, 2025 – November 10, 2025
 
 ---
 
