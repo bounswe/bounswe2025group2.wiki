@@ -7,6 +7,11 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 ## Alperen Akyol
 
+ - Communicated with instructor herself to clarify the request of domain-spesific static pages(This was for the first 40 mins of lab but instructor was aware of it).
+ - Presented the changes we need to the team.
+ - Planned demo by suggesting the demo story and setting [#540](https://github.com/bounswe/bounswe2025group2/issues/540)
+ - Taken role as technical support in MVP. [comment](https://github.com/bounswe/bounswe2025group2/issues/540#issuecomment-3547705984)
+
 
 ----------
 
