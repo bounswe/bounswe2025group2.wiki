@@ -2,7 +2,7 @@
 
 * **Name:** Abdullah Umut Hamzaogullari  
 * **Date of Report:** 2025-10-27  
-* **Reporting Period:** October 27, 2025
+* **Reporting Period:** October 27, 2025 - November 03, 2025
 
 ---
 
