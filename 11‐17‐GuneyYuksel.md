@@ -1,7 +1,7 @@
 # Weekly Report: [11-17-GuneyYuksel]
 
 *   **Name:** Güney Yüksel
-*   **Date of Report:** November 26, 2025
+*   **Date of Report:** November 23, 2025
 *   **Reporting Period:** November 17, 2025 - November 23, 2025 
 
 ---
