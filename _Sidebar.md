@@ -108,6 +108,7 @@
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9027%E2%80%90AhmetBurak%C3%87i%C3%A7ek">10-27-AhmetBurakÇiçek</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9003%E2%80%90AhmetBurak%C3%87i%C3%A7ek">11-03-AhmetBurakÇiçek</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9010%E2%80%90AhmetBurak%C3%87i%C3%A7ek">11-10-AhmetBurakÇiçek</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9017%E2%80%90AhmetBurak%C3%87i%C3%A7ek">11-17-AhmetBurakÇiçek</a></li>
     </ul>
   </details>
 
