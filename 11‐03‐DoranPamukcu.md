@@ -1,8 +1,8 @@
-# Weekly Report: [10-27-DoranPamukçu]
+# Weekly Report: [11-03-DoranPamukçu]
 
 *   **Name:** Doran Pamukçu
 *   **Date of Report:** November 10, 2025
-*   **Reporting Period:** October 03, 2025 - November 10, 2025 
+*   **Reporting Period:** November 03, 2025 - November 10, 2025 
 
 ---
 
