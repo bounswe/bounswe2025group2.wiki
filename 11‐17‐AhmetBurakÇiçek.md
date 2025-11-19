@@ -7,6 +7,7 @@
 
 ## Issues
 * Opened issue [#550](https://github.com/bounswe/bounswe2025group2/issues/550): Nutritionx API on home page is not working
+* Opened issue [#554](https://github.com/bounswe/bounswe2025group2/issues/554): Write unit tests for web contact page
 * Opened issue [#528](https://github.com/bounswe/bounswe2025group2/issues/538): Revise SRS
 
 ## PR
