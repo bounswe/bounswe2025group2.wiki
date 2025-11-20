@@ -9,10 +9,12 @@
 * Opened issue [#550](https://github.com/bounswe/bounswe2025group2/issues/550): Nutritionx API on home page is not working
 * Opened issue [#554](https://github.com/bounswe/bounswe2025group2/issues/554): Write unit tests for web contact page
 * Opened issue [#528](https://github.com/bounswe/bounswe2025group2/issues/538): Revise SRS
+* Worked on issue [#464](https://github.com/bounswe/bounswe2025group2/issues/464): Reporting mechanism
 
 ## PR
 * Opened PR [#552](https://github.com/bounswe/bounswe2025group2/pull/552): Implementation of the backend part of the contact page
 * Revised PR [#531](https://github.com/bounswe/bounswe2025group2/pull/531): Implement clickable usernames in forum web page
+* Reviewed PR [#557](https://github.com/bounswe/bounswe2025group2/pull/557): add api prefix for contact url
 
 ### Other Contributions
 * Participated in the weekly lab session
