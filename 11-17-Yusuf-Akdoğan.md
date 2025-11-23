@@ -16,6 +16,7 @@ Also contributed to demo and story parts of .[report](https://github.com/bounswe
 
 ### PR's
 * Created PR's for [mentor-backend](https://github.com/bounswe/bounswe2025group2/pull/549) and [mentor-implementation-web-frontend](https://github.com/bounswe/bounswe2025group2/pull/561)
+* Reviewed [566](https://github.com/bounswe/bounswe2025group2/pull/566) and [568](https://github.com/bounswe/bounswe2025group2/pull/568)
 
 
 ### Meetings
