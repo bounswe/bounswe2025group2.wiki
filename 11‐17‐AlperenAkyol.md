@@ -14,6 +14,8 @@
 *   Worked on issue [#540](https://github.com/bounswe/bounswe2025group2/issues/540): "Define roles and demo cases for milestone 2".
 *   Worked on issue [#485](https://github.com/bounswe/bounswe2025group2/issues/485): "Update Chat with Goal/Challange Links | Web Implementation".
 *   Reviewed issue [#456](https://github.com/bounswe/bounswe2025group2/issues/456): "Add thread deletion and editing".
+*   Reviewed issue [#371](https://github.com/bounswe/bounswe2025group2/issues/371): "Add https to the website".
+*   Reviewed issue [#491](https://github.com/bounswe/bounswe2025group2/issues/491): "Adding difficulty to challenges".
 
 ### Pull Requests (PRs)
 *   Worked on PR [#570](https://github.com/bounswe/bounswe2025group2/pull/570): "Challange Linking".
