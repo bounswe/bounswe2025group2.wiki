@@ -56,18 +56,20 @@
 
 ###  Other Contributions
 
-* Actively participated in **Team Meeting #8** and LAB 7, contributing to discussions on unit testing, mentorship module and UI planning.
+* Actively participated in **Team Meeting #9** and LAB 8, contributing to discussions on unit testing, mentorship functionality and ai chatbots.
 * Reviewed and provided feedback on teammates’ PRs to maintain consistency in testing standards.
-* Added button to mobile home page to easly jump to recent post.
+* Give enormous effort on mentor implementation, added mentor related sections in profile page.
 
 ---
 
 ###  Notes
 
-* This week I mainly focused on strengthening my Jest and React Native testing skills, especially for navigation, API calls, and component rendering.
-* I faced some small challenges with asynchronous tests and mock setups, but solved them by improving the testing structure and using better mock strategies.
-* Next week, I plan to increase test coverage for edge cases on the Home, Settings, and Forum pages and make further improvements on the Mentors Page UI and functionality.
-* Overall, this week helped me better understand the testing standards of our project and how to keep the mobile app more stable and maintainable.
+* This week was heavily focused on the mentorship functionality in the mobile app. The core implementation (sending/receiving mentor requests, updating profile sections, and handling states) is now complete and merged via PR #572.
 
+* Added new UI components to the Profile page (mentor status badge, “My Mentor”/“My Mentees” sections, and request buttons) to make the feature fully visible to users.
+
+* Successfully tested the end-to-end flow on real devices: sending a mentor request → notification → acceptance/rejection → profile updates. All flows are working as expected.
+
+* Spent considerable time reviewing teammates’ mentor-related work (both mobile and web) to ensure consistency across platforms and to fix failing test cases caused by recent backend changes.
 
 
