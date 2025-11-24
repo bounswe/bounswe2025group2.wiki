@@ -17,4 +17,5 @@
 *   Worked on PR [#566](https://github.com/bounswe/bounswe2025group2/pull/566): feat: Add comprehensive Forum API tests and fix permission issues
 
 ### Other Contributions
-*   Participated in the weekly lab session
+*   Participated in the weekly lab session.
+*   This was our milestone week, so we have planned our demo.
