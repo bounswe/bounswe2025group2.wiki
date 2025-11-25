@@ -154,6 +154,7 @@
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9027%E2%80%90BerkayBugraGok">10-27-BerkayBugraGok</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9003%E2%80%90BerkayBugraGok">11-03-BerkayBugraGok</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9010%E2%80%90BerkayBugraGok">11-10-BerkayBugraGok</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9017%E2%80%90BerkayBugraGok">11-17-BerkayBugraGok</a></li>
     </ul>
   </details>
 
