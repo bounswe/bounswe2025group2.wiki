@@ -148,7 +148,7 @@ Our plan to reach the final delivery involves prioritizing the remaining feature
 
 ### 6.4 Links & Screenshots of Project Plan
 
-*   **GitHub Project Board:** [Link to GitHub Project Board](https://github.com/orgs/bounswe/projects/106)
+*   **GitHub Project Board:** [Link to GitHub Project Board](https://github.com/orgs/bounswe/projects/130)
 *   **Detailed Plan & Screenshots:** [Project Plan Wiki Page](https://github.com/bounswe/bounswe2025group2/wiki/Project-Plan)
     *   *(Note: Please upload your screenshots to the 'Project-Plan' page in the wiki)*
 
