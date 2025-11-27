@@ -226,33 +226,42 @@ This use case demonstrates that exceptional UX in health and wellness isn’t ju
 ---
 
 ## 10. Individual Contributions
-_(Each member creates a subsection sorted by surname.)_
+### Yusuf Akdoğan
 
-### Member Name
 **Responsibilities:**  
-(General role in the team.)
+Backend development, mentor-mentee feature implementation and demo preparation.
 
 **Main Contributions:**  
-(Overall contributions delivered up to CM2.)
+- Developed the backend and frontend functionality for the mentor-mentee mechanism.  
+- Implemented unit tests for mentor-mentee relationships and associated goals.  
+- Assisted in preparing Milestone 2 demo and report materials.  
+- Participated in team meetings, planning discussions, and Acceptance Test Plan creation.
 
 **Significant Issues:**  
 - **Code-related (Top 3):**  
-  1. Issue link + explanation  
-  2.  
-  3.
+  1. [Mentor-Mentee Backend Issue](https://github.com/bounswe/bounswe2025group2/issues/455) – Implemented backend logic for mentor-mentee relationships.  
+  2. [Mentor-Mentee Frontend Issue](https://github.com/bounswe/bounswe2025group2/issues/560) – Implemented frontend UI and integration for mentor-mentee system.  
+  3. Unit Testing Commit [db0eafd](https://github.com/bounswe/bounswe2025group2/commit/db0eafd55288e176501fc2ec83291c40322cefbf) – Added unit tests for mentor-mentee features and goals.
 
 - **Non-code-related (Top 3):**  
-  1. Issue link + explanation  
-  2.  
-  3.
+  1. [MVP Report](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025) – Wrote the feedback and reflections part of this report based on the notes taken in the demo
+  2. [Lab 5 Acceptance Test Plan](https://github.com/bounswe/bounswe2025group2/wiki/Lab-5:-MVP-Implementation-&-Planning) – Wrote part of the test plan for mentor-mentee features.  
+  3. [Lab 7 Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group2/wiki/Lab-7:-Milestone-2-Demo-Preparation) – Contributed to demo story and report preparation.
 
 **Pull Requests:**  
-(List PRs created, merged, or reviewed; include links.)
+- [Mentor Backend PR](https://github.com/bounswe/bounswe2025group2/pull/549) – Implemented backend functionality.  
+- [Mentor Web Frontend PR](https://github.com/bounswe/bounswe2025group2/pull/561) – Integrated frontend for mentor-mentee feature.  
+- Reviewed PRs: [566](https://github.com/bounswe/bounswe2025group2/pull/566), [568](https://github.com/bounswe/bounswe2025group2/pull/568).
 
 **Conflicts & Resolutions:**  
-(If any PR conflicts happened, summarize resolution.)
+No major conflicts occurred. Minor merge adjustments were handled during PR reviews to ensure backend and frontend consistency.
 
 **Additional Information:**  
-(Any other relevant contributions.)
+- Relearned backend debugging techniques and improved understanding of project backend structure.  
+- Supported team planning and feature discussion sessions, particularly regarding mentor-mentee workflow and milestone feedback integration.
+- I did not open issues for my non-code related jobs since majority of them required very small amount of time or already exist in weekly contributions and lab contributions
+
+---
+
 
 
