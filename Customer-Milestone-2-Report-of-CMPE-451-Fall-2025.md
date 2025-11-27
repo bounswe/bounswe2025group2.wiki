@@ -244,9 +244,9 @@ Backend development, mentor-mentee feature implementation and demo preparation.
   3. Unit Testing Commit [db0eafd](https://github.com/bounswe/bounswe2025group2/commit/db0eafd55288e176501fc2ec83291c40322cefbf) – Added unit tests for mentor-mentee features and goals.
 
 - **Non-code-related (Top 3):**  
-  1. [MVP Report](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025) – Wrote the feedback and reflections part of this report based on the notes taken in the demo
-  2. [Lab 5 Acceptance Test Plan](https://github.com/bounswe/bounswe2025group2/wiki/Lab-5:-MVP-Implementation-&-Planning) – Wrote part of the test plan for mentor-mentee features.  
-  3. [Lab 7 Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group2/wiki/Lab-7:-Milestone-2-Demo-Preparation) – Contributed to demo story and report preparation.
+  1. [Meeting 6](https://github.com/bounswe/bounswe2025group2/wiki/Notes-for-Lab-5) – Participated in discussions to refine backend design.  
+  2. [Lab 5 Acceptance Test Plan](https://github.com/bounswe/bounswe2025group2/wiki/Lab-5:-MVP-Implementation-&-Planning) – Wrote acceptence test plan part of the report
+  3. [Lab 7 Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group2/wiki/Lab-7:-Milestone-2-Demo-Preparation) - [Relevant issue about report preparation](https://github.com/bounswe/bounswe2025group2/issues/622) – Contributed to demo story and report preparation.
 
 **Pull Requests:**  
 - [Mentor Backend PR](https://github.com/bounswe/bounswe2025group2/pull/549) – Implemented backend functionality.  
@@ -258,8 +258,8 @@ No major conflicts occurred. Minor merge adjustments were handled during PR revi
 
 **Additional Information:**  
 - Relearned backend debugging techniques and improved understanding of project backend structure.  
-- Supported team planning and feature discussion sessions, particularly regarding mentor-mentee workflow and milestone feedback integration.
-- I did not open issues for my non-code related jobs since majority of them required very small amount of time or already exist in weekly contributions and lab contributions
+- Supported team planning and feature discussion sessions, particularly regarding mentor-mentee feature.
+- I did not open issues for my non-code related jobs since majority of them required very small amount of time or already exist in lab contributions
 
 ---
 
