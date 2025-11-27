@@ -79,7 +79,25 @@ _CMPE 451 – Fall 2025_
 ---
 
 ## 4. Evaluation of Tools & Processes Used for Team Project Management
-(Discuss GitHub Projects, issue tracking, code review practices, branching strategy, communication tools, etc. Reflect on their effectiveness.)
+
+The team successfully utilized GitHub as the central hub for project management, code quality, and collaboration, establishing a structured workflow that links planning directly to implementation.
+
+### GitHub Projects & Issue Tracking
+The project employs a highly structured issue tracking system. Issues are not merely placeholders but serve as detailed specifications. For example, [Issue #612](https://github.com/bounswe/bounswe2025group2/issues/612) ("Mobile: Replace Alert.alert with Toast Notifications") includes explicit sections for **Tasks**, **Acceptance Criteria**, **Estimated Time**, and **Reviewer Assignment**. The use of labels such as `need review`, `priority: urgent`, and `type: implementation` allows for effective filtering and status tracking.
+
+### Code Review Practices
+Pull Requests (PRs) adhere to a rigorous template that ensures quality before merging. PRs like [#617](https://github.com/bounswe/bounswe2025group2/pull/617) and [#613](https://github.com/bounswe/bounswe2025group2/pull/613) provide comprehensive context, including "Changes Made," "Features," "Testing" procedures, and a "Checklist" for self-review. The history shows active reviewer assignment, ensuring that code is vetted by peers, although some hotfixes (e.g., [#614](https://github.com/bounswe/bounswe2025group2/pull/614), [#557](https://github.com/bounswe/bounswe2025group2/pull/557)) appear to be merged quickly to address urgent issues.
+
+### Branching Strategy
+The repository follows a clear naming convention for branches that categorizes work by type, such as `fix/` (e.g., `fix/erronous-response-status`), `hotfix` (e.g., `hotfix_like`), and descriptive feature branches (e.g., `unit_test_contact`). This strategy helps in isolating changes and maintaining a clean history on the `main` branch.
+
+### CI/CD Enhancements
+Continuous Integration and Deployment have been actively enhanced to support quality assurance. The presence of workflows like `.github/workflows/pr-check.yml` and `.github/workflows/deploy.yml` indicates automated checks are in place. Notably, commit [`7e1b41d`](https://github.com/bounswe/bounswe2025group2/commit/7e1b41d7) ("feat/add-frontend-test-and-configure-pipeline") marks a significant effort to integrate frontend testing directly into the pipeline, ensuring that new changes do not break existing functionality.
+
+### Communication Tools
+While external tools (e.g., Whatsapp) are used, the team effectively utilizes GitHub itself as a communication record. The detailed "Description" and "Technical Details" sections in PRs (e.g., [#599](https://github.com/bounswe/bounswe2025group2/pull/599) regarding chat features) serve as asynchronous documentation, allowing team members to understand complex implementations without needing real-time meetings.
+
+
 
 ---
 
