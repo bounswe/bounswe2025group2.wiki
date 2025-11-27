@@ -116,19 +116,42 @@ While external tools (e.g., Whatsapp) are used, the team effectively utilizes Gi
 ---
 
 ## 6. Planning and Team Process
+
 ### 6.1 Process Changes Since Milestone 1
-(Describe changes in workflow, communication, branching strategy, review cycles, etc.)
+
+Since Milestone 1, we have refined our development and planning processes to address previous shortcomings and improve overall efficiency:
+
+*   **Balanced Feature Focus:** We shifted from a social-dominant approach to a balanced mix of social and domain-specific fitness features (e.g., Mentor-Mentee system, AI-generated goals) to better align with the core value proposition.
+*   **Iterative Integration:** We adopted a more iterative workflow with earlier integration testing. This helps us catch stability issues sooner, rather than waiting for a final "merge week."
+*   **Scenario-Based Demos:** We transitioned from feature-list demos to **scenario-based demos** (e.g., "Selcuk's Journey"). This ensures that development is driven by cohesive user stories rather than isolated tasks.
+*   **Script-Driven Data:** We implemented a **Django shell script strategy** for generating mock data. This ensures our demo environment is reproducible, consistent, and rich with realistic context, addressing the "empty app" feel of previous iterations.
 
 ### 6.2 Planned Future Process Improvements
-(Describe how you will improve team velocity, quality, and coordination.)
+
+To further improve team velocity and quality for the final push, we plan to:
+
+*   **Automated Frontend Testing:** We aim to increase frontend test coverage (targeting 40% for core functionality) and integrate these tests into our CI/CD pipeline to prevent regression.
+*   **Stricter Code Review Cycles:** We will enforce a more rigorous checklist for PRs, specifically checking for mobile/web feature parity and UI consistency.
 
 ### 6.3 Plan to Complete the Project
-(Describe remaining work and timeline toward final delivery.)
+
+Our plan to reach the final delivery involves prioritizing the remaining features and ensuring stability:
+
+*   **Critical Remaining Features:**
+    *   **Web:** Finalize the **Mentor** interface integration.
+    *   **Mobile:** Complete the **Reporting System** and **Contact Page**.
+    *   **Refinement:** Polishing the **Profile**, **Forum**, and **Home Page** navigations on mobile.
+    *   *(Note: Search and Mentor functionalities have been implemented and are currently in the testing/refinement phase.)*
+*   **Timeline Strategy:**
+    *   We will continue our weekly sprint cadence, focusing first on feature parity between Web and Mobile.
+    *   The final weeks will be dedicated to **End-to-End (E2E) testing** and UI/UX polishing to ensure a seamless "Smart Environment" experience.
 
 ### 6.4 Links & Screenshots of Project Plan
-- Link to GitHub Project board  
-- Screenshots of planning board  
-(Place images or links here.)
+
+*   **GitHub Project Board:** [Link to GitHub Project Board](https://github.com/orgs/bounswe/projects/106)
+*   **Detailed Plan & Screenshots:** [Project Plan Wiki Page](https://github.com/bounswe/bounswe2025group2/wiki/Project-Plan)
+    *   *(Note: Please upload your screenshots to the 'Project-Plan' page in the wiki)*
+
 
 ---
 
