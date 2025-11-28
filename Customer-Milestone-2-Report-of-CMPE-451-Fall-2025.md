@@ -125,7 +125,7 @@ While external tools (e.g., Whatsapp) are used, the team effectively utilizes Gi
 | 1.1.1.5.1. | ✅ Completed |
 | 1.1.1.6. | ✅ Half-Completed, profile pictures doesn't have an alternative text. |
 | 1.1.1.7. | ✅ Completed |
-| 1.1.1.8. | ✅ Completed |
+| 1.1.1.8. | ✅ Completed for web, ⚠️ Missing for mobile |
 | 1.1.1.9. | ⚠️ Missing Feature |
 | 1.2.1.1. | ✅ Completed, lacks actual verification |
 
@@ -156,7 +156,7 @@ While external tools (e.g., Whatsapp) are used, the team effectively utilizes Gi
 | 1.1.3.6. | ⚠️ Implemented in web but not implemented in mobile |
 | 1.1.3.7. | ⚠️ Missing Feature |
 | 1.1.3.8. | ⚠️ Missing Feature |
-| 1.1.3.9. | ⚠️ Missing Feature |
+| 1.1.3.9. | ✅ Completed for web, ⚠️ Missing for mobile |
 | 1.1.3.10. | ✅ Completed |
 
 </blockquote></details>
@@ -221,7 +221,7 @@ This part is implemented in web but not in mobile.
 | 1.2.4.2. | ✅ Completed |
 | 1.2.4.3. | ✅ Completed |
 | 1.2.4.4. | ✅ Completed |
-| 1.2.4.5. | ⚠️ Missing feature |
+| 1.2.4.5. | ✅ Completed for web, ⚠️ Missing for mobile |
 | 1.2.4.6. | ✅ Completed |
 | 1.2.4.7. | ⚠️ Missing feature |
 | 1.2.4.8. | ✅ Completed |
