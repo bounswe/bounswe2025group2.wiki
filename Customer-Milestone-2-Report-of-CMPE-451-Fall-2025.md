@@ -351,12 +351,8 @@ Categories of Tests and Reasoning:
 | **Unit** | Isolated functions, model methods, and custom hooks | Vitest (Frontend), Django/Python unittest (Backend) | Provides a fast feedback loop and high coverage for isolated logic, essential for validating scoring, utilities, and hook behavior. |
 | **Integration** | Service interactions (API ↔ DB, Component ↔ API) | Django APITestCase (Backend), Vitest with mocked GFapi (Frontend) | Ensures communication contracts and multi-step business flows work correctly, such as voting operations and challenge creation. |
 | **End-to-End (E2E)** | Full user workflows (frontend → backend → DB) | Planned: Playwright/Cypress | Verifies that critical user actions—like challenge submission and profile updates—function correctly across the entire stack. |
-  
+| **UI/UX** | Component accessibility, visual consistency, interaction behavior | React Testing Library (RTL) | Ensures responsive, accessible, and stable user experiences, validating how components appear and behave across typical user interactions. |
 
-UI/UX  
-Component accessibility, appearance, and user flow responsiveness.  
-React Testing Library (RTL)  
-Ensures a seamless, professional, and accessible user experience across all devices, protecting the brand image.
 
 ## 9.1 Unit Tests
 
