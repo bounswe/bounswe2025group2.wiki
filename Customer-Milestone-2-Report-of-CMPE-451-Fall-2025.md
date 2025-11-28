@@ -243,6 +243,8 @@ This part is implemented in web but not in mobile.
 
 </blockquote></details>
 ---
+
+
 ## 6. Planning and Team Process
 
 ### 6.1 Process Changes Since Milestone 1
