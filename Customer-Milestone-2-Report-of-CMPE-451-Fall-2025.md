@@ -589,6 +589,86 @@ I played a pivotal role in establishing mobile development best practices, inclu
 
 ---
 
+## Ahmet Burak Çiçek
+
+### Responsibilities
+I was primarily responsible for improving the reliability, testability, and maintainability of the web application. My tasks included implementing frontend and backend features, writing comprehensive unit tests, contributing to UI/UX improvements, coordinating reporting-related workflows, and ensuring API and page functionality remained consistent across milestones. I also maintained repository hygiene by deleting stale branches, revising outdated issues, and regularly participating in milestone planning.
+
+---
+
+### Main Contributions
+For the Customer Milestone 2, my main contributions centered on:
+
+- Developing both frontend and backend components for the Contact page and the reporting mechanism.  
+- Implementing multiple UI/UX improvements such as layout fixes and interactive forum elements (clickable usernames).  
+- Writing extensive unit tests for critical pages (profile, notifications, contact) to increase test coverage.  
+- Identifying, opening, and resolving issues related to broken UI elements, unresponsive components, and API integrations (e.g., NutritionX).  
+- Reviewing and improving pull requests from team members, ensuring consistency, code quality, and alignment with project architecture.  
+- Actively participating in milestone demos, lab sessions, and discussions that shaped the project’s roadmap.
+
+---
+
+### Significant Issues
+
+#### Code-related (Top 3)
+1. **[#511](https://github.com/bounswe/bounswe2025group2/issues/511) – Implement back end part of the reporting mechanism**  
+   Implemented the backend logic for the web Contact page, ensuring form submissions, API structure, and validation worked correctly.
+
+2. **[#504](https://github.com/bounswe/bounswe2025group2/issues/505) – Implement front end part of reporting feature for web application**  
+   Added a new reporting feature to both chat and profile pages, completing the frontend flow and integrating it with backend logic.
+
+3. **[#476] – https://github.com/bounswe/bounswe2025group2/issues/476** - Initial implementation of Contact page for web
+   Implemented the initial version of the web Contact page, creating the core layout and form structure to enable users to submit messages through the platform.
+
+#### Non-code-related (Top 3)
+1. **[#528](https://github.com/bounswe/bounswe2025group2/issues/538) – Revision of the SRS document**  
+   Contributed major updates to the Software Requirements Specification, improving clarity and aligning it with current implementation.
+
+2. **[#475](https://github.com/bounswe/bounswe2025group2/issues/475) – Delete branches from the previous milestone**  
+   Cleaned up the repository by removing stale branches and checking the status of outdated issues and PRs.
+
+3. **[#486](https://github.com/bounswe/bounswe2025group2/issues/486) – Add notes for Lab 5**  
+   Prepared documentation and notes used during lab discussions to improve group coordination.
+
+---
+
+### Pull Requests (Created, Merged, or Reviewed)
+
+#### Created
+- **[#618](https://github.com/bounswe/bounswe2025group2/pull/618) – Unit tests for the contact page**  
+- **[#619](https://github.com/bounswe/bounswe2025group2/pull/619) – Unit tests for the notifications page**  
+- **[#620](https://github.com/bounswe/bounswe2025group2/pull/620) – Unit tests for the profile page**  
+- **[#552](https://github.com/bounswe/bounswe2025group2/pull/552) – Backend implementation for the contact page**  
+- **[#521](https://github.com/bounswe/bounswe2025group2/pull/521) – Modify `.info-actions` layout for improved alignment**  
+- **[#531](https://github.com/bounswe/bounswe2025group2/pull/531) – Implement clickable usernames in forum**  
+- **[#532](https://github.com/bounswe/bounswe2025group2/pull/532) – Fix “create first goal” button**  
+- **[#474](https://github.com/bounswe/bounswe2025group2/pull/474) – Add preferred sports section to the profile page**  
+- **[#477](https://github.com/bounswe/bounswe2025group2/pull/477) – Initial implementation of the Contact page (frontend)**  
+- **[#504](https://github.com/bounswe/bounswe2025group2/pull/504) – Add new reporting functionality to chat and profile pages**
+
+#### Reviewed or Significantly Contributed To
+- **[#557](https://github.com/bounswe/bounswe2025group2/pull/557) – Add API prefix for contact URL**  
+- **[#556](https://github.com/bounswe/bounswe2025group2/pull/556) – Update Nutrition UI and use new API**  
+- **[#507](https://github.com/bounswe/bounswe2025group2/pull/507) – Implement new dashboard and daily AI suggestion** (reviewed and merged)
+
+### Conflicts Encountered
+Most PR conflicts arose due to parallel development on UI components and API endpoints (e.g., Contact page, reporting mechanism). Conflicts were resolved by:
+- Re-aligning updated API endpoints across frontend and backend,
+- Communicating changes early during lab sessions,
+- Rebasing feature branches to ensure compatibility with newly merged components.
+
+---
+
+### Additional Information
+- Participated actively in all weekly lab sessions, milestone demos, and roadmap discussions.  
+- Took meeting notes for lab sessions when needed, improving team coordination.  
+- Performed regular repository maintenance (closing outdated issues, reviewing stale PRs).  
+- Researched unit testing strategies and tools to improve the testing workflow for the team.
+
+
+
+---
+
 ### Doran Pamukçu
 
 **Responsibilities:**
