@@ -103,9 +103,11 @@ While external tools (e.g., Whatsapp) are used, the team effectively utilizes Gi
 
 ## 5. Requirements Addressed in This Milestone
 (List requirements delivered in CM2.)
-* Mentor functionality implemented: 1.1.1.3. - 1.1.1.4.1. - 1.1.1.4.2. - 1.1.1.4.3.
+* Mentor functionality implemented: 1.1.1.3. - 1.1.1.4.1. - 1.1.1.4.2. - 1.1.1.4.3. - 1.1.4.6. - 1.2.5.5.
 * Navigation to profiles implementation completed: 1.1.3.10.
-* Forum implemented on mobile: 1.1.3
+* Forum implemented on mobile: Entire 1.1.3. section
+* Reporting implemented on Web: 1.1.3.6. - Entire 1.1.6. section
+* Search function partially implemented: Entire 1.2.3. section
 
 ### 5.1 Requirement-by-Requirement Progress
 
@@ -125,6 +127,7 @@ While external tools (e.g., Whatsapp) are used, the team effectively utilizes Gi
 | 1.1.1.7. | ✅ Completed |
 | 1.1.1.8. | ⚠️ Missing Feature |
 | 1.1.1.9. | ⚠️ Missing Feature |
+| 1.2.1.1. | ✅ Completed, lacks actual verification |
 
 </blockquote></details>
 
@@ -150,11 +153,11 @@ While external tools (e.g., Whatsapp) are used, the team effectively utilizes Gi
 | 1.1.3.3. | ⚠️ Missing Feature |
 | 1.1.3.4. | ✅ Completed |
 | 1.1.3.5. | ✅ Completed |
-| 1.1.3.6. | ⚠️ Missing Feature |
-| 1.1.3.7. | ✅ Completed |
+| 1.1.3.6. | ⚠️ Implemented in web but not implemented in mobile |
+| 1.1.3.7. | ⚠️ Missing Feature |
 | 1.1.3.8. | ⚠️ Missing Feature |
 | 1.1.3.9. | ⚠️ Missing Feature |
-| 1.1.3.10. | ⚠️ Missing Feature |
+| 1.1.3.10. | ✅ Completed |
 
 </blockquote></details>
 
@@ -167,7 +170,7 @@ While external tools (e.g., Whatsapp) are used, the team effectively utilizes Gi
 | 1.1.4.3. | ✅ Completed |
 | 1.1.4.4. | ✅ Half-Completed, restarting isn't available |
 | 1.1.4.5. | ✅ Completed |
-| 1.1.4.6. | ⚠️ Mentor functionality not implemented |
+| 1.1.4.6. | ✅ Completed |
 
 </blockquote></details>
 
@@ -175,8 +178,18 @@ While external tools (e.g., Whatsapp) are used, the team effectively utilizes Gi
 
 | Requirement code | Status |
 |------------------|--------|
-| 1.1.4.1. | ⚠️ Missing feature |
-| 1.1.4.2. | ✅ Completed, for all sub-requirements |
+| 1.1.5.1. | ⚠️ Missing feature |
+| 1.1.5.2. | ✅ Completed |
+
+</blockquote></details>
+
+<details><summary>1.1.6. Support and Contact Requirements Status</summary><blockquote>
+This part is implemented in web but not in mobile.
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.1.6.1. | ✅ Completed |
+| 1.1.6.2. | ✅ Completed |
 
 </blockquote></details>
 
@@ -184,9 +197,19 @@ While external tools (e.g., Whatsapp) are used, the team effectively utilizes Gi
 
 | Requirement code | Status |
 |------------------|--------|
-| 1.2.2.1. | ⚠️ Badge functionality not implemented |
+| 1.2.2.1. | ✅ Completed |
 | 1.2.2.2. | ✅ Completed |
-| 1.2.2.3. | ✅ Completed |
+
+</blockquote></details>
+
+<details><summary>1.2.3. Search & Interactive Directory Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.2.3.1. | ✅ Half-Implemented, only works for users on mobile, works for users, challanges, & goals on website |
+| 1.2.3.2. | ✅ Completed |
+| 1.2.3.3. | ⚠️ Missing feature, for all subsections |
+| 1.2.3.4. | ⚠️ Missing feature |
 
 </blockquote></details>
 
@@ -213,15 +236,13 @@ While external tools (e.g., Whatsapp) are used, the team effectively utilizes Gi
 | 1.2.5.1. | ✅ Completed |
 | 1.2.5.2. | ⚠️ Missing feature |
 | 1.2.5.3. | ✅ Completed |
-| 1.2.5.4. | ✅ Partially implemented |
-| 1.2.5.5. | ⚠️ Missing feature, badges not implemented |
-| 1.2.5.6. | ⚠️ Missing feature, mentor feature not implemented |
+| 1.2.5.4. | ✅ Completed |
+| 1.2.5.5. | ✅ Completed |
+| 1.2.5.6. | ⚠️ Missing feature, sending e-mails is not an option without 3rd party providers |
 | 1.2.5.7. | ⚠️ Missing feature |
-| 1.2.5.8. | ⚠️ Missing feature, sending e-mails is not an option without 3rd party providers |
 
 </blockquote></details>
 ---
-
 ## 6. Planning and Team Process
 
 ### 6.1 Process Changes Since Milestone 1
