@@ -662,7 +662,7 @@ Additionally, I contributed to multiple milestone documentation sections and sup
 #### Non-code-related (Top 3)
 1. **Coach Fatih, Student Selçuk Scenario Issue**  
    Issue: https://github.com/bounswe/bounswe2025group2/issues/547  
-   Wrote the scenario content for the Selçuk–Fatih narrative, which became part of the demo storyline.
+   Wrote the scenario content for the Selçuk–Fatih narrative, which became  the demo storyline.
 
 2. **LAB5 MVP Report – Lessons Learned & Mitigation Section**  
    Issue: https://github.com/bounswe/bounswe2025group2/issues/488  
