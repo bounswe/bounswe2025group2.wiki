@@ -783,7 +783,6 @@ No major conflicts happened.
 - [#499](https://github.com/bounswe/bounswe2025group2/issues/499) — Reported current unit test coverage and improvement areas.
 - [#473](https://github.com/bounswe/bounswe2025group2/issues/473) — Added intermediate planning meeting notes ensuring traceability.
 
----
 
 #### Pull Requests
 
