@@ -125,7 +125,7 @@ While external tools (e.g., Whatsapp) are used, the team effectively utilizes Gi
 | 1.1.1.5.1. | ✅ Completed |
 | 1.1.1.6. | ✅ Half-Completed, profile pictures doesn't have an alternative text. |
 | 1.1.1.7. | ✅ Completed |
-| 1.1.1.8. | ⚠️ Missing Feature |
+| 1.1.1.8. | ✅ Completed |
 | 1.1.1.9. | ⚠️ Missing Feature |
 | 1.2.1.1. | ✅ Completed, lacks actual verification |
 
