@@ -344,109 +344,78 @@ Back in Selçuk’s perspective, he realizes he does not know what periodization
 
 ## 9. Testing
 
-Our test strategy is designed to ensure the stability, performance, and competitive integrity of the GenFit Challenge platform across both our Django/DRF backend and our React/Vite frontend. We strictly adhere to the Test Automation Pyramid model, which mandates that we prioritize fast, focused Unit Tests at the base and build confidence incrementally toward slower, high-value End-to-End Tests at the apex. This Shift-Left approach allows us to detect and resolve issues immediately upon introduction, minimizing costs and assuring system reliability before deployment.
+This section outlines the comprehensive testing strategy for the GenFit application, detailing the current implementation status and the roadmap for the final milestone. The approach follows a testing pyramid structure—strong emphasis on backend integration and frontend component tests, with planned expansion into automated End-to-End (E2E) workflows.
 
-Categories of Tests and Reasoning:
+---
 
-| **Category** | **Primary Focus** | **Tooling Used** | **Reasoning** |
-|-------------|-------------------|------------------|---------------|
-| **Unit** | Isolated functions, model methods, and custom hooks | Vitest (Frontend), Django/Python unittest (Backend) | Provides a fast feedback loop and high coverage for isolated logic, essential for validating scoring, utilities, and hook behavior. |
-| **Integration** | Service interactions (API ↔ DB, Component ↔ API) | Django APITestCase (Backend), Vitest with mocked GFapi (Frontend) | Ensures communication contracts and multi-step business flows work correctly, such as voting operations and challenge creation. |
-| **End-to-End (E2E)** | Full user workflows (frontend → backend → DB) | Planned: Playwright/Cypress | Verifies that critical user actions—like challenge submission and profile updates—function correctly across the entire stack. |
-| **UI/UX** | Component accessibility, visual consistency, interaction behavior | React Testing Library (RTL) | Ensures responsive, accessible, and stable user experiences, validating how components appear and behave across typical user interactions. |
+### 9.1. Integration Tests for API and Service Interactions
 
+**Current Status:** Implemented (High Coverage)  
+Integration tests using Django’s APITestCase validate the entire request–response lifecycle—from URL routing to database operations—ensuring that the REST API behaves according to contract.
 
-## 9.1 Unit Tests
+#### Why these cases
+We focus on interactions where permission handling and data consistency are most fragile. Files like `test_challenge_creation.py` and `test_forum_api.py` cover multi-step logic such as geocoding or recalculating thread counts, which unit tests cannot capture reliably.
 
-Unit tests form the foundation of our test suite, focusing on testing the smallest, most isolated components of our codebase. Their speed and focused scope ensure maximum stability with minimum overhead.
+#### Scenarios validated
+- Role-based access control via `test_auth.py` and `test_forum_permissions.py`.  
+- Protection against invalid credentials, missing CSRF tokens, and malformed JSON data.  
+- Ensuring Coaches and regular users have distinct privileges.
 
-**Backend Components Covered:**  
-Unit tests cover all non-database-dependent logic within the Django application. This includes Utility Modules such as functions within `ip_location.py`, which are critical for platform security or regional content filtering. We also focus on isolated Model Methods and property decorators, such as the complex algorithms for calculating thread score or the internal logic of helper methods used by `Vote.create_or_update_vote`. Furthermore, isolated testing of Form/Serializer Validation ensures that user inputs meet all data integrity constraints before touching the business logic layers.
+#### Core functionality assurance
+External services (e.g., geocoding) are mocked while keeping the real database active. This ensures that endpoints respond with correct status codes (`201 Created`, `403 Forbidden`) and match the data structures expected by the frontend.
 
-**Why Test Cases Were Selected and What Failure Points They Validate:**  
-Test cases are selected to rigorously validate the fundamental building blocks of the platform. For the `ip_location` utility, we specifically test edge cases like malformed IP strings or empty inputs to prevent runtime exceptions and ensure the utility returns a safe, expected default. We validate against core failure points such as incorrect input validation, subtle business logic flaws in complex scoring or filtering calculations, and environmental edge cases like division by zero or processing empty data structures. This meticulous unit testing prevents cascading failures higher up the stack.
+---
 
-**Frontend Components Covered:**  
-On the React side, we use `renderHook` with Vitest to test our Custom Hooks in complete isolation. This includes hooks managing global state or authentication status, such as `useIsAuthenticated` and data fetching abstractions like `useGoals`. This ensures our state management is predictable. We also test all Stateless UI Components (buttons, form inputs, simple navigation) to ensure their rendering outputs match expected props without relying on a full application context.
+### 9.2. UI/UX Tests for Web Interfaces
 
-## 9.2 Integration Tests
+**Current Status:** Implemented (Moderate Coverage)  
+Frontend testing uses Vitest and React Testing Library to validate component behavior, rendering, and interaction. Files such as `ContactPage.test.tsx` and `NotificationPage.test.tsx` focus on what the user actually sees and interacts with.
 
-Integration tests validate the interaction between two or more components or services, ensuring that data flows correctly and business logic spans component boundaries reliably.
+#### Why these cases
+Complex pages with interactive logic were prioritized.  
+- Contact page: form handling, API states, input validation.  
+- Notification page: filtering logic and tab interactions.
 
-**Backend Service Interactions Validated (Example: The Community/Vote API):**  
-Our integration tests, primarily using Django's APITestCase, confirm the robustness of our API contracts. We focus on three critical layers:
+#### Scenarios validated
+- The "Send Message" button is disabled during in-flight requests.  
+- Error states (e.g., `500` Server Errors) display friendly UI messages instead of crashing.  
+- Accurate tab behavior and immediate UI responsiveness.
 
-**Client ↔ View/API Endpoint:**  
-We validate that all endpoints are correctly routed and protected. We use methods like `self.client.force_authenticate` to ensure that only authorized users can access specific resources, testing for critical permission enforcement failures (e.g., ensuring a non-authenticated request returns 403 or 401).
+#### Core functionality assurance
+Simulated user actions (typing, clicking, tab switching) ensure the UI reacts instantly and handles asynchronous API calls gracefully.
 
-**View ↔ Model/Database Interaction:**  
-This is where we confirm successful transactions. For instance, in `VoteAPITests`, we validate that a successful POST request to the vote endpoint not only returns `HTTP_201_CREATED` but also correctly creates the Vote record and, crucially, updates the derived field on the parent object (`self.thread.like_count`) correctly. This ensures that community metrics remain accurate.
+---
 
-**Complex Cross-Service Logic:**  
-For flows like `challenge_creation.py` and `runner.py`, we validate the chain of operations. An integration test here confirms that when a challenge is created, the necessary initial state is set in the database, and the external runner service can be successfully triggered and report back its status correctly.
+### 9.3. Unit Tests for Individual Components
 
-**Frontend Service Interactions Validated:**  
-On the frontend, integration tests validate the contract between a functional component and our `GFapi` wrapper. By mocking the API calls (`vi.mocked(GFapi.get)`), we ensure that components and pages (like the Profile page) correctly handle all phases of asynchronous data retrieval: displaying a loading state, successfully rendering the fetched data, and gracefully displaying error messages when the API contract is broken.
+**Current Status:** Implemented (Targeted Coverage)  
+Unit tests isolate specific logic—permissions, algorithms, and small utilities—without requiring HTTP traffic or database interactions.
 
-**Why They Matter for Reliability:**  
-Integration tests are paramount because the majority of production system failures occur at the seams—where components meet. By testing the boundaries (API endpoints, database constraints, data serialization), we confirm that our crucial business workflows (voting, challenge submission, authentication) function robustly across the entire backend architecture.
+#### Why these cases
+Files like `test_forum_permissions.py` isolate permission logic (e.g., **IsAuthorOrReadOnly**) so it can be validated quickly without server overhead.
 
-## 9.3 End-to-End (E2E) Tests
+#### Scenarios validated
+- Correct incrementing of sub-comment counts in `test_comment_api.py`.  
+- Safe handling of edge cases in geocoding utilities (empty strings, malformed inputs).
 
-E2E tests simulate actual user journeys across the entire platform stack—from the browser to the database and back. These are the final gatekeepers of the user experience and system reliability.
+#### Core functionality assurance
+These unit tests provide a stable safety net ensuring fundamental business rules (e.g., “users can only edit their own comments”) remain consistent across all contexts.
 
-**Which Workflows They Cover (Critical User Journeys):**  
-The E2E test suite is prioritized around the most critical user journeys, which directly impact retention and core platform functionality:
+---
 
-**User Onboarding and Profile Management:**  
-We cover the full journey starting with a new user registering (via the logic in `auth.py`), logging in, navigating the dashboard, accessing their profile page, and successfully updating their personal details.
+### 9.4. End-to-End (E2E) Tests for Critical Workflows
 
-**Challenge Life Cycle (The Core Value):**  
-A dedicated E2E flow confirms that a power user can successfully create a new challenge (`challenge_creation.py`), that the challenge becomes searchable (`search_challenges.py`), and that another simulated user can successfully attempt to run the challenge (validating `runner.py` execution) and receive an accurate final score.
+**Current Status:** Planned for Final Milestone  
+Currently, cross-stack workflows are tested via backend integration tests plus manual testing. Automated E2E coverage is scheduled for the final stage of development.
 
-**Community Engagement and Feedback Loop:**  
-This workflow validates the social aspects: a user logs in, creates a new forum thread, successfully interacts with it (upvote/downvote using the `vote_api.py` logic), and then navigates to the notifications page to confirm that the system provided the appropriate, real-time feedback regarding the activity.
+#### Plan
+Introduce automated E2E tests using **Playwright** or **Cypress**, covering the most critical user journeys (“Golden Path”).
 
-**Why They Are Critical:**  
-E2E tests are essential because they validate the complete, integrated system. They are the only way to detect failures caused by environmental mismatches, configuration errors, or subtle integration gaps between the separate frontend and backend deployments. They provide the highest level of confidence that the deployed system will work as expected for the end-user.
+#### Why these cases
+Only full-stack tests can confirm seamless data flow between browser, frontend, backend, and database. Mocked tests cannot guarantee system-wide correctness.
 
-## 9.4 UI/UX Tests
-
-UI/UX tests leverage the capabilities of React Testing Library (RTL) to test the application from the user's perspective, focusing on interaction fidelity and accessibility.
-
-**What User Interface Elements or Flows are Tested:**  
-We focus on key visual and interaction flows:
-
-**Page Rendering and Data Fidelity:**  
-We ensure critical pages like profile and the contact forms load correctly. After simulating a successful API response, we assert that the correct user or form data is displayed (`await waitFor`), verifying data fidelity between the backend and the UI.
-
-**Interaction Flows and Navigation:**  
-We test user actions such as clicking a button (`user.click`) and confirm state changes, form errors, navigation (`mockNavigate`), or successful submissions to mocked APIs.
-
-**Accessibility (A11Y):**  
-By using RTL best practices—prioritizing queries by Role and LabelText—we ensure interactive elements are properly labeled, accessible, and navigable.
-
-**Specific Feedback Flows:**  
-We verify that notification messages appear and disappear correctly, are dismissible, and display content accurately.
-
-**Why They Were Chosen:**  
-These tests ensure a high-quality, predictable, and reliable user experience. Because RTL tests what the user sees and does—rather than internal implementation—they protect the UI from breakage during refactors.
-
-## 9.5 How the Test Suite Ensures Reliability
-
-The combined, layered test suite provides total system assurance by creating a comprehensive defense mechanism:
-
-**High Code Quality and Competitive Integrity (Unit Tests):**  
-Guarantees that individual components—especially core logic for scoring, authentication, and utilities—are correct and robust, preserving competitive fairness on the platform.
-
-**Business Process Integrity and Data Consistency (Integration Tests):**  
-Validates that multi-step operations (challenge creation, searching, voting) correctly interact with the database and return accurate HTTP responses, ensuring business consistency.
-
-**Seamless User Experience and Full Stack Confidence (UI/UX & E2E Tests):**  
-UI/UX tests ensure usability and responsiveness, while E2E tests confirm that frontend, backend, and database align to deliver mission-critical workflows without failures.
-
-This comprehensive structure allows for quick identification of issues at the source (Unit/UI), robust validation of functionality (Integration), and full-system verification (E2E), ensuring long-term reliability for the GenFit Challenge Platform.
-
+#### Core functionality assurance
+This final testing layer ensures backend regressions cannot silently break frontend functionality, providing confidence that the entire system behaves correctly in real browser conditions.
 
 ---
 
