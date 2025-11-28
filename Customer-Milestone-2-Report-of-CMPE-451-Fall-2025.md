@@ -346,25 +346,12 @@ Our test strategy is designed to ensure the stability, performance, and competit
 
 Categories of Tests and Reasoning:
 
-Category  
-Primary Focus  
-Tooling Used  
-Reasoning  
-
-Unit  
-Isolated functions, methods, custom hooks.  
-Vitest (Frontend), Django/Python unittest (Backend)  
-Provides the fastest feedback loop and high code coverage for isolated logic, crucial for the complex scoring and utility functions.  
-
-Integration  
-Service interactions (API ↔ DB, Component ↔ API).  
-Django APITestCase (Backend), Vitest/Mocking (GFapi) (Frontend)  
-Validates communication contracts and core business flows across service boundaries, such as the Vote operation and the Challenge creation process.  
-
-End-to-End (E2E)  
-Critical full user workflows (Front to Back).  
-(Future implementation with tools like Playwright/Cypress)  
-Confirms the entire system, from UI to database, works as expected for key business processes like user challenge submission and profile management.  
+| **Category** | **Primary Focus** | **Tooling Used** | **Reasoning** |
+|-------------|-------------------|------------------|---------------|
+| **Unit** | Isolated functions, model methods, and custom hooks | Vitest (Frontend), Django/Python unittest (Backend) | Provides a fast feedback loop and high coverage for isolated logic, essential for validating scoring, utilities, and hook behavior. |
+| **Integration** | Service interactions (API ↔ DB, Component ↔ API) | Django APITestCase (Backend), Vitest with mocked GFapi (Frontend) | Ensures communication contracts and multi-step business flows work correctly, such as voting operations and challenge creation. |
+| **End-to-End (E2E)** | Full user workflows (frontend → backend → DB) | Planned: Playwright/Cypress | Verifies that critical user actions—like challenge submission and profile updates—function correctly across the entire stack. |
+  
 
 UI/UX  
 Component accessibility, appearance, and user flow responsiveness.  
