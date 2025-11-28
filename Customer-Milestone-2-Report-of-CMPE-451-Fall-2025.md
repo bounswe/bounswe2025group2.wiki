@@ -452,12 +452,13 @@ External services (e.g., geocoding) are mocked while keeping the real database a
 ### 9.2. UI/UX Tests for Web Interfaces
 
 **Current Status:** Implemented (Moderate Coverage)  
-Frontend testing uses Vitest and React Testing Library to validate component behavior, rendering, and interaction. Files such as `ContactPage.test.tsx` and `NotificationPage.test.tsx` focus on what the user actually sees and interacts with.
+Frontend testing uses Vitest and React Testing Library to validate component behavior, rendering, and interaction. Files such as `ContactPage.test.tsx`, `ProfilePage.test.tsx` and `NotificationPage.test.tsx` focus on what the user actually sees and interacts with.
 
 #### Why these cases
 Complex pages with interactive logic were prioritized.  
 - Contact page: form handling, API states, input validation.  
 - Notification page: filtering logic and tab interactions.
+- Profile page: input validation and filtering logic.
 
 #### Scenarios validated
 - The "Send Message" button is disabled during in-flight requests.  
