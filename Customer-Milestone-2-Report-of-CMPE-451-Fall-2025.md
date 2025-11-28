@@ -380,6 +380,8 @@ No major conflicts occurred. Minor merge adjustments were handled during PR revi
 - Supported team planning and feature discussion sessions, particularly regarding mentor-mentee feature.
 - I did not open issues for my non-code related jobs since majority of them required very small amount of time or already exist in lab contributions
 
+---
+
 ### Abdullah Umut Hamzaoğulları
 
 **Responsibilities:**
