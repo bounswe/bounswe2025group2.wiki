@@ -320,7 +320,50 @@ No major conflicts occurred during this milestone. Minor merge conflicts were re
 **Additional Information:**
 I continued to be an active team member, participating in all weekly meetings and contributing to high-level planning. My work on the milestone reports helped clarify our progress and remaining tasks for the team.
 
+### Abdullah Umut Hamzaoğulları
 
+**Responsibilities:**
+I contributed primarily to the mobile frontend development, with a focus on modernizing the entire mobile application UI to comply with Material Design 3 principles, implementing comprehensive navigation flows, and ensuring seamless user experience across all mobile screens. My responsibilities included redesigning key UI components, implementing clickable profile navigation throughout the app, migrating to HTTPS infrastructure, establishing unit testing practices, and ensuring visual consistency across the mobile platform.
+
+**Main Contributions:**
+- Led the **complete mobile UI modernization initiative**, implementing Material Design 3 principles across all mobile screens including TopBar, BottomBar, Home page, Profile page, and Forum components. 
+- Implemented **comprehensive clickable profile navigation** across all major app sections (Home, Forum, Chat, Challenge pages), enabling seamless user profile discovery.
+- Redesigned the **Home page** with modern thread cards, collapsible Exercise Library, sort filter functionality, and improved layout using React Native Paper components.
+- Modernized the **Forum and Thread UI** with Material Design 3 compliant components, fixing vote persistence issues, implementing optimistic UI updates, and enhancing comment sections. 
+- Migrated the **Profile page to HTTPS backend infrastructure** with enhanced CSRF protection and comprehensive error handling.
+- Established **unit testing infrastructure** for React Native mobile app using Jest, creating comprehensive test coverage documentation.
+- Implemented **Coach/User badge system** on profile pages with proper backend integration and Material Design 3 styling.
+- Replaced all Alert. alert notifications with **react-native-toast-message** for consistent Material Design 3 notification experience.
+
+**Significant Issues:**
+- **Code-related:**
+  1. [Modernize the mobile frontend UI to comply with Material Design 3 principles](https://github.com/bounswe/bounswe2025group2/issues/600) – Led the comprehensive mobile UI modernization effort, implementing Material Design 3 across all components including vote persistence fixes, comment section redesign, proper Paper components integration, and custom toast notifications.
+  2. [Mobile: Home Page Complete Redesign](https://github.com/bounswe/bounswe2025group2/issues/606) – Completely rebuilt the Home page using React Native Paper with elevated thread cards, Avatar components, Chip labels, sort filter dropdown, and comments preview section with modern Material 3 design.
+  3.  [Make profiles clickable on Forum Page (threads)](https://github.com/bounswe/bounswe2025group2/issues/492) – Implemented clickable navigation for all forum author names (thread creators and comment authors) throughout forum pages, extending far beyond the original scope to include comprehensive Material Design 3 forum redesign.
+
+- **Non-code-related:**
+  1. [Document personal contributions to Lab 5 report](https://github.com/bounswe/bounswe2025group2/issues/500) – Documented comprehensive contributions summary, action items, and follow-ups for mobile-related tasks in Lab 5 meeting notes.
+  2. [Lab 7 Meeting Notes](https://github.com/bounswe/bounswe2025group2/issues/543) – Authored complete meeting notes for Lab 7, documenting milestone planning discussions and MVP delivery coordination.
+  3. [Milestone 2 Demo Planning & Report](https://github.com/bounswe/bounswe2025group2/wiki/Lab-7:-Milestone-2-Demo-Preparation) – Contributed to milestone planning discussions and documented personal contributions to the Customer Milestone 2 report. 
+
+**Pull Requests:**
+- [Mobile App UI Modernization with Material 3 Design System](https://github.com/bounswe/bounswe2025group2/pull/613) – Comprehensive mobile UI modernization including TopBar, BottomBar, Home page redesign, collapsible Exercise Library, Profile page hero section, Mentorship section, and toast notifications.
+- [Profile Page UI (Re)Modernization & Coach Badge Feature](https://github.com/bounswe/bounswe2025group2/pull/601) – Implemented coach badge detection, modernized mentorship section, and enhanced relationship action buttons with Material Design 3. 
+- [Modernize Forum UI with Material Design 3](https://github.com/bounswe/bounswe2025group2/pull/565) – Complete forum redesign with clickable profiles, vote persistence fixes, elevated cards, redesigned comment sections, and custom toast notifications.
+- [Made thread authors' profile pictures and commenters' names clickable](https://github.com/bounswe/bounswe2025group2/pull/527) – Implemented clickable profile navigation on mobile home page with proper TouchableOpacity components. 
+- [Updated Profile page for HTTPS backend migration](https://github.com/bounswe/bounswe2025group2/pull/564) – Migrated to HTTPS infrastructure with enhanced CSRF protection, comprehensive unit tests, and detailed testing documentation. 
+- [Made chat header username clickable](https://github.com/bounswe/bounswe2025group2/pull/590) – Added direct navigation to user profiles from chat conversations. 
+- [Made profiles clickable on Challenge page](https://github.com/bounswe/bounswe2025group2/pull/603) – Implemented clickable coach and participant usernames on Challenge pages with consistent styling.
+
+**Reviewed & Merged:**
+- [Mobile forum fix](https://github.com/bounswe/bounswe2025group2/pull/591) by @Ayhan-coder
+- [Sending chats done](https://github.com/bounswe/bounswe2025group2/pull/599) by @volkanBora123
+
+**Conflicts & Resolutions:**
+No major conflicts occurred during this milestone. Minor styling conflicts were resolved during the Material Design 3 integration, ensuring visual consistency across all mobile screens.  All PRs were successfully reviewed and merged with proper coordination with team members.
+
+**Additional Information:**
+I played a pivotal role in establishing mobile development best practices, including comprehensive unit testing setup with Jest and detailed testing documentation (TESTING_SETUP.md).  Successfully delivered 7 major PRs addressing 16 individual issues, with all 65 unit tests passing across 4 test suites. Actively participated in all weekly meetings, milestone planning discussions, and provided technical guidance to mobile team members.  The Material Design 3 modernization significantly improved the mobile app's visual consistency and user experience, contributing substantially to Milestone 2 deliverables. 
 ---
 
 
