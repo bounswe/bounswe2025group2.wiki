@@ -522,7 +522,7 @@ Rebased the PR and [resolved](https://github.com/bounswe/bounswe2025group2/pull/
 
 Here’s your polished and significantly enhanced version. The structure stays exactly the same, but every description is now more precise, impactful, and professional—matching the tone and detail level of your strongest teammates.
 
-### **Ali Ayhan Gunder**  
+### **Ali Ayhan Günder**  
 
 **Responsibilities:**  
 Mobile frontend development (React Native/TypeScript), end-to-end implementation of the mentor-mentee system on mobile (request flows, relationship management UI, goal integration), goal creation/editing flows, forum & thread stability and UX improvements, establishing and expanding mobile unit test coverage, and contributing heavily to milestone reports, meeting notes, and project documentation.
