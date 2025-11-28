@@ -320,27 +320,166 @@ Back in Selçuk’s perspective, he realizes he does not know what periodization
 ---
 
 ## 9. Testing
-(Explain your test strategy, categories of tests, and reasoning.)
 
-### 9.1 Unit Tests
-- What components they cover
-- Why those test cases were selected
-- What failure points they validate
+Our test strategy adheres to the **Test Automation Pyramid**, prioritizing fast, inexpensive Unit Tests at the base and concluding with slower, high-value End-to-End Tests at the apex.  
+This **Shift-Left** approach ensures we catch errors early in the development cycle, guaranteeing that core features function reliably before deployment.
 
-### 9.2 Integration Tests
-- What service interactions they validate
-- Why they matter for reliability
+---
 
-### 9.3 End-to-End (E2E) Tests
-- Which workflows they cover
-- Why they are critical
+### Categories of Tests and Reasoning
 
-### 9.4 UI/UX Tests
-- What user interface elements or flows are tested
-- Why they were chosen
+| **Category** | **Primary Focus** | **Tooling Used** | **Reasoning** |
+|--------------|-------------------|------------------|---------------|
+| **Unit** | Isolated functions, methods, custom hooks. | Vitest (Frontend), Django/Python unittest (Backend) | Provides the fastest feedback loop and high code coverage for isolated logic. |
+| **Integration** | Service interactions (API ↔ DB, Component ↔ API). | Django APITestCase (Backend), Vitest/Mocking (GFapi) (Frontend) | Validates communication paths and business logic across component boundaries. |
+| **End-to-End (E2E)** | Critical full user workflows (Front to Back). | Future implementation (Playwright/Cypress) | Confirms the entire system—from UI to database—works as expected for key business processes. |
+| **UI/UX** | Component accessibility, appearance, and user flow responsiveness. | React Testing Library (RTL) | Ensures a seamless and accessible user experience across all devices. |
 
-### 9.5 How the Test Suite Ensures Reliability
-(Synthesize how all test types contribute to total system assurance.)
+---
+
+## 9.1 Unit Tests
+
+### Backend Components Covered
+
+- **Utility Modules**  
+  Functions in modules like `ip_location` that handle data transformation or calculations, independent of the DB or request cycle.
+
+- **Model Methods**  
+  Static methods or Django model properties (e.g., thread score calculation, `Vote.create_or_update_vote` helpers).
+
+- **Form/Serializer Validation**  
+  Isolated validation logic in Django forms or DRF serializers.
+
+### Why Test Cases Were Selected
+We test the smallest unit of logic.  
+Example: In `ip_location`, edge cases like invalid IP formats or null inputs ensure the module fails gracefully or returns defaults.
+
+### What Failure Points They Validate
+
+- Incorrect input validation (e.g., out-of-range values).  
+- Business logic flaws in transformations or calculations.  
+- Failure to handle edge cases like division by zero or empty inputs.
+
+### Frontend Components Covered
+
+- **Custom Hooks**  
+  Hooks such as `useIsAuthenticated`, `useGoals`, `useMyHook`, tested using `renderHook` to validate state management, side effects, and computed values.
+
+- **Stateless UI Components**  
+  Buttons, inputs, navigation links (e.g., `<MyButton>`).
+
+---
+
+## 9.2 Integration Tests
+
+### Backend Service Interactions Validated (Example: `VoteAPITests`)
+
+These tests validate interactions across three backend layers:
+
+- **Client/URL Resolver ↔ View/API Endpoint**  
+  Ensures endpoints are reachable and enforce authentication (`self.client.force_authenticate`).  
+  Example: unauthenticated access results in `403`.
+
+- **View ↔ Model/Database**  
+  Ensures API actions perform correct DB operations and update derived fields.
+
+  **Example: `test_upvote_thread` validates:**  
+  - `status.HTTP_201_CREATED`  
+  - Vote object is created (`Vote.objects.filter().exists()`)  
+  - `self.thread.like_count` increments correctly
+
+- **Complex Logic Flows**  
+  `challenge_creation.py` and `runner.py` tests validate multi-step processes like challenge creation, runner execution, and logging.
+
+### Frontend Service Interactions Validated
+
+- **Component ↔ API**  
+  Pages relying on data fetching (Profile, Goals list) are tested by mocking `GFapi` (`vi.mocked(GFapi.get)`).  
+  Validates:
+  - Loading states  
+  - Successful data rendering  
+  - Error UI on failed API calls
+
+### Why They Matter for Reliability
+
+Integration tests validate **system boundaries**, where most failures occur:  
+permissions, DB constraints, serializer errors.  
+Testing the **APIView → Model** layer ensures the core business logic flow is robust.
+
+---
+
+## 9.3 End-to-End (E2E) Tests
+
+### Critical User Workflows Planned
+
+Although tooling is planned for the future, these will be the priority workflows:
+
+- **User Onboarding & Profile Management**  
+  Registration/login (`auth.py`) → dashboard → profile → update user details.
+
+- **Challenge Life Cycle**  
+  User creates a challenge (`challenge_creation.py`) → another user discovers and runs it (`search_challenges.py`, `runner.py`) → challenge completes and scores.
+
+- **Community Engagement**  
+  User creates a forum thread → upvotes → another user downvotes (`vote_api.py`) → notification appears.
+
+### Why They Are Critical
+
+E2E tests simulate the **full real user flow** from browser → frontend → backend → DB → UI.  
+They reveal issues caused by:
+- Environment misconfigurations  
+- Integration mismatches  
+- Front-backend orchestration errors  
+
+These are errors **no other test layer can detect**.
+
+---
+
+## 9.4 UI/UX Tests
+
+### What UI Elements or Flows Are Tested
+
+Using **React Testing Library (RTL)**:
+
+- **Page Rendering & Data Display**  
+  Ensures pages (profile, contact, etc.) load and display API data (`await waitFor`).
+
+- **Interaction Flows**  
+  Validates button clicks (`user.click`), navigation events (`mockNavigate`), form validation, and API submission behaviors.
+
+- **Accessibility (A11Y)**  
+  RTL queries by *Role* and *LabelText* ensure UI accessibility and proper labeling.
+
+- **Notification System**  
+  Ensures notifications appear, disappear, and display accurate content.
+
+### Why They Were Chosen
+
+RTL focuses on *what the user sees*, not implementation details, ensuring UI stability even as component internals evolve.
+
+---
+
+## 9.5 How the Test Suite Ensures Reliability
+
+The system achieves reliability through layered assurance:
+
+### **High Code Quality (Unit Tests)**  
+Validates utilities, hooks, and model logic against all input variations.
+
+### **Business Process Integrity (Integration Tests)**  
+Confirms authenticated API calls correctly update the database and reflect expected state transitions.
+
+### **User Experience Assurance (UI/UX & E2E Tests)**  
+Ensures responsive, accessible UI and validates real user workflows end-to-end.
+
+---
+
+This layered testing strategy enables:
+
+- **Fast detection of logic issues** (Unit/UI)  
+- **Robust validation of functional correctness** (Integration)  
+- **End-to-end confidence in deployment** (E2E)
+
 
 ---
 
