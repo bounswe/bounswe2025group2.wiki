@@ -13,6 +13,7 @@
 * [#578](https://github.com/bounswe/bounswe2025group2/issues/578): AI Chat Bugfix
 * [#484](https://github.com/bounswe/bounswe2025group2/issues/484): Search Page
 * [#593](https://github.com/bounswe/bounswe2025group2/issues/593): Dockerize Mobile
+* [#623](https://github.com/bounswe/bounswe2025group2/issues/623): 5th section of the Milestone 2 Report
 
 ### Pull Requests (PRs)
 * [PR #574](https://github.com/bounswe/bounswe2025group2/issues/574): Chat Bugfix
