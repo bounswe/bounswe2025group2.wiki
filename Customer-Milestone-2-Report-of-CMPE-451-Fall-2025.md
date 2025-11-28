@@ -65,11 +65,17 @@ _CMPE 451 – Fall 2025_
 
 
 ## 2. List and Status of All Project Deliverables
-(Provide a bullet list/table of all deliverables: features, documents, tests, deployments, etc.)
 
-| Deliverable | Description | Status (Not Started / In Progress / Completed) |
-|-------------|-------------|-----------------------------------------------|
-| Example | Example | In Progress |
+| Deliverable | Status | Notes |
+|--------------|---------|-------|
+| [Revised SRS](https://github.com/bounswe/bounswe2025group2/wiki/Requirements) | ✅ Completed | Updated with new requirements |
+| [Communication Plan](https://github.com/bounswe/bounswe2025group2/wiki/Communication-Plan) | ✅ Completed | Updated with new term plans |
+| [Git Development Policies](https://github.com/bounswe/bounswe2025group2/wiki/Git-Development-Policies) | ✅ Completed | Written & apllied in practice |
+| Weekly Reports & Meeting Notes | ✅ Completed | They're uploaded every week |
+| Milestone Review | ✅ Completed | Available in this report |
+| Individual Contributions | ✅ Completed | Available in this report |
+| Pre Release version | ✅ Completed | [GenFit Web](https://www.genfit.website/) & [APK](https://github.com/bounswe/bounswe2025group2/releases/tag/customer-milestone-2_cmpe451-fall2025)|
+
 
 ---
 
