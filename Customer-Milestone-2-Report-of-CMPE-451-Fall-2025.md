@@ -1055,7 +1055,7 @@ Minor merge conflicts (especially in notifications and goal-related files) were 
 
 ---
 
-### Gümey Yüksel
+### Güney Yüksel
 
 **Responsibilities:**
 I am part of the mobile team. My main responsibility was to plan the implementation process for this and the next milestone. I also handled the general events that affects the entire app like switching the connections to HTTPS domain and dockerization. I also implemented important features like AI chatbots and Search Page. I also made few bugfixes that stemmed from https conversion. You can see my issues and PRs from my weekly reports. I was also active in Lab discussions and plannings.
