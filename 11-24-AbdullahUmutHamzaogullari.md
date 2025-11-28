@@ -100,7 +100,7 @@
 * Mobile: Home Page Complete Redesign: [#606](https://github.com/bounswe/bounswe2025group2/issues/606)
 * Mobile: Exercise Library Collapsible Card: [#607](https://github.com/bounswe/bounswe2025group2/issues/607)
 * Mobile: Profile Page Hero Section Redesign: [#608](https://github.com/bounswe/bounswe2025group2/issues/608)
-* Mobile: Mentorship Section Modernization: [#609](https://github. com/bounswe/bounswe2025group2/issues/609)
+* Mobile: Mentorship Section Modernization: [#609](https://github.com/bounswe/bounswe2025group2/issues/609)
 * Mobile: Goals Section Styling and Reordering in Profile: [#610](https://github.com/bounswe/bounswe2025group2/issues/610)
 * Mobile: Profile Section Cards Elevation and Styling: [#611](https://github.com/bounswe/bounswe2025group2/issues/611)
 * Mobile: Replace Alert. alert with Toast Notifications: [#612](https://github.com/bounswe/bounswe2025group2/issues/612)
