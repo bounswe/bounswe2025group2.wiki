@@ -174,53 +174,42 @@ Our plan to reach the final delivery involves prioritizing the remaining feature
 
 This section illustrates how the mobile frontend of our smart personal environment platform thoughtfully embodies the core principles of **accessibility**, **inclusivity**, and **ethical design** — not as checkboxes, but as foundational user experiences.
 
-### 1. Key Use Case: Adaptive AI Coaching with Human-in-the-Loop Mentorship
+## UX Scenario
 
-**User**  
-Selcuk, 38, recovering from a minor knee ligament injury, determined to stay active without risking re-injury.
+Selçuk is an 18-year-old who has just started studying at Boğaziçi University. He moved into a student apartment owned by Güney Koray, a kind middle-aged landlord. Selçuk dreams of starting fitness training during university and asks Koray for advice. Koray asks whether he registered for GenFit, the fitness community–guide application he mentioned the previous day. Selçuk remembers that he created an account earlier, opens the app, and begins exploring it.
 
-**Journey**  
-- Selcuk opens the app and goes straight to the **AI Coach** tab.  
-- He types (or uses voice dictation):  
-  > “I need a low-impact cardio routine that’s safe for a recovering knee injury.”  
-- Within seconds, the AI Coach responds with a personalized, evidence-informed routine — featuring swimming, seated cycling, and gentle elliptical work — explicitly avoiding high-impact movements (jumping, running, lunges).  
-  A clear disclaimer appears:  
-  > “This is general guidance. For personalized medical advice, please consult a qualified professional.”  
-- Following the suggestion, Selcuk taps “Find a Mentor” and is matched with **Fatih**, a certified rehabilitation specialist.  
-- After a short video/text consultation, Fatih reviews and approves a modified version of the plan.  
-- Selcuk saves the approved routine directly into his weekly **Goals** with one tap.
+When he enters the app, he sees the AI’s daily fitness motivation message. Excited, he checks the profile information he filled in before and immediately tries to create a goal: running 20 km after school. Before finalizing the goal, he notices the AI Suggestions box and taps it. The AI finds the goal unrealistic and warns him to choose a lower, more achievable goal. Although the advice makes sense, Selçuk finds the AI’s tone cold.
 
-This seamless loop between AI suggestion and human validation exemplifies responsible health tech.
+Selçuk then navigates to the Forum page, where he sees system-created inclusive entries. The *Senior Citizens* entry catches his attention and he humorously  thinks, “Koray abi must be a member of this commune.” He also notices the *Beginner Athletes* entry created by **jessicacoach85**, and infers that coaches can also create entries. As he reads through the posts, Selçuk wants more human support and asks Koray via direct message on Chat Page, how to get interaction with more people. 
 
-### 2. Mapping the Experience to Core Principles
+Koray tells Selçuk about *mentor-mentee relationship* **jessicacoach85**, who helps him with age-appropriate exercises. He says that if Selçuk sends her a mentee request, she will likely help him as well. Selçuk searches her profile using the search bar and sends the request.  
+From Jessica’s perspective, she accepts the request. After talking with Selçuk and seeing his enthusiasm for running, she sends him a monthly challenge called **Freshmen Getting Fresh Air**, a community event with progress entries and a leaderboard. She also assigns him a weekly running goal of 1 km per day, 7 km per week.
 
-#### Accessibility – Designed for Every Body and Every Ability
-- **Dynamic Text Scaling**  
-  Our reusable `CustomText.tsx` component (used in `MessageBubble.tsx`, `ChallengeCard.tsx`, etc.) fully respects iOS/Android system font settings. Users with low vision can increase text size up to 200%+ without layout breakage or horizontal scrolling.
-- **Robust Contrast & Color Modes**  
-  Leveraging `ThemeContext.tsx` and `theme.ts`, both Light and Dark modes achieve **WCAG AA compliance** (minimum 4.5:1 contrast) across all screens — including `AiChatDetail`, `ExerciseDetail`, and mentor profiles. Color-blind users benefit from patterns and icons that supplement hue-based indicators.
-- **Generous Touch Targets**  
-  All interactive elements (Bottom Navigation, chat send button, exercise cards) meet or exceed Apple/Google’s recommended **44×44 dp** minimum, supporting users with limited dexterity or tremor.
+Motivated by the challenge and goal, Selçuk runs 4 km in one day. Jessica, as his mentor, can see this progress and tells him that completing the entire goal is not as important as consistent exercise. She also explains the importance of **periodization**.  
+Back in Selçuk’s perspective, he realizes he does not know what periodization means. He goes to the Glossary, searches the term, and learns about it. Still not fully satisfied, he asks the AI Coach in the chat. The AI gives a useful answer, but its cold tone pushes him away. Selçuk goes to the settings and disables the AI.
 
-#### Inclusivity – Welcoming Users from All Walks of Life
-- **Environment-Aware Theming**  
-  Using device light sensors and user preference, the app automatically suggests Dark Mode during low-light workouts (e.g., early morning or evening sessions), reducing glare and eye strain.
-- **No Assumptions About Fitness Level**  
-  Unlike traditional apps that default to “intermediate” or “advanced” templates, our `AiChatContext` begins every conversation from a blank slate. Beginners, seniors, post-injury users, and adaptive athletes all receive recommendations calibrated to **their** declared ability and constraints — fostering belonging instead of intimidation.
+---
 
-#### Ethical Design – Safeguarding Users at Every Step
+## UX Reviews
 
-| Risk                                  | Mitigation Strategy                              | Implementation                                                                                   |
-|---------------------------------------|--------------------------------------------------|--------------------------------------------------------------------------------------------------|
-| **AI Hallucination Giving Unsafe Medical Advice** | Mandatory disclaimers + human-in-the-loop workflow | System prompts in `AiChatContext` force health-related responses to include “Consult a professional” warnings. Critical plans require mentor approval before being saved. |
-| **Sensitive Health Data Exposure**    | End-to-end authentication & secure storage      | `AuthContext` enforces session authentication. Chat history and health data are fetched encrypted via `api.ts` and never persisted in plaintext on-device. |
-| **Erosion of User Autonomy**          | Suggestions remain opt-in; no auto-enrollment    | AI can propose goals, but the user must explicitly confirm and customize them on the **Goals** screen — preserving agency and preventing over-reliance. |
+### Accessibility
+- Selçuk can navigate the app easily: onboarding, goal creation, forum browsing, chat, search, and glossary. The scenario implies straightforward navigation.  
+- Features like visible AI suggestions, discoverable forum entries, and a functional search bar contribute to accessible interaction.  
+- The Glossary provides accessible in-app learning support.  
 
-By intentionally designing these safeguards into the architecture — not as afterthoughts — we ensure that powerful AI enhances, rather than replaces, human judgment and dignity.
+### Inclusivity Review
+- The scenario includes diverse users: a beginner (Selçuk), an older landlord (Koray), and a coach (Jessica). The app supports all of them without bias.  
+- Forum entries include communities such as *Senior Citizens* and *Beginner Athletes*, showing inclusive group design.  
+- The mentor–mentee structure allows users with different ages, fitness levels, and backgrounds to participate.  
+- The AI suggestions can see and react according the profile information without any bias 
 
-**Conclusion**  
-This use case demonstrates that exceptional UX in health and wellness isn’t just about beautiful interfaces — it’s about building trust through accessibility, genuine inclusivity, and uncompromising ethical integrity.
-
+### Ethical Responsibility Review
+- The AI prevents unsafe or unrealistic goals by warning Selçuk about the 20 km run. This shows responsible safety-oriented design. 
+- In terms of conditions App guaranteed that the users' information never be sold to 3rd party companies. 
+- Mentor–mentee interaction requires consent: Selçuk sends a request, Jessica chooses to accept.  
+- Jessica assigns achievable goals and provides health-aligned advice, avoiding harmful pressure.  
+- Selçuk always maintains control: he chooses to ask the AI, he chooses to disable it, and he chooses to rely more on human guidance.  
+- The scenario shows no misuse of data or coercive behavior, aligning with ethical design principles.
 ---
 
 ## 9. Testing
