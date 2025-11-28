@@ -103,16 +103,123 @@ While external tools (e.g., Whatsapp) are used, the team effectively utilizes Gi
 
 ## 5. Requirements Addressed in This Milestone
 (List requirements delivered in CM2.)
+* Mentor functionality implemented: 1.1.1.3. - 1.1.1.4.1. - 1.1.1.4.2. - 1.1.1.4.3.
+* Navigation to profiles implementation completed: 1.1.3.10.
+* Forum implemented on mobile: 1.1.3
 
 ### 5.1 Requirement-by-Requirement Progress
-(Provide a list/table; mark each requirement as: Not Started / In Progress / Completed.)
 
-| Requirement ID | Description | Status |
-|----------------|-------------|--------|
-| R1 | Example | Completed |
+<details><summary>1.1.1. Account and Profile Requirements Status</summary><blockquote>
 
-(Completed = implemented + tested + documented + deployed.)
+| Requirement code | Status |
+|------------------|--------|
+| 1.1.1.1. | ✅ Completed |
+| 1.1.1.2. | ✅ Completed |
+| 1.1.1.3. | ✅ Completed |
+| 1.1.1.4.1. | ✅ Completed |
+| 1.1.1.4.2. | ✅ Completed |
+| 1.1.1.4.3. | ✅ Completed |
+| 1.1.1.5. | ✅ Completed |
+| 1.1.1.5.1. | ✅ Completed |
+| 1.1.1.6. | ✅ Half-Completed, profile pictures doesn't have an alternative text. |
+| 1.1.1.7. | ✅ Completed |
+| 1.1.1.8. | ⚠️ Missing Feature |
+| 1.1.1.9. | ⚠️ Missing Feature |
 
+</blockquote></details>
+
+<details><summary>1.1.2. Login and Registration Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.1.2.1. | ✅ Completed |
+| 1.1.2.2. | ✅ Completed |
+| 1.1.2.3. | ✅ Completed |
+| 1.1.2.4. | ⚠️ Email confirmation functionality not implemented |
+| 1.1.2.5. | ✅ Completed |
+| 1.1.2.6. | ⚠️ Email confirmation functionality not implemented |
+
+</blockquote></details>
+
+<details><summary>1.1.3. Forum Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.1.3.1. | ✅ Completed |
+| 1.1.3.2. | ✅ Completed |
+| 1.1.3.3. | ⚠️ Missing Feature |
+| 1.1.3.4. | ✅ Completed |
+| 1.1.3.5. | ✅ Completed |
+| 1.1.3.6. | ⚠️ Missing Feature |
+| 1.1.3.7. | ✅ Completed |
+| 1.1.3.8. | ⚠️ Missing Feature |
+| 1.1.3.9. | ⚠️ Missing Feature |
+| 1.1.3.10. | ⚠️ Missing Feature |
+
+</blockquote></details>
+
+<details><summary>1.1.4. Goals & Rewards Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.1.4.1. | ✅ Completed |
+| 1.1.4.2. | ✅ Completed, for all sub-requirements |
+| 1.1.4.3. | ✅ Completed |
+| 1.1.4.4. | ✅ Half-Completed, restarting isn't available |
+| 1.1.4.5. | ✅ Completed |
+| 1.1.4.6. | ⚠️ Mentor functionality not implemented |
+
+</blockquote></details>
+
+<details><summary>1.1.5. Notifications Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.1.4.1. | ⚠️ Missing feature |
+| 1.1.4.2. | ✅ Completed, for all sub-requirements |
+
+</blockquote></details>
+
+<details><summary>1.2.2. Goals & Rewards Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.2.2.1. | ⚠️ Badge functionality not implemented |
+| 1.2.2.2. | ✅ Completed |
+| 1.2.2.3. | ✅ Completed |
+
+</blockquote></details>
+
+<details><summary>1.2.4. Challenges and Leaderboards Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.2.4.1. | ✅ Completed |
+| 1.2.4.2. | ✅ Completed |
+| 1.2.4.3. | ✅ Completed |
+| 1.2.4.4. | ✅ Completed |
+| 1.2.4.5. | ⚠️ Missing feature |
+| 1.2.4.6. | ✅ Completed |
+| 1.2.4.7. | ⚠️ Missing feature |
+| 1.2.4.8. | ✅ Completed |
+| 1.2.4.9. | ✅ Completed |
+
+</blockquote></details>
+
+<details><summary>1.2.5. Notifications Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.2.5.1. | ✅ Completed |
+| 1.2.5.2. | ⚠️ Missing feature |
+| 1.2.5.3. | ✅ Completed |
+| 1.2.5.4. | ✅ Partially implemented |
+| 1.2.5.5. | ⚠️ Missing feature, badges not implemented |
+| 1.2.5.6. | ⚠️ Missing feature, mentor feature not implemented |
+| 1.2.5.7. | ⚠️ Missing feature |
+| 1.2.5.8. | ⚠️ Missing feature, sending e-mails is not an option without 3rd party providers |
+
+</blockquote></details>
 ---
 
 ## 6. Planning and Team Process
