@@ -617,7 +617,7 @@ For the Customer Milestone 2, my main contributions centered on:
 2. **[#504](https://github.com/bounswe/bounswe2025group2/issues/505) – Implement front end part of reporting feature for web application**  
    Added a new reporting feature to both chat and profile pages, completing the frontend flow and integrating it with backend logic.
 
-3. **[#476](https://github.com/bounswe/bounswe2025group2/issues/476)** - Initial implementation of Contact page for web
+3. **[#476](https://github.com/bounswe/bounswe2025group2/issues/476)** - Initial implementation of Contact page for web**
    Implemented the initial version of the web Contact page, creating the core layout and form structure to enable users to submit messages through the platform.
 
 #### Non-code-related (Top 3)
