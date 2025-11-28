@@ -80,7 +80,14 @@ _CMPE 451 – Fall 2025_
 ---
 
 ## 3. Evaluation of Deliverable Status & Impact on Project Plan (Reflection)
-(Reflect on what is behind schedule, ahead, or changed. Explain impacts on scope, timeline, and priorities.)
+
+The deliverables completed in this milestone contributed significantly to the maturity of the project, both technically and functionally. Most planned items—such as the Revised SRS, communication plan, development policies, and core mentor–mentee features—were completed on schedule and helped establish a stable base for ongoing development. The pre-release deployment on both web and mobile also enabled early testing of cross-platform behavior, revealing several usability and consistency issues that were not visible during isolated development.
+
+Some features, however, remain partially implemented or require revision based on customer feedback. These include the glossary (currently static and lacking deeper content), chat navigation issues, incomplete mobile reporting and contact pages, and the partially implemented search mechanism. These gaps have shifted some priorities for the next milestone, especially concerning mobile–web feature parity and improvements to user workflows.
+
+Customer feedback had a notable impact on the project plan. The need for a more dynamic glossary, predefined goal units, better search and navigation in chat, and more intuitive interactions led to the creation of new issues and adjustments in timelines. While these did not cause major delays, they introduced additional refinement tasks that will be addressed in the next sprint. Optional suggestions, such as adding a nutrition reference page, were documented but not prioritized, ensuring focus remains on core features.
+
+Overall, the milestone confirmed that the system’s architecture is stable and ready for further enhancement. The updated GitHub Project Board reflects these shifts, prioritizing: (1) completing missing mobile features, (2) improving glossary integration, (3) refining chat usability, and (4) strengthening user experience across platforms. With foundational components now in place, the team can transition toward polishing interactions, ensuring consistency, and improving domain-specific depth in the final development phase.
 
 ---
 
