@@ -360,146 +360,68 @@ This **Shift-Left** approach ensures we catch errors early in the development cy
 
 ## 9.1 Unit Tests
 
-### Backend Components Covered
+### Backend Coverage
+Unit tests focus on self-contained backend logic, mainly utility modules (e.g., `ip_location`), model methods such as thread-score calculations or `Vote.create_or_update_vote`, and validation logic in Django forms or DRF serializers. These tests exercise the smallest meaningful unit of computation without involving the database or request cycle.
 
-- **Utility Modules**  
-  Functions in modules like `ip_location` that handle data transformation or calculations, independent of the DB or request cycle.
+**They primarily ensure:**  
+- correct input validation and error handling,  
+- correctness of calculations and data transformations,  
+- graceful behavior for edge cases such as invalid formats or empty inputs.
 
-- **Model Methods**  
-  Static methods or Django model properties (e.g., thread score calculation, `Vote.create_or_update_vote` helpers).
-
-- **Form/Serializer Validation**  
-  Isolated validation logic in Django forms or DRF serializers.
-
-### Why Test Cases Were Selected
-We test the smallest unit of logic.  
-Example: In `ip_location`, edge cases like invalid IP formats or null inputs ensure the module fails gracefully or returns defaults.
-
-### What Failure Points They Validate
-
-- Incorrect input validation (e.g., out-of-range values).  
-- Business logic flaws in transformations or calculations.  
-- Failure to handle edge cases like division by zero or empty inputs.
-
-### Frontend Components Covered
-
-- **Custom Hooks**  
-  Hooks such as `useIsAuthenticated`, `useGoals`, `useMyHook`, tested using `renderHook` to validate state management, side effects, and computed values.
-
-- **Stateless UI Components**  
-  Buttons, inputs, navigation links (e.g., `<MyButton>`).
+### Frontend Coverage
+On the frontend, unit tests target custom hooks (`useIsAuthenticated`, `useGoals`, etc.) using `renderHook` to validate state logic and side effects, as well as stateless UI components where predictable rendering is required. This prevents regressions caused by prop changes or internal refactors.
 
 ---
 
 ## 9.2 Integration Tests
 
-### Backend Service Interactions Validated (Example: `VoteAPITests`)
+### Backend Interactions
+Integration tests validate multi-layer interactions such as:  
+- request routing and authentication (`self.client.force_authenticate`),  
+- view–model communication and correct DB updates,  
+- multi-step backend workflows (e.g., challenge creation, runner execution, voting logic).
 
-These tests validate interactions across three backend layers:
+For example, the `test_upvote_thread` case ensures the API returns `HTTP_201_CREATED`, creates the `Vote` object, and updates `like_count` correctly.
 
-- **Client/URL Resolver ↔ View/API Endpoint**  
-  Ensures endpoints are reachable and enforce authentication (`self.client.force_authenticate`).  
-  Example: unauthenticated access results in `403`.
-
-- **View ↔ Model/Database**  
-  Ensures API actions perform correct DB operations and update derived fields.
-
-  **Example: `test_upvote_thread` validates:**  
-  - `status.HTTP_201_CREATED`  
-  - Vote object is created (`Vote.objects.filter().exists()`)  
-  - `self.thread.like_count` increments correctly
-
-- **Complex Logic Flows**  
-  `challenge_creation.py` and `runner.py` tests validate multi-step processes like challenge creation, runner execution, and logging.
-
-### Frontend Service Interactions Validated
-
-- **Component ↔ API**  
-  Pages relying on data fetching (Profile, Goals list) are tested by mocking `GFapi` (`vi.mocked(GFapi.get)`).  
-  Validates:
-  - Loading states  
-  - Successful data rendering  
-  - Error UI on failed API calls
-
-### Why They Matter for Reliability
-
-Integration tests validate **system boundaries**, where most failures occur:  
-permissions, DB constraints, serializer errors.  
-Testing the **APIView → Model** layer ensures the core business logic flow is robust.
+### Frontend Interactions
+Frontend integration tests mock API calls through `GFapi` and validate that components correctly handle loading states, render fetched data, and display error UI when calls fail. These tests confirm that pages depending on remote data behave consistently across edge cases.
 
 ---
 
 ## 9.3 End-to-End (E2E) Tests
 
-### Critical User Workflows Planned
+### Planned Critical User Flows
+E2E testing (planned for upcoming milestones) will cover the most essential workflows:  
+- user onboarding and profile updates,  
+- full challenge life cycle from creation to scoring,  
+- community interactions such as thread creation and voting with notifications.
 
-Although tooling is planned for the future, these will be the priority workflows:
-
-- **User Onboarding & Profile Management**  
-  Registration/login (`auth.py`) → dashboard → profile → update user details.
-
-- **Challenge Life Cycle**  
-  User creates a challenge (`challenge_creation.py`) → another user discovers and runs it (`search_challenges.py`, `runner.py`) → challenge completes and scores.
-
-- **Community Engagement**  
-  User creates a forum thread → upvotes → another user downvotes (`vote_api.py`) → notification appears.
-
-### Why They Are Critical
-
-E2E tests simulate the **full real user flow** from browser → frontend → backend → DB → UI.  
-They reveal issues caused by:
-- Environment misconfigurations  
-- Integration mismatches  
-- Front-backend orchestration errors  
-
-These are errors **no other test layer can detect**.
+These tests simulate the real browser → frontend → backend → database → UI loop, revealing failures caused by configuration or cross-service mismatches.
 
 ---
 
 ## 9.4 UI/UX Tests
 
-### What UI Elements or Flows Are Tested
+### What They Validate
+Using React Testing Library, UI/UX tests confirm:  
+- correct page rendering and data display,  
+- user interactions such as clicking, form submission, and navigation,  
+- accessibility compliance by querying elements through roles and labels,  
+- proper behavior of transient UI elements like notifications.
 
-Using **React Testing Library (RTL)**:
-
-- **Page Rendering & Data Display**  
-  Ensures pages (profile, contact, etc.) load and display API data (`await waitFor`).
-
-- **Interaction Flows**  
-  Validates button clicks (`user.click`), navigation events (`mockNavigate`), form validation, and API submission behaviors.
-
-- **Accessibility (A11Y)**  
-  RTL queries by *Role* and *LabelText* ensure UI accessibility and proper labeling.
-
-- **Notification System**  
-  Ensures notifications appear, disappear, and display accurate content.
-
-### Why They Were Chosen
-
-RTL focuses on *what the user sees*, not implementation details, ensuring UI stability even as component internals evolve.
+These tests protect the user-facing interface and ensure behavior remains stable even if internal implementation details change.
 
 ---
 
-## 9.5 How the Test Suite Ensures Reliability
+## 9.5 Combined Reliability Strategy
 
-The system achieves reliability through layered assurance:
+The full test suite forms a layered reliability model:
 
-### **High Code Quality (Unit Tests)**  
-Validates utilities, hooks, and model logic against all input variations.
+- **Unit tests** ensure small components (utilities, hooks, serializers, model functions) behave correctly under all input conditions.  
+- **Integration tests** validate system boundaries, ensuring API endpoints, permissions, and database operations work together.  
+- **UI/UX and upcoming E2E tests** confirm that actual user workflows function correctly across the full stack.
 
-### **Business Process Integrity (Integration Tests)**  
-Confirms authenticated API calls correctly update the database and reflect expected state transitions.
-
-### **User Experience Assurance (UI/UX & E2E Tests)**  
-Ensures responsive, accessible UI and validates real user workflows end-to-end.
-
----
-
-This layered testing strategy enables:
-
-- **Fast detection of logic issues** (Unit/UI)  
-- **Robust validation of functional correctness** (Integration)  
-- **End-to-end confidence in deployment** (E2E)
+Together, these layers provide fast detection of logic errors, robust validation of business processes, and confidence in end-to-end real-world functionality.
 
 
 ---
