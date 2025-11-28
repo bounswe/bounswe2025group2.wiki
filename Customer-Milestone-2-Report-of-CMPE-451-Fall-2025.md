@@ -460,6 +460,80 @@ No major conflicts occurred during this milestone. Minor styling conflicts were 
 
 **Additional Information:**
 I played a pivotal role in establishing mobile development best practices, including comprehensive unit testing setup with Jest and detailed testing documentation (TESTING_SETUP.md).  Successfully delivered 7 major PRs addressing 16 individual issues, with all 65 unit tests passing across 4 test suites. Actively participated in all weekly meetings, milestone planning discussions, and provided technical guidance to mobile team members.  The Material Design 3 modernization significantly improved the mobile app's visual consistency and user experience, contributing substantially to Milestone 2 deliverables. 
+
+## Volkan Bora Seki
+
+### Responsibilities:
+I contributed primarily to the **mobile front-end development** of the GenFit application, focusing on enhancing user interaction through goals, challenges, notifications, and chat features.  
+My responsibilities included implementing new UI components, integrating them with backend APIs, fixing critical issues, and improving the overall user experience.  
+Additionally, I contributed to the milestone documentation by writing major sections related to UX, accessibility, inclusivity, and ethical design.  
+I also took an active role in the demo presentation by creating the scenario and performing as the main character, Selçuk.
+
+---
+
+### Main Contributions:
+
+- Implemented the **Mobile Challenge Sending** feature enabling users to send challenges via chat.
+- Added **unitless goal warning** handling on mobile to prevent invalid goal creation.
+- Fixed and improved the **notification system** on mobile.
+- Completed a comprehensive **Goal Fix** including UI and validation improvements.
+- Developed the **Domain Specific Static Glossary Page** for the mobile app.
+- Implemented the **Domain Specific Information Page**.
+- Contributed to creating the environment and setup required for mobile development with peers.
+- Added **AI Suggestions** for goal creation on mobile, enhancing personalization.
+- Improved UX consistency in chat by integrating **goal/challenge link handling**.
+- Authored major sections of the **MVP Milestone Report**:  
+  - UX Review  
+  - Accessibility Review  
+  - Inclusivity Review  
+  - Ethical Design Review
+- Wrote the most of **demo scenario** used in the milestone presentation.
+- Played the **main presentation role** as the student *Selçuk* during the MVP demo.
+
+---
+
+### Significant Issues:
+
+#### Code-related:
+i. **[Mobil challenge sent chat](https://github.com/bounswe/bounswe2025group2/issues/598)** – Implemented challenge-sending via chat and UI/logic integration.  
+ii. **[Unitless Goal Warning Mobile](https://github.com/bounswe/bounswe2025group2/issues/583)** – Added warning/validation for creating goals without units.  
+iii. **[Notification fix](https://github.com/bounswe/bounswe2025group2/issues/580)** – Resolved notification fetching and rendering issues.  
+iv. **[Goal Fix](https://github.com/bounswe/bounswe2025group2/issues/576)** – Fixed multiple issues with goal creation, editing, and validation.  
+v. **[AI Suggestions on Goals Mobile](https://github.com/bounswe/bounswe2025group2/issues/502)** – Added AI-driven goal recommendation flow.  
+vi. **[Update Chat with Goal/Challenge Links | Mobile Implementation](https://github.com/bounswe/bounswe2025group2/issues/487)** – Improved chat UX by rendering goal/challenge links.
+
+#### Non-code-related:
+i. **[Domain Specific Static Glossary Page](https://github.com/bounswe/bounswe2025group2/issues/548)** – Authored and implemented static glossary content.  
+ii. **[Domain Specific Information Page](https://github.com/bounswe/bounswe2025group2/issues/545)** – Wrote and integrated domain-specific content.  
+iii. **Milestone MVP Report** – Wrote UX, Accessibility, Inclusivity, Ethical Design Review sections.  
+iv. **Demo Scenario & Presentation Role** – Wrote the most of the scenario; performed as the main character Selçuk during the demo.
+
+---
+
+### Pull Requests:
+
+- **[#602 – I added AI check for goals Mobile](https://github.com/bounswe/bounswe2025group2/pull/602)** – Implemented AI validation for goals.  
+- **[#599 – Sending chats done](https://github.com/bounswe/bounswe2025group2/pull/599)** – Implemented complete chat sending pipeline.  
+- **[#592 – FixedNotifications](https://github.com/bounswe/bounswe2025group2/pull/592)** – Repaired and stabilized mobile notifications.  
+- **[#584 – I put a warning before creating goal](https://github.com/bounswe/bounswe2025group2/pull/584)** – Added UX-safe warning for unitless goals.  
+- **[#577 – Ifixed goals](https://github.com/bounswe/bounswe2025group2/pull/577)** – Broad improvements to goal creation/editing/validation.  
+- **[#575 – Exercises page domain specificc](https://github.com/bounswe/bounswe2025group2/pull/575)** – Completed domain-specific exercises page implementation.  
+- **[#444 – Moved notification icon to top bar](https://github.com/bounswe/bounswe2025group2/pull/444)** – Improved navigation UX.  
+- **[#431 – Goals notifications added](https://github.com/bounswe/bounswe2025group2/pull/431)** – Added notification support for goals on mobile.
+
+---
+
+### Conflicts & Resolutions:
+No major conflicts occurred throughout this milestone.  
+Minor merge conflicts were resolved during the integration of chat, notifications, and goal management features.  
+Effort was taken to ensure consistency across the mobile codebase.
+
+---
+
+### Additional Information:
+I actively participated in all weekly meetings and contributed to high-level planning during the MVP phase.  
+My work on the milestone reports, demo scenario, and presentation helped unify the team’s narrative and improve clarity in communication.
+
 ---
 
 
