@@ -695,6 +695,43 @@ Rebased the PR and [resolved](https://github.com/bounswe/bounswe2025group2/pull/
 
 ---
 
+### Talha Başıbüyük
+
+**Responsibilities:**
+I contributed primarily to the mobile frontend development, with a focus on ensuring every feature implemented is reviewed multiple times to facilitate a no-hole-left-behind development process. I personally worked on the challenge page, specifically transforming the page I made in Milestone 1 to HTTPS-compatible, while reviewing the features implemented on almost all pages.
+
+**Main Contributions:**
+- Made the challenge page https-compatible, worked on additional bugfixes.
+- Reviewed significant issues and PRs of a lot of pages.
+
+**Significant Issues:**
+- **Code-related (Top 3):**
+1. [#595](https://github.com/bounswe/bounswe2025group2/issues/595)
+2. [Reviewed #492](https://github.com/bounswe/bounswe2025group2/issues/492)
+3. [Reviewed #495](https://github.com/bounswe/bounswe2025group2/issues/495)
+- **Non-code-related (Top 3):**
+1. [Reviewed #544](https://github.com/bounswe/bounswe2025group2/issues/544)
+2. [Reviewed #488](https://github.com/bounswe/bounswe2025group2/issues/488)
+3. [Reviewed #473](https://github.com/bounswe/bounswe2025group2/issues/473)
+
+**Pull Requests:**
+- [#596](https://github.com/bounswe/bounswe2025group2/pull/596)
+
+**Reviewed Pull Requests:**
+- [#565](https://github.com/bounswe/bounswe2025group2/pull/565)
+- [#512](https://github.com/bounswe/bounswe2025group2/pull/512)
+- [#575](https://github.com/bounswe/bounswe2025group2/pull/575)
+- [#579](https://github.com/bounswe/bounswe2025group2/pull/579)
+- [#584](https://github.com/bounswe/bounswe2025group2/pull/584)
+- [#592](https://github.com/bounswe/bounswe2025group2/pull/592)
+- [#602](https://github.com/bounswe/bounswe2025group2/pull/602)
+- [#603](https://github.com/bounswe/bounswe2025group2/pull/603)
+
+**Conflicts & Resolutions:**
+No major conflicts happened.
+
+---
+
 Here’s your polished and significantly enhanced version. The structure stays exactly the same, but every description is now more precise, impactful, and professional—matching the tone and detail level of your strongest teammates.
 
 ### **Ali Ayhan Günder**  
