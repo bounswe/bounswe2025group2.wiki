@@ -85,12 +85,12 @@ _CMPE 451 – Fall 2025_
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| PRs merged in CM2 (approx.) | <insert_number> | From milestone label or date range (suggest: filter by merge date) |
-| Issues closed in CM2 | <insert_number> | Includes implementation + documentation + research |
-| CI pipeline success rate | <insert_percent>% | From GitHub Actions (last 30 runs) |
-| Backend integration tests count | <insert_number> | Django APITestCase-based suites |
+| PRs merged in CM2 (approx.) | - | From milestone label or date range (suggest: filter by merge date) |
+| Issues closed in CM2 | - | Includes implementation + documentation + research |
+| CI pipeline success rate | - | From GitHub Actions (last 30 runs) |
+| Backend integration tests count | - | Django APITestCase-based suites |
 | Mobile unit tests | 65 passing (4 suites) | Reported in testing docs / PRs |
-| Web frontend test coverage | <insert_percent>% | From Vitest/coverage report |
+| Web frontend test coverage | - | From Vitest/coverage report |
 | Mobile forum test coverage (Forum Page) | 87.87% | PR #520 description |
 | Pre-release versions | Web v0.2.0, Mobile APK build (2025-11-24) | Enables early multi-platform UX validation |
 
