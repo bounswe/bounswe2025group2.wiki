@@ -292,17 +292,94 @@ Our plan to reach the final delivery involves prioritizing the remaining feature
 ---
 
 ## 7. Utilized Standards
-(For each applied W3C standard, document the following.)
+
+This section documents the W3C and related standards we applied during Customer Milestone 2, with links to implementing artifacts (issues and PRs) and explanations of how each standard was satisfied in practice.
 
 ### 7.1 Standard #1
-- **Standard Used:** (e.g., WCAG 2.1)
-- **Link to Implementing Artifacts:** (issues, PRs)
-- **Explanation:** How your implementation satisfies the standard.
+Standard Used: WCAG 2.1 / WCAG 2.2 (AA)
+
+Link to Implementing Artifacts:
+- [Ensure the project follows accessibility standarts (WCAG 2.1)](https://github.com/bounswe/bounswe2025group2/issues/383)
+- [Mobile Implementation of Forum Page (WCAG tasks: contrast, ARIA, keyboard)](https://github.com/bounswe/bounswe2025group2/issues/430)
+- [Research strategies to enhance inclusivity of the mobile application](https://github.com/bounswe/bounswe2025group2/issues/402)
+- [Check which W3C Standarts are applicable to Mobile Homepage](https://github.com/bounswe/bounswe2025group2/issues/359)
+- [Front end challenge page (notes WCAG 2.1 AA compliance)](https://github.com/bounswe/bounswe2025group2/pull/351)
+- [Make author names clickable in forum and thread views (contrast verification, accessible interactions)](https://github.com/bounswe/bounswe2025group2/pull/565)
+
+Explanation:
+- We implemented accessible navigation and interaction patterns across pages, ensuring color contrast meets AA targets, meaningful focus order, and keyboard/touch navigability. Screen-reader-friendly labels and roles were added where applicable (especially on forum and challenge interactions). Findings from inclusivity research guided the adoption of accessible tap targets, readable typography, and clear feedback states.
 
 ### 7.2 Standard #2
-(Same structure)
+Standard Used: ARIA 1.2 (Accessible Rich Internet Applications)
 
-(Repeat as needed.)
+Link to Implementing Artifacts:
+- [Mobile Implementation of Forum Page (ARIA roles, keyboard navigation)](https://github.com/bounswe/bounswe2025group2/issues/430)
+- [fix the unresponsive "create first goal" button on the web goals page (added DialogDescription for accessible dialogs)](https://github.com/bounswe/bounswe2025group2/pull/532)
+
+Explanation:
+- Interactive components (dialogs, links, buttons) use appropriate ARIA roles and accessible names, improving screen reader comprehension. Dialogs and modals include descriptions and structured focus management to ensure assistive technologies can clearly communicate the context and available actions.
+
+### 7.3 Standard #3
+Standard Used: W3C Mobile Web Best Practices
+
+Link to Implementing Artifacts:
+- [Check which W3C Standarts are applicable to Mobile Homepage](https://github.com/bounswe/bounswe2025group2/issues/359)
+- [Refactor Mobile Home Screen (responsive layouts, accessible touch targets, performance-conscious lists)](https://github.com/bounswe/bounswe2025group2/pull/346)
+- [Added Profile page to the mobile app (Material Design 3, responsive components)](https://github.com/bounswe/bounswe2025group2/pull/429)
+
+Explanation:
+- Mobile views follow best practices for responsive design, touch target sizes, readable content scaling, and reduced layout shift. We adopted React Native Paper (Material Design 3) components to standardize interactive behavior and ensure consistent accessibility across device sizes and themes.
+
+### 7.4 Standard #4
+Standard Used: HTTPS and Web Security Best Practices (aligned with W3C Web Security considerations)
+
+Link to Implementing Artifacts:
+- [Add https to the website](https://github.com/bounswe/bounswe2025group2/issues/371)
+- [Update the profile page code for mobile to new backend new ip & unit tests (HTTPS migration, CSRF Referer header)](https://github.com/bounswe/bounswe2025group2/pull/564)
+- [Mobile mentor goal fix (secure mutations, CSRF handling)](https://github.com/bounswe/bounswe2025group2/pull/586)
+
+Explanation:
+- We migrated services and clients to HTTPS, enforced secure transport, eliminated mixed content, and added CSRF protections (X-CSRFToken and Referer headers) on state-changing requests. This reduces risk of session hijacking and request forgery, aligning our implementation with modern web security guidance.
+
+### 7.5 Standard #5
+Standard Used: GDPR Readiness (Privacy by Design principles)
+
+Link to Implementing Artifacts:
+- [Verify the project follows GDPR standarts](https://github.com/bounswe/bounswe2025group2/issues/380)
+
+Explanation:
+- While full GDPR verification is planned (issue open), current changes support privacy-by-design: explicit consent flows, secure transport (HTTPS), restricted data exposure in error logs, and documented mechanisms for authenticated profile data access/update/delete. Additional work will formalize consent logging, data subject rights workflows, and policy documentation.
+
+### 7.6 Standard #6
+Standard Used: Material Design 3 Accessibility Guidance (component-level accessibility)
+
+Link to Implementing Artifacts:
+- [Make author names clickable in forum and thread views (Material Design 3 components, contrast checks)](https://github.com/bounswe/bounswe2025group2/pull/565)
+- [Added Profile page to the mobile app (MD3 theme and components)](https://github.com/bounswe/bounswe2025group2/pull/429)
+- [Mobile Settings and Avatar Fixes (theme consistency, accessible actions)](https://github.com/bounswe/bounswe2025group2/pull/419)
+
+Explanation:
+- We adopted Material Design 3 via React Native Paper, which promotes accessible defaults for typography, color contrast, component roles, and interaction feedback. This ensured consistent semantics, predictable focus/press behavior, and clear visual hierarchies across mobile screens.
+
+### 7.7 Standard #7
+Standard Used: Accessible Notifications and Dialogs (WAI-ARIA Authoring Practices)
+
+Link to Implementing Artifacts:
+- [fix the unresponsive "create first goal" button on the web goals page (DialogDescription added; accessible dialog messaging)](https://github.com/bounswe/bounswe2025group2/pull/532)
+- [Write unit tests for notifications page (ensures reliable accessible state and interactions)](https://github.com/bounswe/bounswe2025group2/issues/516)
+
+Explanation:
+- We aligned dialog and notification components with accessible authoring patterns, adding descriptive content and ensuring predictable focus and keyboard activation. Unit tests validate rendering and interaction states to avoid regressions affecting accessibility.
+
+### 7.8 Standard #8
+Standard Used: Secure Form Handling and CSRF Protection (Django CSRF model; aligns with W3C security recommendations)
+
+Link to Implementing Artifacts:
+- [Update the profile page code for mobile to new backend new ip & unit tests (CSRF: X-CSRFToken + Referer headers)](https://github.com/bounswe/bounswe2025group2/pull/564)
+- [Mobile mentor goal fix (CSRF in goal mutations)](https://github.com/bounswe/bounswe2025group2/pull/586)
+
+Explanation:
+- All state-changing requests include CSRF tokens and Referer headers to satisfy server-side validation. Payload filtering prevents sending empty values that may trigger validation errors, improving robustness and reducing inadvertent data exposure.
 
 ---
 
