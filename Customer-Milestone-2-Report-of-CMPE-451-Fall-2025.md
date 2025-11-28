@@ -781,7 +781,7 @@ For the Customer Milestone 2, my main contributions centered on:
 - **[#507](https://github.com/bounswe/bounswe2025group2/pull/507) – Implement new dashboard and daily AI suggestion** (reviewed and merged)
 
 ### Conflicts Encountered
-Most PR conflicts arose due to parallel development on UI components and API endpoints (e.g., Contact page, reporting mechanism). Conflicts were resolved by:
+No major conflict occurred. Most of other minor conflicts arose due to parallel development on UI components and API endpoints (e.g., Contact page, reporting mechanism). Conflicts were resolved by:
 - Re-aligning updated API endpoints across frontend and backend,
 - Communicating changes early during lab sessions,
 - Rebasing feature branches to ensure compatibility with newly merged components.
