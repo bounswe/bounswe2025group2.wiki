@@ -730,6 +730,107 @@ I contributed primarily to the mobile frontend development, with a focus on ensu
 **Conflicts & Resolutions:**
 No major conflicts happened.
 
+----
+
+### Berkay Buğra Gök
+
+#### Main Contributions — MVP (Milestone: Production-Demonstrable MVP)
+
+#### DevOps & Infrastructure Hardening
+- Converted MVP to run under a **secure, production-presentable domain**
+- Executed infrastructure changes that required operational commits rather than feature PRs:
+  - **DNS propagation & domain binding**
+  - **SSL certificate issuance and renewal**
+  - **Load balancer listener rules & health checks**
+  - **Ingress/origin stabilization for all API consumers**
+- Ensured HTTPS migration was correctly consumed by both Web and Mobile teams without mixed-content or origin violation errors
+
+#### Application & UX Foundations (Demo-Critical)
+- Refined the **Activity Dashboard experience**:
+  - Login streak visualization under time-zone safe parsing
+  - Date computation robustness for deadlines, streaks, and calendar-dependent logic
+- Enforced **Terms & Conditions acceptance at registration** for legal compliance
+- Delivered **Glossary / static educational pages** to support milestone feature validation
+- Introduced **mentor-assigned goal visual indicators** to clearly differentiate mentor-driven goals from self-created goals, removing ambiguity in demo narratives
+- Verified and stabilized all time- and cluster-dependent flows used in the milestone
+
+#### Testing & CI Readiness
+- Reported real **test-coverage status and gaps** by opening and closing scoped issues
+- Cleaned and prepared test scaffolding to ensure CI/CD pipelines had a stable base
+- Confirmed Jest/Vitest paths were environment-aligned for future PR reliability
+
+#### Milestone Delivery Impact
+- Prevented environment blockers from stalling product validation
+- Accelerated infrastructure iteration that would otherwise block frontend and mobile API consumption
+- Reduced cross-team friction by establishing canonical request headers and CSRF-safe sequences early
+- Delivered a final MVP that was:
+  - **Secure (HTTPS + SSL)**
+  - **Stable across origin/CSRF rules**
+  - **Predictable for demonstration data**
+  - **Production-presentable for evaluation**
+  - **Web + Mobile compatible without mixed-content issues**
+
+
+#### Significant Issues
+
+##### Code-Related
+- [#581](https://github.com/bounswe/bounswe2025group2/issues/581) — Prepared consolidated demo changes (glossary, terms, data fixes).
+- [#513](https://github.com/bounswe/bounswe2025group2/issues/513) — Set up web frontend unit test environment; cleaned backend tests and integrated into CI.
+- [#454](https://github.com/bounswe/bounswe2025group2/issues/454) — Implemented recommender box foundation for personalized user feedback (AI-driven recommendations).
+
+##### Non-Code / Planning / Documentation
+- [#537](https://github.com/bounswe/bounswe2025group2/issues/537) — Defined mock/demo data strategy for consistent Milestone 2 presentation.
+- [#499](https://github.com/bounswe/bounswe2025group2/issues/499) — Reported current unit test coverage and improvement areas.
+- [#473](https://github.com/bounswe/bounswe2025group2/issues/473) — Added intermediate planning meeting notes ensuring traceability.
+
+---
+
+#### Pull Requests
+
+##### Authored / Merged / Direct Contribution or Reviewed
+- [#585](https://github.com/bounswe/bounswe2025group2/pull/585) — Frontend presentation data refinements: improved streak UI, glossary navigation, date handling robustness, T&C enforcement.
+- [#568](https://github.com/bounswe/bounswe2025group2/pull/568) — Fixed mentor relationship creation race-condition; added mentor goal badges with transactional integrity.
+- [#556](https://github.com/bounswe/bounswe2025group2/pull/556) - Renewed the Nutrionix External API integration with an alternative
+- [#557](https://github.com/bounswe/bounswe2025group2/pull/557), [#568](https://github.com/bounswe/bounswe2025group2/pull/568), [#615](https://github.com/bounswe/bounswe2025group2/pull/615) - Addressed many minor bugs and issues.
+
+
+#### DevOps & Infrastructure Focus
+
+- Provisioned and validated **SSL certificate & HTTPS enforcement** for API, fetch, and WebSocket calls.
+- Configured **load balancer routing, health checks, and domain DNS propagation** for `genfit.website`.
+- Coordinated **production-only CSRF referer failures** by aligning `Referer + Credentials + Token` strategy across modules.
+- Ensured **canonical API origin convergence** for web and mobile clients after secure domain switch.
+- Applied **main-branch environment-critical operational commits** during rapid iteration.
+
+
+#### Operational Commits Used for Infrastructure Validation
+
+- [41b2f9b6a26ba646614e12004b8c3584b60349f2](https://github.com/bounswe/bounswe2025group2/commit/41b2f9b6a26ba646614e12004b8c3584b60349f2) — HTTPS configuration and ingress changes.
+- [2dbe189c18ee72eca6944b5f2181569ed145f101](https://github.com/bounswe/bounswe2025group2/commit/2dbe189c18ee72eca6944b5f2181569ed145f101) — Deployment migration file cleanup fix.
+- [87ae131ee704d0c82c3d498816c19005ce36b884](https://github.com/bounswe/bounswe2025group2/commit/87ae131ee704d0c82c3d498816c19005ce36b884) — Reverse proxy routing and server origin alignment.
+
+
+#### Additional Contributions
+
+- Curated **deterministic demo data** for milestone walkthroughs (streaks, goals, glossary).
+- Improved **UX visual clarity**: mentor badges, dashboard consistency, legal enforcement of T&C acceptance.
+- Assessed and documented **unit test environment readiness and coverage gaps**.
+- Reduced cross-team friction by defining **CSRF-safe request sequence & headers** for upcoming PRs.
+- Ensured milestone **feature completeness + production-presentability + stability** for both web and mobile.
+
+
+#### Impact Summary
+
+By owning infrastructure hardening (secure domain, SSL, load balancer), milestone data curation, CSRF/WebSocket stabilization, test environment unblocking, and dashboard/legal feature foundations, contributions accelerated issue turnaround for environment-level blockers and ensured secure, stable, and demo-friendly MVP delivery for all teams.
+
+
+Closing note:
+Some operational tasks (certificate provisioning, domain mapping, real-time load balancer tweaks) do not appear as PRs due to their nature, but they underpin the successful integration and functioning of all listed feature and bug-fix pull requests under a secure, consistent deployment environment.
+
+
+
+
+
 ---
 
 Here’s your polished and significantly enhanced version. The structure stays exactly the same, but every description is now more precise, impactful, and professional—matching the tone and detail level of your strongest teammates.
