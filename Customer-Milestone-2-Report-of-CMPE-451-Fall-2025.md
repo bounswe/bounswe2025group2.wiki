@@ -551,6 +551,58 @@ Rebased the PR and [resolved](https://github.com/bounswe/bounswe2025group2/pull/
 
 ---
 
+
+
+**Ali Ayhan Gunder**  
+**Responsibilities:**  
+Mobile frontend development (React Native/TypeScript), full implementation of mentor-mentee flows on mobile (requests, UI, goal integration), goal creation/editing functionality, forum and thread UI improvements and bug fixes, writing comprehensive unit tests for key mobile screens, and contributing to milestone reports, meeting notes, and documentation.
+
+**Main Contributions:**  
+- Delivered complete mobile mentor-mentee functionality including mentor requests, mentee management UI, and related navigation flows.  
+- Implemented and fixed goal-setting/editing capabilities within the mentor-mentee context, resolving critical edge cases.  
+- Resolved long-standing mobile forum and thread navigation bugs, significantly improving stability and user experience.  
+- Established and expanded mobile unit testing coverage (home, settings, and forum screens) with multiple merged test suites.  
+- Actively contributed to milestone documentation, authoring major sections of Lab 7 and Milestone 2 reports and maintaining project wiki pages.
+
+**Significant Issues:**  
+**Code-related (Top 3):**  
+1. #498 – Mobile implementation of mentor-mentee functionality – Designed and delivered the complete mentor-mentee UI and interaction flows on mobile, landing multiple PRs.  
+2. #582 – Fix mentor goal-setting edge cases – Resolved critical bugs preventing proper goal creation and editing in mentor-mentee relationships.  
+3. #589 – Mobile forum hot-fix and UI improvements – Fixed thread loading, navigation, and rendering issues across forum screens.
+
+**Non-code-related (Top 3):**  
+1. #541 – Prepare Lab 7 Milestone Preparation Report – Authored the full lab milestone progress report.  
+2. #621 – Write UX Design Review section for Customer Milestone 2 report – Currently drafting the comprehensive UX analysis (in progress).  
+3. #494 & #480 – Lab 5 MVP planning and documentation – Contributed detailed mobile section summaries and planning documentation.
+
+**Pull Requests:**  
+**Created & Merged (recent):**  
+- #591 – Mobile forum navigation & rendering fixes (merged 2025-11-25)  
+- #586 – Mentor goal-setting fix (merged 2025-11-24)  
+- #572 – Core mobile mentor-mentee implementation (merged 2025-11-24)  
+- #571 – Final mentor UI polish and integration (merged 2025-11-23)  
+- #569 – Mentor flow completion (merged 2025-11-23)  
+- #551 – Mobile mentor adjustments post-backend changes (merged 2025-11-19)  
+- #510 – Unit tests for Settings and Home screens (merged 2025-11-18)  
+- #446 – Initial mobile forum implementation with navigation (merged 2025-11-02)  
+
+**Reviewed / Significantly Contributed:**  
+Reviewed and helped land several mobile-related PRs from teammates, provided early feedback on mentor-backend integration.
+
+**Conflicts & Resolutions:**  
+No major conflicts this milestone. Minor merge conflicts (mostly navigation and state management files) were resolved by pulling latest main, coordinating with the other mobile developer during reviews, and rebasing where needed. Some PRs required iterations (labeled “needs rework”), particularly around unit test coverage — ongoing refinement in open PR #520.
+
+**Additional Information:**  
+- Served as primary note-taker and documentation contributor across multiple labs and milestones.  
+- Played an active role in Customer Milestone 2 demo preparation through report contributions and mobile feature readiness.  
+- Significantly increased mobile test coverage: 40+ passing unit tests now cover core screens (home, settings, mentor flows); forum test suite in final review (PR #520).  
+- Consistently participated in all team meetings, planning sessions, and mobile-backend sync discussions to ensure smooth feature integration.
+
+
+
+---
+
+
 ### Abdullah Umut Hamzaoğulları
 
 **Responsibilities:**
