@@ -79,21 +79,108 @@ _CMPE 451 – Fall 2025_
 
 ---
 
-## 3. Evaluation of Deliverable Status & Impact on Project Plan (Reflection)
+### 3. Evaluation of Deliverable Status & Impact on Project Plan (Reflection)
 
-The deliverables completed in this milestone contributed significantly to the maturity of the project, both technically and functionally. Most planned items—such as the revised SRS, communication plan, development policies, and core mentor–mentee features—were completed on schedule and helped establish a stable base for ongoing development. The pre-release deployment on both web and mobile also enabled early testing of cross-platform behavior, revealing several usability and consistency issues that were not visible during isolated development.
+#### 3.1 Quantitative Snapshot (Customer Milestone 2)
 
-Some features, however, remain partially implemented or require revision based on customer feedback. These include the glossary (currently static and lacking deeper content), chat navigation issues, incomplete mobile reporting and contact pages, and the partially implemented search mechanism. These gaps have shifted some priorities for the next milestone, particularly concerning mobile–web feature parity and improvements to user workflows.
+| Metric | Value | Notes |
+|--------|-------|-------|
+| PRs merged in CM2 (approx.) | <insert_number> | From milestone label or date range (suggest: filter by merge date) |
+| Issues closed in CM2 | <insert_number> | Includes implementation + documentation + research |
+| CI pipeline success rate | <insert_percent>% | From GitHub Actions (last 30 runs) |
+| Backend integration tests count | <insert_number> | Django APITestCase-based suites |
+| Mobile unit tests | 65 passing (4 suites) | Reported in testing docs / PRs |
+| Web frontend test coverage | <insert_percent>% | From Vitest/coverage report |
+| Mobile forum test coverage (Forum Page) | 87.87% | PR #520 description |
+| Pre-release versions | Web v0.2.0, Mobile APK build (2025-11-24) | Enables early multi-platform UX validation |
 
-Customer feedback had a notable impact on the project plan. The need for a more dynamic glossary, predefined goal units, improved search and navigation in chat, and more intuitive interactions led to the creation of new issues and adjustments in timelines. While these changes did not cause major delays, they introduced additional refinement tasks that will be addressed in the next sprint. Optional suggestions—such as adding a nutrition reference page—were documented but not prioritized, ensuring focus remains on core features.
+These figures establish that the codebase is entering a stabilization phase while still expanding domain depth (mentor, challenge, goal, glossary foundations).
 
-Overall, the milestone confirmed that the system’s architecture is stable and ready for further enhancement. The updated GitHub Project Board reflects these shifts, prioritizing:  
-1. Completing missing mobile features  
-2. Improving glossary integration  
-3. Refining chat usability  
-4. Strengthening user experience across platforms  
+#### 3.2 Delivered vs. Partial vs. Deferred
 
-With foundational components in place, the team can now transition toward polishing interactions, ensuring consistency, and enhancing domain-specific depth in the final development phase.
+| Deliverable Group | Status | Outcome / Evidence | Follow-up Needed |
+|-------------------|--------|--------------------|------------------|
+| Mentor–Mentee Core (Web + Mobile) | Completed | PRs #586, #572, #569 (mobile); mentor logic active in profile flows | Edge-case polish (goal units, progress UX) |
+| Mobile Forum Stability & MD3 Modernization | Completed | PR #565 (author navigation), PR #446 / #591 (stability) | Add accessibility audit checklist |
+| Reporting & Contact (Web) | Completed | Issues #511, #476, PRs #552, #477 | Mobile parity pending |
+| Notifications Improvements | Completed | PRs #592, #431 (mobile), tests #516 (web) | Consolidate cross-platform notification settings |
+| Challenges & Leaderboards (Web) | Completed | PR #351 (challenge page) | Leaderboard reward E2E test (planned) |
+| Search Functionality | Partial | Web user/content search (PR/issue), mobile search (PR #587) | Extend to term/content-level + performance tuning |
+| Glossary (Static Page) | Completed (static) | Mobile domain-specific pages (#575) | Dynamic edits + inline detection |
+| Goal AI Suggestions & Safety Warnings | Completed | PRs #584, #602 (mobile); #457 (web AI recommendor) | Unit standardization step |
+| Goal Units Standardization | In Progress | Free-text currently accepted | Introduce preset unit schema + migration |
+| Mobile Reporting & Contact | Not Started (CM2) | N/A | MVP subset in CM3 sprint |
+| Dynamic Glossary Editing & Inline Term Preview | Not Started | Issue #383 (accessibility baseline) | Coach/admin edit + hover/tap linking |
+| E2E Test Suite (Golden Paths) | Planned | Test pyramid foundation present | Playwright/Cypress smoke scenarios |
+
+#### 3.3 Scope & Timeline Adjustments
+
+Customer feedback introduced refinement tasks rather than wholesale scope changes. The primary adjustments:
+- Moved to next sprint: dynamic glossary, chat user search & “Start Chat” action, goal unit standardization, mobile reporting/contact.
+- Optional Nutrition Reference Page explicitly deferred to avoid dilution of core domain focus.
+None of these shifts threaten the final delivery timeline; they are refinements layered atop a stable functional base.
+
+#### 3.4 Risk & Mitigation Matrix
+
+| Risk | Category | Impact | Likelihood | Mitigation | Owner | Target Date |
+|------|----------|--------|------------|-----------|-------|-------------|
+| Glossary remains shallow/static | Domain Value | Lower perceived expertise | Medium | Implement coach edit + “Why it matters / risks / examples” schema | Ali A. | 2025-12-05 |
+| Goal units inconsistent across analytics | Data Quality | Harder progress aggregation | Medium | Introduce canonical unit enum + migration script; keep “custom” fallback | Alperen | 2025-12-04 |
+| Chat search absence slows user engagement | UX | Friction onboarding mentors/peers | High | Implement debounced search + profile “Start Chat” CTA | Doran (web), Volkan (mobile) | 2025-12-06 |
+| Lack of E2E tests allows silent regressions | Quality | Late discovery of integration bugs | Medium | Playwright/Cypress smoke + nightly run | Yusuf | 2025-12-10 |
+| HTTPS migration edge-case failures (mobile API paths / CSRF) | Security/Functional | Intermittent auth errors | Low (post-fix) | Log CSRF failures; fallback token refresh; monitor error rates | Abdullah U. | Ongoing |
+| Glossary term detection complexity (false positives) | Technical | Noise in chat/forum UX | Low | Start with explicit tag syntax (e.g., [[term]]); gradually add parser | Ali A. | 2025-12-12 |
+
+#### 3.5 Architectural & Process Maturity Reflection
+
+Positive indicators:
+- Branching + PR template discipline reduced merge conflicts and accelerated reviews.
+- Test layering (unit → integration) already catching permission/security regressions (Forum permissions fix PR #566).
+- Material Design 3 adoption standardized mobile interaction semantics and improved contrast/readability.
+- Early pre-release builds surfaced cross-platform inconsistencies before final stabilization phase.
+
+Areas to refine:
+- Automated measurement of accessibility (contrast, focus traps) via tooling (e.g., axe + RN accessibility audit).
+- Formal data validation for goal units and challenge progress to improve analytics trust.
+- Consolidated feature parity checklist (Mobile vs Web) attached to every PR touching shared domains (Goals, Mentor, Forum).
+- Add performance baseline (API p95 latency, critical screen render times) before optimization decisions.
+
+#### 3.6 Impact on Final Milestone Plan
+
+The completion of core social + domain mechanics (mentor, goals, challenges, reporting, notifications) enables the final milestone to pivot from feature construction to:
+1. Depth: Glossary enrichment, AI tone customization, domain consequence explanations.
+2. Consistency: Unit standardization, unified navigation patterns (search + profile actions).
+3. Reliability: E2E verification, mobile–web parity matrix, accessibility regression auditing.
+4. Presentation Quality: Scenario-driven demo “Selçuk’s Journey” expanded with glossary inline previews and mentor progress summaries.
+
+#### 3.7 Actionable Next-Sprint Checklist
+
+| Action | Definition of Done | Sprint Target |
+|--------|--------------------|--------------|
+| Glossary edit interface | Coach/admin can CRUD terms; schema includes Definition, Consequence, Example, References | Week 1 |
+| Inline glossary term linking | Terms rendered as tappable/clickable; tooltip/preview component; fallback search link | Week 1–2 |
+| Goal unit presets | Dropdown for km, min, kg, reps, sets, calories; custom text fallback; validation + analytics mapping | Week 1 |
+| Chat user search + Start Chat button | Debounced username search (<400ms); “Start Chat” on profile; keyboard/focus accessible | Week 1–2 |
+| Mobile reporting MVP | Basic form submit + success/failure feedback; mirrors web data shape | Week 2 |
+| E2E smoke tests | Login → Search → Mentor request → Goal assignment → Progress update → Forum post | Week 2 |
+| Accessibility audit pass | No critical contrast issues; dialogs announce role/description; keyboard navigation verified (web) | Week 2 |
+
+#### 3.8 Traceability Anchors (Examples to Insert)
+
+(Replace placeholders with actual links)
+- Mentor–Mentee: PRs #572, #586
+- Forum Permissions Fix: PR #566
+- Challenge Feature: PR #351
+- AI Goal Suggestion (Web): Issue #457 / PR #534
+- Mobile Goal Safety Warning: PR #584
+- HTTPS Migration & CSRF: PR #564
+- Static Glossary (Domain Page): PR #575
+- Mobile Search: PR #587
+- Forum Author Navigation (Accessibility/UX): PR #565
+
+#### 3.9 Summary Verdict
+
+Milestone 2 validated the robustness of the architectural foundation: core data flows, authentication, mentor relationships, and challenge/goal lifecycles are stable. Remaining work shifts from building pillars to reinforcing their usability, accessibility, and domain specificity. By quantifying current gaps (glossary depth, unit consistency, chat discoverability) and scheduling mitigations with owners/dates, the project is well positioned for a high-quality final delivery.
 
 
 ---
