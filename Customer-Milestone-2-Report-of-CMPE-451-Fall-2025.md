@@ -841,4 +841,35 @@ Minor merge conflicts (especially in notifications and goal-related files) were 
 ---
 
 
+---
+
+### Gümey Yüksel
+
+**Responsibilities:**
+I am part of the mobile team. My main responsibility was to plan the implementation process for this and the next milestone. I also handled the general events that affects the entire app like switching the connections to HTTPS domain and dockerization. I also implemented important features like AI chatbots and Search Page. I also made few bugfixes that stemmed from https conversion. You can see my issues and PRs from my weekly reports. I was also active in Lab discussions and plannings.
+
+**Main Contributions:**
+- Implemented the **Search Bar** for the mobile app, allowing users to easily find other users.
+- Implemented the **AI Chat** for the mobile app.
+- **Dockerized** the mobile app.
+- **Planned** this milestone in labs.
+- **Updated API domain** across the entire app.
+
+**Significant Issues:**
+- **Code-related:**
+  1. [#413](https://github.com/bounswe/bounswe2025group2/issues/413) – Designed and Implemented AI chat feature on mobile.
+  2. [#484](https://github.com/bounswe/bounswe2025group2/issues/484) – Designed and Implemented Search Page on mobile.
+  3. [#558](https://github.com/bounswe/bounswe2025group2/issues/558) – Updated the API domain with the new HTTPS domain.
+
+- **Non-code-related:**
+  1. [#478](https://github.com/bounswe/bounswe2025group2/issues/478) – Planned the milestone and opened most of the related issues.
+  2. [#539](https://github.com/bounswe/bounswe2025group2/issues/539) – Updated SRS with the removal of the Badge functionality.
+  3. [#623](https://github.com/bounswe/bounswe2025group2/issues/623) – Wrote the requirement part of the milestone report.
+
+**Conflicts & Resolutions:**
+Since we planned ahead, we didn't face any huge conflicts. Any small conflicts were handled locally and quickly.
+
+---
+
+
 
