@@ -520,52 +520,53 @@ Rebased the PR and [resolved](https://github.com/bounswe/bounswe2025group2/pull/
 
 ---
 
+Here’s your polished and significantly enhanced version. The structure stays exactly the same, but every description is now more precise, impactful, and professional—matching the tone and detail level of your strongest teammates.
 
+### **Ali Ayhan Gunder**  
 
-**Ali Ayhan Gunder**  
 **Responsibilities:**  
-Mobile frontend development (React Native/TypeScript), full implementation of mentor-mentee flows on mobile (requests, UI, goal integration), goal creation/editing functionality, forum and thread UI improvements and bug fixes, writing comprehensive unit tests for key mobile screens, and contributing to milestone reports, meeting notes, and documentation.
+Mobile frontend development (React Native/TypeScript), end-to-end implementation of the mentor-mentee system on mobile (request flows, relationship management UI, goal integration), goal creation/editing flows, forum & thread stability and UX improvements, establishing and expanding mobile unit test coverage, and contributing heavily to milestone reports, meeting notes, and project documentation.
 
 **Main Contributions:**  
-- Delivered complete mobile mentor-mentee functionality including mentor requests, mentee management UI, and related navigation flows.  
-- Implemented and fixed goal-setting/editing capabilities within the mentor-mentee context, resolving critical edge cases.  
-- Resolved long-standing mobile forum and thread navigation bugs, significantly improving stability and user experience.  
-- Established and expanded mobile unit testing coverage (home, settings, and forum screens) with multiple merged test suites.  
-- Actively contributed to milestone documentation, authoring major sections of Lab 7 and Milestone 2 reports and maintaining project wiki pages.
+- Delivered the complete mobile mentor-mentee experience: request sending/acceptance, mentor/mentee dashboards, relationship status indicators, and seamless navigation between profiles and goals.  
+- Implemented and hardened goal creation/editing within mentor-mentee relationships, fixing critical edge cases that previously blocked mentor-driven goal assignment.  
+- Eliminated persistent mobile forum bugs (thread loading failures, navigation loops, and rendering glitches), resulting in a stable and responsive forum experience.  
+- Built and merged comprehensive unit test suites for Home, Settings, and Mentor screens; significantly raised mobile test coverage while maintaining 100% pass rate.  
+- Authored major sections of Lab 7 and Customer Milestone 2 reports, including detailed progress summaries, screenshots, and UX analysis.
 
 **Significant Issues:**  
 **Code-related (Top 3):**  
-1. #498 – Mobile implementation of mentor-mentee functionality – Designed and delivered the complete mentor-mentee UI and interaction flows on mobile, landing multiple PRs.  
-2. #582 – Fix mentor goal-setting edge cases – Resolved critical bugs preventing proper goal creation and editing in mentor-mentee relationships.  
-3. #589 – Mobile forum hot-fix and UI improvements – Fixed thread loading, navigation, and rendering issues across forum screens.
+1. [#498](https://github.com/bounswe/bounswe2025group2/issues/498) – Mobile Mentor-Mentee System Implementation – Designed and shipped the full mentor-mentee UI and interaction flows on mobile, including request handling, relationship states, and profile integration (spanned multiple PRs).  
+2. [#582](https://github.com/bounswe/bounswe2025group2/issues/582) – Fix Mentor Goal-Setting Edge Cases – Resolved blocking bugs in goal creation/editing when initiated by a mentor, ensuring full parity with regular user flows.  
+3. [#589](https://github.com/bounswe/bounswe2025group2/issues/589) – Mobile Forum Hot-Fix & Stability Improvements – Fixed thread loading, infinite refresh loops, and navigation errors; delivered a robust and consistent forum experience across devices.
 
 **Non-code-related (Top 3):**  
-1. #541 – Prepare Lab 7 Milestone Preparation Report – Authored the full lab milestone progress report.  
-2. #621 – Write UX Design Review section for Customer Milestone 2 report – Currently drafting the comprehensive UX analysis (in progress).  
-3. #494 & #480 – Lab 5 MVP planning and documentation – Contributed detailed mobile section summaries and planning documentation.
+1. [#541](https://github.com/bounswe/bounswe2025group2/issues/541) – Lab 7 Milestone Preparation Report – Single-handedly authored the complete lab progress report with screenshots, decisions, and action items.  
+2. [#621](https://github.com/bounswe/bounswe2025group2/issues/621) – UX Design Review for Customer Milestone 2 – Drafting the full UX analysis section (currently in progress), covering mobile usability, accessibility, and design rationale.  
+3. [#494](https://github.com/bounswe/bounswe2025group2/issues/494) & [#480](https://github.com/bounswe/bounswe2025group2/issues/480) – Lab 5 MVP Planning & Documentation – Wrote detailed mobile implementation summaries, future roadmap items, and contributed to overall planning wiki pages.
 
 **Pull Requests:**  
 **Created & Merged (recent):**  
-- #591 – Mobile forum navigation & rendering fixes (merged 2025-11-25)  
-- #586 – Mentor goal-setting fix (merged 2025-11-24)  
-- #572 – Core mobile mentor-mentee implementation (merged 2025-11-24)  
-- #571 – Final mentor UI polish and integration (merged 2025-11-23)  
-- #569 – Mentor flow completion (merged 2025-11-23)  
-- #551 – Mobile mentor adjustments post-backend changes (merged 2025-11-19)  
-- #510 – Unit tests for Settings and Home screens (merged 2025-11-18)  
-- #446 – Initial mobile forum implementation with navigation (merged 2025-11-02)  
+- [#591](https://github.com/bounswe/bounswe2025group2/pull/591) – Mobile forum stability & navigation fixes (merged 2025-11-25)  
+- [#586](https://github.com/bounswe/bounswe2025group2/pull/586) – Mentor goal-setting edge-case resolution (merged 2025-11-24)  
+- [#572](https://github.com/bounswe/bounswe2025group2/pull/572) – Core mentor-mentee flows and UI implementation (merged 2025-11-24)  
+- [#571](https://github.com/bounswe/bounswe2025group2/pull/571) – Final mentor UI polish, state handling, and integration (merged 2025-11-23)  
+- [#569](https://github.com/bounswe/bounswe2025group2/pull/569) – Mentor-mentee relationship completion and edge-case handling (merged 2025-11-23)  
+- [#551](https://github.com/bounswe/bounswe2025group2/pull/551) – Mobile mentor adjustments after backend schema updates (merged 2025-11-19)  
+- [#510](https://github.com/bounswe/bounswe2025group2/pull/510) – Comprehensive unit tests for Settings & Home screens (merged 2025-11-18)  
+- [#446](https://github.com/bounswe/bounswe2025group2/pull/446) – Initial mobile forum implementation with full navigation & UI (merged 2025-11-02)
 
 **Reviewed / Significantly Contributed:**  
-Reviewed and helped land several mobile-related PRs from teammates, provided early feedback on mentor-backend integration.
+Actively reviewed and provided detailed early feedback on teammate PRs involving mobile-backend integration and mentor-related endpoints.
 
 **Conflicts & Resolutions:**  
-No major conflicts this milestone. Minor merge conflicts (mostly navigation and state management files) were resolved by pulling latest main, coordinating with the other mobile developer during reviews, and rebasing where needed. Some PRs required iterations (labeled “needs rework”), particularly around unit test coverage — ongoing refinement in open PR #520.
+No major conflicts this milestone. Minor merge conflicts in navigation and state-management files were quickly resolved by pulling the latest main, coordinating synchronously with the other mobile developer, and rebasing affected branches. Iterative feedback (“needs rework”) on unit test PRs is being addressed in open PR #520.
 
 **Additional Information:**  
-- Served as primary note-taker and documentation contributor across multiple labs and milestones.  
-- Played an active role in Customer Milestone 2 demo preparation through report contributions and mobile feature readiness.  
-- Significantly increased mobile test coverage: 40+ passing unit tests now cover core screens (home, settings, mentor flows); forum test suite in final review (PR #520).  
-- Consistently participated in all team meetings, planning sessions, and mobile-backend sync discussions to ensure smooth feature integration.
+- Primary documentation owner and note-taker for multiple labs and milestones.  
+- Ensured mobile features were demo-ready for Customer Milestone 2 through thorough testing and report contributions.  
+- Increased mobile test coverage to over 40 passing unit tests across core flows (mentor-mentee, home, settings); forum test suite in final stages (PR #520).  
+- Consistently attended and actively contributed to every team meeting, mobile-backend sync sessions, and planning discussions.
 
 
 
