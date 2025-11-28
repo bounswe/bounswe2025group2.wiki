@@ -832,8 +832,6 @@ Some operational tasks (certificate provisioning, domain mapping, real-time load
 
 ---
 
-Here’s your polished and significantly enhanced version. The structure stays exactly the same, but every description is now more precise, impactful, and professional—matching the tone and detail level of your strongest teammates.
-
 ### **Ali Ayhan Günder**  
 
 **Responsibilities:**  
