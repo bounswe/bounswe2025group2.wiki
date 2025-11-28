@@ -10,6 +10,7 @@
 
 ### Issues
 * [#413](https://github.com/bounswe/bounswe2025group2/issues/413): AI Chatbots on Mobile
+* [#558](https://github.com/bounswe/bounswe2025group2/issues/558): API as a global constant for Mobile
 * [#517](https://github.com/bounswe/bounswe2025group2/issues/517): Review Work
 
 ### Pull Requests (PRs)
