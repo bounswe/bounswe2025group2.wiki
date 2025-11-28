@@ -380,42 +380,6 @@ No major conflicts occurred. Minor merge adjustments were handled during PR revi
 - Supported team planning and feature discussion sessions, particularly regarding mentor-mentee feature.
 - I did not open issues for my non-code related jobs since majority of them required very small amount of time or already exist in lab contributions
 
-### Doran Pamukçu
-
-**Responsibilities:**
-I contributed primarily to the front-end development of the web application, with a focus on enhancing user interaction through search, challenge management, and forum features. My responsibilities included implementing new UI components, integrating them with the backend, and ensuring a seamless user experience. I also expanded my scope to include backend unit testing and played a key role in preparing milestone documentation and compliance reports.
-
-**Main Contributions:**
-- Implemented the **Search Bar** for the web platform, allowing users to easily find content.
-- Enhanced the **Challenge** system by adding difficulty levels.
-- Implemented **thread deletion and editing** capabilities in the Forum module.
-- Developed the functionality for **visiting other users' profiles**.
-- Contributed to **backend quality assurance** by writing unit tests for the Forum module.
-- Authored sections of the **Lab 5 MVP planning** and **Milestone 2 preparation report**.
-
-**Significant Issues:**
-- **Code-related:**
-  1. [Search Bar | Web Implementation](https://github.com/bounswe/bounswe2025group2/issues/483) – Designed and implemented the search functionality for the web application.
-  2. [Add thread deletion and editing](https://github.com/bounswe/bounswe2025group2/issues/456) – Implemented key forum management features for users.
-  3. [Visiting Other People's profiles functionality](https://github.com/bounswe/bounswe2025group2/issues/482) – Implemented the UI and logic for viewing other user profiles.
-
-- **Non-code-related:**
-  1. [Fill in the milestone 2 preparation report requirement compliance part for web](https://github.com/bounswe/bounswe2025group2/issues/546) – Reviewed and documented web requirements compliance for the milestone.
-  2. [Write the part 2 in Lab 5 MVP implementation and planning report](https://github.com/bounswe/bounswe2025group2/issues/494) – Authored sections of the MVP planning and implementation report.
-  3. [Milestone 2 Demo Planning](https://github.com/bounswe/bounswe2025group2/wiki/Lab-7:-Milestone-2-Demo-Preparation) – Participated in defining the demo scenario and presentation flow.
-
-**Pull Requests:**
-- [Feature/web user search functionality](https://github.com/bounswe/bounswe2025group2/pull/519) – Added search capabilities for users on the web platform.
-- [Feature/forum thread edit delete](https://github.com/bounswe/bounswe2025group2/pull/524) – Implemented editing and deletion for forum threads.
-- [Adding difficulty to challenges](https://github.com/bounswe/bounswe2025group2/pull/512) – Implemented difficulty levels for challenges.
-- [feat: Add comprehensive Forum API tests and fix permission issues](https://github.com/bounswe/bounswe2025group2/pull/566) – Added backend unit tests for the Forum API.
-
-**Conflicts & Resolutions:**
-No major conflicts occurred during this milestone. Minor merge conflicts were resolved during the integration of the forum and search features, ensuring code consistency across the frontend and backend.
-
-**Additional Information:**
-I continued to be an active team member, participating in all weekly meetings and contributing to high-level planning. My work on the milestone reports helped clarify our progress and remaining tasks for the team.
-
 ### Abdullah Umut Hamzaoğulları
 
 **Responsibilities:**
@@ -460,6 +424,45 @@ No major conflicts occurred during this milestone. Minor styling conflicts were 
 
 **Additional Information:**
 I played a pivotal role in establishing mobile development best practices, including comprehensive unit testing setup with Jest and detailed testing documentation (TESTING_SETUP.md).  Successfully delivered 7 major PRs addressing 16 individual issues, with all 65 unit tests passing across 4 test suites. Actively participated in all weekly meetings, milestone planning discussions, and provided technical guidance to mobile team members.  The Material Design 3 modernization significantly improved the mobile app's visual consistency and user experience, contributing substantially to Milestone 2 deliverables. 
+
+---
+
+### Doran Pamukçu
+
+**Responsibilities:**
+I contributed primarily to the front-end development of the web application, with a focus on enhancing user interaction through search, challenge management, and forum features. My responsibilities included implementing new UI components, integrating them with the backend, and ensuring a seamless user experience. I also expanded my scope to include backend unit testing and played a key role in preparing milestone documentation and compliance reports.
+
+**Main Contributions:**
+- Implemented the **Search Bar** for the web platform, allowing users to easily find content.
+- Enhanced the **Challenge** system by adding difficulty levels.
+- Implemented **thread deletion and editing** capabilities in the Forum module.
+- Developed the functionality for **visiting other users' profiles**.
+- Contributed to **backend quality assurance** by writing unit tests for the Forum module.
+- Authored sections of the **Lab 5 MVP planning** and **Milestone 2 preparation report**.
+
+**Significant Issues:**
+- **Code-related:**
+  1. [Search Bar | Web Implementation](https://github.com/bounswe/bounswe2025group2/issues/483) – Designed and implemented the search functionality for the web application.
+  2. [Add thread deletion and editing](https://github.com/bounswe/bounswe2025group2/issues/456) – Implemented key forum management features for users.
+  3. [Visiting Other People's profiles functionality](https://github.com/bounswe/bounswe2025group2/issues/482) – Implemented the UI and logic for viewing other user profiles.
+
+- **Non-code-related:**
+  1. [Fill in the milestone 2 preparation report requirement compliance part for web](https://github.com/bounswe/bounswe2025group2/issues/546) – Reviewed and documented web requirements compliance for the milestone.
+  2. [Write the part 2 in Lab 5 MVP implementation and planning report](https://github.com/bounswe/bounswe2025group2/issues/494) – Authored sections of the MVP planning and implementation report.
+  3. [Milestone 2 Demo Planning](https://github.com/bounswe/bounswe2025group2/wiki/Lab-7:-Milestone-2-Demo-Preparation) – Participated in defining the demo scenario and presentation flow.
+
+**Pull Requests:**
+- [Feature/web user search functionality](https://github.com/bounswe/bounswe2025group2/pull/519) – Added search capabilities for users on the web platform.
+- [Feature/forum thread edit delete](https://github.com/bounswe/bounswe2025group2/pull/524) – Implemented editing and deletion for forum threads.
+- [Adding difficulty to challenges](https://github.com/bounswe/bounswe2025group2/pull/512) – Implemented difficulty levels for challenges.
+- [feat: Add comprehensive Forum API tests and fix permission issues](https://github.com/bounswe/bounswe2025group2/pull/566) – Added backend unit tests for the Forum API.
+
+**Conflicts & Resolutions:**
+No major conflicts occurred during this milestone. Minor merge conflicts were resolved during the integration of the forum and search features, ensuring code consistency across the frontend and backend.
+
+**Additional Information:**
+I continued to be an active team member, participating in all weekly meetings and contributing to high-level planning. My work on the milestone reports helped clarify our progress and remaining tasks for the team.
+
 
 ## Volkan Bora Seki
 
