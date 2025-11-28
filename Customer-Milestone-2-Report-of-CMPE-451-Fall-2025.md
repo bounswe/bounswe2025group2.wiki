@@ -503,6 +503,69 @@ No major conflicts occurred. Minor merge adjustments were handled during PR revi
 
 ---
 
+### Alperen Akyol
+
+***Responsibilities:***
+Responsible for implementing and reviewing key web frontend features, preparing and maintaining unit tests, supporting milestone demos, and acting as technical support for the team. Also involved in creating and managing GitHub issues, pull requests, and reviewing team contributions.
+
+***Main contributions:***
+Between Customer Milestone 1 and Customer Milestone 2, I focused on addressing feedback from Milestone 1, improving frontend functionality, and setting up the unit test environment. I worked on integrating AI-powered goal recommendations, enhancing the goal creation UI, and linking challenges within the chat. I also supported milestone demos with mock data, tested frontend features, and reviewed and merged pull requests to maintain code quality.
+
+***Significant issues:***
+
+Code-related:
+
+ - [#457](https://github.com/bounswe/bounswe2025group2/issues/457)
+ – Added AI recommendor box to the goal page.
+
+ - [#533](https://github.com/bounswe/bounswe2025group2/issues/533)
+ – Unit tests for ai goal recommendor.
+
+ - [#485](https://github.com/bounswe/bounswe2025group2/issues/485)
+ – Updated Chat with Goal/Challenge links for web implementation.
+
+Non-code-related:
+
+ - [#450](https://github.com/bounswe/bounswe2025group2/issues/450)
+ – Reviewed communication plan to align team practices with project needs.
+
+ - [#451](https://github.com/bounswe/bounswe2025group2/issues/451)
+ – Created Git Development Policies page.
+
+ - [#540](https://github.com/bounswe/bounswe2025group2/issues/540)
+ – Defined roles and demo cases for Milestone 2.
+
+***Pull requests:***
+
+ - Reviewed and merged [#526](https://github.com/bounswe/bounswe2025group2/pull/526)
+ – Initial Vitest configuration.
+
+ - Worked on PR [#523](https://github.com/bounswe/bounswe2025group2/pull/523)
+ – Backend test cleanup.
+
+ - Worked on PR [#534](https://github.com/bounswe/bounswe2025group2/pull/534)
+ – Add goal AI suggestion box.
+
+ - Worked on and merged [#524](https://github.com/bounswe/bounswe2025group2/pull/524)
+ – Feature/forum thread edit/delete.
+
+ - Worked on PR [#570](https://github.com/bounswe/bounswe2025group2/pull/570)
+ – Challenge linking.
+
+Rebased the PR and [resolved](https://github.com/bounswe/bounswe2025group2/pull/524#issuecomment-3547087006) conflicts in the forum thread edit/delete migrations. Fixed related lint issues.
+
+***Additional information:***
+
+ - Prepared mock data for frontend demos.
+
+ - Tested frontend functionality to ensure smooth Milestone 1 demo presentation.
+
+ - Acted as technical support during MVP preparation.
+
+ - Communicated directly with the instructor to clarify requests for domain-specific static pages, ensuring the team understood implementation priorities.
+
+---
+
 ### Abdullah Umut Hamzaoğulları
 
 **Responsibilities:**
