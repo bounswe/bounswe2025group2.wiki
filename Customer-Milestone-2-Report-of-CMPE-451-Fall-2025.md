@@ -733,7 +733,7 @@ I contributed primarily to the front-end development of the web application, wit
 No major conflicts occurred during this milestone. Minor merge conflicts were resolved during the integration of the forum and search features, ensuring code consistency across the frontend and backend.
 
 **Additional Information:**
-I continued to be an active team member, participating in all weekly meetings and contributing to high-level planning. My work on the milestone reports helped clarify our progress and remaining tasks for the team.
+I continued to be an active team member, participating in all weekly meetings and contributing to high-level planning. My work on the milestone reports helped clarify our progress and remaining tasks for the team. Also, I was presenting the coach Jessica in the demo presentation.
 
 
 ## Volkan Bora Seki
