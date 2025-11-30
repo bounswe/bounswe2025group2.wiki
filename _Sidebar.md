@@ -141,6 +141,7 @@
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9003%E2%80%90Ali-Ayhan-G%C3%BCnder">11-03-AliAyhanGunder</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9010%E2%80%90Ali-Ayhan-Gunder">11-10-AliAyhanGunder</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9017%E2%80%90Ali-Ayhan-Gunder">11-17-AliAyhanGunder</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9024%E2%80%90Ali-Ayhan-Gunder">11-24-AliAyhanGunder</a></li>
     </ul>
   </details>
 
