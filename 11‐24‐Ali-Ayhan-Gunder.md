@@ -8,68 +8,37 @@
 
 ---
 
-## 1.  Work Completed This Week
 
-###  Issues
+# Work Completed This Week
+- Merged PR [#572](https://github.com/bounswe/bounswe2025group2/issues/572) — Mobile mentor functionality (core mentor mobile flows). 
+  - Completed final merges and addressed review comments; feature is in main branch.
+- Merged PR [#586](https://github.com/bounswe/bounswe2025group2/issues/586) — Mobile mentor goal fix.
+  - Fixed edge cases/bugs related to mentor goal UI/logic and merged the fix.
+- Merged PR [#591](https://github.com/bounswe/bounswe2025group2/issues/591) — Mobile forum fix.
+  - Fixed issues in the mobile forum flow/UI and merged the fix on Nov 25.
+- Continued work on PR [#520](https://github.com/bounswe/bounswe2025group2/issues/520) — Mobile Forum Page Unit Tests (open). 
+  - Added/updated unit tests for the mobile forum page and responded to test failures and review comments (PR still open / need rework). 
+- Ran and verified unit & integration tests for the mobile mentor flows and forum fixes after merges.
+  - Verified basic end-to-end flows on device/emulator for the merged changes (mentor requests, goal updates, forum navigation fixes). 
 
+#  Pull requests 
+- Merges completed during the period:
+  - [#572](https://github.com/bounswe/bounswe2025group2/pull/572) Mobile mentor functionality — merged 2025-11-24
+  - [#586](https://github.com/bounswe/bounswe2025group2/pull/586) Mobile mentor goal fix — merged 2025-11-24
+  - [#591](https://github.com/bounswe/bounswe2025group2/pull/591) Mobile forum fix — merged 2025-11-25
+- Ongoing:
+  - [#520](https://github.com/bounswe/bounswe2025group2/pull/520) Mobile Forum Page Unit Tests — in progress (open, requires rework / review)
 
-* Closed issue [#508](https://github.com/your-team/project-repo/issues/508): Writing Unit tests for mobile settings page.
-* Closed issue [#509](https://github.com/your-team/project-repo/issues/509): Writing Unit tests for mobile home page.
-* Closed issue [#514](https://github.com/your-team/project-repo/issues/514): Research for unit testing.
-* Closed issue [#517](https://github.com/your-team/project-repo/issues/517): Writing Unit tests for mobile forum page.
-* Closed issue [#541](https://github.com/your-team/project-repo/issues/541): Writing Lab 7 milestone preparement report.
-* Closed issue [#472](https://github.com/your-team/project-repo/issues/472): Designing template of mentors UI.
+# Code Reviews & Collaboration
+- Reviewed comments and test feedback on PR [#520](https://github.com/bounswe/bounswe2025group2/issues/520) and addressed several failing cases (pushed fixes and updated test expectations).
+- Synchronized with teammates about mentor-related backend changes and coordinated small fixes (the merged mentor-goal fix and forum fixes were coordinated to avoid regressions).
+- Provided review feedback on a few teammates' PRs (kept an eye on consistency and test coverage where applicable).
 
-* Worked on issue [#498](https://github.com/your-team/project-repo/issues/498): Mobile implementation of mentors functionalty.
+# Other Contributions
+- Participated in team meetings and lab sessions during the week; discussed remaining test coverage and cross-platform consistency for the mentor feature. 
+- Assisted teammates troubleshooting failing tests caused by recent backend changes and suggested small frontend fixes.
 
-
-
-* Reviewed issue [#546](https://github.com/your-team/project-repo/issues/546): Reviewed Doran's issue in lab hours.
-* Reviewed issue [#560](https://github.com/your-team/project-repo/issues/560): Reviewed Yusuf's issue for mentor implementation in web part.
-* Reviewed issue [#562](https://github.com/your-team/project-repo/issues/562): Reviewed Umut's issue for update code in profile page for new backend IP.
-* Reviewed issue [#563](https://github.com/your-team/project-repo/issues/563): Reviewed Umut's issue for unit tests in Mobile Profile Page.
-* Reviewed issue [#567](https://github.com/your-team/project-repo/issues/567): Reviewed Berkays's issue for fixing failing cases for mentor operations.
-* Reviewed issue [#413](https://github.com/your-team/project-repo/issues/413): Reviewed Güneys's for AI chatbots in Mobile part.
-
-
-
-
-
-
-
-
-
-
-
-
-
----
-
-###  Pull Requests
-
-* Created PR [#572](https://github.com/your-team/project-repo/pull/572): Mobile mentor functionality implementation.
-
-* Worked on PR [#520](https://github.com/your-team/project-repo/pull/520): Mobile Forum Page Unit Tests.
-* Merged PR [#510](https://github.com/your-team/project-repo/pull/510): Mobile settings and home page unit tests.
-
----
-
-###  Other Contributions
-
-* Actively participated in **Team Meeting #9** and LAB 8, contributing to discussions on unit testing, mentorship functionality and ai chatbots.
-* Reviewed and provided feedback on teammates’ PRs to maintain consistency in testing standards.
-* Give enormous effort on mentor implementation, added mentor related sections in profile page.
-
----
-
-###  Notes
-
-* This week was heavily focused on the mentorship functionality in the mobile app. The core implementation (sending/receiving mentor requests, updating profile sections, and handling states) is now complete and merged via PR #572.
-
-* Added new UI components to the Profile page (mentor status badge, “My Mentor”/“My Mentees” sections, and request buttons) to make the feature fully visible to users.
-
-* Successfully tested the end-to-end flow on real devices: sending a mentor request → notification → acceptance/rejection → profile updates. All flows are working as expected.
-
-* Spent considerable time reviewing teammates’ mentor-related work (both mobile and web) to ensure consistency across platforms and to fix failing test cases caused by recent backend changes.
-
+#  Notes
+- PR [#520](https://github.com/bounswe/bounswe2025group2/issues/520) (Mobile Forum Page Unit Tests) still needs rework based on CI/test feedback and remaining review comments. I will continue resolving the failing cases and aim to get it merged next week.
+- No major blocker on mentor features — core flows merged and manual verification completed. I'll keep monitoring for any new bug reports or regressions. 
 
