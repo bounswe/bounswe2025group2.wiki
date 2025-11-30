@@ -10,16 +10,17 @@
 
 
 # Work Completed This Week
-- Merged PR [#572](https://github.com/bounswe/bounswe2025group2/issues/572) — Mobile mentor functionality (core mentor mobile flows). 
+- Closed issue [#572](https://github.com/bounswe/bounswe2025group2/issues/572) — Mobile mentor functionality (core mentor mobile flows). 
   - Completed final merges and addressed review comments; feature is in main branch.
-- Merged PR [#586](https://github.com/bounswe/bounswe2025group2/issues/586) — Mobile mentor goal fix.
+- Closed issue [#586](https://github.com/bounswe/bounswe2025group2/issues/586) — Mobile mentor goal fix.
   - Fixed edge cases/bugs related to mentor goal UI/logic and merged the fix.
-- Merged PR [#591](https://github.com/bounswe/bounswe2025group2/issues/591) — Mobile forum fix.
+- Closed issue [#591](https://github.com/bounswe/bounswe2025group2/issues/591) — Mobile forum fix.
   - Fixed issues in the mobile forum flow/UI and merged the fix on Nov 25.
 - Continued work on PR [#520](https://github.com/bounswe/bounswe2025group2/issues/520) — Mobile Forum Page Unit Tests (open). 
   - Added/updated unit tests for the mobile forum page and responded to test failures and review comments (PR still open / need rework). 
-- Ran and verified unit & integration tests for the mobile mentor flows and forum fixes after merges.
-  - Verified basic end-to-end flows on device/emulator for the merged changes (mentor requests, goal updates, forum navigation fixes). 
+- Closed issue [#626](https://github.com/bounswe/bounswe2025group2/issues/626) Write utilized standarts (7th part) part of milestone 2 report
+- Closed issue [#621](https://github.com/bounswe/bounswe2025group2/issues/621) Write the UX Design part of the milestone 2 report
+- 
 
 #  Pull requests 
 - Merges completed during the period:
@@ -35,8 +36,10 @@
 - Provided review feedback on a few teammates' PRs (kept an eye on consistency and test coverage where applicable).
 
 # Other Contributions
-- Participated in team meetings and lab sessions during the week; discussed remaining test coverage and cross-platform consistency for the mentor feature. 
+- Participated in team meeting 9 and lab sessions during the week; discussed remaining test coverage and cross-platform consistency for the mentor feature. 
 - Assisted teammates troubleshooting failing tests caused by recent backend changes and suggested small frontend fixes.
+- Contribute the part 3,7,8 in milestone 2 teport and add mine milestone 2 efforts to report.
+
 
 #  Notes
 - PR [#520](https://github.com/bounswe/bounswe2025group2/issues/520) (Mobile Forum Page Unit Tests) still needs rework based on CI/test feedback and remaining review comments. I will continue resolving the failing cases and aim to get it merged next week.
