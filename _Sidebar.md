@@ -187,6 +187,7 @@
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9020-Weekly-Effort-VolkanBoraSeki" target="_blank">10-20 Weekly Report</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9027%E2%80%90effort" target="_blank">10-27 Weekly Report</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9003-Weekly-report" target="_blank">11-03 Weekly Report</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9017%E2%80%90VolkanBoraSeki" target="_blank">11-17 Weekly Report</a></li>
 </details>
   <details>
     <summary>Yusuf Akdoğan</summary>
