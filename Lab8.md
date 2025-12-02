@@ -35,6 +35,7 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 
 ## Güney Yüksel
+- Co-wrote the **Revisit Requirements** part with Yusuf.
 
 ---------
 
