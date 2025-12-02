@@ -86,40 +86,52 @@ We incorporated this by prioritizing auth hardening, UX polish for profile/feed,
 ## 2. Acceptance Test Planning
 
 ### Testing Approach
-We will implement a tiered test strategy:
-- Unit tests: for isolated modules (run locally & in CI).
-- Integration tests: verify API <-> DB interactions and major endpoints.
-- E2E acceptance tests (Playwright): simulate real user scenarios across UI and backend.
-- Manual exploratory tests: UX and accessibility checks before final demo.
+Acceptance testing will focus on validating the system end-to-end against stakeholder requirements: correctness, usability, and readiness for deployment. Tests will be scenario-driven and executed by a combination of the development team (for automated checks) and representatives of the customer/stakeholders (for manual validation). We will use a mix of automated end-to-end tests (Cypress / Playwright for the TypeScript frontend + integration tests for the Python backend), API contract tests (Postman / pytest), and manual exploratory/usability tests to cover UI flow, edge-cases, and stakeholder preference checks.
 
-Test artifacts will be stored under tests/{unit,integration,acceptance}. A test matrix (tests/acceptance/matrix.csv) will map user stories to test cases.
+Structure:
+- Identify priority user journeys from Customer Milestone 2 (authentication, core CRUD flows, search/filtering, data upload/processing, and main integrations).
+- Define acceptance criteria for each requirement (clear Given/When/Then).
+- Implement automated test cases for regression and repeatable checks.
+- Schedule stakeholder demo sessions and guided manual acceptance tests.
+- Capture defects, triage and re-run acceptance tests after fixes until sign-off.
 
 ### Acceptance Criteria Framework
-Each requirement/user story will have acceptance criteria in the "Given/When/Then" format. Cross-cutting criteria:
-- Build passes and tests for critical flows are green.
-- Protected endpoints return 401/403 on bad credentials.
-- Core UI flows are responsive and accessible (no critical axe violations).
-- Documentation exists for each public API endpoint.
+We will validate requirements against the following criteria categories:
+- Functional correctness: The feature performs required actions and returns expected results for typical and boundary inputs.
+- User experience: Key flows are intuitive and accessible; response times meet usability targets.
+- Data integrity: Data created/updated/deleted through the UI/API remains consistent across services.
+- Performance: Primary user journeys complete within acceptable time bounds (e.g., < 2s for UI responses under typical load).
+- Security & privacy: Authentication, authorization, and user data handling follow agreed policies.
+- Compatibility & resilience: App works on supported browsers/devices; recovers gracefully from backend failures.
+
+Each requirement will have one or more measurable acceptance statements using Given/When/Then.
 
 ### Test Cases
 
 | Test ID | Requirement | User Story/Scenario | Acceptance Criteria | Test Steps | Expected Result |
 |---------|-------------|---------------------|---------------------|------------|-----------------|
-| AT-001 | REQ-001 | As a user, I want to sign up and log in so that I can access protected features | Given a valid signup form, When submitted, Then account created and login works | 1. Navigate to signup<br>2. Submit valid data<br>3. Login with created user | Signup returns 201; login returns token; user redirected to feed |
-| AT-002 | REQ-002 | As a logged-in user, I want to create, edit, and delete a post so I can manage my content | Given logged in, When I create/edit/delete, Then the resource is created/updated/deleted and permission enforced | 1. Login<br>2. Create post<br>3. Edit post<br>4. Delete post | Create returns 201 and post visible; edit returns 200 with updates; delete returns 204 and removal |
-| AT-003 | REQ-003 | As a user, I want to search posts so I can find relevant content | Given posts exist, When I search, Then results include matching posts and UI shows "no results" state appropriately | 1. Create posts with keywords<br>2. Execute search<br>3. Check results | Search returns expected items ordered by relevance/time |
-| AT-004 | REQ-005 | As a mobile user, I want the main pages to render correctly on small screens | Given the app on 320px width, When I navigate feed/profile, Then layout is usable and controls accessible | 1. Set viewport to 320x800<br>2. Open feed/profile | No overflow, buttons reachable, readable text |
-| AT-005 | REQ-008 | As a user with keyboard only, I want to navigate main flows | Given focusable elements, When using Tab, Then navigation order is logical and controls operable | 1. Use keyboard to tab through main page | Focus order logical, actionable items reachable |
+| AT-001 | User Authentication | As a user, I want to log in so that I can access my dashboard | Given a registered user, When they submit correct credentials, Then they are redirected to their dashboard and a session is established | 1. Open login page<br>2. Enter registered email and password<br>3. Click Login | User is redirected to dashboard; auth token/session cookie present; user-specific data shown |
+| AT-002 | User Registration | As a new user, I want to register so that I can create and manage content | Given valid registration details, When the user submits the signup form, Then the account is created and a verification/confirmation is shown | 1. Open signup page<br>2. Fill required fields with valid data<br>3. Submit form | Confirmation message shown; new user exists in user store; optionally verification email sent (or mock) |
+| AT-003 | Create Resource / CRUD | As a user, I want to create a new resource so that I can store content in the system | Given an authenticated user, When they create a new resource with valid inputs, Then the resource is saved and visible in the listing | 1. Log in as a user<br>2. Navigate to Create Resource<br>3. Fill fields and submit | Resource appears in list with correct fields; persisted in backend (verify via API) |
+| AT-004 | Search & Filter | As a user, I want to search and filter resources so that I can find relevant items quickly | Given multiple items exist, When the user applies search/filter terms, Then the listing updates to show matching results only | 1. Go to resources page with many items<br>2. Enter search term or apply filter<br>3. Submit search | Listing shows only items matching criteria; counts/labels updated accordingly |
+| AT-005 | File Upload & Processing | As a user, I want to upload a data file so that it is processed and available in the system | Given a valid file, When the user uploads it, Then the system accepts the file, processes it (background job if applicable), and shows processed results | 1. Log in<br>2. Navigate to upload area<br>3. Upload valid file and confirm<br>4. Wait for processing or check status | Upload success message; processing status shown; processed data appears in UI or API confirms processing completion |
+| AT-006 | Authorization Enforcement | As an admin and regular user, I want access controls enforced so that users cannot access unauthorized actions | Given a non-admin user, When they attempt an admin-only action, Then access is denied (403) | 1. Log in as normal user<br>2. Attempt to access admin-only route or action | Action blocked with appropriate error; no side effects performed |
+| AT-007 | UI Responsiveness | As a user, I want the interface to be responsive so that I can use it on different screen sizes | Given supported screen sizes, When the pages are loaded, Then UI elements adjust and remain usable | 1. Open key pages on mobile, tablet, desktop viewports<br>2. Interact with core flows | Layout adapts; controls are accessible and usable on each viewport |
+| AT-008 | API Contract | As an integrator, I want API endpoints to follow contract so that clients can rely on responses | Given the documented API, When requests are made with valid inputs, Then responses match schema and status codes | 1. Run API test suite against endpoints<br>2. Validate response schema and status codes | All endpoints return expected status and JSON schema; error codes and messages match contract |
 
 ### Stakeholder Validation
-- Regular demos to instructor and stakeholders at end of each sprint.
-- Run acceptance test suite before demos and present results.
-- Collect stakeholder sign-off on acceptance criteria for high-priority stories.
+We will validate we’re building the right thing by:
+- Running scheduled demo sessions at the end of major milestones (including Customer Milestone 2) where stakeholders follow specific acceptance scenarios.
+- Providing a guided checklist derived from the acceptance criteria for stakeholders to verify during demos.
+- Collecting explicit sign-off from the customer on completed acceptance criteria (a short acceptance form listing passed/failed test cases).
+- Gathering qualitative feedback (usability notes, priority changes) during validation sessions and incorporating them as follow-up user stories or change requests.
+- Using lightweight surveys or SUS-like questions after demos to capture stakeholder satisfaction.
 
 ### Testing Schedule
-- Sprint A (2025-12-02 — 2025-12-09): implement and run integration tests for core flows; author E2E skeleton.
-- Sprint B (2025-12-10 — 2025-12-16): complete E2E acceptance tests; integrate into CI and run full acceptance suite.
-- Final rehearsal/demo: two days before delivery (target: 2025-12-14 if final delivery 2025-12-16).
+- Pre-demo automated run: Execute automated acceptance test suite (CI) 24–48 hours before stakeholder demo to catch regressions.
+- Stakeholder demo & manual acceptance: During the scheduled milestone review (Customer Milestone 2 review window) — stakeholders execute prioritized manual test cases and provide sign-off or feedback.
+- Post-demo fixes and re-test: Team addresses raised defects within the sprint; re-run acceptance tests and present results in a follow-up checkpoint (within 5 working days).
+- Regression & release gating: Before each release to staging/production, run the full automated acceptance suite. Critical acceptance tests must pass for deployment.
 
 ---
 
