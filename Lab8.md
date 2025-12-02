@@ -36,6 +36,7 @@ Reviewed and added my contributions to the lab 8 report.
 - I have written the test and acceptance part (Part 2)for the Lab 8 report: [Lab 8: Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group2/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
 - Reviewed the [#630](https://github.com/bounswe/bounswe2025group2/issues/630), for the UX feedbacks.
 - I opened [#640](https://github.com/bounswe/bounswe2025group2/issues/640), for integrating End-to-End testing
+- Added my contribution to Lab 8 Report
 
 
 
