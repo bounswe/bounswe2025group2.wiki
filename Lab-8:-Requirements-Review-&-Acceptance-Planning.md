@@ -126,68 +126,114 @@ Each requirement/user story will have acceptance criteria in the "Given/When/The
 ## 3. Current Compliance Status
 
 ### Standards Overview
-Applicable standards:
-- Code style and quality: ESLint/Prettier conventions
-- Testing standards: minimum coverage for critical modules
-- Security: OWASP Top 10 mitigations and dependency audits
-- Accessibility: WCAG 2.1 AA basics
-- API: OpenAPI specification for endpoints
-- CI/CD best practices: lint/test gating
+
+* Code style and quality: ESLint/Prettier conventions
+* Testing standards: minimum coverage for critical modules
+* Security: OWASP Top 10 mitigations and dependency audits
+* Accessibility: WCAG 2.1 AA basics
+* API: OpenAPI specification for endpoints
+* CI/CD best practices: lint/test gating
 
 ### Compliance Assessment
 
+---
+
 #### Standard 1: Code Quality (ESLint / Prettier)
-- **Current Status:** ☐ Fully Compliant / ☑ Partially Compliant / ☐ Non-Compliant  
-- **Compliant Areas:** Configs exist, most files formatted.  
-- **Compliance Gaps:** Some files fail lint; pre-commit hooks not enforced for all contributors.  
-- **Action Plan:**  
-  - **Gap:** Lint failures and inconsistent formatting.  
-  - **Action:** Fix lint errors, add pre-commit hooks and CI lint job.  
-  - **Timeline:** Sprint A (complete by 2025-12-09)  
-  - **Owner:** @memberC
+
+**📱 Frontend (Mobile/Web)**
+
+* **Status:** ☐ Fully Compliant / ☐ Partially Compliant / ☐ Non-Compliant
+* **Gaps:**
+* **Action Plan:**
+* **Owner:**
+
+**⚙️ Backend**
+
+* **Status:** ☐ Fully Compliant / ☐ Partially Compliant / ☐ Non-Compliant
+* **Gaps:**
+* **Action Plan:**
+* **Owner:**
+
+---
 
 #### Standard 2: Security (OWASP Top 10)
-- **Current Status:** ☐ Fully Compliant / ☑ Partially Compliant / ☐ Non-Compliant  
-- **Compliant Areas:** Passwords hashed; some input validation.  
-- **Compliance Gaps:** CSRF handling, token expiry/refresh, sanitization gaps, dependency vulnerabilities.  
-- **Action Plan:**  
-  - **Gap:** Missing token refresh/expiry, incomplete sanitization.  
-  - **Action:** Implement token expiry/refresh flows, add input sanitization and validation, run npm/pip audits and fix high/critical results.  
-  - **Timeline:** Sprint A (start) → Sprint B (complete)  
-  - **Owner:** @Ayhan-coder
 
-#### Standard 3: Accessibility (WCAG 2.1 AA basics)
-- **Current Status:** ☐ Fully Compliant / ☑ Partially Compliant / ☐ Non-Compliant  
-- **Compliant Areas:** Semantic HTML present in some components.  
-- **Compliance Gaps:** Color contrast issues, missing ARIA on complex widgets, keyboard navigation gaps.  
-- **Action Plan:**  
-  - **Gap:** Color contrast and ARIA missing in some screens.  
-  - **Action:** Run axe checks, remediate critical violations, update components with ARIA and focus management.  
-  - **Timeline:** Sprint B (2025-12-10 — 2025-12-16)  
-  - **Owner:** @memberD
+**📱 Frontend (Mobile/Web)**
+
+* **Status:** ☐ Fully Compliant / ☐ Partially Compliant / ☐ Non-Compliant
+* **Gaps:**
+* **Action Plan:**
+* **Owner:**
+
+**⚙️ Backend**
+
+* **Status:** ☐ Fully Compliant / ☐ Partially Compliant / ☐ Non-Compliant
+* **Gaps:**
+* **Action Plan:**
+* **Owner:**
+
+---
+
+#### Standard 3: Accessibility (WCAG 2.1 AA)
+
+**📱 Frontend (Mobile/Web)**
+
+* **Status:** ☐ Fully Compliant / ☐ Partially Compliant / ☐ Non-Compliant
+* **Gaps:**
+* **Action Plan:**
+* **Owner:**
+
+**⚙️ Backend**
+
+* **Status:** ☐ N/A
+* **Action Plan:**
+* **Owner:**
+
+---
 
 #### Standard 4: API Documentation (OpenAPI)
-- **Current Status:** ☐ Fully Compliant / ☑ Partially Compliant / ☐ Non-Compliant  
-- **Compliant Areas:** README contains some endpoint notes.  
-- **Compliance Gaps:** No full OpenAPI spec with examples.  
-- **Action Plan:** Produce and publish OpenAPI spec in docs/ and link from README.  
-  - **Timeline:** Sprint A (complete by 2025-12-09)  
-  - **Owner:** @memberE
+
+**📱 Frontend (Mobile/Web)**
+
+* **Status:** ☐ N/A
+* **Action Plan:**
+* **Owner:**
+
+**⚙️ Backend**
+
+* **Status:** ☐ Fully Compliant / ☐ Partially Compliant / ☐ Non-Compliant
+* **Gaps:**
+* **Action Plan:**
+* **Owner:**
+
+---
 
 ### Compliance Verification Plan
-- Create a compliance checklist in the wiki and link issues to each item.
-- Add CI jobs to run lint, tests, dependency audit, and axe accessibility scans.
-- Require at least one approval and passing CI for merges to main.
-- Final compliance pass: run all automated checks and manual verification 48 hours before delivery.
 
-### Compliance Checklist
-- [ ] Code style enforced in CI
-- [ ] Unit + integration tests covering critical modules
-- [ ] E2E acceptance tests implemented
-- [ ] No high/critical vulnerabilities in dependency audit
-- [ ] Accessibility critical violations resolved
-- [ ] OpenAPI documentation published
-- [ ] Privacy note added to docs
+**Frontend Verification:**
+
+* [ ] Lint + test checks in CI
+* [ ] Automated accessibility scan
+* [ ] Manual device accessibility check
+
+**Backend Verification:**
+
+* [ ] Dependency audit
+* [ ] API integration tests
+* [ ] DB migration tests
+
+---
+
+### Compliance Checklist (Joint)
+
+| Item                              | Frontend | Backend |
+| :-------------------------------- | :------- | :------ |
+| Code style enforced in CI         | [ ]      | [ ]     |
+| Unit + integration tests          | [ ]      | [ ]     |
+| No high/critical vulnerabilities  | [ ]      | [ ]     |
+| Accessibility violations resolved | [ ]      | N/A     |
+| OpenAPI documentation             | [ ]      | [ ]     |
+| Privacy note added                | [ ]      | [ ]     |
 
 ---
 
