@@ -10,7 +10,6 @@
 - Status Updates & Decisions
 - Test Planning & UX
 
---> [Link to discussed agenda](-PROVIDE THE LINK HERE-)
 
 ## Attendees
 - [X] Yusuf Akdoğan  
@@ -36,8 +35,9 @@
 - **Fitness Activity Log**: Scope and implementation details discussed.
 - **Glossary Updates**: 
   - Coach’s addition to Glossary.
-  - Tag speciality definitions.
   - Missing Glossary requirements will be added to the documentation.
+  - Consequences and warnings will be added.
+- **Tag speciality definitions**.
 - **General Requirements**: 
   - Unit tests need to be completed.
   - Logo needs to be added to the application.
