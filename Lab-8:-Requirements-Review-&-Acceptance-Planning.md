@@ -92,29 +92,756 @@ We will validate we’re building the right thing by:
 
 ---
 
-## 3. Current Compliance Status
+## 3. Current Compliance Status Report
 
-### Current Compliance Status (Web)
+### Overview
 
-#### 1. W3C Web Content Accessibility Guidelines (WCAG) 2.1
-*   **Status:** **Partially Compliant**
-*   **Implemented:** The Web Frontend currently follows consistent and predictable navigation patterns.
-*   **Gaps:** Full compatibility with assistive technologies (screen readers) and comprehensive text alternatives (`alt` text) for non-text content are currently pending implementation in the web views.
+This document assesses the current compliance status for each W3C standard and design criterion, organized by implementation area (Mobile Frontend, Web Frontend, Backend) where applicable.
 
-#### 2. W3C Internationalization (i18n)
-*   **Status:** **Compliant**
-*   **Implemented:** The Web Application fully supports UTF-8 encoding (verified in `index.html`) to handle diverse character sets.
-*   **Future Scope:** Support for standard language tags (BCP 47), bidirectional scripts (RTL/LTR), and locale-appropriate currency formats will be addressed in later milestones.
+---
 
-#### 3. Privacy and Security Standards (GDPR/KVKK)
-*   **Status:** **Partially Compliant**
-*   **Implemented:** The Web platform supports the "right to be forgotten" (account deletion) and adheres to the principle of data minimization.
-*   **Gaps:** Full HTTPS encryption for data in transit (between the web client and server) and strict Django cross-domain request blocking (CORS/CSRF) are identified as critical additions for the final delivery.
+## Standard 1: Web Content Accessibility Guidelines (WCAG) 2.1 AA
 
-#### 4. W3C Activity Streams 2.0
-*   **Status:** **Planned**
-*   **Gaps:** The standardization of user activities (posts, challenges) into the Activity Streams 2.0 JSON-LD format is currently not implemented in the web client's data consumption layer and is scheduled for the next phase.
+### 📱 Mobile Frontend
 
+**Status:** Partially Compliant (~70%)
+
+**Completed:**
+
+* ✅ Research on inclusivity strategies completed ([#402](https://github.com/bounswe/bounswe2025group2/issues/402))
+* ✅ W3C standards applicability verified ([#359](https://github.com/bounswe/bounswe2025group2/issues/359))
+* ✅ Modern Material 3 design with proper contrast and typography ([#600](https://github.com/bounswe/bounswe2025group2/issues/600), [#604](https://github.com/bounswe/bounswe2025group2/issues/604), [#605](https://github.com/bounswe/bounswe2025group2/issues/605), [#606](https://github.com/bounswe/bounswe2025group2/issues/606), [#607](https://github.com/bounswe/bounswe2025group2/issues/607), [#608](https://github.com/bounswe/bounswe2025group2/issues/608), [#609](https://github.com/bounswe/bounswe2025group2/issues/609), [#610](https://github.com/bounswe/bounswe2025group2/issues/610), [#611](https://github.com/bounswe/bounswe2025group2/issues/611), [#612](https://github.com/bounswe/bounswe2025group2/issues/612))
+* ✅ Consistent navigation patterns (TopBar, BottomBar)
+* ✅ Keyboard navigation through React Native Paper components
+* ✅ Authentication page redesign ([#471](https://github.com/bounswe/bounswe2025group2/issues/471))
+* ✅ Forum page with WCAG compliance ([#430](https://github.com/bounswe/bounswe2025group2/issues/430))
+
+**In Progress:**
+
+* 🔄 Mobile app icon design ([#629](https://github.com/bounswe/bounswe2025group2/issues/629))
+* 🔄 Unit testing for accessibility features ([#627](https://github.com/bounswe/bounswe2025group2/issues/627), [#628](https://github.com/bounswe/bounswe2025group2/issues/628))
+
+**Gaps:**
+
+* Text alternatives for non-text content not verified across all pages
+* Screen reader optimization not explicitly tested
+* Assistive technology compatibility testing not documented
+
+**Action Plan:**
+
+* Complete mobile app icon with accessibility considerations (Due: 10/12/2025)
+* Conduct screen reader testing on key user flows
+* Add alt text audit to QA checklist
+* Document assistive technology testing results
+
+---
+
+### 🌐 Web Frontend
+
+**Status:** [To be filled by web team]
+
+**Completed:**
+
+* *[Web team to add]*
+
+**In Progress:**
+
+* *[Web team to add]*
+
+**Gaps:**
+
+* *[Web team to add]*
+
+**Action Plan:**
+
+* *[Web team to add]*
+
+---
+
+## Standard 2: Activity Streams 2.0
+
+### ⚙️ Backend
+
+**Status:** Not Implementing (By Design Decision)
+
+**Rationale:**
+GenFit is a domain-specific application that does not provide external API access. We have decided not to implement Activity Streams 2.0 standardized format as:
+
+* Our API is thoroughly documented internally
+* No external platform integration is planned
+* The standardized JSON-LD format is not required for our internal use case
+
+**User Activity Features Implemented (Mobile & Web):**
+
+* User activities display: Forum threads, posts, comments
+* Social engagement: likes, comments, reactions
+* Activity feeds and timelines
+* Challenge sharing and notifications
+
+**Action Plan:**
+
+* N/A - Design decision to use internal API documentation standards
+* Continue maintaining thorough internal API documentation
+* Maintain OpenAPI specification for backend endpoints
+
+---
+
+## Standard 3: Internationalization (i18n) Standards
+
+### 📱 Mobile Frontend
+
+**Status:** Partially Compliant (~30%)
+
+**Completed:**
+
+* ✅ UTF-8 language format support (from meeting notes)
+* ✅ RTL (right-to-left) script support implemented
+
+**Deferred to Later Milestones:**
+
+* ⏸️ Locale-appropriate date, number, and currency formatting
+* ⏸️ Local timezone support (mentioned in meeting notes, not yet implemented)
+
+**Gaps:**
+
+* Multi-language UI not implemented
+* Locale-specific formatting not configured
+
+**Action Plan:**
+
+* Evaluate priority of i18n features for final delivery
+* If required, implement locale-specific formatting for dates/numbers
+* Add timezone support if needed for goal/challenge scheduling
+
+---
+
+### 🌐 Web Frontend
+
+**Status:** [To be filled by web team]
+
+**Completed:**
+
+* *[Web team to add - UTF-8, RTL if applicable]*
+
+**Deferred:**
+
+* *[Web team to add]*
+
+**Gaps:**
+
+* *[Web team to add]*
+
+**Action Plan:**
+
+* *[Web team to add]*
+
+---
+
+### ⚙️ Backend
+
+**Status:** [To be filled by backend team]
+
+**Completed:**
+
+* *[Backend team to add - database charset, API i18n support]*
+
+**Gaps:**
+
+* *[Backend team to add]*
+
+**Action Plan:**
+
+* *[Backend team to add]*
+
+---
+
+## Design Criterion: Inclusive Design
+
+### 📱 Mobile Frontend
+
+**Status:** Highly Compliant (~85%)
+
+**Completed:**
+
+* ✅ Modern authentication with inclusive design ([#471](https://github.com/bounswe/bounswe2025group2/issues/471))
+* ✅ Responsive design across devices
+* ✅ Material 3 accessibility principles ([#600](https://github.com/bounswe/bounswe2025group2/issues/600))
+* ✅ Profile hero section redesign ([#608](https://github.com/bounswe/bounswe2025group2/issues/608))
+* ✅ Mentorship section modernization ([#609](https://github.com/bounswe/bounswe2025group2/issues/609))
+* ✅ Goals section styling ([#610](https://github.com/bounswe/bounswe2025group2/issues/610))
+* ✅ Home page redesign with thread cards ([#606](https://github.com/bounswe/bounswe2025group2/issues/606))
+* ✅ Exercise library collapsible card ([#607](https://github.com/bounswe/bounswe2025group2/issues/607))
+* ✅ Toast notifications for better UX ([#612](https://github.com/bounswe/bounswe2025group2/issues/612))
+* ✅ Consistent navigation and typography
+
+**Gaps:**
+
+* User testing with diverse ability users not documented
+* High contrast mode not implemented
+* Font scaling beyond system defaults not tested
+
+**Action Plan:**
+
+* Conduct usability testing with users of varying abilities
+* Consider high contrast theme for final delivery
+* Test with maximum system font scaling settings
+
+---
+
+### 🌐 Web Frontend
+
+**Status:** [To be filled by web team]
+
+**Completed:**
+
+* *[Web team to add]*
+
+**Gaps:**
+
+* *[Web team to add]*
+
+**Action Plan:**
+
+* *[Web team to add]*
+
+---
+
+## Design Criterion: Valuing Contributions & Community Health
+
+### 📱 Mobile Frontend
+
+**Status:** Partially Compliant (~50%)
+
+**Completed:**
+
+* ✅ Recognition features: likes, comments, forum engagement
+* ✅ Mentor system implemented ([#498](https://github.com/bounswe/bounswe2025group2/issues/498), [#377](https://github.com/bounswe/bounswe2025group2/issues/377))
+* ✅ Challenge difficulty levels ([#491](https://github.com/bounswe/bounswe2025group2/issues/491))
+* ✅ AI suggestions for goals ([#502](https://github.com/bounswe/bounswe2025group2/issues/502))
+
+**In Progress:**
+
+* 🔄 Report mechanism for inappropriate content ([#489](https://github.com/bounswe/bounswe2025group2/issues/489))
+* 🔄 Contact page for support ([#501](https://github.com/bounswe/bounswe2025group2/issues/501))
+
+**Gaps:**
+
+* Moderation workflow UI not visible
+* User blocking/muting features not implemented
+* Badges or achievement system not present
+* Community analytics dashboard not available
+* Visible community impact metrics not shown
+
+**Action Plan:**
+
+* Complete report mechanism implementation (Due: 06/12/2025)
+* Complete contact page (Due: 06/12/2025)
+* Evaluate feasibility of badges/achievements for final delivery
+* Consider simple community impact metrics (e.g., total goals achieved, challenges completed)
+
+---
+
+### 🌐 Web Frontend
+
+**Status:** [To be filled by web team]
+
+**Completed:**
+
+* *[Web team to add - recognition, moderation, community features]*
+
+**In Progress:**
+
+* *[Web team to add]*
+
+**Gaps:**
+
+* *[Web team to add]*
+
+**Action Plan:**
+
+* *[Web team to add]*
+
+---
+
+### ⚙️ Backend
+
+**Status:** [To be filled by backend team]
+
+**Completed:**
+
+* *[Backend team to add - reporting endpoints, moderation APIs, support email]*
+
+**In Progress:**
+
+* *[Backend team to add]*
+
+**Gaps:**
+
+* *[Backend team to add]*
+
+**Action Plan:**
+
+* *[Backend team to add]*
+
+---
+
+## Design Criterion: Detecting & Responding to Harmful Behavior
+
+### 📱 Mobile Frontend
+
+**Status:** In Progress (~40%)
+
+**In Progress:**
+
+* 🔄 Report mechanism implementation ([#489](https://github.com/bounswe/bounswe2025group2/issues/489)) - Due: 06/12/2025
+* 🔄 Contact/support page ([#501](https://github.com/bounswe/bounswe2025group2/issues/501)) - Due: 06/12/2025
+
+**Planned (from meeting notes):**
+
+* Support email to be provided
+* Reporting mechanism for inappropriate content planned
+
+**Gaps:**
+
+* Harmful pattern detection algorithms not implemented
+* Automated content moderation not present
+* Conflict resolution process not documented
+* Transparent moderation policies not displayed in app
+
+**Action Plan:**
+
+* Complete report mechanism UI and backend integration
+* Complete contact page with support email display
+* Document moderation policy for user visibility
+* Add Terms of Use display in app ([#374](https://github.com/bounswe/bounswe2025group2/issues/374) in progress)
+
+---
+
+### 🌐 Web Frontend
+
+**Status:** [To be filled by web team]
+
+**Completed:**
+
+* *[Web team to add]*
+
+**In Progress:**
+
+* *[Web team to add]*
+
+**Gaps:**
+
+* *[Web team to add]*
+
+**Action Plan:**
+
+* *[Web team to add]*
+
+---
+
+### ⚙️ Backend
+
+**Status:** [To be filled by backend team]
+
+**Completed:**
+
+* *[Backend team to add - reporting endpoints, moderation tools, email configuration]*
+
+**Gaps:**
+
+* *[Backend team to add - automated detection, moderation workflow APIs]*
+
+**Action Plan:**
+
+* *[Backend team to add]*
+
+---
+
+## Principle: Privacy by Design & Data Protection
+
+### 📱 Mobile Frontend
+
+**Status:** Good Foundation (~65%)
+
+**Completed:**
+
+* ✅ HTTPS implementation and bug fixes ([#595](https://github.com/bounswe/bounswe2025group2/issues/595))
+* ✅ CSRF protection with referer headers ([#595](https://github.com/bounswe/bounswe2025group2/issues/595))
+* ✅ Secure authentication (login/registration)
+* ✅ API security with centralized configuration ([#558](https://github.com/bounswe/bounswe2025group2/issues/558))
+* ✅ Containerization for deployment ([#593](https://github.com/bounswe/bounswe2025group2/issues/593))
+
+**In Progress:**
+
+* 🔄 Terms of Use text ([#374](https://github.com/bounswe/bounswe2025group2/issues/374))
+
+**Planned (from meeting notes):**
+
+* Right to be forgotten supported
+* Django cross-domain request blocking planned (backend)
+* HTTPS for data in transit
+
+**Gaps:**
+
+* Privacy Policy not yet created
+* Cookie consent UI not implemented
+* Data retention policy not displayed to users
+* User data export functionality not present
+* Encryption at rest not verified
+* In-app privacy settings not comprehensive
+
+**Action Plan:**
+
+* Complete Terms of Use ([#374](https://github.com/bounswe/bounswe2025group2/issues/374))
+* Create Privacy Policy (coordinate with backend team)
+* Add Privacy Policy display in app settings
+* Add cookie consent if web views are used
+* Document and display data retention policies
+* Implement user data export feature if feasible
+
+---
+
+### 🌐 Web Frontend
+
+**Status:** [To be filled by web team]
+
+**Completed:**
+
+* *[Web team to add - HTTPS, CSRF, privacy UI]*
+
+**In Progress:**
+
+* *[Web team to add]*
+
+**Gaps:**
+
+* *[Web team to add]*
+
+**Action Plan:**
+
+* *[Web team to add]*
+
+---
+
+### ⚙️ Backend
+
+**Status:** [To be filled by backend team]
+
+**Completed:**
+
+* *[Backend team to add - HTTPS, CSRF, Django security, encryption, data policies]*
+
+**Gaps:**
+
+* *[Backend team to add - Privacy Policy, data export APIs, retention automation]*
+
+**Action Plan:**
+
+* *[Backend team to add]*
+
+---
+
+## Principle: Transparency & Accountability
+
+### 📱 Mobile Frontend
+
+**Status:** Limited (~40%)
+
+**Completed:**
+
+* ✅ Clear navigation and user flows
+* ✅ Toast notifications for user feedback ([#612](https://github.com/bounswe/bounswe2025group2/issues/612))
+* ✅ Error messages displayed to users
+
+**Gaps:**
+
+* Algorithm explanations not provided (e.g., AI suggestions, recommendations)
+* Data usage transparency not displayed
+* Decision traceability not visible to users
+* System limitations not clearly communicated
+
+**Action Plan:**
+
+* Add explanatory text for AI features (goal suggestions, chatbot)
+* Display data usage information in settings/privacy page
+* Document known limitations in help/about section
+
+---
+
+### 🌐 Web Frontend
+
+**Status:** [To be filled by web team]
+
+**Completed:**
+
+* *[Web team to add]*
+
+**Gaps:**
+
+* *[Web team to add]*
+
+**Action Plan:**
+
+* *[Web team to add]*
+
+---
+
+### ⚙️ Backend
+
+**Status:** [To be filled by backend team]
+
+**Completed:**
+
+* *[Backend team to add - API documentation, logging, audit trails]*
+
+**Gaps:**
+
+* *[Backend team to add - algorithm documentation, bias audits]*
+
+**Action Plan:**
+
+* *[Backend team to add]*
+
+---
+
+## Principle: Fairness & Non-Discrimination
+
+### 📱 Mobile Frontend
+
+**Status:** Good Intent (~60%)
+
+**Completed:**
+
+* ✅ Inclusive design principles applied
+* ✅ Equitable access to features (no paywalls)
+* ✅ Mentor system promotes accessibility to coaching
+
+**Gaps:**
+
+* Bias audit of displayed content/recommendations not performed
+* No formal testing for demographic fairness
+* Algorithm bias in AI features not assessed
+
+**Action Plan:**
+
+* Review AI suggestion algorithms for potential bias (coordinate with backend)
+* Test with diverse user demographics if possible
+* Document fairness considerations in AI features
+
+---
+
+### 🌐 Web Frontend
+
+**Status:** [To be filled by web team]
+
+**Completed:**
+
+* *[Web team to add]*
+
+**Gaps:**
+
+* *[Web team to add]*
+
+**Action Plan:**
+
+* *[Web team to add]*
+
+---
+
+### ⚙️ Backend
+
+**Status:** [To be filled by backend team]
+
+**Completed:**
+
+* *[Backend team to add - fair data access, unbiased algorithms]*
+
+**Gaps:**
+
+* *[Backend team to add - bias audits, fairness testing]*
+
+**Action Plan:**
+
+* *[Backend team to add]*
+
+---
+
+## Additional: Testing & Quality Assurance
+
+### 📱 Mobile Frontend
+
+**Status:** Strong Progress (~75%)
+
+**Completed:**
+
+* ✅ Home page unit tests ([#509](https://github.com/bounswe/bounswe2025group2/issues/509))
+* ✅ Settings page unit tests ([#508](https://github.com/bounswe/bounswe2025group2/issues/508))
+* ✅ Forum page unit tests ([#517](https://github.com/bounswe/bounswe2025group2/issues/517))
+* ✅ Profile page unit tests ([#563](https://github.com/bounswe/bounswe2025group2/issues/563))
+* ✅ Goal warning tests ([#583](https://github.com/bounswe/bounswe2025group2/issues/583))
+* ✅ Bug fixes: AI Chat ([#578](https://github.com/bounswe/bounswe2025group2/issues/578)), Chat ([#573](https://github.com/bounswe/bounswe2025group2/issues/573)), Challenge HTTPS ([#595](https://github.com/bounswe/bounswe2025group2/issues/595))
+
+**In Progress:**
+
+* 🔄 Mentor search page unit tests ([#627](https://github.com/bounswe/bounswe2025group2/issues/627)) - Due: 04/12/2025
+* 🔄 Mentor table unit tests ([#628](https://github.com/bounswe/bounswe2025group2/issues/628)) - Due: 06/12/2025
+* 🔄 Acceptance test planning ([#631](https://github.com/bounswe/bounswe2025group2/issues/631))
+
+**Gaps:**
+
+* Test coverage percentage not formally tracked (target: ≥90%)
+* Integration tests not documented
+* End-to-end tests not mentioned
+* Automated accessibility tests not set up
+* Performance testing not documented
+
+**Action Plan:**
+
+* Complete ongoing unit tests
+* Set up coverage reporting tools
+* Define integration test strategy
+* Consider E2E testing framework for critical flows
+* Add performance benchmarks for key screens
+
+---
+
+### 🌐 Web Frontend
+
+**Status:** [To be filled by web team]
+
+**Completed:**
+
+* *[Web team to add - unit tests, integration tests]*
+
+**In Progress:**
+
+* *[Web team to add]*
+
+**Gaps:**
+
+* *[Web team to add]*
+
+**Action Plan:**
+
+* *[Web team to add]*
+
+---
+
+### ⚙️ Backend
+
+**Status:** [To be filled by backend team]
+
+**Completed:**
+
+* *[Backend team to add - API tests, integration tests, security tests]*
+
+**Gaps:**
+
+* *[Backend team to add]*
+
+**Action Plan:**
+
+* *[Backend team to add]*
+
+---
+
+## Additional: Code Quality & Standards
+
+### 📱 Mobile Frontend
+
+**Status:** Assumed Good (~80%)
+
+**Completed (Assumed from meeting notes):**
+
+* ✅ ESLint/Prettier conventions
+* ✅ CI/CD lint/test gating
+* ✅ Modern codebase with Material 3 migration ([#600](https://github.com/bounswe/bounswe2025group2/issues/600))
+* ✅ Containerization ([#593](https://github.com/bounswe/bounswe2025group2/issues/593))
+
+**Gaps:**
+
+* Mobile-specific linting rules not explicitly documented
+* React Native specific quality checks not verified
+* Code review process not formalized in issues
+
+**Action Plan:**
+
+* Document mobile linting configuration
+* Ensure React Native best practices are enforced
+* Formalize code review checklist
+
+---
+
+### 🌐 Web Frontend
+
+**Status:** [To be filled by web team]
+
+**Completed:**
+
+* *[Web team to add - ESLint, Prettier, code reviews]*
+
+**Gaps:**
+
+* *[Web team to add]*
+
+**Action Plan:**
+
+* *[Web team to add]*
+
+---
+
+### ⚙️ Backend
+
+**Status:** [To be filled by backend team]
+
+**Completed:**
+
+* *[Backend team to add - linting, code quality tools, review process]*
+
+**Gaps:**
+
+* *[Backend team to add]*
+
+**Action Plan:**
+
+* *[Backend team to add]*
+
+---
+
+## Summary: Mobile Frontend Compliance Overview
+
+| Standard/Criterion         | Status                              | Compliance % | Priority Actions                                   |
+| -------------------------- | ----------------------------------- | ------------ | -------------------------------------------------- |
+| WCAG 2.1 AA                | Partial                             | ~70%         | Complete accessibility testing, add alt text audit |
+| Activity Streams 2.0       | Not Implementing (Backend Decision) | N/A          | Maintain internal API docs                         |
+| Internationalization       | Partial                             | ~30%         | Evaluate i18n priority for final delivery          |
+| Inclusive Design           | Excellent                           | ~85%         | User testing with diverse abilities                |
+| Community Health           | Progressing                         | ~50%         | Complete reporting mechanism, contact page         |
+| Harmful Behavior Detection | In Progress                         | ~40%         | Finish reporting UI, display moderation policy     |
+| Privacy & Security         | Good                                | ~65%         | Create Privacy Policy, add consent UI              |
+| Transparency               | Limited                             | ~40%         | Add AI explanations, data usage info               |
+| Fairness                   | Good Intent                         | ~60%         | Bias audit for AI features                         |
+| Testing                    | Strong                              | ~75%         | Complete unit tests, add coverage tracking         |
+| Code Quality               | Good                                | ~80%         | Document linting config                            |
+
+**Overall Mobile Compliance: ~60%**
+
+---
+
+## Next Steps
+
+1. **Web Frontend Team:** Fill in all "[To be filled by web team]" sections
+2. **Backend Team:** Fill in all "[To be filled by backend team]" sections
+3. **All Teams:** Review and coordinate on cross-cutting concerns (Privacy Policy, Terms of Use, API docs, reporting mechanism)
+4. **Lab 8 Deadline:** 02/12/2025 - 23:59
+
+---
+
+**Document prepared by:** Abdullah Umut Hamzaoğulları (Mobile Team)
+**Last updated:** 02/12/2025
+**Related Issues:** [#635](https://github.com/bounswe/bounswe2025group2/issues/635), [#636](https://github.com/bounswe/bounswe2025group2/issues/636)
+
+---
 
 ## 4. User Experience Assessment
 
