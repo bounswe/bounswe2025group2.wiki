@@ -18,9 +18,6 @@
   - [Lab7](https://github.com/bounswe/bounswe2025group2/wiki/Lab7)
   - [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group2/wiki/Lab-7:-Milestone-2-Demo-Preparation)
   - [Lab8](https://github.com/bounswe/bounswe2025group2/wiki/Lab8)
-  - [Lab 8: Lab 8: Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group2/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
-
-
 </details>
 
 
@@ -207,6 +204,7 @@
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11-03-Yusuf-Akdo%C4%9Fan">11-03-YusufAkdogan</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11-10-Yusuf-Akdo%C4%9Fan">11-10-YusufAkdogan</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11-17-Yusuf-Akdo%C4%9Fan">11-17-YusufAkdogan</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11-24-Yusuf-Akdo%C4%9Fan">11-24-YusufAkdogan</a></li>
     </ul>
   </details>
 
