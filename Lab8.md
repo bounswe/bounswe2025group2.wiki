@@ -92,10 +92,12 @@ Reviewed and added my contributions to the lab 8 report.
 
 
 ---------
-
 ## Abdullah Umut Hamzaoğulları
 
-
+- Created comprehensive compliance status documentation for mobile frontend ([#635](https://github.com/bounswe/bounswe2025group2/issues/635))
+- Prepared structured Lab 8 report template for cross-team collaboration ([#636](https://github.com/bounswe/bounswe2025group2/issues/636))
+- Analyzed 60+ mobile-related issues to assess compliance with W3C standards and design criteria, documenting mobile frontend status (~60% overall) across 11 standards including WCAG 2.1 AA, internationalization, inclusive design, and privacy & security
+- Identified compliance gaps and created actionable plans with deadlines for improving standards adherence before final delivery
 
 
 ---------
