@@ -37,8 +37,6 @@ All of the requirements above are planned for implementation and will be deliver
 - We will add linking functionality between glossary and other parts of the app, primarily chat
 - The Glossary implementation will be moved to backend properly
 
----
-
 
 ---
 
