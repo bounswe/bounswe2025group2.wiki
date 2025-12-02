@@ -6,80 +6,39 @@
 
 ## 1. Revisit Requirements
 
-### Current Status
-The project has a working backend and frontend with core models and many endpoints implemented. Authentication (signup/login) exists in a basic form. Frontend screens for main flows are present but have responsiveness and error-state gaps. Unit tests exist for some modules; integration and E2E tests are incomplete. CI workflows are present but need additional jobs (coverage, lint gating, E2E). Documentation (README) is available; API docs and privacy notes are incomplete. Accessibility and security checks have started but require remediation.
 
-### Requirements Coverage
-Below is the prioritized list of main requirements and their current implementation status.
+As we approach the final delivery, we reviewed our current progress and identified the remaining requirements that will be completed. Below is a summary of the requirements planned for the final submission, along with our approach for completing them.
 
-| Requirement ID | Description | Status | Priority |
-|----------------|-------------|--------|----------|
-| REQ-001 | Authentication: signup, login, logout, password reset, session management | ☐ Complete / ☑ In Progress / ☐ Not Started | High |
-| REQ-002 | Core content features: create/edit/delete posts, like, comment, view feed | ☐ Complete / ☑ In Progress / ☐ Not Started | High |
-| REQ-003 | Search & filter posts; basic ranking/sorting | ☐ Complete / ☑ In Progress / ☐ Not Started | Medium |
-| REQ-004 | API documentation (OpenAPI/Swagger) for public endpoints | ☐ Complete / ☑ In Progress / ☐ Not Started | High |
-| REQ-005 | Frontend responsive layouts (mobile/tablet/desktop) and error states | ☐ Complete / ☑ In Progress / ☐ Not Started | High |
-| REQ-006 | Test automation: unit, integration, E2E acceptance tests | ☐ Complete / ☑ In Progress / ☐ Not Started | High |
-| REQ-007 | CI: lint, tests, build, E2E job | ☐ Complete / ☑ In Progress / ☐ Not Started | High |
-| REQ-008 | Accessibility (WCAG AA basic) and basic OWASP mitigations | ☐ Complete / ☑ In Progress / ☐ Not Started | High |
-| REQ-009 | Documentation: user guide & developer setup notes | ☐ Complete / ☑ In Progress / ☐ Not Started | Medium |
-| REQ-010 | Advanced features (analytics, extended roles) | ☐ Complete / ☐ In Progress / ☑ Not Started | Low |
+#### Requirements Planned for Final Delivery
 
-### Requirements for Final Delivery
-For final delivery we will include:
-- REQ-001 through REQ-009 (core auth, content features, search, docs, testing, CI, accessibility, security).
-- REQ-010 will be deferred as future work (explicitly documented).
+- **Preferred Sports Section in Mobile Profiles** (1.1.1.8)  
+  We will extend the mobile user profile with a new “Preferred Sports” section. Backend support for storing preferences already exists, and the remaining work focuses on implementing the mobile UI and connecting it to the profile update flow. We do not need to extend web because it already supports it.
 
-### Outstanding Requirements
-List of requirements not yet fully implemented or needing polish before final delivery:
-- Complete role-based access controls and session hardening (REQ-001).
-- Finish and stabilize core endpoints and add missing integration tests (REQ-002, REQ-003).
-- Complete OpenAPI/Swagger docs with examples (REQ-004).
-- Fix frontend responsiveness across breakpoints and add robust empty/error states (REQ-005).
-- Implement E2E acceptance tests and integrate into CI (REQ-006, REQ-007).
-- Resolve accessibility issues identified by automated scans (REQ-008).
-- Add privacy short statement and developer onboarding docs (REQ-009).
+- **Bookmarking Functionality in the Forum** (1.1.3.3)  
+  Bookmarking will allow users to save forum posts for later access. This will include UI additions to post detail and list screens, along with backend integration for storing and retrieving bookmarks. Also we wll add notification functionality for these bookmarks. Every time a comment is posted in a bookmarked thread we will receive a notification
 
-#### Implementation Plan
-For each outstanding requirement the plan is listed below.
+- **Reporting Functionality & Report Processing Mechanism** (1.1.3.6)  
+  Users will be able to report inappropriate or harmful content. The reporting UI will be added, and a review-processing mechanism will be implemented on the admin side of django to handle submitted reports. Glossary additions can be handled from here too but the discussions still continue.
 
-- **Requirement:** REQ-001 — Authentication (roles & session hardening)  
-  - **Current Gap:** Only basic signup/login exists; no password-reset flow, incomplete token/session expiry and role enforcement.  
-  - **Action Items:** Implement password reset flow (email mock for tests), enforce token expiry and refresh, add role checks on protected endpoints, add more auth integration tests.  
-  - **Timeline:** Sprint A (2025-12-02 — 2025-12-09)  
-  - **Assigned To:** @Ayhan-coder (owner), reviewer: @memberB
+- **Edit/Delete Own Posts on Mobile** (1.1.3.9)  
+  Mobile users will be able to edit or delete their own forum posts. Backend operations already support this and web already has it; the remaining effort involves exposing these actions in the mobile UI and ensuring proper permission checks.
 
-- **Requirement:** REQ-002 — Core content flows (stability & tests)  
-  - **Current Gap:** Some endpoints missing or unstable; UI lacks error states for create/edit/delete.  
-  - **Action Items:** Complete missing endpoints, add integration tests for create/edit/delete and permission checks, add UI validation and global error banner.  
-  - **Timeline:** Sprint A (2025-12-02 — 2025-12-09)  
-  - **Assigned To:** @memberB
+- **Disable Notification Button** (1.1.5.1)  
+  A toggle option will be added to allow users to disable certain notifications. 
 
-- **Requirement:** REQ-006/007 — Test automation & CI E2E integration  
-  - **Current Gap:** E2E not implemented; CI lacks E2E job and coverage gating.  
-  - **Action Items:** Create Playwright test suite skeleton, author core E2E test cases (auth/post/search), add CI job to run E2E on main/merge, enforce lint in PRs.  
-  - **Timeline:** Sprint B (2025-12-10 — 2025-12-16)  
-  - **Assigned To:** @memberC
+- **Challenge History in Mobile** 5(1.2.4.5)  
+ We will make it possible for users to see inactive and completed challenges
 
-- **Requirement:** REQ-005 — Frontend responsiveness & UX polish  
-  - **Current Gap:** Layout issues on small viewports; missing empty/error states.  
-  - **Action Items:** Fix CSS and layout for breakpoints, standardize spacing/typography, implement empty state components, add keyboard accessibility fixes.  
-  - **Timeline:** Sprint A & B (start Sprint A)  
-  - **Assigned To:** @memberD
 
-- **Requirement:** REQ-004 — API docs  
-  - **Current Gap:** Partial docs in README; no OpenAPI spec.  
-  - **Action Items:** Produce OpenAPI spec, add examples and publish in repo/docs, add short usage examples to README.  
-  - **Timeline:** Sprint A (2025-12-02 — 2025-12-09)  
-  - **Assigned To:** @memberE
 
-### Instructor Feedback Integration
-Instructor feedback from demos emphasized:
-- Improve authentication flow clarity and robustness (error messages, password reset).
-- Polish profile page and feed visual clarity.
-- Increase test coverage and make CI reliable for demos.
+All of the requirements above are planned for implementation and will be delivered in the final submission. Also we currently don't have glossary and unit test requirements before the final milestone. They will also be based on those requirements. We currently have the following problems with them:
+- Mobil needs more unit tests
+- Glossary is a static page right now. We will add some functionality to make additions for coaches
+- We will add linking functionality between glossary and other parts of the app, primarily chat
+- The Glossary implementation will be moved to backend properly
 
-We incorporated this by prioritizing auth hardening, UX polish for profile/feed, and acceptance tests for demo flows in the sprint plan. Demo rehearsal is scheduled two days before final delivery.
+---
+
 
 ---
 
