@@ -161,101 +161,29 @@ We will validate we’re building the right thing by:
 
 ## 4. User Experience Assessment
 
-### User Feedback Summary
-Feedback from demo presentations and stakeholder reviews:
-- Authentication flow needs clearer messaging and a password reset option.
-- Profile page and feed layout require better spacing and clearer affordances.
-- Mobile viewports have content overflow and some controls are hard to reach.
-- Missing informative empty states and contextual help.
+### Feedback Received in MVP Demo
 
-#### Positive Feedback
-- Core features (posting, feed, basic interaction) are conceptually clear and mostly functional.
-- Visual design has a coherent base; team uses consistent color palette.
+- (**UX**) Increase the number of **Goal Types** to offer users more choices.
+- (**UX**) Add **user search** functionality on the chat page to make finding users easier.
+- (**UX**) Link **glossary terms** to chat or forum content.
+- (**UX**) Add **predefined target units** for goals (users can still enter custom units).
 
-#### Areas for Improvement
-- Authentication UX and error messaging.
-- Mobile responsiveness and touch target sizes.
-- Empty/error states and onboarding for new users.
-- Keyboard navigation and focus indicators.
+### UX Improvement Goals
 
-### UX Issues Identified
+- Add **bookmarking** for forum threads.
+- Add a **“Chat with User”** button on user profiles.
+- Add **thread search** capability.
+- Add **AI chat formatting** (preferably Markdown).
+- Add the ability to **disable notifications**.
+- Add **more specific notification content** (e.g., include thread title).
+- Improve the **Settings** page layout and usability.
 
-| Issue ID | Description | Severity | User Impact | Source |
-|----------|-------------|----------|-------------|--------|
-| UX-001 | Authentication error messages unclear; missing password reset | High | Blocks users from recovering access | Demo / Instructor feedback |
-| UX-002 | Feed/profile overflow on small screens; buttons overlap | High | Poor mobile usability | Demo / User testing |
-| UX-003 | Missing empty and error states for lists and search | Medium | Confusing when no content present | Stakeholder feedback |
-| UX-004 | Some interactive components lack keyboard support | Medium | Accessibility barrier for keyboard users | Accessibility scan / Demo |
-
-### UX Improvement Plan
-
-#### Priority Improvements
-
-1. **Issue:** UX-001 — Authentication clarity & password reset  
-   - **Proposed Solution:** Add inline validation with clear messages; implement password reset flow (email mock) and success/failure states.  
-   - **Expected Impact:** Reduced user frustration; smoother onboarding/recovery.  
-   - **Timeline:** Sprint A (complete by 2025-12-09)  
-   - **Assigned To:** @Ayhan-coder
-
-2. **Issue:** UX-002 — Mobile layout fixes for feed/profile  
-   - **Proposed Solution:** Adjust CSS breakpoints, increase spacing, ensure responsive grid and test at 320/375/768 widths. Add test cases for breakpoints.  
-   - **Expected Impact:** Improved mobile usability and demo reliability.  
-   - **Timeline:** Sprint A & B (start fixes in Sprint A, finalize in Sprint B)  
-   - **Assigned To:** @memberD
-
-3. **Issue:** UX-003 — Empty/error states  
-   - **Proposed Solution:** Design and implement standardized empty-state components with CTAs and helpful copy. Add global error banner component.  
-   - **Expected Impact:** Clearer UX when no data or when server errors occur.  
-   - **Timeline:** Sprint A (2025-12-02 — 2025-12-09)  
-   - **Assigned To:** @memberB
-
-### UX Goals for Final Delivery
-1. All primary user flows (signup/login, create post, search, profile edit) are usable and demonstrable within a 5–10 minute demo without developer intervention.
-2. Mobile and desktop breakpoints render without layout overflow; touch targets and controls are reachable.
-3. Authentication flows provide clear inline feedback and recovery options (password reset).
-
-### UX Validation Plan
-- Automated visual regression for key pages (optional quick check).
-- Manual checklist for demo flows executed by a reviewer prior to demo.
-- Run basic accessibility (axe) checks and manual keyboard navigation tests.
-- Collect quick stakeholder acceptance after final rehearsal.
 
 ---
 
 ## 5. Summary and Next Steps
 
-### Key Takeaways
-- Core functionality is implemented but needs stability, tests, and polish for demo-ready final delivery.
-- Authentication, CI/test automation, documentation, and accessibility are the highest-priority remaining items.
-- Instructor feedback has been integrated by reprioritizing authentication robustness, UX polish for profile/feed, and creation of acceptance tests for demo flows.
 
-### Action Items
-| Priority | Action Item | Owner | Deadline | Status |
-|----------|-------------|-------|----------|--------|
-| High | Finish auth (password reset, token expiration, role checks) | @Ayhan-coder | 2025-12-09 | ☐ Not Started |
-| High | Stabilize core endpoints + integration tests (posts, permissions) | @memberB | 2025-12-09 | ☐ Not Started |
-| High | Implement E2E acceptance tests and integrate into CI | @memberC | 2025-12-16 | ☐ Not Started |
-| High | Fix major mobile responsiveness issues | @memberD | 2025-12-09 → 2025-12-16 | ☐ Not Started |
-| Medium | Publish OpenAPI docs with examples | @memberE | 2025-12-09 | ☐ Not Started |
-| Medium | Run dependency audit and fix critical vulnerabilities | @Ayhan-coder | 2025-12-09 | ☐ Not Started |
-| Medium | Accessibility remediation (axe critical items) | @memberD | 2025-12-16 | ☐ Not Started |
-
-### Risk Assessment
-
-| Risk | Impact | Likelihood | Mitigation Strategy |
-|------|--------|------------|---------------------|
-| Missing demo-ready authentication | High | Medium | Prioritize auth in Sprint A; demo rehearsal 48h before delivery |
-| Flaky E2E tests delaying CI | Medium | Medium | Start E2E early, use fixtures/mocks, stabilize tests in Sprint B |
-| Critical dependency vulnerability discovered late | High | Low-Medium | Run audits early, assign immediate fixes, freeze non-essential changes if needed |
-| Time/resource constraints | High | Medium | De-scope non-critical features (REQ-010); focus on making core demoable |
-
-### Timeline to Final Delivery
-- Sprint A (Priority fixes): 2025-12-02 — 2025-12-09  
-  - Tasks: Auth hardening, core endpoint stabilization, API docs, responsive UI fixes, unit/integration tests
-- Sprint B (Acceptance & polish): 2025-12-10 — 2025-12-16  
-  - Tasks: E2E tests, accessibility fixes, CI enhancements, final polish
-- Demo Rehearsal: 2025-12-14 — 2025-12-15  
-- Final Delivery / Demo: Target end of Sprint B (by 2025-12-16)
 
 ---
 
