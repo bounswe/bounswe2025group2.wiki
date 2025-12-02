@@ -76,6 +76,8 @@ Reviewed and added my contributions to the lab 8 report.
 ## Yusuf Akdoğan
 
 
+- Wrote revisit requirements part of [this report](https://github.com/bounswe/bounswe2025group2/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) with Güney.
+- Actively participated in discussions about future workloads and the features that will be implemented
 
 
 ---------
