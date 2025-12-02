@@ -1,6 +1,6 @@
 # Lab 8 report
 
-Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/wiki/Notes-for-Lab-8)
+Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/wiki/Lab8%E2%80%90Notes)
 
 
 
@@ -79,6 +79,8 @@ Reviewed and added my contributions to the lab 8 report.
 
 ## Volkan Bora Seki
 
+- Took the meeting notes [#642](https://github.com/bounswe/bounswe2025group2/issues/642)
+- Actively participated on discussed about the lecture's topics as I attended
 
 ---------
 
