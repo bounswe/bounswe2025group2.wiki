@@ -46,7 +46,7 @@ Reviewed and added my contributions to the lab 8 report.
 
 
 ## Güney Yüksel
-- Co-wrote the **Revisit Requirements** part with Yusuf.
+- Co-wrote the [Revisit Requirements](https://github.com/bounswe/bounswe2025group2/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#1-revisit-requirements) part with Yusuf.
 
 ---------
 
