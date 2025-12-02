@@ -7,7 +7,8 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 ## Alperen Akyol
 
- - Added User Experience Assessment to the Lab 8: Requirements Review & Acceptance Planning [page](https://github.com/bounswe/bounswe2025group2/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#4-user-experience-assessment). [#630](https://github.com/bounswe/bounswe2025group2/issues/630)
+ - Added User Experience Assessment to the Lab 8: Requirements Review & Acceptance Planning [page](https://github.com/bounswe/bounswe2025group2/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#4-user-experience-assessment). 
+ - Worked on [#630](https://github.com/bounswe/bounswe2025group2/issues/630).
  - Reviewed [#631](https://github.com/bounswe/bounswe2025group2/issues/631).
  
 
