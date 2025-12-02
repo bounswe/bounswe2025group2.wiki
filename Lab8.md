@@ -73,7 +73,9 @@ Reviewed and added my contributions to the lab 8 report.
 
 ## Doran Pamukçu
 
-
+- Participated to the discussion related to compliance, and future planning
+- Created the issue [#643](https://github.com/bounswe/bounswe2025group2/issues/643) for future week
+- Worked on the lab report compliance part[#633](https://github.com/bounswe/bounswe2025group2/issues/633)
 
 ---------
 
