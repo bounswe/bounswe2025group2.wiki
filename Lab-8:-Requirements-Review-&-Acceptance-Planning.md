@@ -137,117 +137,27 @@ We will validate we’re building the right thing by:
 
 ## 3. Current Compliance Status
 
-### Standards Overview
+### Current Compliance Status (Web)
 
-* Code style and quality: ESLint/Prettier conventions
-* Testing standards: minimum coverage for critical modules
-* Security: OWASP Top 10 mitigations and dependency audits
-* Accessibility: WCAG 2.1 AA basics
-* API: OpenAPI specification for endpoints
-* CI/CD best practices: lint/test gating
+#### 1. W3C Web Content Accessibility Guidelines (WCAG) 2.1
+*   **Status:** **Partially Compliant**
+*   **Implemented:** The Web Frontend currently follows consistent and predictable navigation patterns.
+*   **Gaps:** Full compatibility with assistive technologies (screen readers) and comprehensive text alternatives (`alt` text) for non-text content are currently pending implementation in the web views.
 
-### Compliance Assessment
+#### 2. W3C Internationalization (i18n)
+*   **Status:** **Compliant**
+*   **Implemented:** The Web Application fully supports UTF-8 encoding (verified in `index.html`) to handle diverse character sets.
+*   **Future Scope:** Support for standard language tags (BCP 47), bidirectional scripts (RTL/LTR), and locale-appropriate currency formats will be addressed in later milestones.
 
----
+#### 3. Privacy and Security Standards (GDPR/KVKK)
+*   **Status:** **Partially Compliant**
+*   **Implemented:** The Web platform supports the "right to be forgotten" (account deletion) and adheres to the principle of data minimization.
+*   **Gaps:** Full HTTPS encryption for data in transit (between the web client and server) and strict Django cross-domain request blocking (CORS/CSRF) are identified as critical additions for the final delivery.
 
-#### Standard 1: Code Quality (ESLint / Prettier)
+#### 4. W3C Activity Streams 2.0
+*   **Status:** **Planned**
+*   **Gaps:** The standardization of user activities (posts, challenges) into the Activity Streams 2.0 JSON-LD format is currently not implemented in the web client's data consumption layer and is scheduled for the next phase.
 
-**📱 Frontend (Mobile/Web)**
-
-* **Status:** ☐ Fully Compliant / ☐ Partially Compliant / ☐ Non-Compliant
-* **Gaps:**
-* **Action Plan:**
-* **Owner:**
-
-**⚙️ Backend**
-
-* **Status:** ☐ Fully Compliant / ☐ Partially Compliant / ☐ Non-Compliant
-* **Gaps:**
-* **Action Plan:**
-* **Owner:**
-
----
-
-#### Standard 2: Security (OWASP Top 10)
-
-**📱 Frontend (Mobile/Web)**
-
-* **Status:** ☐ Fully Compliant / ☐ Partially Compliant / ☐ Non-Compliant
-* **Gaps:**
-* **Action Plan:**
-* **Owner:**
-
-**⚙️ Backend**
-
-* **Status:** ☐ Fully Compliant / ☐ Partially Compliant / ☐ Non-Compliant
-* **Gaps:**
-* **Action Plan:**
-* **Owner:**
-
----
-
-#### Standard 3: Accessibility (WCAG 2.1 AA)
-
-**📱 Frontend (Mobile/Web)**
-
-* **Status:** ☐ Fully Compliant / ☐ Partially Compliant / ☐ Non-Compliant
-* **Gaps:**
-* **Action Plan:**
-* **Owner:**
-
-**⚙️ Backend**
-
-* **Status:** ☐ N/A
-* **Action Plan:**
-* **Owner:**
-
----
-
-#### Standard 4: API Documentation (OpenAPI)
-
-**📱 Frontend (Mobile/Web)**
-
-* **Status:** ☐ N/A
-* **Action Plan:**
-* **Owner:**
-
-**⚙️ Backend**
-
-* **Status:** ☐ Fully Compliant / ☐ Partially Compliant / ☐ Non-Compliant
-* **Gaps:**
-* **Action Plan:**
-* **Owner:**
-
----
-
-### Compliance Verification Plan
-
-**Frontend Verification:**
-
-* [ ] Lint + test checks in CI
-* [ ] Automated accessibility scan
-* [ ] Manual device accessibility check
-
-**Backend Verification:**
-
-* [ ] Dependency audit
-* [ ] API integration tests
-* [ ] DB migration tests
-
----
-
-### Compliance Checklist (Joint)
-
-| Item                              | Frontend | Backend |
-| :-------------------------------- | :------- | :------ |
-| Code style enforced in CI         | [ ]      | [ ]     |
-| Unit + integration tests          | [ ]      | [ ]     |
-| No high/critical vulnerabilities  | [ ]      | [ ]     |
-| Accessibility violations resolved | [ ]      | N/A     |
-| OpenAPI documentation             | [ ]      | [ ]     |
-| Privacy note added                | [ ]      | [ ]     |
-
----
 
 ## 4. User Experience Assessment
 
