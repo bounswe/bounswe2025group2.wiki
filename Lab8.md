@@ -55,7 +55,7 @@ Reviewed and added my contributions to the lab 8 report.
 ## Ali Ayhan Günder
 
 - Create the Lab8 report template and link the page in sidebar in wiki.
-- İmprove the template of Lab 8: Requirements Review & Acceptance Planning that made of berkay, with using github copilot [#632](https://github.com/bounswe/bounswe2025group2/issues/639).
+- Improve the template of Lab 8: Requirements Review & Acceptance Planning that made of berkay, with using github copilot [#632](https://github.com/bounswe/bounswe2025group2/issues/639).
 - Create some unit tests for mentor search functionality in mobile profile page.[#641](https://github.com/bounswe/bounswe2025group2/pull/641)
 - Prepared comprehansive lab8 report [#632](https://github.com/bounswe/bounswe2025group2/issues/639)
 - Reviewed Umut's issue about lab8 [#636](https://github.com/bounswe/bounswe2025group2/issues/636)
