@@ -180,14 +180,15 @@
   <details>
     <summary>Volkan Bora Seki</summary>
     <ul>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09-22-VolkanBoraSeki" target="_blank">09-22 Weekly Report</a></li>
-            <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09%E2%80%9029%E2%80%90Volkan_Bora_Seki" target="_blank">09-29 Weekly Report</a></li>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9006%E2%80%90VolkanBoraSeki" target="_blank">10-06 Weekly Report</a></li>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9013%E2%80%90VolkanBoraSeki" target="_blank">10-13 Weekly Report</a></li>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9020-Weekly-Effort-VolkanBoraSeki" target="_blank">10-20 Weekly Report</a></li>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9027%E2%80%90effort" target="_blank">10-27 Weekly Report</a></li>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9003-Weekly-report" target="_blank">11-03 Weekly Report</a></li>
-      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9017%E2%80%90VolkanBoraSeki" target="_blank">11-17 Weekly Report</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09-22-VolkanBoraSeki" target="_blank">09-22-VolkanBoraSeki</a></li>
+            <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/09%E2%80%9029%E2%80%90Volkan_Bora_Seki" target="_blank">09-29-VolkanBoraSeki</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9006%E2%80%90VolkanBoraSeki" target="_blank">10-06-VolkanBoraSeki</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9013%E2%80%90VolkanBoraSeki" target="_blank">10-13-VolkanBoraSeki</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9020-Weekly-Effort-VolkanBoraSeki" target="_blank">10-20-VolkanBoraSeki</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/10%E2%80%9027%E2%80%90effort" target="_blank">10-27-VolkanBoraSeki</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9003-Weekly-report" target="_blank">11-03-VolkanBoraSeki</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9017%E2%80%90VolkanBoraSeki" target="_blank">11-17-VolkanBoraSeki</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9024%E2%80%90Volkan-Bora-Seki" target="_blank">11-24-VolkanBoraSeki</a></li>
 </details>
   <details>
     <summary>Yusuf Akdoğan</summary>
