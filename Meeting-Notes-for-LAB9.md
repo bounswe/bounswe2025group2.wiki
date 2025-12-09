@@ -59,7 +59,7 @@
 ### Bug Reports (Mobile)
 - Profile picture not visible on Home and Forum pages (reported by Ali) → high-priority fix this week.
 
-### New Features & Improvements (Decided & Assigned)
+### Action Items
 
 | Feature / Task                              | Platform       | Assigned To           | Priority |
 |---------------------------------------------|----------------|-----------------------|----------|
