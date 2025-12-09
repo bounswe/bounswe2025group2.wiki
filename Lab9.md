@@ -62,9 +62,9 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 ## Doran Pamukçu
 
-- Participated to the discussion related to compliance, and future planning
-- Created the issue [#643](https://github.com/bounswe/bounswe2025group2/issues/643) for future week
-- Worked on the lab report compliance part[#633](https://github.com/bounswe/bounswe2025group2/issues/633)
+- Participated to the discussion related to demo preparation
+- Created the issue [#656](https://github.com/bounswe/bounswe2025group2/issues/656) for my future week tasks
+- Prepared the lab report for demo preparation [#654](https://github.com/bounswe/bounswe2025group2/issues/654) [wiki_link](https://github.com/bounswe/bounswe2025group2/wiki/Lab-9:-Milestone-3-Demo-Preparation)
 
 ---------
 
