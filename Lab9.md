@@ -23,14 +23,14 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 --------
 
 
+
 ## Berkay Buğra Gök
 
 
-- I have joined the discussions about the planning for the rest of the project, until the final milestone
-- I have written the test and acceptance part (Part 2)for the Lab 8 report: [Lab 8: Requirements Review & Acceptance Planning](https://github.com/bounswe/bounswe2025group2/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
-- Reviewed the [#630](https://github.com/bounswe/bounswe2025group2/issues/630), for the UX feedbacks.
-- I opened [#640](https://github.com/bounswe/bounswe2025group2/issues/640), for integrating End-to-End testing
-- Added my contribution to Lab 8 Report
+- I have joined the discussions about the planning making the final milestone preparation
+- I made research to find resources that will make our platform more domain focused.
+- Found a promising external API and opened [the issue](https://github.com/bounswe/bounswe2025group2/issues/651) to make a detailed investigation and POC using that (or a similar) external API
+- Took the task to enhance the glossary of our platform.[#653](https://github.com/bounswe/bounswe2025group2/issues/653)
 
 
 
