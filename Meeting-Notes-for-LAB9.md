@@ -65,7 +65,6 @@
 | Feature / Task                              | Platform       | Assigned To           | Priority |
 |---------------------------------------------|----------------|-----------------------|----------|
 | Dynamic Glossary (CRUD + proposal workflow) | Web + Mobile   | Doran / Güney         | High     |
-| Reporting + User Ban Mechanism              | Web + Mobile   | Burak / Talha         | High     |
 | Login Streak Display & Counter              | Mobile Profile | Alperen               | Medium   |
 | Send Challenge from Mentor via Chat         | Web + Mobile   | Volkan /  Ayhan       | High     |
 | User Search Functionality                   | Web            | Güney                 | Medium   |
