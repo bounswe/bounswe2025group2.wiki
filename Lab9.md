@@ -38,7 +38,8 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
  
 
 ## Talha Başıbüyük
-
+- Participated in the discussions.
+- Helped error-check [Lab 9 Meeting Notes](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-Notes-for-LAB9)
 
 
 ---------
