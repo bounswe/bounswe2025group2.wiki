@@ -72,6 +72,7 @@
 | Widen the Goal types            | Backen + Web         | Alperen                  | 
 | Adding predefined unit types to goals           | Backend + Web         | Alperen                  |
 | Accessing chat from user profile        | Mobile + Web         | Umut                  |
+| Accessing profile page from chat        |   Web         |     Doran                  |
 
 
 
