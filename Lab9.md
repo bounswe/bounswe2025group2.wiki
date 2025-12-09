@@ -87,10 +87,8 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 ## Abdullah Umut Hamzaoğulları
 
 - Actively participated in Milestone 3 Demo Preparation planning and documentation ([#655](https://github.com/bounswe/bounswe2025group2/issues/655))
-- Contributed to the comprehensive Demo Plan document, including demo-data strategy with user personas (Alex and Coach Sarah), pre-populated content (goals, challenges, forums, notifications, AI advice), and detailed presentation flow (~7 minute walkthrough)
 - Helped define scenario flows and use-case alignment to showcase GenFit's social, fitness tracking, AI Tutor, and real-time coaching capabilities across web and mobile platforms
 - Created and documented domain-specific image generation investigation issue ([#652](https://github.com/bounswe/bounswe2025group2/issues/652)) exploring Nano Banana and Qwen APIs for exercise tutorial content generation
-- Reviewed and enhanced narrative clarity for demo storyboards, ensuring coverage of goal tracking, challenge leaderboards, community interaction (forums, upvoting, subcomments), glossary features, and coach-client messaging workflows
 
 
 ---------
