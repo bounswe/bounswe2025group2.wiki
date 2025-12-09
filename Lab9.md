@@ -50,10 +50,10 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 ## Ali Ayhan Günder
 
-- Designed and created the template of Lab 9 contribution report and link the meeting notes 7 to it.
-- Prepared comprehansive milestone 7 notes for lab 9 [#649](https://github.com/bounswe/bounswe2025group2/issues/639)
-- Reviewed Umut's issue about lab8 [#636](https://github.com/bounswe/bounswe2025group2/issues/636)
-- Reviewed Volkan's issue about lab8 [#642](https://github.com/bounswe/bounswe2025group2/issues/642)
+- Designed and created the template of Lab 9 contribution report and link the meeting notes 7 to it. 
+- Taked notes during lab hours as notetaker. [Meeting Notes](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-Notes-for-LAB9)
+- Prepared comprehansive milestone 7 notes for lab 9 [#649](https://github.com/bounswe/bounswe2025group2/issues/649)
+- Participated to the discussion related to compliance, and future planning
 
 
 
