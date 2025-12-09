@@ -65,10 +65,11 @@
 |---------------------------------------------|----------------|-----------------------|----------|
 | Dynamic Glossary (CRUD + proposal workflow) | Web + Mobile   | Doran / Güney         | High     |
 | Login Streak Display & Counter              | Mobile Profile | Alperen               | Medium   |
-| Send Challenge from Mentor via Chat         | Web + Mobile   | Volkan /  Ayhan       | High     |
+| Send Challenge via Chat         | Web + Mobile   | Volkan /  Ayhan       | High     |
 | User Search Functionality                   | Web            | Güney                 | Medium   |
 | Chat Search Functionality                   | Web + Mobile   | Berkay / Ayhan        | Medium   |
 | Fix Profile Picture Display Bug             | Mobile         | Umut                  | High     |
+| Send Glossary item from Chat             | Mobile         | Umut                  | High     |
 
 ---
 ### Next Steps / Action Items
