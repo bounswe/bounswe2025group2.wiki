@@ -63,22 +63,16 @@
 
 | Feature / Task                              | Platform       | Assigned To           | Priority |
 |---------------------------------------------|----------------|-----------------------|----------|
-| Dynamic Glossary (CRUD + proposal workflow) | Web + Mobile   | Berkay / Yusuf         | High     |
-| Login Streak Display & Counter              | Mobile Profile | Güney           | Medium   |
-| Send Challenge via Chat         | Web + Mobile   | Volkan        | High     |
-| User Search Functionality                   | Web            | Güney                 | Medium   |
-| Chat Search Functionality                   | Web + Mobile   | Ahmet / Ayhan        | Medium   |
-| Fix Profile Picture Display Bug             | Mobile         | Umut                  | High     |
-| Send Glossary item from Chat             | Mobile         | Ayhan                  | High     |
-| Widen the Goal types            | Backen + Web         | Alperen                  | High     |
-| Adding predefined unit types to goals           | Backend + Web         | Alperen                  | High     |
+| Dynamic Glossary (CRUD + proposal workflow) | Web + Mobile   | Berkay / Yusuf / Güney (mobile)       | 
+| Login Streak Display & Counter              | Mobile Profile | Güney           |
+| Send Challenge via Chat         |   Mobile   | Volkan        | 
+| Chat User Search Functionality                   | Web            | Doran        | 
+| Fix Profile Picture Display Bug             | Mobile         | Umut                  | 
+| Send Glossary item from Chat             | Mobile + Web       |    Volkan  / Doran              |
+| Widen the Goal types            | Backen + Web         | Alperen                  | 
+| Adding predefined unit types to goals           | Backend + Web         | Alperen                  |
+| Accessing chat from user profile        | Mobile + Web         | Umut                  |
 
 
----
-### Next Steps / Action Items
-- [ ] Fix profile picture bug – deadline 12/12/2025
-- [ ] First full demo rehearsal in Final demo (16/12/2025)
-- [ ] Update project board with new tasks and owners by 11/12/2025
-- [ ] Glossary Refactor mobile and web 12/12/2025
 
 
