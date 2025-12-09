@@ -45,10 +45,6 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 ---------
 
 
-## Güney Yüksel
-- Co-wrote the [Revisit Requirements](https://github.com/bounswe/bounswe2025group2/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#1-revisit-requirements) part with Yusuf.
-
----------
 
 
 
