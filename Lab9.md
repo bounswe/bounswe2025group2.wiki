@@ -86,10 +86,11 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 ---------
 ## Abdullah Umut Hamzaoğulları
 
-- Created comprehensive compliance status documentation for mobile frontend ([#635](https://github.com/bounswe/bounswe2025group2/issues/635))
-- Prepared structured Lab 8 report template for cross-team collaboration ([#636](https://github.com/bounswe/bounswe2025group2/issues/636))
-- Analyzed 60+ mobile-related issues to assess compliance with W3C standards and design criteria, documenting mobile frontend status (~60% overall) across 11 standards including WCAG 2.1 AA, internationalization, inclusive design, and privacy & security
-- Identified compliance gaps and created actionable plans with deadlines for improving standards adherence before final delivery
+- Actively participated in Milestone 3 Demo Preparation planning and documentation ([#655](https://github.com/bounswe/bounswe2025group2/issues/655))
+- Contributed to the comprehensive Demo Plan document, including demo-data strategy with user personas (Alex and Coach Sarah), pre-populated content (goals, challenges, forums, notifications, AI advice), and detailed presentation flow (~7 minute walkthrough)
+- Helped define scenario flows and use-case alignment to showcase GenFit's social, fitness tracking, AI Tutor, and real-time coaching capabilities across web and mobile platforms
+- Created and documented domain-specific image generation investigation issue ([#652](https://github.com/bounswe/bounswe2025group2/issues/652)) exploring Nano Banana and Qwen APIs for exercise tutorial content generation
+- Reviewed and enhanced narrative clarity for demo storyboards, ensuring coverage of goal tracking, challenge leaderboards, community interaction (forums, upvoting, subcomments), glossary features, and coach-client messaging workflows
 
 
 ---------
