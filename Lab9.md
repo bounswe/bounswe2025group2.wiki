@@ -16,9 +16,8 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 ## Ahmet Burak Çiçek
 * Opened issue [#650](https://github.com/bounswe/bounswe2025group2/issues/650): Enhance the unit tests for web profile page
-
-Participated in discussions about the final milestone
-Reviewed and added my contributions to the lab 9 report.
+* Participated in discussions about the final milestone
+* Reviewed and added my contributions to the lab 9 report.
 
 
 --------
