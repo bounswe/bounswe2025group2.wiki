@@ -65,14 +65,12 @@
 | Feature / Task                              | Platform       | Assigned To           | Priority |
 |---------------------------------------------|----------------|-----------------------|----------|
 | Dynamic Glossary (CRUD + proposal workflow) | Web + Mobile   | Doran / Güney         | High     |
-| Admin Panel & User Role (web only)          | Web            | Yusuf                 | High     |
 | Reporting + User Ban Mechanism              | Web + Mobile   | Burak / Talha         | High     |
 | Login Streak Display & Counter              | Mobile Profile | Alperen               | Medium   |
-| Send Challenge from Mentor via Chat         | Web + Mobile   | Volkan                | High     |
+| Send Challenge from Mentor via Chat         | Web + Mobile   | Volkan /  Ayhan       | High     |
 | User Search Functionality                   | Web            | Güney                 | Medium   |
-| Chat Search Functionality                   | Web + Mobile   | Berkay                | Medium   |
-| Muscle Visualization Images                 | Exercise Lib   | Ayhan / Talha         | High     |
-| Fix Profile Picture Display Bug             | Mobile         | Alperen               | High     |
+| Chat Search Functionality                   | Web + Mobile   | Berkay / Ayhan        | Medium   |
+| Fix Profile Picture Display Bug             | Mobile         | Umut                  | High     |
 
 ---
 ### Next Steps / Action Items
