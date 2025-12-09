@@ -34,7 +34,6 @@
   - Mentor → User challenge sending via chat
   - Dynamic glossary with coach moderation
   - Community reporting + admin banning workflow
-  - Muscle-group visualization on exercise cards
   - Login streak gamification
   - Seamless mobile + web experience
 
