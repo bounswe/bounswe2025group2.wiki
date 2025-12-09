@@ -63,8 +63,8 @@
 
 | Feature / Task                              | Platform       | Assigned To           | Priority |
 |---------------------------------------------|----------------|-----------------------|----------|
-| Dynamic Glossary (CRUD + proposal workflow) | Web + Mobile   | Doran / Güney         | High     |
-| Login Streak Display & Counter              | Mobile Profile | -               | Medium   |
+| Dynamic Glossary (CRUD + proposal workflow) | Web + Mobile   | Berkay / Yusuf         | High     |
+| Login Streak Display & Counter              | Mobile Profile | Güney           | Medium   |
 | Send Challenge via Chat         | Web + Mobile   | Volkan        | High     |
 | User Search Functionality                   | Web            | Güney                 | Medium   |
 | Chat Search Functionality                   | Web + Mobile   | Ahmet / Ayhan        | Medium   |
