@@ -15,15 +15,10 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 ----------
 
 ## Ahmet Burak Çiçek
-Opened issues 
-* [#638](https://github.com/bounswe/bounswe2025group2/issues/638): Write Unit Tests for Settings Page
-* [#637](https://github.com/bounswe/bounswe2025group2/issues/637): Complete the Design of the Web Settings Page
-* [#634](https://github.com/bounswe/bounswe2025group2/issues/634): Complete the Backend Part of the Reporting Mechanism for Chat & Forum Pages
-* [#464](https://github.com/bounswe/bounswe2025group2/issues/464): Reporting Mechanism(decided to reopen)
+* Opened issue [#650](https://github.com/bounswe/bounswe2025group2/issues/650): Enhance the unit tests for web profile page
 
-Participated in discussions about the roadmap and Requirements Review & Acceptance Planning. 
-
-Reviewed and added my contributions to the lab 8 report.
+Participated in discussions about the final milestone
+Reviewed and added my contributions to the lab 9 report.
 
 
 --------
