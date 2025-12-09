@@ -71,9 +71,9 @@ Meeting Notes for this lab: [link](https://github.com/bounswe/bounswe2025group2/
 
 ## Volkan Bora Seki
 
-- Took the meeting notes [#642](https://github.com/bounswe/bounswe2025group2/issues/642)
 - Actively participated on discussed about the lecture's topics as I attended
-
+- Actively joined on which features We will Show
+- Handled the Ethernet Connection with the assistants for the presentation.
 ---------
 
 ## Yusuf Akdoğan
