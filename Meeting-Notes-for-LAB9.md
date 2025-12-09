@@ -64,10 +64,10 @@
 | Feature / Task                              | Platform       | Assigned To           | Priority |
 |---------------------------------------------|----------------|-----------------------|----------|
 | Dynamic Glossary (CRUD + proposal workflow) | Web + Mobile   | Berkay / Yusuf / Güney (mobile)       | 
-| Login Streak Display & Counter              | Mobile Profile | Güney           |
+| Login Streak Display & Counter              | Mobile Profile | Güney  / Ayhan        |
 | Send Challenge via Chat         |   Mobile   | Volkan        | 
 | Chat User Search Functionality                   | Web            | Doran        | 
-| Fix Profile Picture Display Bug             | Mobile         | Umut                  | 
+| Fix Profile Picture Display Bug             | Mobile         |    Ayhan                  | 
 | Send Glossary item from Chat             | Mobile + Web       |    Volkan  / Doran              |
 | Widen the Goal types            | Backen + Web         | Alperen                  | 
 | Adding predefined unit types to goals           | Backend + Web         | Alperen                  |
