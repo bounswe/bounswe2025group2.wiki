@@ -1,6 +1,6 @@
 # Meeting Notes
 **Date:** December 9, 2025  
-**Time:** 14:00 – 15:45  
+**Time:** 15:00 – 17:00  
 **Note Taker:** Ali Ayhan Günder  
 ---
 ## Agenda
