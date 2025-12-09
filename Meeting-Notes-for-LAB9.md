@@ -77,7 +77,6 @@
 ---
 ### Next Steps / Action Items
 - [ ] Fix profile picture bug – deadline 12/12/2025
-- [ ] Implement admin panel & moderation tools – 15/12/2025
 - [ ] First full demo rehearsal in Final demo (16/12/2025)
 - [ ] Update project board with new tasks and owners by 11/12/2025
 - [ ] Glossary Refactor mobile and web 12/12/2025
