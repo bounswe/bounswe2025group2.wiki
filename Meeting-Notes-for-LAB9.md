@@ -61,8 +61,8 @@
 
 ### Action Items
 
-| Feature / Task                              | Platform       | Assigned To           | Priority |
-|---------------------------------------------|----------------|-----------------------|----------|
+| Feature / Task                              | Platform       | Assigned To           |
+|---------------------------------------------|----------------|-----------------------|
 | Dynamic Glossary (CRUD + proposal workflow) | Web + Mobile   | Berkay / Yusuf / Güney (mobile)       | 
 | Login Streak Display & Counter              | Mobile Profile | Güney  / Ayhan        |
 | Send Challenge via Chat         |   Mobile   | Volkan        | 
