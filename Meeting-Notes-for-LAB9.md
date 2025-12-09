@@ -44,7 +44,7 @@
 4. Looks up a term in the dynamic glossary
 5. A user violates community rules → another user reports → admin bans via web panel
 
-→ First rehearsal scheduled for Lab 10.
+→ First rehearsal scheduled for Final demo.
 
 ### Technical Topics & Stretch Goals
 - Wireless ad-hoc connection / offline mode briefly discussed → postponed as stretch goal.
@@ -73,11 +73,9 @@
 ---
 ### Next Steps / Action Items
 - [ ] Fix profile picture bug – deadline 12/12/2025
-- [ ] Complete muscle visualization assets – 18/12/2025
 - [ ] Implement admin panel & moderation tools – 15/12/2025
-- [ ] First full demo rehearsal in Lab 10 (16/12/2025)
+- [ ] First full demo rehearsal in Final demo (16/12/2025)
 - [ ] Update project board with new tasks and owners by 11/12/2025
+- [ ] Glossary Refactor mobile and web 12/12/2025
 
----
-**End of Notes**  
-Great energy and clear decisions today – we are on track for a strong final milestone! 🚀
+
