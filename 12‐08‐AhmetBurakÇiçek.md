@@ -1,0 +1,20 @@
+# Weekly Report: [12-08-AhmetBurakÇiçek]
+
+*   **Name:** Ahmet Burak Çiçek
+*   **Date of Report:** December 15, 2025
+*   **Reporting Period:** December 8, 2025 - December 14, 2025 
+---
+
+## Issues
+* Opened issue [#650](https://github.com/bounswe/bounswe2025group2/issues/650): Enhance the unit tests for web profile page
+* Worked on issue [#638](https://github.com/bounswe/bounswe2025group2/issues/638): Write Unit Tests for Settings Page
+* Worked on issue [#634](https://github.com/bounswe/bounswe2025group2/issues/634): Complete the Backend Part of the Reporting Mechanism for Chat & Forum Pages
+* Worked on issue [#464](https://github.com/bounswe/bounswe2025group2/issues/464): Reporting Mechanism 
+
+## PR
+* Opened PR [#661](https://github.com/bounswe/bounswe2025group2/pull/661): Unit Tests For Web Settings Page
+* Opened PR [#659](https://github.com/bounswe/bounswe2025group2/pull/659): Chat & Forum Report Backend Implementation
+* Opened PR [#658](https://github.com/bounswe/bounswe2025group2/pull/658): Enhance Profile Page Unit Test Coverage
+
+### Other Contributions
+* Participated in the weekly lab session.
