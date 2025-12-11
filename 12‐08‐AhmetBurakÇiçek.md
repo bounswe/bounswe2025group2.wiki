@@ -11,7 +11,7 @@
 * Worked on issue [#634](https://github.com/bounswe/bounswe2025group2/issues/634): Complete the Backend Part of the Reporting Mechanism for Chat & Forum Pages
 * Worked on issue [#464](https://github.com/bounswe/bounswe2025group2/issues/464): Reporting Mechanism 
 
-## PR
+## PRs
 * Opened PR [#661](https://github.com/bounswe/bounswe2025group2/pull/661): Unit Tests For Web Settings Page
 * Opened PR [#659](https://github.com/bounswe/bounswe2025group2/pull/659): Chat & Forum Report Backend Implementation
 * Opened PR [#658](https://github.com/bounswe/bounswe2025group2/pull/658): Enhance Profile Page Unit Test Coverage
