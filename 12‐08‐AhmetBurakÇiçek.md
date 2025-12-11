@@ -7,6 +7,7 @@
 
 ## Issues
 * Opened issue [#650](https://github.com/bounswe/bounswe2025group2/issues/650): Enhance the unit tests for web profile page
+* Opened issue [#662](https://github.com/bounswe/bounswe2025group2/issues/662): Delete the old branches from the previous milestone
 * Worked on issue [#638](https://github.com/bounswe/bounswe2025group2/issues/638): Write Unit Tests for Settings Page
 * Worked on issue [#634](https://github.com/bounswe/bounswe2025group2/issues/634): Complete the Backend Part of the Reporting Mechanism for Chat & Forum Pages
 * Worked on issue [#464](https://github.com/bounswe/bounswe2025group2/issues/464): Reporting Mechanism 
