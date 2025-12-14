@@ -218,6 +218,8 @@
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11-10-Yusuf-Akdo%C4%9Fan">11-10-YusufAkdogan</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11-17-Yusuf-Akdo%C4%9Fan">11-17-YusufAkdogan</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11-24-Yusuf-Akdo%C4%9Fan">11-24-YusufAkdogan</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/12-01-Yusuf-Akdo%C4%9Fan">12-01-YusufAkdogan</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/12-08-Yusuf-Akdo%C4%9Fan">12-08-YusufAkdogan</a></li>
     </ul>
   </details>
 
