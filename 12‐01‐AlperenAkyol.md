@@ -10,19 +10,12 @@
 
 
 ### Issues
+*   Created issue [#630](https://github.com/bounswe/bounswe2025group2/issues/630): "Integrate Feedbacks and UX Improvements to Lab8 Page".
 *   Worked on issue [#630](https://github.com/bounswe/bounswe2025group2/issues/630): "Integrate Feedbacks and UX Improvements to Lab8 Page".
-*   Reviewed issue [#581](https://github.com/bounswe/bounswe2025group2/issues/581): "Prepare Demo Changes".
-*   Reviewed issue [#455](https://github.com/bounswe/bounswe2025group2/issues/455): "Mentor functionality".
-*   Reviewed issue [#554](https://github.com/bounswe/bounswe2025group2/issues/554): "Write unit tests for web contact page".
-*   Reviewed issue [#376](https://github.com/bounswe/bounswe2025group2/issues/376): "Write a Privacy Policy text.".
-
-### Pull Requests (PRs)
-*   Reviewed PR [#618](https://github.com/bounswe/bounswe2025group2/pull/618): "Unit tests for the contact page".
-*   Merged PR [#618](https://github.com/bounswe/bounswe2025group2/pull/618): "Unit tests for the contact page".
+*   Reviewed issue [#631](https://github.com/bounswe/bounswe2025group2/issues/631): "Determine and Write Acceptance Test Planning for Lab 8".
 
 ### Additional Work
-*   Taken role as technical support in MVP demo.
-*   Took notes about feedback on demo. 
+*   Added User Experience Assessment to the Lab 8: Requirements Review & Acceptance Planning [page](https://github.com/bounswe/bounswe2025group2/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#4-user-experience-assessment). 
 
 ### Meetings
-*   Attended MVP demo.
+*   Attended [lab8](https://github.com/bounswe/bounswe2025group2/wiki/Lab8)
