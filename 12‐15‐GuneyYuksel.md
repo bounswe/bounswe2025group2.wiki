@@ -9,5 +9,7 @@
 ## Work Completed This Week
 
 ### Issues
+[#374](https://github.com/bounswe/bounswe2025group2/issues/374): Review work
 
 ### Pull Requests
+[PR #677](https://github.com/bounswe/bounswe2025group2/pull/677): Review work
