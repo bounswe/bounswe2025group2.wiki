@@ -188,6 +188,7 @@
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9017%E2%80%90DoranPamukcu">11-17-DoranPamukcu</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11%E2%80%9024%E2%80%90DoranPamukcu">11-24-DoranPamukcu</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/12%E2%80%9001%E2%80%90DoranPamukcu">12-01-DoranPamukcu</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/12%E2%80%9007%E2%80%90DoranPamukcu">12-07-DoranPamukcu</a></li>
     </ul>
   </details>
 
