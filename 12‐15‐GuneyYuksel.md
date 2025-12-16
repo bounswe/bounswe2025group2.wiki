@@ -10,6 +10,7 @@
 
 ### Issues
 [#374](https://github.com/bounswe/bounswe2025group2/issues/374): Review work
+[#629](https://github.com/bounswe/bounswe2025group2/issues/629): Logo design
 
 ### Pull Requests
 [PR #677](https://github.com/bounswe/bounswe2025group2/pull/677): Review work
