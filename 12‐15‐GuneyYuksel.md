@@ -19,4 +19,4 @@
 - [PR #695](https://github.com/bounswe/bounswe2025group2/pull/695): Knowledge Hub
 - [PR #697](https://github.com/bounswe/bounswe2025group2/pull/697): Chat Unit Tests
 - [PR #700](https://github.com/bounswe/bounswe2025group2/pull/700): New APK
-- [PR #677](https://github.com/bounswe/bounswe2025group2/pull/677), [PR #691](https://github.com/bounswe/bounswe2025group2/pull/691), [PR #693](https://github.com/bounswe/bounswe2025group2/pull/693), [PR #676](https://github.com/bounswe/bounswe2025group2/pull/676), [PR #641](https://github.com/bounswe/bounswe2025group2/pull/641): Review work
+- [PR #677](https://github.com/bounswe/bounswe2025group2/pull/677), [PR #691](https://github.com/bounswe/bounswe2025group2/pull/691), [PR #693](https://github.com/bounswe/bounswe2025group2/pull/693), [PR #676](https://github.com/bounswe/bounswe2025group2/pull/676), [PR #641](https://github.com/bounswe/bounswe2025group2/pull/641), [PR #698](https://github.com/bounswe/bounswe2025group2/pull/698): Review work
