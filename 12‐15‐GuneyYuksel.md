@@ -11,8 +11,10 @@
 ### Issues
 - [#629](https://github.com/bounswe/bounswe2025group2/issues/629): Logo design
 - [#694](https://github.com/bounswe/bounswe2025group2/issues/694): Knowledge Hub
+- [#696](https://github.com/bounswe/bounswe2025group2/issues/696): Chat Unit Tests
 - [#374](https://github.com/bounswe/bounswe2025group2/issues/374), [#690](https://github.com/bounswe/bounswe2025group2/issues/690), [#692](https://github.com/bounswe/bounswe2025group2/issues/692): Review work
 
 ### Pull Requests
 - [PR #695](https://github.com/bounswe/bounswe2025group2/pull/695): Knowledge Hub
+- [PR #697](https://github.com/bounswe/bounswe2025group2/pull/697): Chat Unit Tests
 - [PR #677](https://github.com/bounswe/bounswe2025group2/pull/677), [PR #691](https://github.com/bounswe/bounswe2025group2/pull/691), [PR #693](https://github.com/bounswe/bounswe2025group2/pull/693): Review work
