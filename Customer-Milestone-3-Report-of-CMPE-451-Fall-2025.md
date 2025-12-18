@@ -133,6 +133,8 @@ curl -X POST "https://api.example.com/path" \
 [#3](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/notifications/__tests__/NotificationPage.test.tsx),
 [#4](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/home/__tests__/HomePage.test.tsx),
 [#5](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/contact/__tests__/ContactPage.test.tsx),
+[#6](https://github.com/bounswe/bounswe2025group2/tree/main/mobile_frontend/src/unit_tests), 
+[#7](https://github.com/bounswe/bounswe2025group2/tree/main/mobile_frontend/src/Pages/__tests__)
 
 #### Impact Analysis
 - Coverage: The test suite provides comprehensive coverage of newly introduced and previously critical functionality, including backend API interactions, user-generated content workflows, profile and settings management, and core navigation flows across web and mobile applications.
