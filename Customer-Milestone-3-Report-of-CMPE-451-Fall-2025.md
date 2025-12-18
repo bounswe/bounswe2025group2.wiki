@@ -120,8 +120,8 @@ curl -X POST "https://api.example.com/path" \
 ### 4.6 Testing & Quality Assurance
 
 #### Test Execution Reports
-- Backend API: [Link to HTML Report] | [Link to XML]
-- Web App: [Link to HTML Report] | [Link to XML]
+- Backend API: [Link to HTML Report](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/report.html) | [Link to XML](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/result.xml)
+- Web App: [Link to HTML Report](https://github.com/bounswe/bounswe2025group2/tree/main/Web_Frontend/genfit_frontend/reports/html-report) | [Link to XML ](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/reports/vitest-report.xml)
 - Mobile App: [Link to HTML Report] | [Link to XML]
 
 #### New Test Evidence
