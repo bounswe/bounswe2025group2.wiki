@@ -125,16 +125,22 @@ curl -X POST "https://api.example.com/path" \
 - Mobile App: [Link to HTML Report] | [Link to XML]
 
 #### New Test Evidence
-- Integration Tests: [Link to source code]
-- End-to-end (E2E) Tests: [Link to source code]
-- UI/UX Tests: [Link to source code]
+- Integration Tests: [Integration Tests](https://github.com/bounswe/bounswe2025group2/tree/main/backend/genfit_django/api/tests)
+- End-to-end (E2E) Tests: [End-to-end (E2E) tests](https://github.com/bounswe/bounswe2025group2/tree/main/Web_Frontend/genfit_frontend/e2e)
+- UI/UX Tests: 
+[#1](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/settings/__tests__/SettingsPage.test.tsx),
+[#2](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/profile/__tests__/ProfilePage.test.tsx),
+[#3](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/notifications/__tests__/NotificationPage.test.tsx),
+[#4](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/home/__tests__/HomePage.test.tsx),
+[#5](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/contact/__tests__/ContactPage.test.tsx),
+
 
 #### Impact Analysis
-- Coverage:
+- Coverage: The test suite provides comprehensive coverage of newly introduced and previously critical functionality, including backend API interactions, user-generated content workflows, profile and settings management, and core navigation flows across web and mobile applications.
 - Bug Detection: 
-  * 1.
-  * 2.
-- Readiness:
+  * Integration and E2E tests uncovered edge cases in API validation and request handling, preventing invalid data submissions and inconsistent backend states.
+  * UI and interaction tests identified state synchronization and rendering issues in both web and mobile interfaces, which were resolved to ensure consistent user experience.
+- Readiness: Successful execution of backend, web, and mobile test suites—combined with passing regression tests—demonstrates that the system is functionally stable and well-integrated.
 
 ## 5. Individual Contributions
 #### Ahmet Burak Çiçek - Web
