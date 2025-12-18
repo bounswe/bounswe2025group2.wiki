@@ -127,7 +127,7 @@ curl -X POST "https://api.example.com/path" \
 #### New Test Evidence
 - Integration Tests: [Integration Tests](https://github.com/bounswe/bounswe2025group2/tree/main/backend/genfit_django/api/tests)
 - End-to-end (E2E) Tests: [End-to-end (E2E) tests](https://github.com/bounswe/bounswe2025group2/tree/main/Web_Frontend/genfit_frontend/e2e)
-- UI/UX Tests: 
+- UI/UX and Component Tests: 
 [#1](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/settings/__tests__/SettingsPage.test.tsx),
 [#2](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/profile/__tests__/ProfilePage.test.tsx),
 [#3](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/notifications/__tests__/NotificationPage.test.tsx),
