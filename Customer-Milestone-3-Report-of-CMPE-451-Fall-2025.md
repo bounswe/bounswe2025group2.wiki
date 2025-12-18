@@ -156,6 +156,7 @@ curl -X POST "https://api.example.com/path" \
   - Non-Code-Related:
     * [#703](https://github.com/bounswe/bounswe2025group2/issues/703): Created a template for Customer Milestone 3 and add it to the wiki page.
     * [#662](https://github.com/bounswe/bounswe2025group2/issues/662): Deleted the old branches from the previous milestone.
+    * [#706](https://github.com/bounswe/bounswe2025group2/issues/706): Add MIT License to the project
 - Pull Requests:
    * [#704](https://github.com/bounswe/bounswe2025group2/pull/704): Established a unified JUnit XML and HTML reporting environment for Vitest and Django
    * [#664](https://github.com/bounswe/bounswe2025group2/pull/664): Fixed the non-standard order of items in the left-hand navigation sidebar for the GenFit application.
