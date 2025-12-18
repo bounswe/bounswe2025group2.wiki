@@ -3,8 +3,8 @@
 ### Group Number: 2
 
 ## 1. Weekly Reports and Meeting Notes
-- Weekly Reports: [Link to weekly reports]
-- Meeting Notes: [Link to meeting notes] 
+- Weekly Reports: see the sidebar ------>
+- Meeting Notes:  see the sidebar ------>
 
 ## 2. Project Documentation
 - Final SRS: [Link to updated SRS v1.0.0]
