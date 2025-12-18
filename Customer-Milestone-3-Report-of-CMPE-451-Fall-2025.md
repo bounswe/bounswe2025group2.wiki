@@ -146,7 +146,7 @@ curl -X POST "https://api.example.com/path" \
 
 ## 5. Individual Contributions
 #### Ahmet Burak Çiçek - Web
-- Responsibilities: Contributed to both frontend and backend development, with a focus on implementing core features, writing and improving unit tests, and maintaining project structure and quality.
+- Responsibilities: Contributed to both frontend and backend development, with a focus on implementing core features, writing and improving unit and UI/UX tests, and maintaining project structure and quality.
 - Main Contributions: Implemented the backend reporting mechanism, enhanced frontend unit test coverage for key pages, contributed to UI fixes, and supported project documentation and maintenance tasks.
 - Significant Issues (Top 3 per category):
   - Code-Related: 
