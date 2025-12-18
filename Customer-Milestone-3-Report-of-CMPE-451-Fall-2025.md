@@ -25,9 +25,9 @@
 ## 4. Progress Based on Teamwork
 
 ### 4.1. Team Contribution Summary
-| Team Member | Contributions(Summary) | Major PRs/Issues |
-|----------|----------|----------|
-| Member | Contribution  | PRs  | 
+| Team Member | Contributions(Summary) | Major PRs | Major Issues |
+|----------|----------|----------| --------- | 
+| Ahmet Burak Çiçek | Implemented backend reporting mechanisms, improved frontend unit test coverage for profile and settings pages, fixed UI navigation issues, and contributed to documentation and project maintenance.  | [#664](https://github.com/bounswe/bounswe2025group2/pull/664), [#661](https://github.com/bounswe/bounswe2025group2/pull/661), [#659](https://github.com/bounswe/bounswe2025group2/pull/659), [#658](https://github.com/bounswe/bounswe2025group2/pull/658) | [#634](https://github.com/bounswe/bounswe2025group2/issues/634), [#638](https://github.com/bounswe/bounswe2025group2/issues/638), [#650](https://github.com/bounswe/bounswe2025group2/issues/650), [#703](https://github.com/bounswe/bounswe2025group2/issues/703) |  
 
 ### 4.2 Status of Requirements
 - Completed: [List Requirement IDs] 
