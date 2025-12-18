@@ -137,18 +137,23 @@ curl -X POST "https://api.example.com/path" \
 - Readiness:
 
 ## 5. Individual Contributions
-[Member Name] ([Subgroup])
-- Responsibilities:
-- Main Contributions:
+#### Ahmet Burak Çiçek - Web
+- Responsibilities: Contributed to both frontend and backend development, with a focus on implementing core features, writing and improving unit tests, and maintaining project structure and quality.
+- Main Contributions: Implemented the backend reporting mechanism, enhanced frontend unit test coverage for key pages, contributed to UI fixes, and supported project documentation and maintenance tasks.
 - Significant Issues (Top 3 per category):
   - Code-Related: 
-    * [Issue #ID]: [Brief explanation]
-    * [Issue #ID]: [Brief explanation]
+    * [#634](https://github.com/bounswe/bounswe2025group2/issues/634): The backend reporting functionality for the Chat and Forum pages was implemented, including APIs for submitting and storing reports linked to the relevant users and content.
+    * [#638](https://github.com/bounswe/bounswe2025group2/issues/638): Created and added unit tests for the web settings page to ensure components render correctly, handle user interactions, and that business logic works as expected
+    * [#650](https://github.com/bounswe/bounswe2025group2/issues/650): Enhanced the unit tests for the Web Profile Page to improve coverage, reliability, and correctness of the component’s core functionalities.
   - Non-Code-Related:
-    * [Issue #ID]: [Brief explanation]
+    * [#703](https://github.com/bounswe/bounswe2025group2/issues/703): Created a template for Customer Milestone 3 and add it to the wiki page.
+    * [#662](https://github.com/bounswe/bounswe2025group2/issues/662): Deleted the old branches from the previous milestone.
 - Pull Requests:
-   - [PR #ID]: [Description] - [Conflict Resolution if applicable]
-- Additional Information:
+   * [#658](https://github.com/bounswe/bounswe2025group2/pull/658):  Improved the unit test coverage for the ProfilePage.tsx component. New tests have been added to ensure robust behavior in key UI interactions and data rendering scenarios, particularly around profile editing and goal display.
+   * [#659](https://github.com/bounswe/bounswe2025group2/pull/659):  Implemented the backend part of the user reporting system that allows users to report inappropriate content across the platform
+   * [#661](https://github.com/bounswe/bounswe2025group2/pull/661): Implemented comprehensive unit tests for the SettingsPage component to ensure the reliability of user preference management
+   * [#664](https://github.com/bounswe/bounswe2025group2/pull/664): Fixed the non-standard order of items in the left-hand navigation sidebar for the GenFit application.
+- Additional Information: Actively participated in all lab sessions, contributed to team discussions and decision-making, and worked on both frontend and backend implementations throughout the milestone.
 
 ## 6. Final Software Release & Setup
 - Release Tag: customer-milestone-3_cmpe451-fall2025
