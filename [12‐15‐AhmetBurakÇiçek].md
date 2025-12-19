@@ -6,18 +6,15 @@
 ---
 
 ## Issues
-* Opened issue [#650](https://github.com/bounswe/bounswe2025group2/issues/650): Enhance the unit tests for web profile page
-* Opened issue [#662](https://github.com/bounswe/bounswe2025group2/issues/662): Delete the old branches from the previous milestone
-* Opened issue [#663](https://github.com/bounswe/bounswe2025group2/issues/663): Improve the Navigation Bar In the Web Homepage
-* Worked on issue [#638](https://github.com/bounswe/bounswe2025group2/issues/638): Write Unit Tests for Settings Page
-* Worked on issue [#634](https://github.com/bounswe/bounswe2025group2/issues/634): Complete the Backend Part of the Reporting Mechanism for Chat & Forum Pages
-* Worked on issue [#464](https://github.com/bounswe/bounswe2025group2/issues/464): Reporting Mechanism 
+* Opened issue [#703](https://github.com/bounswe/bounswe2025group2/issues/703): Create a template for Customer Milestone 3
+* Opened issue [#705](https://github.com/bounswe/bounswe2025group2/issues/705): JUnit XML and HTML reporting for Vitest and Django
+* Opened issue [#706](https://github.com/bounswe/bounswe2025group2/issues/706): Add MIT License to the Project
+
 
 ## PRs
-* Opened PR [#661](https://github.com/bounswe/bounswe2025group2/pull/661): Unit Tests For Web Settings Page
-* Opened PR [#659](https://github.com/bounswe/bounswe2025group2/pull/659): Chat & Forum Report Backend Implementation
-* Opened PR [#658](https://github.com/bounswe/bounswe2025group2/pull/658): Enhance Profile Page Unit Test Coverage
-* Opened PR [#664](https://github.com/bounswe/bounswe2025group2/pull/664): Update the Navigation Sidebar In the Web Homepage
+* Opened PR [#704](https://github.com/bounswe/bounswe2025group2/pull/704): JUnit XML and HTML reporting for Vitest and Django
+
 
 ### Other Contributions
-* Participated in the weekly lab session.
+* Participated in the final demo session
+* Completed the section 4.6 of the Customer Milestone 3
