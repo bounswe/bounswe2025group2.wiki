@@ -242,6 +242,44 @@ No major merge conflicts occurred. Minor adjustments were handled during integra
    * [#659](https://github.com/bounswe/bounswe2025group2/pull/659):  Implemented the backend part of the user reporting system that allows users to report inappropriate content across the platform
    * [#658](https://github.com/bounswe/bounswe2025group2/pull/658):  Improved the unit test coverage for the ProfilePage.tsx component. New tests have been added to ensure robust behavior in key UI interactions and data rendering scenarios, particularly around profile editing and goal display.
 - Additional Information: Actively participated in all lab sessions, contributed to team discussions and decision-making, and worked on both frontend and backend implementations throughout the milestone.
+
+---
+### Berkay Buğra Gök - Web  
+
+#### Responsibilities:
+
+Took the lead in augmenting the web application by integrating customer feedback and implementing features aimed at providing a seamless user experience. Focused on improving the glossary feature to cater to domain-specific requirements and enhance usability with dynamic exercises. Additionally, established a comprehensive testing environment and CI/CD pipelines to streamline development, ensuring stability across contributions and deployments.  
+
+#### Main Contributions:
+
+Revised the glossary section to incorporate domain-specific exercises and integrated external APIs to present contextual data to the users. Configured automated tests for critical features, enabling teammates to expand test coverage effortlessly. Designed robust CI/CD workflows and PR checks that automate quality assurance and deployment processes.  
+
+#### Significant Issues (Top 3 per category):  
+
+#### Code-Related:  
+
+[#653](https://github.com/bounswe/bounswe2025group2/issues/653): Developed the dynamic glossary feature with domain-specific components, supporting exercises and API integration.  
+[#651](https://github.com/bounswe/bounswe2025group2/issues/651): Spearheaded external API integrations for the glossary to enrich user data offerings. 
+[#640](https://github.com/bounswe/bounswe2025group2/issues/640): Set up the end-to-end testing configuration for the web project and integrate the tests in the CI workflow.
+
+#### Non-Code-Related:  
+
+[#708](https://github.com/bounswe/bounswe2025group2/issues/708): Restructured and enhanced test reporting to ensure compatibility with both human-readable formats and CI systems.
+[#631](https://github.com/bounswe/bounswe2025group2/issues/631): Determined and wrote the acceptance test criteria for the project.
+
+#### Pull Requests:  
+
+[#657](https://github.com/bounswe/bounswe2025group2/pull/657): Revamped the glossary page into a knowledge hub featuring exercise integration and improved navigation.  
+[#665](https://github.com/bounswe/bounswe2025group2/pull/665): Added Playwright end-to-end testing for validating user flows in labs and development milestones.  
+[#683](https://github.com/bounswe/bounswe2025group2/pull/683): Implemented backend API connections and refinements to glossary, synchronizing data across platforms.  
+[#684](https://github.com/bounswe/bounswe2025group2/pull/684): Corrected API key usage within CI/CD environments to standardize authentication.  
+
+#### Additional Information:
+
+Actively participated in team discussions, planning sessions, and milestone reviews, contributing solutions and improvements across both development and quality assurance domains.
+
+---
+
 #### Volkan Bora Seki - Mobile
 - Responsibilities: Focused on mobile application development, specifically enhancing user interface design, improving chat functionality, ensuring cross-platform compatibility, and leading the preparation of the project demo.
 - Main Contributions: Redesigned the mobile home page, implemented user mentions and glossary features in chat, ensured mobile-web chat compatibility, managed project documentation, and prepared the entire demo scenario.
