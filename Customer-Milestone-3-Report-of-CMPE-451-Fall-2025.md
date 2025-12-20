@@ -14,13 +14,20 @@
 - Mobile Release: [Link to GitHub Release with .apk]
 
 ## 3. Project Review
-- 1. Executive Summary
-- 2. Project Status Summary:
-- 3. Deliverable Status:
-- 4. Final Release Notes:
-- 5. Process Improvements:
-- 6. Final Milestone Demo Reflections:
-- 7. What Could Have Been Done Differently:
+### 1. Executive Summary
+### 2. Project Status Summary:
+### 3. Deliverable Status:
+### 4. Final Release Notes:
+### 5. Process Improvements:
+### 6. Final Milestone Demo Reflections:
+
+During the final milestone demo, the instructor provided valuable feedback regarding both feature completeness and user motivation within the system. One of the main points raised was the lack of a clear performance metric for mentors. While mentees are able to track their individual progress through challenges and goals, mentors currently can only view the progress of each mentee separately. The instructor suggested that an aggregated performance view—such as a summary or overall progress metric derived from all mentees’ goals—would be beneficial. Such a feature could help mentors better evaluate their overall impact and effectiveness on the platform.
+
+Another important discussion point was the motivation behind mentor participation. The instructor questioned why a mentor would register for the application, given that mentors are already knowledgeable and skilled in fitness or sports-related domains. We explained this by presenting scenarios such as a swim coach or fitness trainer who may want to reach and guide new individuals through the platform. Additionally, we acknowledged that intrinsic motivation, such as the desire to help others improve, could be a strong driving factor for mentors.
+
+However, this discussion revealed a potential area for improvement. Introducing an achievement, reputation, or recognition system for mentors could further strengthen mentor engagement by providing visible incentives and a sense of accomplishment. Such a system could address the instructor’s concerns while also enhancing long-term user retention and motivation for mentors.
+
+### 7. What Could Have Been Done Differently:
 
 ## 4. Progress Based on Teamwork
 
