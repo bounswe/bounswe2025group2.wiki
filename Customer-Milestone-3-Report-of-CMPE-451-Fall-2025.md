@@ -27,6 +27,7 @@
 ### 4.1. Team Contribution Summary
 | Team Member | Contributions(Summary) | Major PRs | Major Issues |
 |----------|----------|----------| --------- | 
+| Yusuf Akdoğan | Implemented end-to-end Right to Be Forgotten (RTBF) functionality, including a transactional backend deletion endpoint and a frontend Settings UI for irreversible account and data deletion; updated API documentation and contributed to milestone planning and report preparation. | [#671](https://github.com/bounswe/bounswe2025group2/pull/671) | [#372](https://github.com/bounswe/bounswe2025group2/issues/372), [#670](https://github.com/bounswe/bounswe2025group2/issues/670) |
 | Ahmet Burak Çiçek | Implemented backend reporting mechanisms, improved frontend unit test coverage for profile and settings pages, fixed UI navigation issues, and contributed to documentation and project maintenance.  | [#704](https://github.com/bounswe/bounswe2025group2/pull/704) ,[#664](https://github.com/bounswe/bounswe2025group2/pull/664), [#661](https://github.com/bounswe/bounswe2025group2/pull/661), [#659](https://github.com/bounswe/bounswe2025group2/pull/659), [#658](https://github.com/bounswe/bounswe2025group2/pull/658) | [#650](https://github.com/bounswe/bounswe2025group2/issues/650), [#638](https://github.com/bounswe/bounswe2025group2/issues/638) , [#634](https://github.com/bounswe/bounswe2025group2/issues/634)|  
 | Volkan Bora Seki | Redesigned the mobile home page, implemented mobile-web chat compatibility, added user mention and glossary features to chat, and managed demo scenario. | [#698](https://github.com/bounswe/bounswe2025group2/pull/698), [#693](https://github.com/bounswe/bounswe2025group2/pull/693), [#691](https://github.com/bounswe/bounswe2025group2/pull/691), [#682](https://github.com/bounswe/bounswe2025group2/pull/682), [#680](https://github.com/bounswe/bounswe2025group2/pull/680), [#676](https://github.com/bounswe/bounswe2025group2/pull/676) | [#707](https://github.com/bounswe/bounswe2025group2/pull/707),[#679](https://github.com/bounswe/bounswe2025group2/issues/679), [#690](https://github.com/bounswe/bounswe2025group2/issues/690) |
 ***
@@ -163,7 +164,7 @@ Backend development with a focus on privacy-critical features, cross-layer (back
 
 
 
-### Significant Issues (Strict Limit)
+### Significant Issues 
 
 #### Code-Related (Top 3):
 1. **Ensure RTBF in Backend**  
