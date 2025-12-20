@@ -9,8 +9,8 @@
 ## 2. Project Documentation
 - Final SRS: [Link to updated SRS v1.0.0]
 - Final Design: [Link to updated UML Diagrams]
-- API Documentation: [Link to Swagger/OpenAPI]
-- Deployed Web App: [Link]
+- API Documentation: [API Documentation in repository](https://github.com/bounswe/bounswe2025group2/tree/main/backend/genfit_django/api_documentations)
+- Deployed Web App: [https://www.genfit.website/auth](https://www.genfit.website/auth)
 - Mobile Release: [Link to GitHub Release with .apk]
 
 ## 3. Project Review
@@ -37,6 +37,7 @@ However, this discussion revealed a potential area for improvement. Introducing 
 | Yusuf Akdoğan | Implemented end-to-end Right to Be Forgotten (RTBF) functionality, including a transactional backend deletion endpoint and a frontend Settings UI for irreversible account and data deletion; updated API documentation and contributed to milestone planning and report preparation. | [#671](https://github.com/bounswe/bounswe2025group2/pull/671) | [#372](https://github.com/bounswe/bounswe2025group2/issues/372), [#670](https://github.com/bounswe/bounswe2025group2/issues/670) |
 | Ahmet Burak Çiçek | Implemented backend reporting mechanisms, improved frontend unit test coverage for profile and settings pages, fixed UI navigation issues, and contributed to documentation and project maintenance.  | [#704](https://github.com/bounswe/bounswe2025group2/pull/704) ,[#664](https://github.com/bounswe/bounswe2025group2/pull/664), [#661](https://github.com/bounswe/bounswe2025group2/pull/661), [#659](https://github.com/bounswe/bounswe2025group2/pull/659), [#658](https://github.com/bounswe/bounswe2025group2/pull/658) | [#650](https://github.com/bounswe/bounswe2025group2/issues/650), [#638](https://github.com/bounswe/bounswe2025group2/issues/638) , [#634](https://github.com/bounswe/bounswe2025group2/issues/634)|  
 | Volkan Bora Seki | Redesigned the mobile home page, implemented mobile-web chat compatibility, added user mention and glossary features to chat, and managed demo scenario. | [#698](https://github.com/bounswe/bounswe2025group2/pull/698), [#693](https://github.com/bounswe/bounswe2025group2/pull/693), [#691](https://github.com/bounswe/bounswe2025group2/pull/691), [#682](https://github.com/bounswe/bounswe2025group2/pull/682), [#680](https://github.com/bounswe/bounswe2025group2/pull/680), [#676](https://github.com/bounswe/bounswe2025group2/pull/676) | [#707](https://github.com/bounswe/bounswe2025group2/pull/707),[#679](https://github.com/bounswe/bounswe2025group2/issues/679), [#690](https://github.com/bounswe/bounswe2025group2/issues/690) |
+| Berkay Buğra Gök | Added new features and modified existing ones based on the feedback we have received from the customer milestones. For example I revamped the glossary part of our web app to feature domain-specific exercises and integrated external APIs to serve valuable information to the users. Also, I took a key role in providing the necessary environment for easy and fast development through test setups, workflows and pipelines. For example, I configured almost all of the web app tests and allowed others to add their own tests with ease. Also, I created PR checks and workflows to achieve a solid CI/CD pipeline| [#657](https://github.com/bounswe/bounswe2025group2/pull/657), [#665](https://github.com/bounswe/bounswe2025group2/pull/665), [#683](https://github.com/bounswe/bounswe2025group2/pull/683), [#684](https://github.com/bounswe/bounswe2025group2/pull/684)| [#708](https://github.com/bounswe/bounswe2025group2/issues/708), [#651](https://github.com/bounswe/bounswe2025group2/issues/651), [#640](https://github.com/bounswe/bounswe2025group2/issues/640), [#555](https://github.com/bounswe/bounswe2025group2/issues/555)|
 ***
 
 ### 4.2 Status of Requirements
