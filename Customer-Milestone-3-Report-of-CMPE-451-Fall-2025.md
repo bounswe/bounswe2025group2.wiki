@@ -258,21 +258,21 @@ Revised the glossary section to incorporate domain-specific exercises and integr
 
 #### Code-Related:  
 
-[#653](https://github.com/bounswe/bounswe2025group2/issues/653): Developed the dynamic glossary feature with domain-specific components, supporting exercises and API integration.  
-[#651](https://github.com/bounswe/bounswe2025group2/issues/651): Spearheaded external API integrations for the glossary to enrich user data offerings. 
-[#640](https://github.com/bounswe/bounswe2025group2/issues/640): Set up the end-to-end testing configuration for the web project and integrate the tests in the CI workflow.
+- [#653](https://github.com/bounswe/bounswe2025group2/issues/653): Developed the dynamic glossary feature with domain-specific components, supporting exercises and API integration.  
+- [#651](https://github.com/bounswe/bounswe2025group2/issues/651): Spearheaded external API integrations for the glossary to enrich user data offerings.
+- [#640](https://github.com/bounswe/bounswe2025group2/issues/640): Set up the end-to-end testing configuration for the web project and integrate the tests in the CI workflow.
 
 #### Non-Code-Related:  
 
-[#708](https://github.com/bounswe/bounswe2025group2/issues/708): Restructured and enhanced test reporting to ensure compatibility with both human-readable formats and CI systems.
-[#631](https://github.com/bounswe/bounswe2025group2/issues/631): Determined and wrote the acceptance test criteria for the project.
+- [#708](https://github.com/bounswe/bounswe2025group2/issues/708): Restructured and enhanced test reporting to ensure compatibility with both human-readable formats and CI systems.
+- [#631](https://github.com/bounswe/bounswe2025group2/issues/631): Determined and wrote the acceptance test criteria for the project.
 
 #### Pull Requests:  
 
-[#657](https://github.com/bounswe/bounswe2025group2/pull/657): Revamped the glossary page into a knowledge hub featuring exercise integration and improved navigation.  
-[#665](https://github.com/bounswe/bounswe2025group2/pull/665): Added Playwright end-to-end testing for validating user flows in labs and development milestones.  
-[#683](https://github.com/bounswe/bounswe2025group2/pull/683): Implemented backend API connections and refinements to glossary, synchronizing data across platforms.  
-[#684](https://github.com/bounswe/bounswe2025group2/pull/684): Corrected API key usage within CI/CD environments to standardize authentication.  
+- [#657](https://github.com/bounswe/bounswe2025group2/pull/657): Revamped the glossary page into a knowledge hub featuring exercise integration and improved navigation.  
+- [#665](https://github.com/bounswe/bounswe2025group2/pull/665): Added Playwright end-to-end testing for validating user flows in labs and development milestones.  
+- [#683](https://github.com/bounswe/bounswe2025group2/pull/683): Implemented backend API connections and refinements to glossary, synchronizing data across platforms.  
+- [#684](https://github.com/bounswe/bounswe2025group2/pull/684): Corrected API key usage within CI/CD environments to standardize authentication.  
 
 #### Additional Information:
 
