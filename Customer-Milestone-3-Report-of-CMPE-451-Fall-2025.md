@@ -28,6 +28,8 @@
 | Team Member | Contributions(Summary) | Major PRs | Major Issues |
 |----------|----------|----------| --------- | 
 | Ahmet Burak Çiçek | Implemented backend reporting mechanisms, improved frontend unit test coverage for profile and settings pages, fixed UI navigation issues, and contributed to documentation and project maintenance.  | [#704](https://github.com/bounswe/bounswe2025group2/pull/704) ,[#664](https://github.com/bounswe/bounswe2025group2/pull/664), [#661](https://github.com/bounswe/bounswe2025group2/pull/661), [#659](https://github.com/bounswe/bounswe2025group2/pull/659), [#658](https://github.com/bounswe/bounswe2025group2/pull/658) | [#650](https://github.com/bounswe/bounswe2025group2/issues/650), [#638](https://github.com/bounswe/bounswe2025group2/issues/638) , [#634](https://github.com/bounswe/bounswe2025group2/issues/634)|  
+| Volkan Bora Seki | Redesigned the mobile home page, implemented mobile-web chat compatibility, added user mention and glossary features to chat, and managed demo scenario. | [#698](https://github.com/bounswe/bounswe2025group2/pull/698), [#693](https://github.com/bounswe/bounswe2025group2/pull/693), [#691](https://github.com/bounswe/bounswe2025group2/pull/691), [#682](https://github.com/bounswe/bounswe2025group2/pull/682), [#680](https://github.com/bounswe/bounswe2025group2/pull/680), [#676](https://github.com/bounswe/bounswe2025group2/pull/676) | [#707](https://github.com/bounswe/bounswe2025group2/pull/707),[#679](https://github.com/bounswe/bounswe2025group2/issues/679), [#690](https://github.com/bounswe/bounswe2025group2/issues/690) |
+***
 
 ### 4.2 Status of Requirements
 - Completed: [List Requirement IDs] 
@@ -163,6 +165,25 @@ curl -X POST "https://api.example.com/path" \
    * [#659](https://github.com/bounswe/bounswe2025group2/pull/659):  Implemented the backend part of the user reporting system that allows users to report inappropriate content across the platform
    * [#658](https://github.com/bounswe/bounswe2025group2/pull/658):  Improved the unit test coverage for the ProfilePage.tsx component. New tests have been added to ensure robust behavior in key UI interactions and data rendering scenarios, particularly around profile editing and goal display.
 - Additional Information: Actively participated in all lab sessions, contributed to team discussions and decision-making, and worked on both frontend and backend implementations throughout the milestone.
+#### Volkan Bora Seki - Mobile
+- Responsibilities: Focused on mobile application development, specifically enhancing user interface design, improving chat functionality, ensuring cross-platform compatibility, and leading the preparation of the project demo.
+- Main Contributions: Redesigned the mobile home page, implemented user mentions and glossary features in chat, ensured mobile-web chat compatibility, managed project documentation, and prepared the entire demo scenario.
+- Significant Issues (Top 3 per category):
+  - Code-Related: 
+    * [#692](https://github.com/bounswe/bounswe2025group2/issues/692): Added deadline type indicators to the mobile home page to provide users with clearer task timelines.
+    * [#690](https://github.com/bounswe/bounswe2025group2/issues/690): Implemented user mention functionality on mobile to enhance communication within the chat system.
+    * [#681](https://github.com/bounswe/bounswe2025group2/issues/681): Integrated a dedicated chat button into the mobile interface for easier accessibility.
+  - Non-Code-Related:
+    * [#707](https://github.com/bounswe/bounswe2025group2/issues/707): Authored the comprehensive demo scenario for Customer Milestone 3 and took a leading role in the live presentation.
+    * [#642](https://github.com/bounswe/bounswe2025group2/issues/642): Managed and updated meeting notes to ensure team alignment.
+- Pull Requests:
+   * [#698](https://github.com/bounswe/bounswe2025group2/pull/698): Implemented the "send glossary" feature for technical term sharing.
+   * [#693](https://github.com/bounswe/bounswe2025group2/pull/693): Enhanced the home page by adding deadline type visibility.
+   * [#691](https://github.com/bounswe/bounswe2025group2/pull/691): Added user mention capabilities for the mobile chat.
+   * [#682](https://github.com/bounswe/bounswe2025group2/pull/682): Added a chat button directly to the user profile.
+   * [#680](https://github.com/bounswe/bounswe2025group2/pull/680): Delivered a comprehensive redesign of the Mobile Home Page.
+   * [#676](https://github.com/bounswe/bounswe2025group2/pull/676): Updated and optimized the ChatDetail.tsx component.
+- Additional Information: Actively participated in mobile development, played a crucial role in the milestone presentation by writing and executing the demo scenario, and ensured seamless feature integration.
 
 ## 6. Final Software Release & Setup
 - Release Tag: customer-milestone-3_cmpe451-fall2025
