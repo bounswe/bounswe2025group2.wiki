@@ -146,7 +146,75 @@ curl -X POST "https://api.example.com/path" \
 - Readiness: Successful execution of backend, web, and mobile test suites—combined with passing regression tests—demonstrates that the system is functionally stable and well-integrated.
 
 ## 5. Individual Contributions
-#### Ahmet Burak Çiçek - Web
+
+### Yusuf Akdoğan (Backend - Web frontend)
+
+**Responsibilities:**  
+Backend development with a focus on privacy-critical features, cross-layer (backend–frontend) integration, and contribution to planning, requirements review, and demo preparation.
+
+
+
+### Main Contributions:
+- Designed and implemented **end-to-end Right to Be Forgotten (RTBF)** functionality, covering both backend API support and frontend integration.
+- Added a secure backend endpoint to permanently delete all user-related data in a consistent and auditable manner.
+- Implemented the frontend **Settings → Data & Privacy** UI to allow users to trigger irreversible account and data deletion.
+- Updated backend API documentation to include RTBF endpoint usage and behavior.
+- Actively participated in lab meetings, workload planning discussions, requirements review, and demo flow preparation for the milestone.
+
+
+
+### Significant Issues (Strict Limit)
+
+#### Code-Related (Top 3):
+1. **Ensure RTBF in Backend**  
+   [Issue #372](https://github.com/bounswe/bounswe2025group2/issues/372)  
+   Implemented a transactional backend endpoint to permanently delete all user-associated data (content, relationships, messages, notifications, challenges, profile, and account) in compliance with data privacy requirements.
+
+2. **RTBF Button in Frontend**  
+   [Issue #670](https://github.com/bounswe/bounswe2025group2/issues/670)  
+   Implemented the frontend Settings UI for triggering RTBF, including confirmation dialog, backend integration, safe logout handling, and redirect behavior.
+
+3. **RTBF End-to-End Integration**  
+   [Pull Request #671](https://github.com/bounswe/bounswe2025group2/pull/671)  
+   Ensured consistency between backend deletion logic and frontend user flow, verified deletion completeness, handled edge cases (e.g., logout after account deletion), and finalized documentation.
+
+
+
+#### Non-Code-Related (Top 3):
+1. **Lab 9 Meetings & Planning Discussions**  
+   Actively participated in discussions on future workload distribution, upcoming features, and demo flow before the next milestone.
+
+
+2. **Lab 8 – Requirements Review & Acceptance Planning**  
+   Co-authored the *Revisit Requirements* section and contributed to discussions shaping future development priorities.  
+   [Lab 8 Report](https://github.com/bounswe/bounswe2025group2/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)
+
+
+3. **Lab 9 Meeting Notes Review**  
+   Reviewed and contributed to Lab 9 meeting notes to ensure correctness and completeness.  
+   [Meeting Notes for LAB9](https://github.com/bounswe/bounswe2025group2/wiki/Meeting-Notes-for-LAB9)
+
+
+
+### Pull Requests:
+- **RTBF Backend & Frontend Implementation**  
+  [Pull Request #671](https://github.com/bounswe/bounswe2025group2/pull/671)  
+  Implemented Right to Be Forgotten support end-to-end, including backend deletion endpoint, frontend Settings UI, safe logout/redirect handling, and API documentation updates.
+
+**Conflict Resolution:**  
+No major merge conflicts occurred. Minor adjustments were handled during integration to ensure backend endpoint behavior aligned with frontend logout and redirect flow after account deletion.
+
+
+
+### Additional Information:
+- Conducted preliminary research and experimentation on RTBF implementation strategies during the first week of the milestone before coding began.
+- Contributed continuously to planning, coordination, and review activities across both weeks of the milestone through labs and weekly reports.
+- Focused on ensuring privacy compliance, data integrity, and user-safe behavior for irreversible operations.
+
+
+---
+
+### Ahmet Burak Çiçek - Web
 - Responsibilities: Contributed to both frontend and backend development, with a focus on implementing core features, writing and improving unit and UI/UX tests, and maintaining project structure and quality.
 - Main Contributions: Implemented the backend reporting mechanism, enhanced frontend unit test coverage for key pages, contributed to UI fixes, and supported project documentation and maintenance tasks.
 - Significant Issues (Top 3 per category):
