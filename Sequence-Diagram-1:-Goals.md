@@ -9,10 +9,10 @@ Below, you can find the sequence diagrams for the Goal mechanism. You can also v
 ----
 
 ## User Updating a Goal
-![User Updates a Goal](https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/user_updates_a_goal.png)
+![User Updates a Goal](https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/user_updates_a_goal_sequence.png)
 
 
 ----
 
 ## Mentor Setting a Goal for His/Her Mentee
-![Mentor Sets a Goal For His Mentee](https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/mentor_sets_a_goal.png)
+![Mentor Sets a Goal For His Mentee](https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/mentor_sets_a_goal_sequence.png)
