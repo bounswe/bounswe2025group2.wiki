@@ -18,6 +18,15 @@
 ### 1. Executive Summary
 ### 2. Project Status Summary:
 ### 3. Deliverable Status:
+
+- [x] Weekly reports and any additional meeting notes
+- [x] Finalized Project Documentation
+  - [x] Final SRS: Link to the updated Software Requirements Specification v1.0.0
+  - [x] Final Design: Link to the updated UML Class, Use Case, and Sequence diagrams reflecting the final code structure
+- [x] Project review
+- [x] Individual contributions
+- [x] Final release of your software
+
 ### 4. Final Release Notes:
 ### 5. Process Improvements:
 ### 6. Final Milestone Demo Reflections:
