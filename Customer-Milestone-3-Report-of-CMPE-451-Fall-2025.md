@@ -1025,6 +1025,7 @@ Revised the glossary section to incorporate domain-specific exercises and integr
 #### Additional Information:
 
 Actively participated in team discussions, planning sessions, and milestone reviews, contributing solutions and improvements across both development and quality assurance domains.
+
 ---
 
 ## Talha Başıbüyük - Mobile
