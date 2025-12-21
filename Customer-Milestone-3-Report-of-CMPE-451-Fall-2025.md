@@ -657,8 +657,8 @@ We have generated and committed comprehensive test reports for all three layers 
 
 | Format | Location | Description |
 |--------|----------|-------------|
-| **HTML** | [`testing-report/mobile-reports/human-readable/`](https://github.com/bounswe/bounswe2025group2/tree/main/testing-report/mobile-reports/human-readable) | Human-readable mobile test report |
-| **XML** | [`testing-report/mobile-reports/machine-readable/`](https://github.com/bounswe/bounswe2025group2/tree/main/testing-report/mobile-reports/machine-readable) | Machine-readable mobile test report |
+| **HTML** | [`testing-report/mobile-reports/human-readable/`](https://github.com/bounswe/bounswe2025group2/blob/main/testing-report/mobile-reports/human-readable/mobile-test-report.html) | Human-readable mobile test report |
+| **XML** | [`testing-report/mobile-reports/machine-readable/`](https://github.com/bounswe/bounswe2025group2/blob/main/testing-report/mobile-reports/machine-readable/mobile-test-report.xml) | Machine-readable mobile test report |
 
 ---
 
