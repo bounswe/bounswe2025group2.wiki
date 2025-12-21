@@ -175,7 +175,7 @@ This part is implemented in web but not in mobile.
 
 ### 4.3 API Endpoints
 #### API Documentation
-- [Link to your live API documentation]
+- [https://github.com/bounswe/bounswe2025group2/tree/main/backend/genfit_django/api_documentations](https://github.com/bounswe/bounswe2025group2/tree/main/backend/genfit_django/api_documentations)
 
 ### Sample Usage Scenarios
 
