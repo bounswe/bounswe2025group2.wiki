@@ -17,6 +17,14 @@
 ## 3. Project Review
 ### 1. Executive Summary
 ### 2. Project Status Summary:
+At the end of the project, the system is largely completed and delivers all critical core functionalities as planned. One deliberate scope adjustment involved postponing the implementation of the badge system. This decision was made in order to prioritize more critical features, particularly the mentor–mentee functionality, which formed the foundation of the platform.
+
+Throughout the project, several features were also added to the original scope. These additions include AI-generated goal descriptions, a glossary, a knowledge hub, and nutrition-related components. These enhancements were introduced based on instructor feedback and to increase the domain specificity and overall value of the application.
+
+Some improvement suggestions, such as aggregated performance metrics for mentors, were discussed during the final project demo. Since these topics were raised at a late stage of the project, they were not implemented and are instead identified as potential future improvements.
+
+Overall, the project resulted in a stable, functional, and end-to-end usable system, successfully meeting its primary objectives while leaving room for future extension.
+
 ### 3. Deliverable Status:
 ### 4. Final Release Notes:
 ### 5. Process Improvements:
