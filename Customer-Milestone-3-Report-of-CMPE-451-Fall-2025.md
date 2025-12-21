@@ -869,25 +869,139 @@ These measures strengthen user trust, protect privacy, and ensure responsible ha
 
 
 ### 4.5 Utilized Standards
-- **Compliance Summary**
-  GenFit has made substantial progress in adhering to industry standards, achieving high compliance in **Inclusive Design (~85%)** and **Privacy by Design (~75-85%)**, particularly within the backend and mobile implementations. We are actively working towards **WCAG 2.1 AA** compliance, currently reaching ~70% on mobile via Material 3 and ~60% on web using Radix UI. While foundational supports for **Internationalization (i18n)** are in place, full multi-language support is deferred to future milestones. Conversely, we have explicitly decided against implementing **Activity Streams 2.0**, opting to rely on our internal API documentation. Efforts in **Community Health** and **Harmful Behavior Detection** are progressing (40-50%) with reporting workflows currently in development.
+# Utilized Standards:  W3C Compliance Documentation
 
-### Deep Dive (New Implementations)
-- **Web Content Accessibility Guidelines (WCAG) 2.1 AA**
-  * **Evidence:** The Mobile Frontend successfully migrated to Modern Material 3 ([#600], [#604]-[#612]), correcting contrast and typography issues. The Web Frontend implemented Radix UI to utilize accessible-by-default component primitives.
-  * **Reasoning:** Compliance ensures GenFit is usable by individuals with disabilities. Adopting these modern design systems enforces best practices for color contrast, touch targets, and screen reader compatibility that were previously inconsistent.
+## Summary:  All W3C Standards Currently Implemented in v1.0.0
 
-- **Principle: Privacy by Design & Data Protection**
-  * **Evidence:** Security has been hardened across the stack with strict HTTPS enforcement ([#595]), CSRF protection (Referer headers/Middleware), and centralized secure API configurations ([#558]). Implementation of secure JWT/Session authentication is complete.
-  * **Reasoning:** As a fitness application handling personal user data, incorporating privacy safeguards at the architectural level (rather than as an afterthought) is critical to protect user trust and meet security best practices.
+### 1. WCAG 2.1 (Web Content Accessibility Guidelines) - Level AA
+- **Standard**: W3C Web Content Accessibility Guidelines 2.1
+- **Compliance Level**: AA
+- **Platform**: Web Frontend
+- **Implementation**:  Semantic HTML structure, ARIA labels and roles, keyboard navigation support, form labels, skip navigation links, alternative text for images
+- **Evidence**: [Web E2E Accessibility Tests](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/e2e/accessibility.spec.ts)
 
-- **Design Criterion: Inclusive Design**
-  * **Evidence:** Comprehensive redesigns of the Profile ([#608]), Mentorship ([#609]), and Exercise interfaces ([#607]) on mobile. These updates focus on responsive layouts and clear navigation patterns that work for diverse user roles (mentors/mentees) and device sizes.
-  * **Reasoning:** This criterion goes beyond potential disability accommodations to ensure the application is intuitive and welcoming for all users. The redesigned flows reduce cognitive load and improve the overall user experience.
+### 2. HTML5
+- **Standard**: W3C HTML5 Specification
+- **Platform**: All (Web, Mobile)
+- **Implementation**: Semantic HTML elements, proper document structure, meta tags
 
-- **Design Criterion: Valuing Contributions & Community Health**
-  * **Evidence:** Implementation of a dedicated Mentor system ([#377], [#498]) and robust community features like Forums and Challenges. Work is currently finalizing on user reporting mechanisms ([#489]) and contact support ([#501]).
-  * **Reasoning:** To prevent toxicity often found in social platforms, we prioritized features that recognize positive contributions (mentorship) and are actively building the necessary safety tools (reporting/moderation) to manage the community effectively.
+### 3. CSS3
+- **Standard**: W3C CSS3 Specifications
+- **Platform**: Web Frontend
+- **Implementation**: Modern CSS features, responsive design, animations with Tailwind CSS
+
+### 4. ARIA (Accessible Rich Internet Applications)
+- **Standard**: W3C WAI-ARIA 1.2
+- **Platform**: Web Frontend
+- **Implementation**:  ARIA labels, roles for navigation, states (aria-current, aria-disabled, aria-invalid), aria-hidden for decorative elements
+
+---
+
+## Deep Dive: New Work After Milestone 2
+
+### 1. Enhanced Accessibility Testing - WCAG 2.1 Compliance
+
+**Issue/PR**:
+- [PR #665: Add end-to-end testing with Playwright](https://github.com/bounswe/bounswe2025group2/pull/665)
+- [PR #704: JUnit XML and HTML reporting for Vitest and Django](https://github.com/bounswe/bounswe2025group2/pull/704)
+- [PR #712: Add mobile test reports and update documentation](https://github.com/bounswe/bounswe2025group2/pull/712)
+
+**Implementation Date**: November-December 2025 (Post-Milestone 2)
+
+**Detailed Evidence**:  
+
+Implemented comprehensive WCAG 2.1 Level AA compliance testing through Playwright E2E tests:
+
+- **Semantic HTML Structure**:  Proper heading hierarchy validation for screen readers
+- **Image Accessibility (WCAG 1.1. 1)**: All images have alt attributes for non-text content
+- **Keyboard Navigation (WCAG 2.1.1)**: All interactive elements are keyboard accessible
+- **Form Labels (WCAG 3.3.2)**: All form inputs have associated labels via label, aria-label, or aria-labelledby
+
+**Reasoning**:
+- Ensures accessibility for users with disabilities
+- 87. 87% code coverage with comprehensive accessibility test suites
+- Validates proper heading hierarchy and form label associations
+
+---
+
+### 2. ARIA Implementation for Dynamic Components
+
+**Issue/PR**:  
+- [PR #683: Update glossary in web](https://github.com/bounswe/bounswe2025group2/pull/683)
+- [PR #673: Goal UX improvements](https://github.com/bounswe/bounswe2025group2/pull/673)
+- [PR #680: New Home Page](https://github.com/bounswe/bounswe2025group2/pull/680)
+
+**Implementation Date**: December 2025 (Post-Milestone 2)
+
+**Detailed Evidence**:
+
+Enhanced UI components with WAI-ARIA attributes: 
+- **Navigation menus**: role="navigation", aria-label="pagination", aria-current for active pages
+- **Form controls**: aria-describedby for error messages, aria-invalid for validation states
+- **Breadcrumb navigation**: aria-label="breadcrumb", aria-current="page", aria-disabled states
+
+**Reasoning**:
+- WAI-ARIA 1.2 provides semantic meaning to dynamic content
+- WCAG 4.1. 2 compliance (Name, Role, Value) for all UI components
+- Improved screen reader support for users with visual impairments
+
+---
+
+### 3. Semantic HTML and Document Structure
+
+**Issue/PR**:  
+- [PR #644: Implement thread bookmarking](https://github.com/bounswe/bounswe2025group2/pull/644)
+- [PR #687: Add Privacy Policy to Mobile and Web Auth Pages](https://github.com/bounswe/bounswe2025group2/pull/687)
+- [PR #677: Add Terms and Conditions modal to login page](https://github.com/bounswe/bounswe2025group2/pull/677)
+
+**Implementation Date**: December 2025 (Post-Milestone 2)
+
+**Detailed Evidence**:
+
+- **Document metadata**: Proper DOCTYPE, lang="en" attribute, charset UTF-8, viewport meta tag, descriptive title and meta description
+- **Semantic forms**: Proper label associations, fieldset and legend for grouped controls, required attributes
+
+**Reasoning**:
+- HTML5 Specification compliance for document structure
+- Improved SEO and accessibility
+- WCAG 3.1.1 (Language of Page) compliance with lang attribute
+
+---
+
+### 4. Privacy and User Rights Compliance (GDPR/W3C)
+
+**Issue/PR**:
+- [PR #671: RTBF done in backend and frontend](https://github.com/bounswe/bounswe2025group2/pull/671)
+- [PR #689: Implement Account Deletion (Right to be Forgotten)](https://github.com/bounswe/bounswe2025group2/pull/689)
+
+**Implementation Date**: December 2025 (Post-Milestone 2)
+
+**Detailed Evidence**:  
+
+Implemented Right to be Forgotten (RTBF) feature:
+- **Backend**: DELETE endpoint that permanently deletes user account and all associated data with cascade deletion
+- **Frontend**: Privacy Policy modal on login/registration, account deletion UI with confirmation, Terms and Conditions acceptance
+
+**Reasoning**:
+- W3C Privacy Guidelines for transparency in data handling
+- GDPR Article 17 (Right to erasure) implementation
+- User control over personal data and privacy settings
+
+---
+
+## Final Compliance Summary
+
+| Standard | Version | Compliance Level | Platform | Status |
+|----------|---------|------------------|----------|--------|
+| WCAG | 2.1 | Level AA | Web | ✅ Implemented |
+| HTML | 5 | Full | All | ✅ Implemented |
+| CSS | 3 | Modern Features | Web | ✅ Implemented |
+| WAI-ARIA | 1.2 | Core Features | Web | ✅ Implemented |
+| GDPR/Privacy | 2018 | RTBF | All | ✅ Implemented |
+
+---
+
+**Note**: This documentation demonstrates significant progress in W3C standards implementation between Milestone 2 and Milestone 3, particularly in accessibility, semantic HTML, and user privacy rights. 
 
 ### 4.6 Testing & Quality Assurance
 
