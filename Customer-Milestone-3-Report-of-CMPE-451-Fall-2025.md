@@ -179,62 +179,428 @@ This part is implemented in web but not in mobile.
 
 ### Sample Usage Scenarios
 
-#### Scenario 1
-- Endpoint: [Method] api/path
-- Scenario Description : [Description]
-- The request: 
-```
-curl -X POST "https://api.example.com/path" \
-  -H "Authorization: Bearer token" \
+This section showcases GenFit's latest features through realistic usage scenarios, demonstrating the interaction between users, coaches, and community moderation.
+
+## User Personas
+
+- **Alex**: A regular user training for a 10K run, seeking professional coaching guidance
+- **Coach Sarah**: A certified fitness coach who mentors users and provides expert content
+- **Admin Mike**: A platform administrator who moderates content and maintains community standards
+
+---
+
+## Scenario 1: Establishing a Mentor-Mentee Relationship
+
+**Scenario Description**: Coach Sarah offers mentorship to Alex after noticing his dedication in the forums. Alex receives the request, reviews her credentials, and accepts to establish a formal coaching relationship.
+
+### Request 1: Coach Creates Mentorship Request
+
+**Endpoint**: `POST /api/mentor-relationships/`
+
+**The Request**:
+
+```bash
+curl -X POST "https://genfit.com/api/mentor-relationships/" \
+  -H "Authorization: Bearer coach_sarah_token" \
   -H "Content-Type: application/json" \
   -d '{
-    "field": "value"
-  }' 
+    "mentor": 42,
+    "mentee": 15
+  }'
 ```
-- The response
-```
+
+**The Response**:
+
+```json
 {
-  "field": "value"
+  "id": 123,
+  "sender_username": "coach_sarah",
+  "receiver_username": "alex_runner",
+  "mentor_username": "coach_sarah",
+  "mentee_username": "alex_runner",
+  "status": "PENDING",
+  "created_at": "2024-12-21T10:30:00Z"
 }
 ```
 
-#### Scenario 2
-- Endpoint: [Method] api/path
-- Scenario Description : [Description]
-- The request: 
-```
-curl -X POST "https://api.example.com/path" \
-  -H "Authorization: Bearer token" \
+### Request 2: Alex Accepts the Mentorship
+
+**Endpoint**: `POST /api/mentor-relationships/123/status/`
+
+**The Request**:
+
+```bash
+curl -X POST "https://genfit.com/api/mentor-relationships/123/status/" \
+  -H "Authorization: Bearer alex_token" \
   -H "Content-Type: application/json" \
   -d '{
-    "field": "value"
-  }' 
+    "status": "ACCEPTED"
+  }'
 ```
-- The response
-```
+
+**The Response**:
+
+```json
 {
-  "field": "value"
+  "message": "Request accepted."
 }
 ```
 
-#### Scenario 3
-- Endpoint: [Method] api/path
-- Scenario Description : [Description]
-- The request: 
+### Request 3: Alex Views His Active Mentorships
+
+**Endpoint**: `GET /api/mentor-relationships/user/`
+
+**The Request**:
+
+```bash
+curl -X GET "https://genfit.com/api/mentor-relationships/user/?status=ACCEPTED" \
+  -H "Authorization: Bearer alex_token"
 ```
-curl -X POST "https://api.example.com/path" \
-  -H "Authorization: Bearer token" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "field": "value"
-  }' 
+
+**The Response**:
+
+```json
+[
+  {
+    "id": 123,
+    "mentor_username": "coach_sarah",
+    "mentee_username": "alex_runner",
+    "status": "ACCEPTED",
+    "created_at": "2024-12-21T10:30:00Z",
+    "updated_at": "2024-12-21T10:35:00Z"
+  }
+]
 ```
-- The response
+
+---
+
+## Scenario 2: Discovering Exercises with ExerciseDB
+
+**Scenario Description**: Alex wants to build upper body strength to improve his running posture. He checks available filter options, searches for chest exercises with barbell equipment, then gets detailed instructions for proper form.
+
+### Request 1: Get Available Exercise Filters
+
+**Endpoint**: `GET /api/exercise-database/filters/`
+
+**The Request**:
+
+```bash
+curl -X GET "https://genfit.com/api/exercise-database/filters/" \
+  -H "Authorization: Bearer alex_token"
 ```
+
+**The Response**:
+
+```json
 {
-  "field": "value"
+  "bodyParts": ["back", "chest", "shoulders", "upper arms", "upper legs"],
+  "equipments": ["barbell", "dumbbell", "body weight", "cable", "resistance band"],
+  "targetMuscles": ["pectorals", "biceps", "triceps", "quads", "hamstrings"],
+  "exerciseTypes": ["strength", "cardio", "stretching", "powerlifting"]
 }
 ```
+
+### Request 2: Search for Chest Exercises
+
+**Endpoint**: `GET /api/exercise-database/search/`
+
+**The Request**:
+
+```bash
+curl -X GET "https://genfit.com/api/exercise-database/search/?keywords=chest+workout,barbell&limit=3" \
+  -H "Authorization: Bearer alex_token"
+```
+
+**The Response**:
+
+```json
+{
+  "data": [
+    {
+      "id": "exr_41n2hxnFMotsXTj3",
+      "name": "Barbell Bench Press",
+      "bodyParts": ["chest"],
+      "equipments": ["barbell"],
+      "targetMuscles": ["pectorals"],
+      "secondaryMuscles": ["triceps", "anterior deltoid"]
+    }
+  ],
+  "rate_limit": {
+    "remaining_requests": 4,
+    "reset_in_seconds": 3600
+  }
+}
+```
+
+### Request 3: Get Detailed Exercise Instructions
+
+**Endpoint**: `GET /api/exercise-database/exercise/exr_41n2hxnFMotsXTj3/`
+
+**The Request**:
+
+```bash
+curl -X GET "https://genfit.com/api/exercise-database/exercise/exr_41n2hxnFMotsXTj3/" \
+  -H "Authorization: Bearer alex_token"
+```
+
+**The Response**:
+
+```json
+{
+  "id": "exr_41n2hxnFMotsXTj3",
+  "name": "Barbell Bench Press",
+  "gifUrl": "https://v2.exercisedb.io/image/exr_41n2hxnFMotsXTj3",
+  "targetMuscles": ["pectorals"],
+  "secondaryMuscles": ["triceps", "anterior deltoid"],
+  "instructions": [
+    "Lie flat on a bench with feet firmly planted",
+    "Grip barbell slightly wider than shoulder-width",
+    "Lower bar to mid-chest with control",
+    "Press back up to starting position"
+  ],
+  "difficulty": "intermediate",
+  "rate_limit": {
+    "remaining_requests": 3,
+    "reset_in_seconds": 3598
+  }
+}
+```
+
+---
+
+## Scenario 3: Complete Content Moderation Workflow
+
+**Scenario Description**: Alex finds spam content in the forum and reports it. Admin Mike reviews all pending reports, investigates the spam issue, and resolves it by removing the content and documenting the action.
+
+### Request 1: Alex Reports Spam Content
+
+**Endpoint**: `POST /api/reports/`
+
+**The Request**:
+
+```bash
+curl -X POST "https://genfit.com/api/reports/" \
+  -H "Authorization: Bearer alex_token" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "content_type": "COMMENT",
+    "object_id": 4582,
+    "reason": "spam",
+    "description": "Multiple spam links to unauthorized supplements posted across threads."
+  }'
+```
+
+**The Response**:
+
+```json
+{
+  "status": "success",
+  "message": "Report submitted successfully. We will review it shortly.",
+  "report_id": 789
+}
+```
+
+### Request 2: Admin Reviews Pending Reports
+
+**Endpoint**: `GET /api/admin/reports/`
+
+**The Request**:
+
+```bash
+curl -X GET "https://genfit.com/api/admin/reports/?status=pending" \
+  -H "Authorization: Bearer admin_token"
+```
+
+**The Response**:
+
+```json
+[
+  {
+    "id": 789,
+    "reporter_username": "alex_runner",
+    "content_type": "COMMENT",
+    "object_id": 4582,
+    "reason": "spam",
+    "description": "Multiple spam links to unauthorized supplements posted across threads.",
+    "status": "pending",
+    "created_at": "2024-12-21T14:22:00Z"
+  }
+]
+```
+
+### Request 3: Admin Resolves the Report
+
+**Endpoint**: `PATCH /api/admin/reports/789/status/`
+
+**The Request**:
+
+```bash
+curl -X PATCH "https://genfit.com/api/admin/reports/789/status/" \
+  -H "Authorization: Bearer admin_token" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "status": "resolved",
+    "admin_notes": "Comment removed. User warned. Account flagged for monitoring."
+  }'
+```
+
+**The Response**:
+
+```json
+{
+  "message": "Report status updated to resolved",
+  "report": {
+    "id": 789,
+    "status": "resolved",
+    "admin_notes": "Comment removed. User warned. Account flagged for monitoring.",
+    "resolved_at": "2024-12-21T14:35:00Z"
+  }
+}
+```
+
+---
+
+## Scenario 4: Managing ExerciseDB API Rate Limits
+
+**Scenario Description**: Before conducting extensive exercise research, Alex checks his API usage quota to plan his searches efficiently and avoid hitting rate limits during his workout planning session.
+
+### Request 1: Check Current Rate Limit Status
+
+**Endpoint**: `GET /api/exercise-database/rate-limit/`
+
+**The Request**:
+
+```bash
+curl -X GET "https://genfit.com/api/exercise-database/rate-limit/" \
+  -H "Authorization: Bearer alex_token"
+```
+
+**The Response**:
+
+```json
+{
+  "remaining_requests": 2,
+  "reset_in_seconds": 2847,
+  "max_requests": 5,
+  "period_seconds": 3600,
+  "message": "You have 2 requests remaining. Rate limit will reset in 47 minutes."
+}
+```
+
+### Request 2: Search with Remaining Quota
+
+**Endpoint**: `GET /api/exercise-database/search/`
+
+**The Request**:
+
+```bash
+curl -X GET "https://genfit.com/api/exercise-database/search/?bodyParts=shoulders&limit=2" \
+  -H "Authorization: Bearer alex_token"
+```
+
+**The Response**:
+
+```json
+{
+  "data": [
+    {
+      "id": "exr_shoulder_001",
+      "name": "Dumbbell Shoulder Press",
+      "bodyParts": ["shoulders"],
+      "targetMuscles": ["deltoids"]
+    }
+  ],
+  "rate_limit": {
+    "remaining_requests": 1,
+    "reset_in_seconds": 2845
+  }
+}
+```
+
+---
+
+## Scenario 5: User Retrieves Their Report History
+
+**Scenario Description**: Alex wants to check the status of reports he's previously submitted to see which ones have been resolved by administrators and track community moderation effectiveness.
+
+### Request 1: Get User's Submitted Reports
+
+**Endpoint**: `GET /api/reports/user/`
+
+**The Request**:
+
+```bash
+curl -X GET "https://genfit.com/api/reports/user/" \
+  -H "Authorization: Bearer alex_token"
+```
+
+**The Response**:
+
+```json
+[
+  {
+    "id": 789,
+    "content_type": "COMMENT",
+    "reason": "spam",
+    "status": "resolved",
+    "created_at": "2024-12-21T14:22:00Z",
+    "resolved_at": "2024-12-21T14:35:00Z"
+  },
+  {
+    "id": 745,
+    "content_type": "THREAD",
+    "reason": "inappropriate",
+    "status": "pending",
+    "created_at": "2024-12-20T09:15:00Z",
+    "resolved_at": null
+  }
+]
+```
+
+### Request 2: Get Specific Report Details
+
+**Endpoint**: `GET /api/reports/789/`
+
+**The Request**:
+
+```bash
+curl -X GET "https://genfit.com/api/reports/789/" \
+  -H "Authorization: Bearer alex_token"
+```
+
+**The Response**:
+
+```json
+{
+  "id": 789,
+  "reporter_username": "alex_runner",
+  "content_type": "COMMENT",
+  "object_id": 4582,
+  "reason": "spam",
+  "description": "Multiple spam links to unauthorized supplements posted across threads.",
+  "status": "resolved",
+  "created_at": "2024-12-21T14:22:00Z",
+  "resolved_at": "2024-12-21T14:35:00Z"
+}
+```
+
+---
+
+## Summary
+
+These scenarios demonstrate GenFit's core features:
+
+1. **Professional Mentorship**: Structured coach-athlete relationships with request/accept workflows
+2. **Exercise Discovery**: ExerciseDB integration with filtering, searching, and rate-limited access
+3. **Content Moderation**: User reporting and admin resolution with complete audit trails
+4. **Resource Management**: Rate limit monitoring for fair API usage
+5. **Transparency**: Users can track their reports and see moderation outcomes
+
+The platform connects users with coaches, provides evidence-based exercise information, and maintains community standards through robust moderation.
+
+
+
+
 
 ### 4.4 User Interface / User Experience
 
