@@ -22,7 +22,7 @@
 - [x] Weekly reports and any additional meeting notes
 - [x] Finalized Project Documentation
   - [x] Final SRS: [Link to the updated Software Requirements Specification](https://github.com/bounswe/bounswe2025group2/wiki/Requirements)
-  - [x] Final Design: Link to the updated UML Class, Use Case, and Sequence diagrams reflecting the final code structure
+  - [x] Final Design: Link to the updated UML Class, Use Case, and [Sequence diagrams](https://github.com/bounswe/bounswe2025group2/wiki/Sequence-Diagram:-Login-and-Registration) reflecting the final code structure
 - [x] Project review
 - [x] Individual contributions
 - [x] Final release of your software
