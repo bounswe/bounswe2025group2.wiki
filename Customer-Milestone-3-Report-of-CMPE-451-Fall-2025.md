@@ -624,29 +624,125 @@ The platform connects users with coaches, provides evidence-based exercise infor
 
 ### 4.6 Testing & Quality Assurance
 
-#### Test Execution Reports
-- Backend API: [Link to HTML Report](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/report.html) | [Link to XML](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/result.xml)
-- Web App: [Link to HTML Report](https://github.com/bounswe/bounswe2025group2/tree/main/Web_Frontend/genfit_frontend/reports/html-report) | [Link to XML ](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/reports/vitest-report.xml)
-- Mobile App: [Link to HTML Report] | [Link to XML]
+This section reports on the validation of our 1. 0.0 release. 
 
-#### New Test Evidence
-- Integration Tests: [Integration Tests](https://github.com/bounswe/bounswe2025group2/tree/main/backend/genfit_django/api/tests)
-- UI/UX and End-to-end (E2E) Tests: [End-to-end (E2E) tests](https://github.com/bounswe/bounswe2025group2/tree/main/Web_Frontend/genfit_frontend/e2e)
-- Component Tests: 
-[#1](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/settings/__tests__/SettingsPage.test.tsx),
-[#2](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/profile/__tests__/ProfilePage.test.tsx),
-[#3](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/notifications/__tests__/NotificationPage.test.tsx),
-[#4](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/home/__tests__/HomePage.test.tsx),
-[#5](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/contact/__tests__/ContactPage.test.tsx),
-[#6](https://github.com/bounswe/bounswe2025group2/tree/main/mobile_frontend/src/unit_tests), 
-[#7](https://github.com/bounswe/bounswe2025group2/tree/main/mobile_frontend/src/Pages/__tests__)
+## 4.6.1 Test Execution Summary (Verbose Reports)
 
-#### Impact Analysis
-- Coverage: The test suite provides comprehensive coverage of newly introduced and previously critical functionality, including backend API interactions, user-generated content workflows, profile and settings management, and core navigation flows across web and mobile applications.
-- Bug Detection: 
-  * Integration and E2E tests uncovered edge cases in API validation and request handling, preventing invalid data submissions and inconsistent backend states.
-  * UI and interaction tests identified state synchronization and rendering issues in both web and mobile interfaces, which were resolved to ensure consistent user experience.
-- Readiness: Successful execution of backend, web, and mobile test suites—combined with passing regression tests—demonstrates that the system is functionally stable and well-integrated.
+We have generated and committed comprehensive test reports for all three layers of our software.  All reports are located in the [`testing-report/`](https://github.com/bounswe/bounswe2025group2/tree/main/testing-report) directory.
+
+### Backend API Reports
+
+| Format | Location | Description |
+|--------|----------|-------------|
+| **HTML** | [`testing-report/backend-reports/human-readable/django-test-report.html`](https://github.com/bounswe/bounswe2025group2/blob/main/testing-report/backend-reports/human-readable/django-test-report.html) | Human-readable Django test report with detailed test results and coverage |
+| **XML** | [`testing-report/backend-reports/machine-readable/django-test-report.xml`](https://github.com/bounswe/bounswe2025group2/blob/main/testing-report/backend-reports/machine-readable/django-test-report.xml) | JUnit-format XML report for CI/CD integration |
+
+### Web Application Reports
+
+#### Unit Tests (Vitest)
+| Format | Location | Description |
+|--------|----------|-------------|
+| **HTML** | [`testing-report/web-unit-reports/human-readable/coverage/index.html`](https://github.com/bounswe/bounswe2025group2/tree/main/testing-report/web-unit-reports/human-readable/coverage) | Coverage report with navigable file-by-file analysis (29. 4% statement coverage, 471/1602 statements) |
+| **XML (JUnit)** | [`testing-report/web-unit-reports/machine-readable/junit. xml`](https://github.com/bounswe/bounswe2025group2/blob/main/testing-report/web-unit-reports/machine-readable/junit.xml) | JUnit XML test results |
+| **XML (Cobertura)** | [`testing-report/web-unit-reports/machine-readable/cobertura-coverage.xml`](https://github.com/bounswe/bounswe2025group2/blob/main/testing-report/web-unit-reports/machine-readable/cobertura-coverage.xml) | Cobertura-format coverage report |
+
+#### End-to-End Tests (Playwright)
+| Format | Location | Description |
+|--------|----------|-------------|
+| **HTML** | [`testing-report/web-end-to-end-reports/playwright-report/`](https://github.com/bounswe/bounswe2025group2/tree/main/testing-report/web-end-to-end-reports/playwright-report) | Interactive Playwright HTML report with trace viewer |
+
+### Mobile Application Reports
+
+| Format | Location | Description |
+|--------|----------|-------------|
+| **HTML** | [`testing-report/mobile-reports/human-readable/`](https://github.com/bounswe/bounswe2025group2/tree/main/testing-report/mobile-reports/human-readable) | Human-readable mobile test report |
+| **XML** | [`testing-report/mobile-reports/machine-readable/`](https://github.com/bounswe/bounswe2025group2/tree/main/testing-report/mobile-reports/machine-readable) | Machine-readable mobile test report |
+
+---
+
+## 4.6.2 New Test Evidence
+
+### Integration Tests for API and Service Interactions
+
+| Test File | Description |
+|-----------|-------------|
+| [`backend/genfit_django/api/tests/test_search_challenges.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_search_challenges.py) | Integration tests for challenge search API with filtering (active, participation, age range) |
+| [`backend/genfit_django/api/tests/test_goal_suggestions.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_goal_suggestions.py) | Integration tests for AI-powered goal suggestions API with Groq service mocking |
+| [`backend/genfit_django/api/tests/test_mentor. py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_mentor. py) | Integration tests for mentor-mentee relationship creation, notification sending, and status changes |
+| [`backend/genfit_django/api/tests/test_forum_api.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_forum_api.py) | Integration tests for forum CRUD operations with permission validation |
+| [`backend/genfit_django/api/tests/test_thread_api.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_thread_api. py) | Integration tests for thread operations including view count incrementing |
+| [`backend/genfit_django/api/tests/test_vote_api.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_vote_api. py) | Integration tests for voting system with like_count synchronization |
+
+### End-to-End Tests for User Workflows
+
+| Test File | Description |
+|-----------|-------------|
+| [`Web_Frontend/genfit_frontend/e2e/auth. spec.ts`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/e2e/auth.spec.ts) | E2E tests for login, registration, and authentication flows |
+| [`Web_Frontend/genfit_frontend/e2e/navigation.spec.ts`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/e2e/navigation.spec. ts) | E2E tests for application routing, browser back/forward, and handling non-existent routes |
+| [`Web_Frontend/genfit_frontend/e2e/example. spec.ts`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/e2e/example.spec.ts) | E2E tests for homepage loading, page content verification, and public page accessibility |
+| [`Web_Frontend/genfit_frontend/e2e/accessibility.spec.ts`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/e2e/accessibility.spec. ts) | E2E accessibility tests for alt text, keyboard navigation, form labels, and skip links |
+
+### UI/UX Tests for Mobile and Web Interfaces
+
+| Test File | Description |
+|-----------|-------------|
+| [`Web_Frontend/genfit_frontend/src/components/__tests__/ActivityDashboard. test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/components/__tests__/ActivityDashboard.test.tsx) | UI tests for activity dashboard including loading states, stats display, and calendar rendering |
+| [`Web_Frontend/genfit_frontend/src/components/ui/__tests__/button.test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/components/ui/__tests__/button.test. tsx) | UI tests for button component variants, sizes, disabled states, and accessibility |
+| [`Web_Frontend/genfit_frontend/src/pages/home/__tests__/HomePage.test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/home/__tests__/HomePage.test. tsx) | UI tests for homepage rendering with mocked hooks and components |
+| [`Web_Frontend/genfit_frontend/src/pages/profile/__tests__/ProfilePage.test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/profile/__tests__/ProfilePage. test.tsx) | UI tests for profile page with relationship data and user information |
+| [`Web_Frontend/genfit_frontend/src/pages/settings/__tests__/SettingsPage. test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/settings/__tests__/SettingsPage. test.tsx) | UI tests for settings page toggle functionality and save/cancel button visibility |
+| [`Web_Frontend/genfit_frontend/src/pages/contact/__tests__/ContactPage.test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/contact/__tests__/ContactPage. test.tsx) | UI tests for contact form validation, field updates, and submission handling |
+| [`Web_Frontend/genfit_frontend/src/lib/hooks/__tests__/useAuth.test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/lib/hooks/__tests__/useAuth. test.tsx) | Tests for authentication hooks including login, logout, and isAuthenticated state |
+| [`mobile_frontend/__tests__/App.test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/mobile_frontend/__tests__/App.test.tsx) | Mobile app rendering test |
+
+---
+
+## 4.6.3 Impact Analysis
+
+### Coverage:  Critical New Functionality Now Fully Tested
+
+1. **AI-Powered Goal Suggestions**: The new Groq AI integration for goal suggestions is thoroughly tested in [`test_goal_suggestions. py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_goal_suggestions.py), covering realistic goal detection, tip generation, and validation of unrealistic goals.
+
+2. **Mentor-Mentee Relationships**: Complete test coverage for the new mentorship feature including relationship creation, notification dispatch, and status change permissions in [`test_mentor.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_mentor. py).
+
+3. **Challenge Search & Filtering**: The advanced challenge discovery with filters (active status, user participation, age range, location) is validated in [`test_search_challenges.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_search_challenges.py).
+
+4. **Forum Voting System**: Complete vote lifecycle testing (upvote, downvote, change, delete) with like_count synchronization is covered in [`test_vote_api.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_vote_api. py).
+
+5. **Activity Dashboard**: The new login streak tracking, calendar view, and upcoming deadlines feature is tested across frontend components. 
+
+### Bug Detection:  Specific Issues Caught by Tests
+
+**Bug #1: Permission Check Bypass in Comment Updates**
+- **Discovered by**: [`test_comment_api.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_comment_api.py) - `test_update_comment_other_user`
+- **Issue**: Other users could update comments they didn't author
+- **Fix**: Added proper author permission check returning `HTTP_403_FORBIDDEN`
+- **Impact**:  Prevented unauthorized content modification
+
+**Bug #2: Mentor Relationship Self-Assignment**
+- **Discovered by**: [`test_mentor.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_mentor.py) - `test_validation_blocks_same_user`
+- **Issue**:  Users could create mentor relationships with themselves as both mentor and mentee
+- **Fix**: Added validation to reject `mentor == mentee` with appropriate error message
+- **Impact**: Ensured data integrity for mentorship feature
+
+### Readiness:  Confirmation of 1.0.0 Release Stability
+
+Our test suite confirms system stability for the official 1.0.0 release through:
+
+1. **Authentication Security**: All authentication flows (login, logout, registration) pass validation tests, ensuring secure user access.
+
+2. **Permission Model Integrity**: Forum, thread, and comment operations correctly enforce author-only modifications, verified by permission tests.
+
+3. **Cross-Browser Compatibility**:  Playwright E2E tests validate functionality across Chrome, Firefox, and WebKit browsers.
+
+4. **Accessibility Compliance**: E2E accessibility tests confirm proper alt text, keyboard navigation, form labels, and skip links for inclusive user experience.
+
+5. **API Contract Stability**: All backend integration tests pass, confirming API endpoints behave as documented for frontend consumers.
+
+6. **Graceful Error Handling**: Tests verify proper handling of invalid inputs, unauthorized access, and edge cases throughout the application.
+
+---
+
 
 ## 5. Individual Contributions
 
