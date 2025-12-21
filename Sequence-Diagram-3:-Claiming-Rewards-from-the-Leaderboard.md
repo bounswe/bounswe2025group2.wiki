@@ -1,4 +1,4 @@
-![Claiming reward through leaderboard use case diagram](https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/Sequence%20Diagram%20-%20Claiming%20Rewards%20from%20the%20Leaderboard.png)
+![Claiming reward through leaderboard use case diagram](https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/claiming_from_leaderboard_sequence.png)
 
 # Legend — Sequence Diagram: Claiming Rewards from the Leaderboard
 
