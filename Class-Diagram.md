@@ -537,8 +537,6 @@ classDiagram
         SWIMMING
         SPORTS
     }
-
-
 ```
 
 # Key Changes and Evolution
