@@ -28,6 +28,11 @@ Another important discussion point was the motivation behind mentor participatio
 However, this discussion revealed a potential area for improvement. Introducing an achievement, reputation, or recognition system for mentors could further strengthen mentor engagement by providing visible incentives and a sense of accomplishment. Such a system could address the instructor’s concerns while also enhancing long-term user retention and motivation for mentors.
 
 ### 7. What Could Have Been Done Differently:
+One area for improvement would have been placing a stronger emphasis on mentor-oriented features earlier in the development process. While the platform provides clear progress tracking and goal management for mentees, mentor-specific metrics and incentives were relatively limited. Planning aggregated performance metrics—such as overall mentee progress summaries or completion statistics—at an earlier stage could have enhanced the mentor experience.
+
+Additionally, introducing an explicit incentive or recognition mechanism for mentors, such as achievements, badges, or reputation indicators, could have strengthened mentor motivation and engagement. These features would also help clarify the value proposition for mentors using the platform.
+
+Finally, conducting earlier user-centered evaluations or scenario-based validations for different user roles might have revealed some of these gaps sooner. This could have allowed for more iterative refinements to both the system design and user experience before the final milestone.
 
 ## 4. Progress Based on Teamwork
 
