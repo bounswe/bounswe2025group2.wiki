@@ -1078,8 +1078,9 @@ Contributed consistently to weekly lab sessions. Balanced coding responsibilitie
 
 
 ## 6. Final Software Release & Setup
-- Release Tag: customer-milestone-3_cmpe451-fall2025
-- Live Deployment: [URL]
-- README Instructions: [Link to README.md]
-- Docker Setup: [Link to docker-compose.yml]
-- Mobile APK: [Link to release asset]
+- Release Tag: [customer-milestone-3_cmpe451-fall2025](https://github.com/bounswe/bounswe2025group2/releases/tag/customer-milestone-3_cmpe451-fall2025)
+- Live Deployment: [https://www.genfit.website/auth](https://www.genfit.website/auth)
+- README Instructions: [[Link to README.md]](https://github.com/bounswe/bounswe2025group2/blob/main/README.md)
+- Docker Setup: [DOCKER_SETUP.md](https://github.com/bounswe/bounswe2025group2/blob/main/DOCKER_SETUP.md)
+- Mobile APK: [[Link to release asset]](https://github.com/bounswe/bounswe2025group2/releases/download/customer-milestone-3_cmpe451-fall2025/app-release.apk)
+
