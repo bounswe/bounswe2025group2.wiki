@@ -880,15 +880,6 @@ GenFit is a domain-specific application that does not provide external API acces
 
 ---
 
-## Next Steps
-
-1. **Web Frontend Team:** Fill in all "[To be filled by web team]" sections
-2. **Backend Team:** Fill in all "[To be filled by backend team]" sections
-3. **All Teams:** Review and coordinate on cross-cutting concerns (Privacy Policy, Terms of Use, API docs, reporting mechanism)
-4. **Lab 8 Deadline:** 02/12/2025 - 23:59
-
----
-
 **Document prepared by:** Abdullah Umut Hamzaoğulları (Mobile Team)
 **Last updated:** 02/12/2025
 **Related Issues:** [#635](https://github.com/bounswe/bounswe2025group2/issues/635), [#636](https://github.com/bounswe/bounswe2025group2/issues/636)
