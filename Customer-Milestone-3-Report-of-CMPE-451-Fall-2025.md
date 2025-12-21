@@ -1043,6 +1043,51 @@ Actively participated in team discussions, planning sessions, and milestone revi
 
 ---
 
+### Abdullah Umut Hamzaoğulları (Mobile/Web)
+
+**Responsibilities:**
+I contributed primarily to privacy compliance, ethical data handling, and documentation for the final milestone. My responsibilities included implementing GDPR-compliant features across both mobile and web platforms, writing comprehensive legal documentation (Privacy Policy, Terms of Use), establishing the Right to be Forgotten mechanism, investigating domain-specific AI image generation models, and documenting mobile UI/UX improvements for the final milestone report.
+
+**Main Contributions:**
+- Implemented **Right to be Forgotten (RTBF)** feature on mobile, allowing users to permanently delete all personal data in compliance with GDPR principles. 
+- Added **Privacy Policy and Terms of Use** modals to both mobile and web authentication pages, ensuring users are informed about data handling practices before account creation.
+- Verified **GDPR compliance** across the project, ensuring proper data collection, user consent mechanisms, and user rights (access, deletion, correction).
+- Investigated **domain-specific image generation models** (Nano Banana and Qwen) for exercise tutorial content, evaluating quality, anatomical correctness, and integration feasibility.
+- Drafted comprehensive **mobile UI/UX section** for the final milestone report, documenting Material Design 3 modernization, accessibility improvements, and ethical considerations. 
+- Contributed to **Lab 8 and Lab 9 documentation**, summarizing personal contributions, demo planning, and technical investigation tasks.
+
+**Significant Issues:**
+- **Code-related:**
+  1. [Implement right to be forgotten in mobile app](https://github.com/bounswe/bounswe2025group2/issues/688) – Implemented GDPR-compliant data deletion feature in mobile app, allowing users to request permanent deletion of personal data with proper confirmation flows and notifications.
+  2. [Verify the project follows GDPR standards](https://github.com/bounswe/bounswe2025group2/issues/380) – Conducted comprehensive GDPR compliance review, ensuring proper data handling, user consent mechanisms, and user rights (access, modification, deletion) are implemented across the platform.
+  3. [Domain Specific Image Generation Models Investigation](https://github.com/bounswe/bounswe2025group2/issues/652) – Tested and evaluated Nano Banana and Qwen image generation APIs for exercise tutorial content, comparing output quality, anatomical correctness, and domain suitability. 
+
+- **Non-code-related:**
+  1. [Writing the UI/UX section for the final milestone report (Mobile Version)](https://github.com/bounswe/bounswe2025group2/issues/715) – Drafted comprehensive mobile UI/UX section for final milestone report, documenting Material Design 3 improvements, accessibility enhancements, and ethical considerations. 
+  2. [Write a Privacy Policy text](https://github.com/bounswe/bounswe2025group2/issues/376) – Authored comprehensive Privacy Policy text covering data collection, usage, storage, user rights, and GDPR compliance for both mobile and web platforms.
+  3. [Write a Terms of Use text](https://github.com/bounswe/bounswe2025group2/issues/374) – Drafted Terms of Use document outlining user responsibilities, acceptable use policies, and legal agreements for GenFit platform usage.
+
+**Pull Requests:**
+- [feat:  Implement Account Deletion (Right to be Forgotten)](https://github.com/bounswe/bounswe2025group2/pull/689) – Implemented RTBF feature in mobile app with data deletion API integration, confirmation dialogs, and proper error handling.
+- [feat: Add Privacy Policy to Mobile and Web Auth Pages](https://github.com/bounswe/bounswe2025group2/pull/687) – Added Privacy Policy modals to authentication pages on both mobile and web platforms, ensuring users acknowledge data handling practices.
+- [Add Terms and Conditions modal to login page](https://github.com/bounswe/bounswe2025group2/pull/677) – Integrated Terms of Use modal into login/signup flows for both platforms, requiring user acknowledgment before account creation. 
+
+**Reviewed & Merged:**
+- [fix:  correct api key usage in CI/CD](https://github.com/bounswe/bounswe2025group2/pull/684) by @berkaybgk
+- [feat/update-glossary-in-web](https://github.com/bounswe/bounswe2025group2/pull/683) by @berkaybgk
+- [feat:  modify glossary page to knowledge hub and add exercise tab](https://github.com/bounswe/bounswe2025group2/pull/657) by @berkaybgk
+- [Add login streak stats to user profile page](https://github.com/bounswe/bounswe2025group2/pull/669) by @Ayhan-coder (Closed as redundant)
+- [Add my personal contributions to lab 8 report](https://github.com/bounswe/bounswe2025group2/issues/639) by @Ayhan-coder
+- [lab8 report compliance for web](https://github.com/bounswe/bounswe2025group2/issues/633) by @doran2728 
+
+**Conflicts & Resolutions:**
+No major conflicts occurred during this milestone. Privacy Policy and Terms of Use content required multiple iterations and reviews to ensure legal compliance and clarity.  Successfully coordinated with team members to integrate RTBF feature without disrupting existing data flows.
+
+**Additional Information:**
+I played a critical role in ensuring GenFit's compliance with GDPR and modern data protection standards. The Right to be Forgotten implementation and comprehensive legal documentation (Privacy Policy, Terms of Use) strengthen user trust and ensure the platform meets regulatory requirements for deployment.  The domain-specific AI image generation investigation provides valuable insights for future feature enhancements in exercise tutorial content.  Successfully contributed to final milestone documentation, ensuring mobile UI/UX improvements are properly documented and aligned with accessibility and ethical best practices.
+
+---
+
 #### Volkan Bora Seki - Mobile
 - Responsibilities: Focused on mobile application development, specifically enhancing user interface design, improving chat functionality, ensuring cross-platform compatibility, and leading the preparation of the project demo.
 - Main Contributions: Redesigned the mobile home page, implemented user mentions and glossary features in chat, ensured mobile-web chat compatibility, managed project documentation, and prepared the entire demo scenario.
