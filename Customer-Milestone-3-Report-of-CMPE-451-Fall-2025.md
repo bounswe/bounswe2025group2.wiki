@@ -19,13 +19,13 @@
 ### 2. Project Status Summary:
 ### 3. Deliverable Status:
 
-- [x] Weekly reports and any additional meeting notes
+- [x] Weekly reports and any additional meeting notes see the sidebar ------>
 - [x] Finalized Project Documentation
   - [x] Final SRS: [Link to the updated Software Requirements Specification](https://github.com/bounswe/bounswe2025group2/wiki/Requirements)
   - [x] Final Design: Link to the updated UML [Class](https://github.com/bounswe/bounswe2025group2/wiki/Class-Diagram), [Use Case](https://github.com/bounswe/bounswe2025group2/wiki/Use-Case-Diagram-1:-Goal-Management), and [Sequence diagrams](https://github.com/bounswe/bounswe2025group2/wiki/Sequence-Diagram:-Login-and-Registration) reflecting the final code structure
-- [x] Project review
-- [x] Individual contributions
-- [x] Final release of your software
+- [x] Project review (see below)
+- [x] Individual contributions (see below)
+- [x] Final release of your software (see below)
 
 ### 4. Final Release Notes:
 ### 5. Process Improvements:
