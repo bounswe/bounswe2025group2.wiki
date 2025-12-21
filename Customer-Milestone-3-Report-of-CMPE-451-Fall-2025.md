@@ -41,6 +41,7 @@ Finally, conducting earlier user-centered evaluations or scenario-based validati
 | Team Member | Contributions(Summary) | Major PRs | Major Issues |
 |----------|----------|----------| --------- | 
 | Yusuf Akdoğan | Implemented end-to-end Right to Be Forgotten (RTBF) functionality, including a transactional backend deletion endpoint and a frontend Settings UI for irreversible account and data deletion; updated API documentation and contributed to milestone planning and report preparation. | [#671](https://github.com/bounswe/bounswe2025group2/pull/671) | [#372](https://github.com/bounswe/bounswe2025group2/issues/372), [#670](https://github.com/bounswe/bounswe2025group2/issues/670) |
+| Alperen Akyol   | Frontend & UX improvements, goal UX refinements, glossary term linking, documentation    | [#672](https://github.com/bounswe/bounswe2025group2/pull/672), [#702](https://github.com/bounswe/bounswe2025group2/pull/702), [#683](https://github.com/bounswe/bounswe2025group2/pull/683), [#644](https://github.com/bounswe/bounswe2025group2/pull/644) | [#630](https://github.com/bounswe/bounswe2025group2/issues/630), [#672](https://github.com/bounswe/bounswe2025group2/issues/672), [#648](https://github.com/bounswe/bounswe2025group2/issues/648), [#653](https://github.com/bounswe/bounswe2025group2/issues/653) |
 | Ahmet Burak Çiçek | Implemented backend reporting mechanisms, improved frontend unit test coverage for profile and settings pages, fixed UI navigation issues, and contributed to documentation and project maintenance.  | [#713](https://github.com/bounswe/bounswe2025group2/pull/713) ,[#704](https://github.com/bounswe/bounswe2025group2/pull/704) ,[#664](https://github.com/bounswe/bounswe2025group2/pull/664), [#661](https://github.com/bounswe/bounswe2025group2/pull/661), [#659](https://github.com/bounswe/bounswe2025group2/pull/659), [#658](https://github.com/bounswe/bounswe2025group2/pull/658) | [#650](https://github.com/bounswe/bounswe2025group2/issues/650), [#638](https://github.com/bounswe/bounswe2025group2/issues/638) , [#634](https://github.com/bounswe/bounswe2025group2/issues/634)|  
 | Volkan Bora Seki | Redesigned the mobile home page, implemented mobile-web chat compatibility, added user mention and glossary features to chat, and managed demo scenario. | [#698](https://github.com/bounswe/bounswe2025group2/pull/698), [#693](https://github.com/bounswe/bounswe2025group2/pull/693), [#691](https://github.com/bounswe/bounswe2025group2/pull/691), [#682](https://github.com/bounswe/bounswe2025group2/pull/682), [#680](https://github.com/bounswe/bounswe2025group2/pull/680), [#676](https://github.com/bounswe/bounswe2025group2/pull/676) | [#707](https://github.com/bounswe/bounswe2025group2/pull/707),[#679](https://github.com/bounswe/bounswe2025group2/issues/679), [#690](https://github.com/bounswe/bounswe2025group2/issues/690) |
 | Berkay Buğra Gök | Added new features and modified existing ones based on the feedback we have received from the customer milestones. For example I revamped the glossary part of our web app to feature domain-specific exercises and integrated external APIs to serve valuable information to the users. Also, I took a key role in providing the necessary environment for easy and fast development through test setups, workflows and pipelines. For example, I configured almost all of the web app tests and allowed others to add their own tests with ease. Also, I created PR checks and workflows to achieve a solid CI/CD pipeline| [#657](https://github.com/bounswe/bounswe2025group2/pull/657), [#665](https://github.com/bounswe/bounswe2025group2/pull/665), [#683](https://github.com/bounswe/bounswe2025group2/pull/683), [#684](https://github.com/bounswe/bounswe2025group2/pull/684)| [#708](https://github.com/bounswe/bounswe2025group2/issues/708), [#651](https://github.com/bounswe/bounswe2025group2/issues/651), [#640](https://github.com/bounswe/bounswe2025group2/issues/640), [#555](https://github.com/bounswe/bounswe2025group2/issues/555)|
@@ -909,6 +910,46 @@ No major merge conflicts occurred. Minor adjustments were handled during integra
 - Contributed continuously to planning, coordination, and review activities across both weeks of the milestone through labs and weekly reports.
 - Focused on ensuring privacy compliance, data integrity, and user-safe behavior for irreversible operations.
 
+---
+
+### Alperen Akyol (Frontend / UX)
+
+1. Responsibilities:  
+   Responsible for frontend user experience improvements, integrating instructor and peer feedback into the UI, contributing to glossary-related features, and supporting documentation and acceptance planning for milestones.
+
+2. Main Contributions:  
+   - Created and worked on issue [#630](https://github.com/bounswe/bounswe2025group2/issues/630) to integrate feedback and UX improvements for the Lab 8 page.  
+   - Created and worked on issue [#672](https://github.com/bounswe/bounswe2025group2/issues/672) to implement goal-related UX improvements.  
+   - Implemented glossary updates and enabled linking of glossary terms within the web interface and chat via pr [#683](https://github.com/bounswe/bounswe2025group2/pull/683).  
+   - Contributed to UI restructuring by working on sidebar rearrangement (PR [#702](https://github.com/bounswe/bounswe2025group2/pull/702)).  
+   - Added and finalized the UX & Accessibility section in the final milestone report.  
+   - Added a User Experience Assessment to the Lab 8 documentation.  
+
+3. Significant Issues:
+
+   1. Code-Related:
+      - Resolved usability issues in the goal creation flow through issue [#672](https://github.com/bounswe/bounswe2025group2/issues/672) by refactoring UI components and expanding predefined goal options.
+      - Addressed inconsistencies in glossary usage across the web interface [#653](https://github.com/bounswe/bounswe2025group2/issues/653).
+      - Reviewed and merged glossary-related functionality in PR [#644](https://github.com/bounswe/bounswe2025group2/pull/644) to ensure stability before final deployment.
+
+   2. Non-Code-Related:
+      - Identified UX gaps during Lab 8 review and documented them in the User Experience Assessment section of the Lab 8 wiki. [#630](https://github.com/bounswe/bounswe2025group2/issues/630)
+      - Helped clarify and integrate UX-related feedback into the final milestone UI decisions. [revision link](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Milestone-3-Report-of-CMPE-451-Fall-2025/_compare/d4db091712e19d9e7a63b987f191d3737666dac7...239c2548c399ec01512a0a4d9e699ba002f4759a)
+      - Supported final demo preparation by contributing to discussions on the demo flow and UX presentation. [#648](https://github.com/bounswe/bounswe2025group2/issues/648)
+
+4. Pull Requests:
+
+   - PR [#672](https://github.com/bounswe/bounswe2025group2/pull/672): Goal UX Improvements.
+   - PR [#702](https://github.com/bounswe/bounswe2025group2/pull/702): Sidebar Rearrange.
+   - PR [#683](https://github.com/bounswe/bounswe2025group2/pull/683): feat/update-glossary-in-web.
+   - PR [#644](https://github.com/bounswe/bounswe2025group2/pull/644): feat/update-glossary-in-web (thread bookmarking).
+
+   1. Conflict Resolution:  
+      None but minor merge conflicts.
+
+5. Additional Information:  
+   Attended [Lab 8](https://github.com/bounswe/bounswe2025group2/wiki/Lab8) and [Lab 9](https://github.com/bounswe/bounswe2025group2/wiki/Lab9), and provided technical support during the final milestone demo.
+
 
 ---
 
@@ -933,45 +974,6 @@ No major merge conflicts occurred. Minor adjustments were handled during integra
    * [#658](https://github.com/bounswe/bounswe2025group2/pull/658):  Improved the unit test coverage for the ProfilePage.tsx component. New tests have been added to ensure robust behavior in key UI interactions and data rendering scenarios, particularly around profile editing and goal display.
 - Additional Information: Actively participated in all lab sessions, contributed to team discussions and decision-making, and worked on both frontend and backend implementations throughout the milestone.
 
----
-
-### Alperen Akyol (Frontend / UX)
-
-1. Responsibilities:  
-   Responsible for frontend user experience improvements, integrating instructor and peer feedback into the UI, contributing to glossary-related features, and supporting documentation and acceptance planning for milestones.
-
-2. Main Contributions:  
-   - Created and worked on issue [#630](https://github.com/bounswe/bounswe2025group2/issues/630) to integrate feedback and UX improvements for the Lab 8 page.  
-   - Created and worked on issue [#672](https://github.com/bounswe/bounswe2025group2/issues/672) to implement goal-related UX improvements.  
-   - Implemented glossary updates and enabled linking of glossary terms within the web interface and chat via pr [#683](https://github.com/bounswe/bounswe2025group2/pull/683).  
-   - Contributed to UI restructuring by working on sidebar rearrangement (PR [#702](https://github.com/bounswe/bounswe2025group2/pull/702)).  
-   - Added and finalized the UX & Accessibility section in the final milestone report.  
-   - Added a User Experience Assessment to the Lab 8 documentation.  
-
-3. Significant Issues (Strict Limit):
-
-   1. Code-Related:
-      - Resolved usability issues in the goal creation flow through issue [#672](https://github.com/bounswe/bounswe2025group2/issues/672) by refactoring UI components and expanding predefined goal options.
-      - Addressed inconsistencies in glossary usage across the web interface [#653](https://github.com/bounswe/bounswe2025group2/issues/653).
-      - Reviewed and merged glossary-related functionality in PR [#644](https://github.com/bounswe/bounswe2025group2/pull/644) to ensure stability before final deployment.
-
-   2. Non-Code-Related:
-      - Identified UX gaps during Lab 8 review and documented them in the User Experience Assessment section of the Lab 8 wiki. [#630](https://github.com/bounswe/bounswe2025group2/issues/630)
-      - Helped clarify and integrate UX-related feedback into the final milestone UI decisions. [revision link](https://github.com/bounswe/bounswe2025group2/wiki/Customer-Milestone-3-Report-of-CMPE-451-Fall-2025/_compare/d4db091712e19d9e7a63b987f191d3737666dac7...239c2548c399ec01512a0a4d9e699ba002f4759a)
-      - Supported final demo preparation by contributing to discussions on the demo flow and UX presentation. [#648](https://github.com/bounswe/bounswe2025group2/issues/648)
-
-4. Pull Requests:
-
-   - PR [#672](https://github.com/bounswe/bounswe2025group2/pull/672): Goal UX Improvements.
-   - PR [#702](https://github.com/bounswe/bounswe2025group2/pull/702): Sidebar Rearrange.
-   - PR [#683](https://github.com/bounswe/bounswe2025group2/pull/683): feat/update-glossary-in-web.
-   - PR [#644](https://github.com/bounswe/bounswe2025group2/pull/644): feat/update-glossary-in-web (thread bookmarking).
-
-   1. Conflict Resolution:  
-      None but minor merge conflicts.
-
-5. Additional Information:  
-   Attended [Lab 8](https://github.com/bounswe/bounswe2025group2/wiki/Lab8) and [Lab 9](https://github.com/bounswe/bounswe2025group2/wiki/Lab9), and provided technical support during the final milestone demo.
 
 ---
 
