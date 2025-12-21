@@ -668,34 +668,35 @@ We have generated and committed comprehensive test reports for all three layers 
 
 | Test File | Description |
 |-----------|-------------|
-| [`backend/genfit_django/api/tests/test_search_challenges.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_search_challenges.py) | Integration tests for challenge search API with filtering (active, participation, age range) |
-| [`backend/genfit_django/api/tests/test_goal_suggestions.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_goal_suggestions.py) | Integration tests for AI-powered goal suggestions API with Groq service mocking |
-| [`backend/genfit_django/api/tests/test_mentor. py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_mentor. py) | Integration tests for mentor-mentee relationship creation, notification sending, and status changes |
-| [`backend/genfit_django/api/tests/test_forum_api.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_forum_api.py) | Integration tests for forum CRUD operations with permission validation |
-| [`backend/genfit_django/api/tests/test_thread_api.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_thread_api. py) | Integration tests for thread operations including view count incrementing |
-| [`backend/genfit_django/api/tests/test_vote_api.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_vote_api. py) | Integration tests for voting system with like_count synchronization |
+| [`test_search_challenges.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_search_challenges.py) | Integration tests for challenge search API with filtering (active, participation, age range) |
+| [`test_goal_suggestions.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_goal_suggestions.py) | Integration tests for AI-powered goal suggestions API with Groq service mocking |
+| [`test_mentor.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_mentor.py) | Integration tests for mentor–mentee relationship creation, notification sending, and status changes |
+| [`test_forum_api.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_forum_api.py) | Integration tests for forum CRUD operations with permission validation |
+| [`test_thread_api.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_thread_api.py) | Integration tests for thread operations including view count incrementing |
+| [`test_vote_api.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_vote_api.py) | Integration tests for voting system with like_count synchronization |
 
 ### End-to-End Tests for User Workflows
 
 | Test File | Description |
 |-----------|-------------|
-| [`Web_Frontend/genfit_frontend/e2e/auth. spec.ts`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/e2e/auth.spec.ts) | E2E tests for login, registration, and authentication flows |
-| [`Web_Frontend/genfit_frontend/e2e/navigation.spec.ts`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/e2e/navigation.spec. ts) | E2E tests for application routing, browser back/forward, and handling non-existent routes |
-| [`Web_Frontend/genfit_frontend/e2e/example. spec.ts`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/e2e/example.spec.ts) | E2E tests for homepage loading, page content verification, and public page accessibility |
-| [`Web_Frontend/genfit_frontend/e2e/accessibility.spec.ts`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/e2e/accessibility.spec. ts) | E2E accessibility tests for alt text, keyboard navigation, form labels, and skip links |
+| [`auth.spec.ts`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/e2e/auth.spec.ts) | E2E tests for login, registration, and authentication flows |
+| [`navigation.spec.ts`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/e2e/navigation.spec.ts) | E2E tests for application routing, browser back/forward, and handling non-existent routes |
+| [`example.spec.ts`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/e2e/example.spec.ts) | E2E tests for homepage loading, page content verification, and public page accessibility |
+| [`accessibility.spec.ts`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/e2e/accessibility.spec.ts) | E2E accessibility tests for alt text, keyboard navigation, form labels, and skip links |
 
 ### UI/UX Tests for Mobile and Web Interfaces
 
 | Test File | Description |
 |-----------|-------------|
-| [`Web_Frontend/genfit_frontend/src/components/__tests__/ActivityDashboard. test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/components/__tests__/ActivityDashboard.test.tsx) | UI tests for activity dashboard including loading states, stats display, and calendar rendering |
-| [`Web_Frontend/genfit_frontend/src/components/ui/__tests__/button.test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/components/ui/__tests__/button.test. tsx) | UI tests for button component variants, sizes, disabled states, and accessibility |
-| [`Web_Frontend/genfit_frontend/src/pages/home/__tests__/HomePage.test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/home/__tests__/HomePage.test. tsx) | UI tests for homepage rendering with mocked hooks and components |
-| [`Web_Frontend/genfit_frontend/src/pages/profile/__tests__/ProfilePage.test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/profile/__tests__/ProfilePage. test.tsx) | UI tests for profile page with relationship data and user information |
-| [`Web_Frontend/genfit_frontend/src/pages/settings/__tests__/SettingsPage. test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/settings/__tests__/SettingsPage. test.tsx) | UI tests for settings page toggle functionality and save/cancel button visibility |
-| [`Web_Frontend/genfit_frontend/src/pages/contact/__tests__/ContactPage.test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/contact/__tests__/ContactPage. test.tsx) | UI tests for contact form validation, field updates, and submission handling |
-| [`Web_Frontend/genfit_frontend/src/lib/hooks/__tests__/useAuth.test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/lib/hooks/__tests__/useAuth. test.tsx) | Tests for authentication hooks including login, logout, and isAuthenticated state |
-| [`mobile_frontend/__tests__/App.test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/mobile_frontend/__tests__/App.test.tsx) | Mobile app rendering test |
+| [`ActivityDashboard.test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/components/__tests__/ActivityDashboard.test.tsx) | UI tests for activity dashboard including loading states, stats display, and calendar rendering |
+| [`button.test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/components/ui/__tests__/button.test.tsx) | UI tests for button component variants, sizes, disabled states, and accessibility |
+| [`HomePage.test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/home/__tests__/HomePage.test.tsx) | UI tests for homepage rendering with mocked hooks and components |
+| [`ProfilePage.test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/profile/__tests__/ProfilePage.test.tsx) | UI tests for profile page with relationship data and user information |
+| [`SettingsPage.test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/settings/__tests__/SettingsPage.test.tsx) | UI tests for settings page toggle functionality and save/cancel button visibility |
+| [`ContactPage.test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/pages/contact/__tests__/ContactPage.test.tsx) | UI tests for contact form validation, field updates, and submission handling |
+| [`useAuth.test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/Web_Frontend/genfit_frontend/src/lib/hooks/__tests__/useAuth.test.tsx) | Tests for authentication hooks including login, logout, and isAuthenticated state |
+| [`App.test.tsx`](https://github.com/bounswe/bounswe2025group2/blob/main/mobile_frontend/__tests__/App.test.tsx) | Mobile app rendering test |
+
 
 ---
 
@@ -703,13 +704,13 @@ We have generated and committed comprehensive test reports for all three layers 
 
 ### Coverage:  Critical New Functionality Now Fully Tested
 
-1. **AI-Powered Goal Suggestions**: The new Groq AI integration for goal suggestions is thoroughly tested in [`test_goal_suggestions. py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_goal_suggestions.py), covering realistic goal detection, tip generation, and validation of unrealistic goals.
+1. **AI-Powered Goal Suggestions**: The new Groq AI integration for goal suggestions is thoroughly tested in [`test_goal_suggestions.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_goal_suggestions.py), covering realistic goal detection, tip generation, and validation of unrealistic goals.
 
-2. **Mentor-Mentee Relationships**: Complete test coverage for the new mentorship feature including relationship creation, notification dispatch, and status change permissions in [`test_mentor.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_mentor. py).
+2. **Mentor-Mentee Relationships**: Complete test coverage for the new mentorship feature including relationship creation, notification dispatch, and status change permissions in [`test_mentor.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_mentor.py).
 
 3. **Challenge Search & Filtering**: The advanced challenge discovery with filters (active status, user participation, age range, location) is validated in [`test_search_challenges.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_search_challenges.py).
 
-4. **Forum Voting System**: Complete vote lifecycle testing (upvote, downvote, change, delete) with like_count synchronization is covered in [`test_vote_api.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_vote_api. py).
+4. **Forum Voting System**: Complete vote lifecycle testing (upvote, downvote, change, delete) with like_count synchronization is covered in [`test_vote_api.py`](https://github.com/bounswe/bounswe2025group2/blob/main/backend/genfit_django/api/tests/test_vote_api.py).
 
 5. **Activity Dashboard**: The new login streak tracking, calendar view, and upcoming deadlines feature is tested across frontend components. 
 
