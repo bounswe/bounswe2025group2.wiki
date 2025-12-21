@@ -947,6 +947,33 @@ Actively participated in team discussions, planning sessions, and milestone revi
 
 ---
 
+### Doran Pamukçu - Web
+
+**Responsibilities:**
+Focused on enhancing user engagement and communication features within the Web Frontend. Responsibilities included implementing interactive community features, ensuring compliance with web standards through extensive documentation, and leading the preparation of the final milestone demo.
+
+**Main Contributions:**
+Designed and implemented the **Thread Bookmarking** feature, allowing users to save and easily access important discussions. Significantly upgraded the **Web Chat** experience by implementing a user search functionality, making user names clickable for quick profile access, and integrating glossary term linking directly within chat messages. Additionally, played a key role in authoring the Lab 8 compliance reports and coordinated the Milestone 3 demo scenarios.
+
+### Significant Issues (Top 3 per category):
+
+**Code-Related:**
+- [#656](https://github.com/bounswe/bounswe2025group2/issues/656): **Web Chat Improvements**: Implemented user search, clickable user links in chat windows, and glossary hashtag parsing (e.g., #term) to enhance the usability and interconnectivity of the chat system.
+- [#643](https://github.com/bounswe/bounswe2025group2/issues/643): **Thread Bookmarking**: Developed the full frontend logic for bookmarking threads, ensuring users can save content and view their saved collection on the profile/dashboard.
+
+**Non-Code-Related:**
+- [#654](https://github.com/bounswe/bounswe2025group2/issues/654): **Milestone 3 Demo Preparation**: Led the preparation for the comprehensive Lab 9 demo, coordinating scenarios and ensuring all features were showcased effectively.
+- [#633](https://github.com/bounswe/bounswe2025group2/issues/633): **Lab 8 Compliance Report**: Authored the web compliance status documentation, ensuring the application met the required standards for the lab report.
+
+### Pull Requests:
+- [#668](https://github.com/bounswe/bounswe2025group2/pull/668): **Chat Improvements**: Delivered a comprehensive update to the chat interface, adding search capabilities, clickable user redirection, and glossary integration.
+- [#644](https://github.com/bounswe/bounswe2025group2/pull/644): **Thread Bookmarking**: Implemented the frontend components and state management required for the thread bookmarking feature.
+
+**Additional Information:**
+Contributed consistently to weekly lab sessions. Balanced coding responsibilities with significant contributions to project documentation and compliance verification.
+
+---
+
 
 
 ## 6. Final Software Release & Setup
