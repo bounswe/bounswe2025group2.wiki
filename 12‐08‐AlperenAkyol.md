@@ -27,3 +27,4 @@
 
 ### Meetings
 *   Attended [lab9](https://github.com/bounswe/bounswe2025group2/wiki/Lab9)
+*   Attended final milestone as technical support.
