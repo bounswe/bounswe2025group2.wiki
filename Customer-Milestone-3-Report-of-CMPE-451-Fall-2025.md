@@ -926,6 +926,27 @@ Actively participated in team discussions, planning sessions, and milestone revi
 
 ---
 
+## Güney Yüksel - Mobile
+**Responsibilities:** Focused on mobile development. I was responsible for the overall coordination of the mobile development to make sure we finished our tasks until milestone 3 demo.
+
+**Main Contributions:** Designed the logo. Implemented the knowledge hub page on mobile and connected it to the external API needed. Attempted but failed to write a functioning test for Chat Page. Dockerized the new apk for milestone 3.
+
+### Significant Issues (Top 3 per category):
+
+**Code-Related:**
+- [#699](https://github.com/bounswe/bounswe2025group2/issues/699): Dockerized the APK.
+- [#694](https://github.com/bounswe/bounswe2025group2/issues/694): Knowledge Hub implementation on mobile.
+
+**Non-Code-Related:**
+- [#629](https://github.com/bounswe/bounswe2025group2/issues/629): Designed logo options.
+
+[Milestone 3 PRs](https://github.com/bounswe/bounswe2025group2/pulls?q=is%3Apr+assignee%3ASouthAscend+milestone%3AFinal
+)
+
+**Additional Information:** Actively participated in all labs but one. Contributed in decision maling steps. Played the role of other user in the demo.
+
+---
+
 
 
 ## 6. Final Software Release & Setup
