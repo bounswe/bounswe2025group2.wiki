@@ -62,6 +62,15 @@ The final release of the project includes all planned and implemented features, 
 Overall, the final release delivers a feature-complete and stable system that meets the project’s primary objectives.
 
 ### 4. Process Improvements:
+
+
+Throughout the project, the team demonstrated continuous improvement in both coordination and development practices. Task planning and prioritization became more effective over time, particularly as critical features such as the mentor–mentee system were identified and addressed early.
+
+The use of structured issue tracking and version control practices improved collaboration and reduced integration issues. Instructor feedback was actively incorporated into the development process, leading to meaningful scope enhancements such as AI-assisted features, the knowledge hub, and the glossary, which increased the domain specificity of the application.
+
+Overall, the project benefited from iterative development, clear role responsibilities, and regular communication. These practices contributed to a smoother development process and would be valuable to maintain in future software projects.
+
+
 ### 5. Final Milestone Demo Reflections:
 
 During the final milestone demo, the instructor provided valuable feedback regarding both feature completeness and user motivation within the system. One of the main points raised was the lack of a clear performance metric for mentors. While mentees are able to track their individual progress through challenges and goals, mentors currently can only view the progress of each mentee separately. The instructor suggested that an aggregated performance view—such as a summary or overall progress metric derived from all mentees’ goals—would be beneficial. Such a feature could help mentors better evaluate their overall impact and effectiveness on the platform.
