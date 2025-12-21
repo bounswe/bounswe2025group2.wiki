@@ -643,7 +643,8 @@ The platform connects users with coaches, provides evidence-based exercise infor
 - **Chat Glossary Term Linking**  
   Glossary terms referenced in chat messages are now interactive and link directly to their definitions, improving in-context understanding during conversations.
 
-![gif](https://github.com/user-attachments/assets/72b392fa-dc73-45f2-a8e1-54fdbf0270e4)
+  ![gif](https://github.com/user-attachments/assets/72b392fa-dc73-45f2-a8e1-54fdbf0270e4)
+
 
 
 
