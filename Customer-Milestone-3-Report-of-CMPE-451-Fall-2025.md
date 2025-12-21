@@ -871,6 +871,21 @@ Revised the glossary section to incorporate domain-specific exercises and integr
 #### Additional Information:
 
 Actively participated in team discussions, planning sessions, and milestone reviews, contributing solutions and improvements across both development and quality assurance domains.
+---
+
+## Talha Başıbüyük - Mobile
+**Responsibilities:** I was focused on mobile development. Responsible for getting app logo ready until milestone 3 demo.
+
+**Main Contributions:** Implemented the logo so that it works with all different sizes supported by android, and also round versions and adaptive icon versions.
+
+### Significant Issues:
+
+**Code-Related:**
+- [#685](https://github.com/bounswe/bounswe2025group2/issues/685)
+
+[Milestone 3 PRs](https://github.com/bounswe/bounswe2025group2/pull/686)
+
+**Additional Information:** Participated in all labs but one. Contributed with communication between mobile team. Helped rehearse and solved technical problems during demo day. I was on the verge of failing two other courses so I couldn't help out more.
 
 ---
 
