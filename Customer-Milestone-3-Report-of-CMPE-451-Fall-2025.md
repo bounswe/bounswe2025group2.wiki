@@ -606,15 +606,100 @@ The platform connects users with coaches, provides evidence-based exercise infor
 
 ### 4.4 User Interface / User Experience
 
-#### Artifacts 
-- Link to frontend code : [Link]
-- Screenshots: [Link]
-   * [Link] & [Description]
-   * [Link] & [Description]
+#### Artifacts
 
-#### UX & Accessibility Analysis (New Work Only)
-- Accessibility & Inclusivity:
-- Ethical Considerations:
+##### User Interface Code Links
+
+- **Goal Creation Modal (Extended Goal Types & Units)**: [goal types](https://github.com/bounswe/bounswe2025group2/pull/673/commits/a51a934607a8e56dd40fa0a07141b4a191f1d007), [goal units](https://github.com/bounswe/bounswe2025group2/pull/673/commits/861e254498ed91700e26d0fb8c4143dbfd85c733)
+- **Exercise Detail & Instruction Modal**: [link](https://github.com/bounswe/bounswe2025group2/pull/657/commits/971cf6a0cd49b2e56c22f0e4caf2c89e6c17222a)
+- **Data & Privacy (Right to be Forgotten)**: [link](https://github.com/bounswe/bounswe2025group2/pull/671/commits/3d74dcd02bb207176f8dbe1951f425b926ac64f4)
+- **Glossary Term Linking in Chat**: [link](https://github.com/bounswe/bounswe2025group2/pull/701/commits/e6a4ddf630918478d2126acb37d901d98b78079d)
+
+---
+
+##### Interface Screenshots
+
+- **Add New Goal Modal**  
+  Updated goal creation interface with expanded goal types and clearer input structure, implemented based on user and instructor feedback to reduce ambiguity during goal definition.
+<img width="900" height="425" alt="goal page" src="https://github.com/user-attachments/assets/f723efa9-1141-4758-9d86-27d01fc64e69" />
+
+
+- **Exercise Detail & Instruction View**  
+  Newly designed exercise information modal providing step-by-step instructions, visual muscle group representation, and safety tips to improve clarity and learning experience.
+<img width="900" height="425" alt="exercise database" src="https://github.com/user-attachments/assets/331d25e2-1a56-49e4-867f-ae78f4a555ea" />
+
+
+- **Data & Privacy – Right to be Forgotten (RTBF)**  
+  Newly added data privacy interface allowing users to permanently delete their personal data in compliance with data protection principles.
+<img width="900" height="425" alt="rtbf" src="https://github.com/user-attachments/assets/23975e20-0dcc-4b14-a9dd-0d4ca0a8da7e" />
+
+
+- **Chat Glossary Term Linking**  
+  Glossary terms referenced in chat messages are now interactive and link directly to their definitions, improving in-context understanding during conversations.
+![gif](https://github.com/user-attachments/assets/72b392fa-dc73-45f2-a8e1-54fdbf0270e4)
+
+
+
+---
+
+#### UX & Accessibility Analysis
+
+This section focuses on refinements and features implemented after Milestone 2, incorporating feedback and final usability improvements.
+
+---
+
+##### UX Refinements After Milestone 2
+
+###### Feedback-Driven Improvements
+
+- **Issue Identified:** Goal definitions were unclear and inconsistent due to limited goal type options.  
+  **Change Implemented:** Expanded predefined goal types (e.g., yoga, weightlifting, meditation, team sports) and improved the goal creation modal layout.  
+  **Impact:** Reduced user confusion and improved consistency when creating and tracking goals.
+
+- **Issue Identified:** Users had difficulty understanding domain-specific terms referenced in chat conversations.  
+  **Change Implemented:** Added functionality to link glossary terms directly within chat messages.  
+  **Impact:** Improved comprehension and reduced context-switching by allowing users to access definitions inline.
+
+###### Self-Initiated UX Improvements
+
+- **Issue Identified:** Users lacked structured guidance when viewing exercises.  
+  **Change Implemented:** Introduced a detailed exercise view with step-by-step instructions, visual muscle highlighting, and safety tips.  
+  **Impact:** Improved usability and learning by presenting complex information in a clear and guided format.
+
+- **Issue Identified:** Glossary terms referenced in chats could be confusing for new users.  
+  **Change Implemented:** Added functionality to link glossary terms directly within chat messages.  
+  **Impact:** Improved comprehension and reduced context-switching by allowing users to access definitions inline.
+
+---
+
+##### Accessibility & Inclusivity Improvements
+
+The following accessibility-focused improvements were made in the final release:
+
+- Improved text contrast and spacing for better readability across modals and forms.
+- Clear textual descriptions for instructions and warnings instead of relying solely on visual cues.
+- Larger and clearly labeled interactive elements (buttons, toggles) to improve usability on different screen sizes.
+- Enabled inline glossary access in chat to reduce cognitive load for new or less experienced users by providing contextual explanations without requiring navigation away from the conversation.
+
+
+These changes help ensure the application remains usable for users with varying abilities and device constraints.
+
+---
+
+##### Ethical Considerations 
+
+In the final deployed version of the application, ethical risks identified in earlier milestones were addressed as follows:
+
+- Introduced a **Right to be Forgotten (RTBF)** feature, allowing users to permanently delete all personal data, including goals, chats, forum content, and account information.
+- Ensured that personal and activity data is only accessible to authenticated users.
+- Limited data collection to only what is necessary for core functionality.
+- Improved transparency around data usage through the Data & Privacy interface.
+- Reduced risk of misinformation by ensuring that domain-specific terms used in chats can be directly linked to verified glossary definitions.
+
+
+These measures strengthen user trust, protect privacy, and ensure responsible handling of user data in a live environment.
+
+
 
 ### 4.5 Utilized Standards
 - Compliance Summary
