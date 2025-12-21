@@ -15,7 +15,7 @@
 
 
 ## 3. Project Review
-### 1. Executive Summary
+### Executive Summary
 
 This project delivers a fitness-oriented web application designed to support users interested in sports and physical well-being. The platform enables users to set and track personal goals, participate in challenges, and connect with others through social features such as forums, chat, and user profiles.
 
@@ -23,7 +23,7 @@ A key aspect of the system is its role-based interaction model. Coach-type users
 
 To enhance domain specificity and user guidance, the application also includes a knowledge hub and a glossary. These components provide access to exercise information, including visual and video-based content, as well as explanations of fitness-related terminology. Overall, the project successfully delivers a functional and cohesive platform that integrates goal management, social interaction, and educational content, forming a solid foundation for future extensions.
 
-### 2. Project Status Summary
+### 1. Project Status Summary
 
 At the end of the project, the system is largely completed and delivers all critical core functionalities as planned. One deliberate scope adjustment involved postponing the implementation of the badge system. This decision was made in order to prioritize more critical features, particularly the mentor–mentee functionality, which formed the foundation of the platform.
 
@@ -33,7 +33,7 @@ Some improvement suggestions, such as aggregated performance metrics for mentors
 
 Overall, the project resulted in a stable, functional, and end-to-end usable system, successfully meeting its primary objectives while leaving room for future extension.
 
-### 3. Deliverable Status:
+### 2. Deliverable Status:
 
 - [x] Weekly reports and any additional meeting notes see the sidebar ------>
 - [x] Finalized Project Documentation
@@ -43,7 +43,7 @@ Overall, the project resulted in a stable, functional, and end-to-end usable sys
 - [x] Individual contributions (see below)
 - [x] Final release of your software (see below)
 
-### 4. Final Release Notes:
+### 3. Final Release Notes:
 
 The final release of the project includes all planned and implemented features, resulting in a complete and end-to-end functional fitness application. The system integrates goal management, social interaction, mentorship, and domain-specific guidance into a cohesive platform.
 
@@ -61,8 +61,8 @@ The final release of the project includes all planned and implemented features, 
 
 Overall, the final release delivers a feature-complete and stable system that meets the project’s primary objectives.
 
-### 5. Process Improvements:
-### 6. Final Milestone Demo Reflections:
+### 4. Process Improvements:
+### 5. Final Milestone Demo Reflections:
 
 During the final milestone demo, the instructor provided valuable feedback regarding both feature completeness and user motivation within the system. One of the main points raised was the lack of a clear performance metric for mentors. While mentees are able to track their individual progress through challenges and goals, mentors currently can only view the progress of each mentee separately. The instructor suggested that an aggregated performance view—such as a summary or overall progress metric derived from all mentees’ goals—would be beneficial. Such a feature could help mentors better evaluate their overall impact and effectiveness on the platform.
 
@@ -70,7 +70,7 @@ Another important discussion point was the motivation behind mentor participatio
 
 However, this discussion revealed a potential area for improvement. Introducing an achievement, reputation, or recognition system for mentors could further strengthen mentor engagement by providing visible incentives and a sense of accomplishment. Such a system could address the instructor’s concerns while also enhancing long-term user retention and motivation for mentors.
 
-### 7. What Could Have Been Done Differently:
+### 6. What Could Have Been Done Differently:
 One area for improvement would have been placing a stronger emphasis on mentor-oriented features earlier in the development process. While the platform provides clear progress tracking and goal management for mentees, mentor-specific metrics and incentives were relatively limited. Planning aggregated performance metrics—such as overall mentee progress summaries or completion statistics—at an earlier stage could have enhanced the mentor experience.
 
 Additionally, introducing an explicit incentive or recognition mechanism for mentors, such as achievements, badges, or reputation indicators, could have strengthened mentor motivation and engagement. These features would also help clarify the value proposition for mentors using the platform.
