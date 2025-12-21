@@ -13,4 +13,4 @@ The complete unified sequence diagram is shown below.
 
 ## Password Reset Flow
 
-![alt](https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/passowrd_reset_flow_sequence.png)
+![alt](https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/password_reset_flow_sequence.png)
