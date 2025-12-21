@@ -7,7 +7,7 @@
 - Meeting Notes:  see the sidebar ------>
 
 ## 2. Project Documentation
-- Final SRS: [Link to updated SRS v1.0.0]
+- Final SRS: [Link to updated SRS v1.0.0](https://github.com/bounswe/bounswe2025group2/wiki/Requirements)
 - Final Design: see the sidebar  ------->
 - API Documentation: [API Documentation in repository](https://github.com/bounswe/bounswe2025group2/tree/main/backend/genfit_django/api_documentations)
 - Deployed Web App: [https://www.genfit.website/auth](https://www.genfit.website/auth)
@@ -824,10 +824,11 @@ No major merge conflicts occurred. Minor adjustments were handled during integra
     * [#638](https://github.com/bounswe/bounswe2025group2/issues/638): Created and added unit tests for the web settings page to ensure components render correctly, handle user interactions, and that business logic works as expected
     * [#634](https://github.com/bounswe/bounswe2025group2/issues/634): The backend reporting functionality for the Chat and Forum pages was implemented, including APIs for submitting and storing reports linked to the relevant users and content.
   - Non-Code-Related:
+    * [#714](https://github.com/bounswe/bounswe2025group2/issues/714): Update UML diagrams
     * [#703](https://github.com/bounswe/bounswe2025group2/issues/703): Created a template for Customer Milestone 3 and add it to the wiki page.
-    * [#662](https://github.com/bounswe/bounswe2025group2/issues/662): Deleted the old branches from the previous milestone.
     * [#706](https://github.com/bounswe/bounswe2025group2/issues/706): Add MIT License to the project
 - Pull Requests:
+   * [#713](https://github.com/bounswe/bounswe2025group2/pull/713): Update UML Diagrams
    * [#704](https://github.com/bounswe/bounswe2025group2/pull/704): Established a unified JUnit XML and HTML reporting environment for Vitest and Django
    * [#664](https://github.com/bounswe/bounswe2025group2/pull/664): Fixed the non-standard order of items in the left-hand navigation sidebar for the GenFit application.
    * [#661](https://github.com/bounswe/bounswe2025group2/pull/661): Implemented comprehensive unit tests for the SettingsPage component to ensure the reliability of user preference management
