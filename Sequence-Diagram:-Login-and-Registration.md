@@ -4,13 +4,13 @@ The **password reset flow** is also included, as it is directly connected to the
 The complete unified sequence diagram is shown below.
 ## Registration Flow
 
-![alt](https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/registration_flow.png)
+![alt](https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/registration_flow_sequence.png)
 
 
 ## Login Flow
 
-![alt](https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/login_flow.png)
+![alt](https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/login_flow_sequence.png)
 
 ## Password Reset Flow
 
-![alt](https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/passowrd_reset_flow.png)
+![alt](https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/passowrd_reset_flow_sequence.png)
