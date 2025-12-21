@@ -272,6 +272,7 @@
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/11-24-AbdullahUmutHamzaogullari">11-24-AbdullahUmutHamzaogullari</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/12-01-AbdullahUmutHamzaogullari">12-01-AbdullahUmutHamzaogullari</a></li>
       <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/12-08-AbdullahUmutHamzaogullari">12-08-AbdullahUmutHamzaogullari</a></li>
+      <li><a href="https://github.com/bounswe/bounswe2025group2/wiki/12-15-AbdullahUmutHamzaogullari">12-15-AbdullahUmutHamzaogullari</a></li>
     </ul>
   </details>
 
