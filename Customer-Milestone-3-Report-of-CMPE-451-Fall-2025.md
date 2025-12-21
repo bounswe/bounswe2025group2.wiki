@@ -8,7 +8,7 @@
 
 ## 2. Project Documentation
 - Final SRS: [Link to updated SRS v1.0.0]
-- Final Design: [Link to updated UML Diagrams]
+- Final Design: see the sidebar  ------->
 - API Documentation: [API Documentation in repository](https://github.com/bounswe/bounswe2025group2/tree/main/backend/genfit_django/api_documentations)
 - Deployed Web App: [https://www.genfit.website/auth](https://www.genfit.website/auth)
 - Mobile Release: [Link to GitHub Release with .apk]
