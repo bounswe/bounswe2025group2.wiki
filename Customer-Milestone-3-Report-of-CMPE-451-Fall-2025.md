@@ -714,12 +714,25 @@ These measures strengthen user trust, protect privacy, and ensure responsible ha
 
 
 ### 4.5 Utilized Standards
-- Compliance Summary
+- **Compliance Summary**
+  GenFit has made substantial progress in adhering to industry standards, achieving high compliance in **Inclusive Design (~85%)** and **Privacy by Design (~75-85%)**, particularly within the backend and mobile implementations. We are actively working towards **WCAG 2.1 AA** compliance, currently reaching ~70% on mobile via Material 3 and ~60% on web using Radix UI. While foundational supports for **Internationalization (i18n)** are in place, full multi-language support is deferred to future milestones. Conversely, we have explicitly decided against implementing **Activity Streams 2.0**, opting to rely on our internal API documentation. Efforts in **Community Health** and **Harmful Behavior Detection** are progressing (40-50%) with reporting workflows currently in development.
 
 ### Deep Dive (New Implementations)
-- Standard
-  * Evidence:
-  * Reasoning:
+- **Web Content Accessibility Guidelines (WCAG) 2.1 AA**
+  * **Evidence:** The Mobile Frontend successfully migrated to Modern Material 3 ([#600], [#604]-[#612]), correcting contrast and typography issues. The Web Frontend implemented Radix UI to utilize accessible-by-default component primitives.
+  * **Reasoning:** Compliance ensures GenFit is usable by individuals with disabilities. Adopting these modern design systems enforces best practices for color contrast, touch targets, and screen reader compatibility that were previously inconsistent.
+
+- **Principle: Privacy by Design & Data Protection**
+  * **Evidence:** Security has been hardened across the stack with strict HTTPS enforcement ([#595]), CSRF protection (Referer headers/Middleware), and centralized secure API configurations ([#558]). Implementation of secure JWT/Session authentication is complete.
+  * **Reasoning:** As a fitness application handling personal user data, incorporating privacy safeguards at the architectural level (rather than as an afterthought) is critical to protect user trust and meet security best practices.
+
+- **Design Criterion: Inclusive Design**
+  * **Evidence:** Comprehensive redesigns of the Profile ([#608]), Mentorship ([#609]), and Exercise interfaces ([#607]) on mobile. These updates focus on responsive layouts and clear navigation patterns that work for diverse user roles (mentors/mentees) and device sizes.
+  * **Reasoning:** This criterion goes beyond potential disability accommodations to ensure the application is intuitive and welcoming for all users. The redesigned flows reduce cognitive load and improve the overall user experience.
+
+- **Design Criterion: Valuing Contributions & Community Health**
+  * **Evidence:** Implementation of a dedicated Mentor system ([#377], [#498]) and robust community features like Forums and Challenges. Work is currently finalizing on user reporting mechanisms ([#489]) and contact support ([#501]).
+  * **Reasoning:** To prevent toxicity often found in social platforms, we prioritized features that recognize positive contributions (mentorship) and are actively building the necessary safety tools (reporting/moderation) to manage the community effectively.
 
 ### 4.6 Testing & Quality Assurance
 
