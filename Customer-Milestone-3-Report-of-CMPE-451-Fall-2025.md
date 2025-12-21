@@ -15,7 +15,7 @@
 
 
 ## 3. Project Review
-## 1. Executive Summary
+### 1. Executive Summary
 
 This project delivers a fitness-oriented web application designed to support users interested in sports and physical well-being. The platform enables users to set and track personal goals, participate in challenges, and connect with others through social features such as forums, chat, and user profiles.
 
@@ -23,7 +23,7 @@ A key aspect of the system is its role-based interaction model. Coach-type users
 
 To enhance domain specificity and user guidance, the application also includes a knowledge hub and a glossary. These components provide access to exercise information, including visual and video-based content, as well as explanations of fitness-related terminology. Overall, the project successfully delivers a functional and cohesive platform that integrates goal management, social interaction, and educational content, forming a solid foundation for future extensions.
 
-## 2. Project Status Summary
+### 2. Project Status Summary
 
 At the end of the project, the system is largely completed and delivers all critical core functionalities as planned. One deliberate scope adjustment involved postponing the implementation of the badge system. This decision was made in order to prioritize more critical features, particularly the mentor–mentee functionality, which formed the foundation of the platform.
 
@@ -44,6 +44,23 @@ Overall, the project resulted in a stable, functional, and end-to-end usable sys
 - [x] Final release of your software (see below)
 
 ### 4. Final Release Notes:
+
+The final release of the project includes all planned and implemented features, resulting in a complete and end-to-end functional fitness application. The system integrates goal management, social interaction, mentorship, and domain-specific guidance into a cohesive platform.
+
+**Highlights of the final release include:**
+- AI-assisted features, including AI-generated goal descriptions and an AI chat component
+- A flexible mentor–mentee system enabling personalized guidance and progress monitoring
+- A knowledge hub providing exercise-related content with visual and video-based materials
+- A glossary offering explanations of fitness and sports-related terminology
+- Goal and challenge mechanisms, including coach-created public challenges
+- Social interaction features such as forums, chat, and user profiles
+
+**Known limitations:**
+- A badge or achievement system is not included in the final release
+- Aggregated performance metrics for mentors are not implemented, as this suggestion was raised during the final demo and there is no subsequent development phase
+
+Overall, the final release delivers a feature-complete and stable system that meets the project’s primary objectives.
+
 ### 5. Process Improvements:
 ### 6. Final Milestone Demo Reflections:
 
