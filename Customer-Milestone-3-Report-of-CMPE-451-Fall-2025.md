@@ -951,7 +951,9 @@ Revised the glossary section to incorporate domain-specific exercises and integr
 - [#657](https://github.com/bounswe/bounswe2025group2/pull/657): Revamped the glossary page into a knowledge hub featuring exercise integration and improved navigation.  
 - [#665](https://github.com/bounswe/bounswe2025group2/pull/665): Added Playwright end-to-end testing for validating user flows in labs and development milestones.  
 - [#683](https://github.com/bounswe/bounswe2025group2/pull/683): Implemented backend API connections and refinements to glossary, synchronizing data across platforms.  
-- [#684](https://github.com/bounswe/bounswe2025group2/pull/684): Corrected API key usage within CI/CD environments to standardize authentication.  
+- [#684](https://github.com/bounswe/bounswe2025group2/pull/684): Corrected API key usage within CI/CD environments to standardize authentication.
+
+- [All other contributions on PRs, Reviews etc.](https://github.com/bounswe/bounswe2025group2/pulls?q=is%3Apr+berkaybgk+)
 
 #### Additional Information:
 
