@@ -11,7 +11,8 @@
 - Final Design: see the sidebar  ------->
 - API Documentation: [API Documentation in repository](https://github.com/bounswe/bounswe2025group2/tree/main/backend/genfit_django/api_documentations)
 - Deployed Web App: [https://www.genfit.website/auth](https://www.genfit.website/auth)
-- Mobile Release: [Link to GitHub Release with .apk]
+- Mobile Release: [[Link to release asset]](https://github.com/bounswe/bounswe2025group2/releases/download/customer-milestone-3_cmpe451-fall2025/app-release.apk)
+
 
 ## 3. Project Review
 ### 1. Executive Summary
