@@ -1381,7 +1381,7 @@ I played a critical role in ensuring GenFit's compliance with GDPR and modern da
 
 ---
 
-## Ali Ayhan Gunder - Mobile
+## Ali Ayhan Günder - Mobile
 **Responsibilities:** Focused primarily on mobile application development, with emphasis on implementing core features, writing comprehensive unit tests, fixing bugs, designing UI components, and contributing to project documentation and reports.
 
 **Main Contributions:** Implemented the mobile Forum page with full CRUD functionality, developed the mentor-mentee goal management system, created comprehensive unit test suites for multiple mobile pages, designed the mobile application icon, and contributed extensively to milestone reports and lab documentation.
