@@ -2,7 +2,7 @@
 
 ## Diagram
 
-![User Diagram for the Goal Management](https://github.com/user-attachments/assets/8c0b4052-dc47-458a-9a70-7e420171d740)
+![User Diagram for the Goal Management](https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/goal_management_1_user_case.png)
 
 ## Legend
 
