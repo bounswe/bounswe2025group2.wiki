@@ -16,21 +16,7 @@
 
 ## 3. Project Review
 ### 1. Executive Summary
-This project delivers a fitness-oriented web application designed to support users interested in sports and physical well-being. The platform enables users to set and track personal goals, participate in challenges, and connect with others through social features such as forums, chat, and user profiles.
-
-A key aspect of the system is its role-based interaction model. Coach-type users can create public challenges, while mentor–mentee relationships allow users to support each other through personalized goal setting and progress tracking. Mentorship is flexible and independent of the coach role, allowing any user to mentor another with mutual consent.
-
-To enhance domain specificity and user guidance, the application also includes a knowledge hub and a glossary. These components provide access to exercise information, including visual and video-based content, as well as explanations of fitness-related terminology. Overall, the project successfully delivers a functional and cohesive platform that integrates goal management, social interaction, and educational content, forming a solid foundation for future extensions.
-
 ### 2. Project Status Summary:
-At the end of the project, the system is largely completed and delivers all critical core functionalities as planned. One deliberate scope adjustment involved postponing the implementation of the badge system. This decision was made in order to prioritize more critical features, particularly the mentor–mentee functionality, which formed the foundation of the platform.
-
-Throughout the project, several features were also added to the original scope. These additions include AI-generated goal descriptions, a glossary, a knowledge hub, and nutrition-related components. These enhancements were introduced based on instructor feedback and to increase the domain specificity and overall value of the application.
-
-Some improvement suggestions, such as aggregated performance metrics for mentors, were discussed during the final project demo. Since these topics were raised at a late stage of the project, they were not implemented and are instead identified as potential future improvements.
-
-Overall, the project resulted in a stable, functional, and end-to-end usable system, successfully meeting its primary objectives while leaving room for future extension.
-
 ### 3. Deliverable Status:
 ### 4. Final Release Notes:
 ### 5. Process Improvements:
@@ -625,107 +611,210 @@ The platform connects users with coaches, provides evidence-based exercise infor
 
 
 
-
 ### 4.4 User Interface / User Experience
+
+This section presents UI/UX improvements delivered during and after Milestone 2 across both web and mobile platforms, incorporating user feedback, instructor recommendations, and self-initiated enhancements to improve usability, accessibility, and ethical data handling.
+
+**Note:** The majority of UI/UX improvements in the mobile were implemented during Milestone 2. After Milestone 2, the primary change was the redesign of the Home page to focus on personal productivity dashboards rather than forum content.
+
+---
+
+### Web Platform
 
 #### Artifacts
 
 ##### User Interface Code Links
 
-- **Goal Creation Modal (Extended Goal Types & Units)**: [goal types](https://github.com/bounswe/bounswe2025group2/pull/673/commits/a51a934607a8e56dd40fa0a07141b4a191f1d007), [goal units](https://github.com/bounswe/bounswe2025group2/pull/673/commits/861e254498ed91700e26d0fb8c4143dbfd85c733)
-- **Exercise Detail & Instruction Modal**: [link](https://github.com/bounswe/bounswe2025group2/pull/657/commits/971cf6a0cd49b2e56c22f0e4caf2c89e6c17222a)
-- **Data & Privacy (Right to be Forgotten)**: [link](https://github.com/bounswe/bounswe2025group2/pull/671/commits/3d74dcd02bb207176f8dbe1951f425b926ac64f4)
-- **Glossary Term Linking in Chat**: [link](https://github.com/bounswe/bounswe2025group2/pull/701/commits/e6a4ddf630918478d2126acb37d901d98b78079d)
+* **Goal Creation Modal (Extended Goal Types & Units)**: [goal types](https://github.com/bounswe/bounswe2025group2/pull/673/commits/a51a934607a8e56dd40fa0a07141b4a191f1d007), [goal units](https://github.com/bounswe/bounswe2025group2/pull/673/commits/861e254498ed91700e26d0fb8c4143dbfd85c733)
+* **Exercise Detail & Instruction Modal**: [link](https://github.com/bounswe/bounswe2025group2/pull/657/commits/971cf6a0cd49b2e56c22f0e4caf2c89e6c17222a)
+* **Data & Privacy (Right to be Forgotten)**: [link](https://github.com/bounswe/bounswe2025group2/pull/671/commits/3d74dcd02bb207176f8dbe1951f425b926ac64f4)
+* **Glossary Term Linking in Chat**: [link](https://github.com/bounswe/bounswe2025group2/pull/701/commits/e6a4ddf630918478d2126acb37d901d98b78079d)
 
 ---
 
 ##### Interface Screenshots
 
-- **Add New Goal Modal**  
+* **Add New Goal Modal**
   Updated goal creation interface with expanded goal types and clearer input structure, implemented based on user and instructor feedback to reduce ambiguity during goal definition.
-<img width="900" height="425" alt="goal page" src="https://github.com/user-attachments/assets/f723efa9-1141-4758-9d86-27d01fc64e69" />
 
+  <img width="900" height="425" alt="goal page" src="https://github.com/user-attachments/assets/f723efa9-1141-4758-9d86-27d01fc64e69" />
 
-- **Exercise Detail & Instruction View**  
+* **Exercise Detail & Instruction View**
   Newly designed exercise information modal providing step-by-step instructions, visual muscle group representation, and safety tips to improve clarity and learning experience.
-<img width="900" height="425" alt="exercise database" src="https://github.com/user-attachments/assets/331d25e2-1a56-49e4-867f-ae78f4a555ea" />
 
+  <img width="900" height="425" alt="exercise database" src="https://github.com/user-attachments/assets/331d25e2-1a56-49e4-867f-ae78f4a555ea" />
 
-- **Data & Privacy – Right to be Forgotten (RTBF)**  
+* **Data & Privacy – Right to be Forgotten (RTBF)**
   Newly added data privacy interface allowing users to permanently delete their personal data in compliance with data protection principles.
-<img width="900" height="425" alt="rtbf" src="https://github.com/user-attachments/assets/23975e20-0dcc-4b14-a9dd-0d4ca0a8da7e" />
 
+  <img width="900" height="425" alt="rtbf" src="https://github.com/user-attachments/assets/23975e20-0dcc-4b14-a9dd-0d4ca0a8da7e" />
 
-- **Chat Glossary Term Linking**  
+* **Chat Glossary Term Linking**
   Glossary terms referenced in chat messages are now interactive and link directly to their definitions, improving in-context understanding during conversations.
-
-  <img
-    src="https://github.com/user-attachments/assets/72b392fa-dc73-45f2-a8e1-54fdbf0270e4"
-    width="900"
-    alt="Glossary linking demo"
-  />
-
-
+  ![gif](https://github.com/user-attachments/assets/72b392fa-dc73-45f2-a8e1-54fdbf0270e4)
 
 ---
 
-#### UX & Accessibility Analysis
+#### UX & Accessibility Analysis (Web)
 
-This section focuses on refinements and features implemented after Milestone 2, incorporating feedback and final usability improvements.
-
----
-
-##### UX Refinements After Milestone 2
+##### UX Refinements During Milestone 2
 
 ###### Feedback-Driven Improvements
 
-- **Issue Identified:** Goal definitions were unclear and inconsistent due to limited goal type options.  
-  **Change Implemented:** Expanded predefined goal types (e.g., yoga, weightlifting, meditation, team sports) and improved the goal creation modal layout.  
+* **Issue Identified:** Goal definitions were unclear and inconsistent due to limited goal type options.
+  **Change Implemented:** Expanded predefined goal types (e.g., yoga, weightlifting, meditation, team sports) and improved the goal creation modal layout.
   **Impact:** Reduced user confusion and improved consistency when creating and tracking goals.
 
-- **Issue Identified:** Users had difficulty understanding domain-specific terms referenced in chat conversations.  
-  **Change Implemented:** Added functionality to link glossary terms directly within chat messages.  
+* **Issue Identified:** Users had difficulty understanding domain-specific terms referenced in chat conversations.
+  **Change Implemented:** Added functionality to link glossary terms directly within chat messages.
   **Impact:** Improved comprehension and reduced context-switching by allowing users to access definitions inline.
 
 ###### Self-Initiated UX Improvements
 
-- **Issue Identified:** Users lacked structured guidance when viewing exercises.  
-  **Change Implemented:** Introduced a detailed exercise view with step-by-step instructions, visual muscle highlighting, and safety tips.  
+* **Issue Identified:** Users lacked structured guidance when viewing exercises.
+  **Change Implemented:** Introduced a detailed exercise view with step-by-step instructions, visual muscle highlighting, and safety tips.
   **Impact:** Improved usability and learning by presenting complex information in a clear and guided format.
 
-- **Issue Identified:** Glossary terms referenced in chats could be confusing for new users.  
-  **Change Implemented:** Added functionality to link glossary terms directly within chat messages.  
-  **Impact:** Improved comprehension and reduced context-switching by allowing users to access definitions inline.
+---
+
+##### Accessibility & Inclusivity Improvements (Web)
+
+The following accessibility-focused improvements were made in the web platform:
+
+* Improved text contrast and spacing for better readability across modals and forms.
+* Clear textual descriptions for instructions and warnings instead of relying solely on visual cues.
+* Larger and clearly labeled interactive elements (buttons, toggles) to improve usability on different screen sizes.
+* Enabled inline glossary access in chat to reduce cognitive load for new or less experienced users by providing contextual explanations without requiring navigation away from the conversation.
+
+These changes help ensure the web application remains usable for users with varying abilities and device constraints.
 
 ---
 
-##### Accessibility & Inclusivity Improvements
+##### Ethical Considerations (Web)
 
-The following accessibility-focused improvements were made in the final release:
+In the final deployed version of the web application, ethical risks identified in earlier milestones were addressed as follows:
 
-- Improved text contrast and spacing for better readability across modals and forms.
-- Clear textual descriptions for instructions and warnings instead of relying solely on visual cues.
-- Larger and clearly labeled interactive elements (buttons, toggles) to improve usability on different screen sizes.
-- Enabled inline glossary access in chat to reduce cognitive load for new or less experienced users by providing contextual explanations without requiring navigation away from the conversation.
-
-
-These changes help ensure the application remains usable for users with varying abilities and device constraints.
-
----
-
-##### Ethical Considerations 
-
-In the final deployed version of the application, ethical risks identified in earlier milestones were addressed as follows:
-
-- Introduced a **Right to be Forgotten (RTBF)** feature, allowing users to permanently delete all personal data, including goals, chats, forum content, and account information.
-- Ensured that personal and activity data is only accessible to authenticated users.
-- Limited data collection to only what is necessary for core functionality.
-- Improved transparency around data usage through the Data & Privacy interface.
-- Reduced risk of misinformation by ensuring that domain-specific terms used in chats can be directly linked to verified glossary definitions.
-
+* Introduced a **Right to be Forgotten (RTBF)** feature, allowing users to permanently delete all personal data, including goals, chats, forum content, and account information.
+* Ensured that personal and activity data is only accessible to authenticated users.
+* Limited data collection to only what is necessary for core functionality.
+* Improved transparency around data usage through the Data & Privacy interface.
+* Reduced risk of misinformation by ensuring that domain-specific terms used in chats can be directly linked to verified glossary definitions.
 
 These measures strengthen user trust, protect privacy, and ensure responsible handling of user data in a live environment.
 
+---
+### Mobile Platform
+
+#### Artifacts
+
+##### User Interface Code Links
+
+* **Complete Material Design 3 Modernization (related to the final milestone as well)**:   [PR #613](https://github.com/bounswe/bounswe2025group2/pull/613)
+
+* **Home Page Redesign (Productivity Dashboard)**: [Issue #679](https://github.com/bounswe/bounswe2025group2/issues/679)
+
+  * Changed from forum thread feed to personal productivity dashboard
+  * Implemented Login Streak card, Quick Stats row (Active Goals, Joined Challenges)
+  * Added monthly Calendar component with login and deadline visualization
+  * Created collapsible Upcoming Deadlines section
+  * Added pull-to-refresh functionality
+
+---
+
+##### Interface Screenshots
+
+1. **Home Page Productivity Dashboard with TopBar & BottomBar Modernization** 
+<img width="387" height="863" alt="image" src="https://github.com/user-attachments/assets/cdb8cc2e-e5ee-4abc-bb94-debfc5ff91dd" />
+   *Modern navigation bars with branded GenFit logo (maroon dumbbell icon + text), Material Design 3 themed icons, and consistent styling across the app.*
+
+2. **Exercise Library**
+<img width="387" height="864" alt="image" src="https://github.com/user-attachments/assets/bece44bf-a466-4d1f-b3e5-4623b312023d" />
+   *Displaying exercise database with clean Material 3 styling and smooth expand/collapse animations, as well as ExerciseDB feature.*
+
+3. **Profile Page Hero Section**
+<img width="389" height="862" alt="image" src="https://github.com/user-attachments/assets/b79a9039-3c12-4166-9baf-7f5e08843d7b" />
+   *Modernized profile view with 140px avatar, floating action buttons for photo management, coach badge for coaches, and elevated section cards for Goals and Mentorship.*
+
+4. **Forum & Thread UI with Clickable Profiles**
+<img width="388" height="859" alt="image" src="https://github.com/user-attachments/assets/fb681e4f-9929-4e86-a7ce-fcb25c71d312" />
+   *Material Design 3 forum interface with elevated thread cards, clickable author names (threads and comments), clean metadata display without emojis, improved comment input sections with integrated send buttons, and proper vote button highlights.*
+
+5. **Chat Header Clickable Username**
+<img width="387" height="858" alt="image" src="https://github.com/user-attachments/assets/bfb23028-6d8d-41b3-8f3b-4c3e03b5f786" />
+   *Chat interface with clickable username in header enabling direct navigation to user profiles from conversations.*
+
+---
+
+#### UX & Accessibility Analysis (Mobile)
+
+##### Feedback-Driven Improvements
+
+* **Issue Identified:** Inconsistent visual design across mobile screens with outdated UI patterns and poor navigation between user profiles.
+  **Change Implemented:** Comprehensive Material Design 3 adoption across all mobile screens including TopBar, BottomBar, Profile, Forum, and Thread pages.  Implemented clickable profile navigation throughout the app (Home, Forum, Chat, Challenge pages).
+  **Impact:** Created a cohesive, modern mobile experience with consistent elevation, typography, and color theming.  Users can now seamlessly navigate between profiles from any context, improving discoverability and social engagement.
+
+* **Issue Identified:** Vote status was not persisting when users navigated between forum pages, causing confusion about voting history.
+  **Change Implemented:** Fixed vote persistence by implementing optimistic UI updates, proper vote state synchronization with server, and focus listeners to refetch data when returning to screens.
+  **Impact:** Vote highlights now properly persist across navigation, providing clear visual feedback about user interactions and improving trust in the voting system.
+
+* **Issue Identified:** Users lacked clear visual hierarchy and modern input patterns in forum discussions.
+  **Change Implemented:** Redesigned comment sections with React Native Paper TextInput components, integrated send buttons with Material Design icons, character counters, and elevated cards for all content.
+  **Impact:** Improved usability and engagement in forum discussions with cleaner layouts, better input affordance, and proper visual feedback.
+
+##### Self-Initiated UX Improvements
+
+* **Issue Identified:** Profile pages lacked clear indication of user roles (Coach vs. User), making it difficult to identify expertise levels.
+  **Change Implemented:** Implemented coach badge system that detects and displays user roles using the `user_type` field from the backend, integrated with Material Design 3 Chip components.
+  **Impact:** Users can immediately identify coaches, improving trust and helping users find qualified mentors.
+
+* **Issue Identified:** Old notification system using `Alert.alert` was inconsistent with modern mobile design patterns and lacked visual polish.
+  **Change Implemented:** Replaced all Alert.alert notifications with `react-native-toast-message` using custom Material Design 3 styled toast components with proper elevation, themed colors, and surface styling.
+  **Impact:** Consistent, non-intrusive notification experience that aligns with Material Design 3 principles and provides better visual feedback.
+
+* **Issue Identified:** Exercise Library content was always expanded, consuming valuable screen real estate on mobile devices.
+  **Change Implemented:** Implemented collapsible Exercise Library card with tap-to-toggle functionality, proper animation, and Material Design 3 elevation.
+  **Impact:** Improved content density on mobile screens, allowing users to focus on relevant content while maintaining easy access to exercises when needed.
+
+##### UX Refinements After Milestone 2
+
+* **Issue Identified:** The Home page displayed random forum threads, which didn't align with users' need for quick access to personal productivity information and upcoming commitments.
+  **Change Implemented:** Complete Home page redesign from forum thread feed to personal productivity dashboard, featuring Login Streak tracking, Quick Stats (Active Goals and Joined Challenges), monthly calendar with login/deadline visualization, collapsible Upcoming Deadlines section, and pull-to-refresh functionality.  ([Issue #679](https://github.com/bounswe/bounswe2025group2/issues/679))
+  **Impact:** Transformed the Home page into a productivity-focused dashboard that provides immediate visibility into user streaks, active commitments, and upcoming deadlines within the next 7 days.  Users can now quickly assess their fitness progress and plan their activities without navigating to multiple screens.
+
+---
+
+##### Accessibility & Inclusivity Improvements (Mobile)
+
+The following accessibility-focused improvements were made in the mobile platform:
+
+* **Material Design 3 Typography Scale**:  Consistent use of typography variants (`headlineMedium`, `titleMedium`, `bodyLarge`, etc.) ensures proper text hierarchy and improved readability across different font size preferences.
+* **Touch Target Sizes**: All interactive elements (buttons, clickable usernames, navigation items) follow Material Design 3 guidelines for minimum touch target sizes (48dp), improving usability for users with motor impairments.
+* **Elevation & Depth Perception**: Proper use of elevation (0-3 levels) creates clear visual hierarchy, helping users understand interface structure and interactive elements.
+* **Color Contrast**: Theme-aware colors using Material Design 3 tokens (`primaryContainer`, `onPrimaryContainer`, `errorContainer`, etc.) ensure proper contrast ratios in both light and dark modes.
+* **Visual Feedback**:  Implemented `activeOpacity={0.6}` on all TouchableOpacity elements and proper pressed states on buttons for clear interaction feedback.
+* **Non-Intrusive Notifications**: Toast notification system provides important feedback without blocking user interaction or requiring dismissal actions.
+* **Clickable Profile Context**: Users can discover profile information from multiple contexts (forums, chats, challenges) without memorizing navigation paths.
+* **Collapsible Sections**:  Reduce cognitive load by allowing users to hide secondary content (Exercise Library, Mentorship sections, Upcoming Deadlines, Calendar) and focus on primary tasks.
+* **Empty State Messaging**: Clear descriptive messages in card-based empty states help users understand why content is missing and what actions to take.
+* **Visual Calendar Representation**: Monthly calendar uses color-coded dots (red for past logins, green/blue for future deadlines) to provide at-a-glance status information that supplements textual data.
+
+These changes ensure the mobile application remains usable for users with varying abilities, device constraints, and accessibility preferences.
+
+---
+
+##### Ethical Considerations (Mobile)
+
+In the mobile application, ethical risks identified in earlier milestones were addressed as follows:
+
+* **HTTPS Migration with Enhanced Security**:  Migrated Profile page and all API communication to HTTPS infrastructure with comprehensive CSRF token protection, ensuring encrypted data transmission and protection against cross-site request forgery attacks.
+* **Privacy Controls**:  Implemented goal section visibility logic that restricts access to personal goals - only visible to the profile owner or their designated mentor, preventing unauthorized access to sensitive fitness data.
+* **Data Minimization**:  Limited data collection to essential information required for core functionality, avoiding unnecessary exposure of user information in profile views.
+* **Transparent Role Indication**: Coach badge system clearly identifies user expertise levels, reducing risk of misinformation and helping users make informed decisions when seeking mentorship.
+* **Secure Authentication**: Enhanced CSRF protection across all authenticated requests ensures user sessions cannot be hijacked or exploited.
+* **Trust Through Transparency**: Vote persistence and optimistic UI updates provide clear feedback about user actions, building trust in the system's reliability and preventing confusion about voting history.
+* **Personal Data Dashboard**: Home page productivity dashboard only displays user's own data (login stats, goals, challenges), ensuring privacy and preventing exposure of sensitive information to other users.
+
+These measures strengthen user trust, protect privacy, and ensure responsible handling of user data in the mobile environment, aligning with GDPR principles and modern data protection standards.
 
 
 ### 4.5 Utilized Standards
