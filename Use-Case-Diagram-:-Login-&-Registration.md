@@ -1,6 +1,6 @@
 ## Diagram
 
-![](https://github.com/bounswe/bounswe2025group2/blob/main/wiki_resources/use_case_images/use_case-login_registation.png)
+![login_use_case](https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/login_use_case.png)
 
 ## **Legend**
 
