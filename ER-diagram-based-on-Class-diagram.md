@@ -153,13 +153,11 @@ erDiagram
     USER ||--o{ MAIL               : mailed_to
     USER ||--o{ FEEDBACK           : feedback_sent
     USER ||--o{ FEEDBACK           : feedback_received
-
-    %% Sub-type option (comment out if using role field)
+  
     USER ||--|| MENTOR             : is_a
     USER ||--|| COACH              : is_a
     MENTOR ||--o{ MENTOR_MENTEE    : mentors
     USER   ||--o{ MENTOR_MENTEE    : mentee
     COACH  ||--o{ COACH_MENTEE     : coaches
     USER   ||--o{ COACH_MENTEE     : coachee
-
 ```
