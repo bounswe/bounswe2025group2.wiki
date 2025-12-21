@@ -2,7 +2,7 @@
 
 *   **Name:** Alperen Akyol
 *   **Date of Report:** December 8, 2025
-*   **Reporting Period:** December 8, 2025 - December 15, 2025
+*   **Reporting Period:** December 8, 2025 - December 16, 2025
 
 ---
 
@@ -17,6 +17,10 @@
 
 ### Pull Requests (PRs)
 *   Worked on PR [#672](https://github.com/bounswe/bounswe2025group2/pull/672): "Goal UX Improvements".
+*   Worked on PR [#702](https://github.com/bounswe/bounswe2025group2/pull/702): "Sidebar Rearrange".
+*   Worked on PR [#683](https://github.com/bounswe/bounswe2025group2/pull/683): "feat/update-glossary-in-web".
+*   Reviewed PR [#644](https://github.com/bounswe/bounswe2025group2/pull/644): "[feat/update-glossary-in-web](feat: Implement thread bookmarking (Issue #643))".
+*   Merged PR [#644](https://github.com/bounswe/bounswe2025group2/pull/644): "[feat/update-glossary-in-web](feat: Implement thread bookmarking (Issue #643))".
 
 ### Additional Work
 *   Discussed the final milestone demo flow.
