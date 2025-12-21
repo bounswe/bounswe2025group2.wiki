@@ -41,9 +41,137 @@ However, this discussion revealed a potential area for improvement. Introducing 
 ***
 
 ### 4.2 Status of Requirements
-- Completed: [List Requirement IDs] 
-- In progress: [List Requirement IDs]
-- Not started: [List Requirement IDs]
+<details><summary>1.1.1. Account and Profile Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.1.1.1. | ✅ Completed |
+| 1.1.1.2. | ✅ Completed |
+| 1.1.1.3. | ✅ Completed |
+| 1.1.1.4.1. | ✅ Completed |
+| 1.1.1.4.2. | ✅ Completed |
+| 1.1.1.4.3. | ✅ Completed |
+| 1.1.1.5. | ✅ Completed |
+| 1.1.1.5.1. | ✅ Completed |
+| 1.1.1.6. | ✅ Half-Completed, profile pictures doesn't have an alternative text. |
+| 1.1.1.7. | ✅ Completed |
+| 1.1.1.8. | ✅ Completed for web, ⚠️ Missing for mobile |
+| 1.1.1.9. | ⚠️ Missing Feature |
+| 1.2.1.1. | ✅ Completed, lacks actual verification |
+
+</blockquote></details>
+
+<details><summary>1.1.2. Login and Registration Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.1.2.1. | ✅ Completed |
+| 1.1.2.2. | ✅ Completed |
+| 1.1.2.3. | ✅ Completed |
+| 1.1.2.4. | ⚠️ Email confirmation functionality not implemented |
+| 1.1.2.5. | ✅ Completed |
+| 1.1.2.6. | ⚠️ Email confirmation functionality not implemented |
+
+</blockquote></details>
+
+<details><summary>1.1.3. Forum Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.1.3.1. | ✅ Completed |
+| 1.1.3.2. | ✅ Completed |
+| 1.1.3.3. | ⚠️ Missing Feature |
+| 1.1.3.4. | ✅ Completed |
+| 1.1.3.5. | ✅ Completed |
+| 1.1.3.6. | ⚠️ Implemented in web but not implemented in mobile |
+| 1.1.3.7. | ⚠️ Missing Feature |
+| 1.1.3.8. | ⚠️ Missing Feature |
+| 1.1.3.9. | ✅ Completed for web, ⚠️ Missing for mobile |
+| 1.1.3.10. | ✅ Completed |
+
+</blockquote></details>
+
+<details><summary>1.1.4. Goals & Rewards Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.1.4.1. | ✅ Completed |
+| 1.1.4.2. | ✅ Completed, for all sub-requirements |
+| 1.1.4.3. | ✅ Completed |
+| 1.1.4.4. | ✅ Half-Completed, restarting isn't available |
+| 1.1.4.5. | ✅ Completed |
+| 1.1.4.6. | ✅ Completed |
+
+</blockquote></details>
+
+<details><summary>1.1.5. Notifications Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.1.5.1. | ⚠️ Missing feature |
+| 1.1.5.2. | ✅ Completed |
+
+</blockquote></details>
+
+<details><summary>1.1.6. Support and Contact Requirements Status</summary><blockquote>
+This part is implemented in web but not in mobile.
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.1.6.1. | ✅ Completed |
+| 1.1.6.2. | ✅ Completed |
+
+</blockquote></details>
+
+<details><summary>1.2.2. Goals & Rewards Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.2.2.1. | ✅ Completed |
+| 1.2.2.2. | ✅ Completed |
+
+</blockquote></details>
+
+<details><summary>1.2.3. Search & Interactive Directory Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.2.3.1. | ✅ Half-Implemented, only works for users on mobile, works for users, challanges, & goals on website |
+| 1.2.3.2. | ✅ Completed |
+| 1.2.3.3. | ⚠️ Missing feature, for all subsections |
+| 1.2.3.4. | ⚠️ Missing feature |
+
+</blockquote></details>
+
+<details><summary>1.2.4. Challenges and Leaderboards Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.2.4.1. | ✅ Completed |
+| 1.2.4.2. | ✅ Completed |
+| 1.2.4.3. | ✅ Completed |
+| 1.2.4.4. | ✅ Completed |
+| 1.2.4.5. | ✅ Completed for web, ⚠️ Missing for mobile |
+| 1.2.4.6. | ✅ Completed |
+| 1.2.4.7. | ⚠️ Missing feature |
+| 1.2.4.8. | ✅ Completed |
+| 1.2.4.9. | ✅ Completed |
+
+</blockquote></details>
+
+<details><summary>1.2.5. Notifications Requirements Status</summary><blockquote>
+
+| Requirement code | Status |
+|------------------|--------|
+| 1.2.5.1. | ✅ Completed |
+| 1.2.5.2. | ⚠️ Missing feature |
+| 1.2.5.3. | ✅ Completed |
+| 1.2.5.4. | ✅ Completed |
+| 1.2.5.5. | ✅ Completed |
+| 1.2.5.6. | ⚠️ Missing feature, sending e-mails is not an option without 3rd party providers |
+| 1.2.5.7. | ⚠️ Missing feature |
+
+</blockquote></details>
 
 ### 4.3 API Endpoints
 #### API Documentation
