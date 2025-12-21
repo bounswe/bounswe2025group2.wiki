@@ -890,6 +890,42 @@ Actively participated in team discussions, planning sessions, and milestone revi
    * [#676](https://github.com/bounswe/bounswe2025group2/pull/676): Updated and optimized the ChatDetail.tsx component.
 - Additional Information: Actively participated in mobile development, played a crucial role in the milestone presentation by writing and executing the demo scenario, and ensured seamless feature integration.
 
+---
+
+## Ali Ayhan Gunder - Mobile
+**Responsibilities:** Focused primarily on mobile application development, with emphasis on implementing core features, writing comprehensive unit tests, fixing bugs, designing UI components, and contributing to project documentation and reports.
+
+**Main Contributions:** Implemented the mobile Forum page with full CRUD functionality, developed the mentor-mentee goal management system, created comprehensive unit test suites for multiple mobile pages, designed the mobile application icon, and contributed extensively to milestone reports and lab documentation.
+
+### Significant Issues (Top 3 per category):
+
+**Code-Related:**
+- [#430](https://github.com/bounswe/bounswe2025group2/issues/430): Implemented the complete Mobile Forum Page according to W3C accessibility and WCAG 2.2 standards, including thread creation, commenting, and engagement features. 
+- [#498](https://github.com/bounswe/bounswe2025group2/issues/498): Developed the mobile implementation of Mentors Functionality, including mentor profiles display, navigation integration, and backend connectivity.
+- [#589](https://github.com/bounswe/bounswe2025group2/issues/589): Fixed critical Forum hotfix issues after backend API v2.14. 0 update, including pagination migration, authentication flow fixes, and error handling improvements.
+
+**Non-Code-Related:**
+- [#710](https://github.com/bounswe/bounswe2025group2/issues/710): Writing the Testing & Quality Assurance section (Part 6) of the Milestone 3 deliverables report. 
+- [#632](https://github.com/bounswe/bounswe2025group2/issues/632): Wrote the template for Lab 8:  Requirements Review & Acceptance Planning Report with all mandatory sections.
+- [#621](https://github.com/bounswe/bounswe2025group2/issues/621): Authored the UX Design section of the Milestone 2 report, including accessibility features and ethical design principles.
+
+### Pull Requests: 
+- [#591](https://github.com/bounswe/bounswe2025group2/pull/591): Mobile Forum Features & Mentor-Mentee Goal Management System with HTTPS support, CSRF protection, and real-time synchronization.
+- [#586](https://github.com/bounswe/bounswe2025group2/pull/586): Mobile Mentor Goal Management System implementation with comprehensive goal CRUD operations and 1-second polling for real-time updates. 
+- [#572](https://github.com/bounswe/bounswe2025group2/pull/572): Mobile Mentor-Mentee Functionality implementation with relationship management and proper authentication. 
+- [#669](https://github.com/bounswe/bounswe2025group2/pull/669): Added login streak stats to user profile page with visual indicators and status tracking. 
+- [#647](https://github.com/bounswe/bounswe2025group2/pull/647): Comprehensive unit tests for ThreadDetail page with 8 test cases covering API integration and error handling.
+- [#641](https://github.com/bounswe/bounswe2025group2/pull/641): Created 53 comprehensive unit tests for mentor search functionality in the mobile profile page.
+- [#520](https://github.com/bounswe/bounswe2025group2/pull/520): Mobile Forum Page Unit Tests with 29 test cases achieving 87. 87% coverage.
+- [#510](https://github.com/bounswe/bounswe2025group2/pull/510): Implemented 73 unit tests for Home and Settings components with 100% pass rate.
+- [#446](https://github.com/bounswe/bounswe2025group2/pull/446): Added forum feature with navigation, API integration, and complete UI implementation. 
+
+**Additional Information:** Actively participated in all lab sessions and milestone presentations. Served as notetaker during milestone presentations and contributed to team discussions and decision-making.  Extensive work on mobile testing infrastructure, achieving high test coverage across multiple components.  Also contributed to research on accessibility and inclusivity standards (WCAG 2.1) to improve the mobile application. 
+
+---
+
+
+
 ## 6. Final Software Release & Setup
 - Release Tag: customer-milestone-3_cmpe451-fall2025
 - Live Deployment: [URL]
