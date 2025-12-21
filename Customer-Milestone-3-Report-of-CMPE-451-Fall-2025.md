@@ -16,6 +16,12 @@
 
 ## 3. Project Review
 ### 1. Executive Summary
+This project delivers a fitness-oriented web application designed to support users interested in sports and physical well-being. The platform enables users to set and track personal goals, participate in challenges, and connect with others through social features such as forums, chat, and user profiles.
+
+A key aspect of the system is its role-based interaction model. Coach-type users can create public challenges, while mentor–mentee relationships allow users to support each other through personalized goal setting and progress tracking. Mentorship is flexible and independent of the coach role, allowing any user to mentor another with mutual consent.
+
+To enhance domain specificity and user guidance, the application also includes a knowledge hub and a glossary. These components provide access to exercise information, including visual and video-based content, as well as explanations of fitness-related terminology. Overall, the project successfully delivers a functional and cohesive platform that integrates goal management, social interaction, and educational content, forming a solid foundation for future extensions.
+
 ### 2. Project Status Summary:
 At the end of the project, the system is largely completed and delivers all critical core functionalities as planned. One deliberate scope adjustment involved postponing the implementation of the badge system. This decision was made in order to prioritize more critical features, particularly the mentor–mentee functionality, which formed the foundation of the platform.
 
