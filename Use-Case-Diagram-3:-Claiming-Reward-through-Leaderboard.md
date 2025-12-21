@@ -1,4 +1,4 @@
-![Claiming reward through leaderboard use case diagram](https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/Claiming%20Reward%20through%20Leaderboard.png)
+![alt](https://github.com/bounswe/bounswe2025group2/blob/main/archive/wiki_resources/use_case_images/claiming_from_leaderboard_use_case.png)
 
 # Legend
 
