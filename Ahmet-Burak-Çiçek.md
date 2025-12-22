@@ -1,7 +1,7 @@
 # Ahmet Burak Çiçek  
 
 ##  About Me  
-I am a **4th-year Computer Engineering student** at **Boğaziçi University**. I’m passionate about **competitive programming**, **computer vision**, and **machine learning**.  
+I am a **5th-year Computer Engineering student** at **Boğaziçi University**. I’m passionate about **competitive programming**, **computer vision**, and **machine learning**.  
 Apart from academics, I have a deep interest in **history** and **chess**, and I enjoy exploring new technologies and problem-solving challenges.
 
 ---
